@@ -1,0 +1,19 @@
+conf/docker/Dockerfile
+  s_1fa33c8ad3ffff::t_c2ecaea6f77730 140-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ab91ed858928b72ed30998d415920007b658e559",
+  "prompts": {},
+  "sessions": {
+    "s_1fa33c8ad3ffff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08f39-edce-7b91-ae57-deabca999346",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}
