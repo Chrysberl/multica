@@ -1,0 +1,25 @@
+packages/views/issues/components/issue-detail.test.tsx
+  s_832c6ee712a16a::t_9b4ff57a8cec91 2275-2276,2279
+apps/docs/content/docs/issues.mdx
+  s_832c6ee712a16a::t_0f3c9398c6dbc5 33
+apps/docs/content/docs/issues.zh.mdx
+  s_832c6ee712a16a::t_0f3c9398c6dbc5 34
+packages/views/issues/components/issue-detail.tsx
+  s_832c6ee712a16a::t_0f3c9398c6dbc5 3340-3349,3366
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "557bd4f91c0717baee8de0e2cc1bb7426bcaa7a6",
+  "prompts": {},
+  "sessions": {
+    "s_832c6ee712a16a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a40d-eb2e-7f81-b67d-dc5f447729ad",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}
