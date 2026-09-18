@@ -1,0 +1,25 @@
+server/internal/handler/aci_pipeline_comment.go
+  s_b08ad26fc41d97::t_13832a4c2a50d6 43
+apps/docs/content/docs/aci-pipeline-integration.zh.mdx
+  s_b08ad26fc41d97::t_13832a4c2a50d6 31
+apps/docs/content/docs/aci-pipeline-integration.mdx
+  s_b08ad26fc41d97::t_13832a4c2a50d6 31
+server/internal/handler/aci_pipeline_test.go
+  s_b08ad26fc41d97::t_13832a4c2a50d6 151-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a2abedc388c10afb55998f1f34994128b814cab1",
+  "prompts": {},
+  "sessions": {
+    "s_b08ad26fc41d97": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0af80-cbcb-7d53-9b08-5d9db03db8ee",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}
