@@ -1,0 +1,42 @@
+packages/core/workflows/source.test.ts
+  s_3a828ef3a1f3a5::t_5e09ecb4bf3cb7 535,540
+  s_3a828ef3a1f3a5::t_caee44cc49370c 3,541-567
+packages/views/locales/zh-Hans/workflows.json
+  s_3a828ef3a1f3a5::t_b32fd59a2d78ee 192
+packages/views/locales/en/workflows.json
+  s_3a828ef3a1f3a5::t_b32fd59a2d78ee 192
+apps/docs/content/docs/squads.zh.mdx
+  s_3a828ef3a1f3a5::t_b32fd59a2d78ee 142
+packages/views/modals/create-squad.tsx
+  s_3a828ef3a1f3a5::t_b32fd59a2d78ee 125
+packages/views/workflows/components/workflow-assignee-picker.tsx
+  s_3a828ef3a1f3a5::t_32e6fb7ecc22d1 82
+packages/views/modals/create-squad.test.tsx
+  s_3a828ef3a1f3a5::t_b32fd59a2d78ee 563
+packages/views/squads/components/squad-detail-page.tsx
+  s_3a828ef3a1f3a5::t_b32fd59a2d78ee 1345
+  s_3a828ef3a1f3a5::t_caee44cc49370c 17,1347-1348,1352-1353
+apps/docs/content/docs/squads.mdx
+  s_3a828ef3a1f3a5::t_b32fd59a2d78ee 129
+packages/core/workflows/index.ts
+  s_3a828ef3a1f3a5::t_caee44cc49370c 18
+packages/core/workflows/source.ts
+  s_3a828ef3a1f3a5::t_caee44cc49370c 208-224
+  s_3a828ef3a1f3a5::t_b32fd59a2d78ee 193,200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "06b8c8a935e7ba57fa6d0f499bc8839297e640d7",
+  "prompts": {},
+  "sessions": {
+    "s_3a828ef3a1f3a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0b359-69b4-7550-840a-4a70aa192c8b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

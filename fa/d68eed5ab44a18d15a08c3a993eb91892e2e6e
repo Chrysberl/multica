@@ -1,0 +1,148 @@
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_feec3b125db122::t_939a5b0908f3bb 3,8,10-11,13-15,17,19,21-24,26,28,32,35-36,40,42,44,46-49,51,54,61-64,66,68,70,72,74,76,78,80,82,84-85,87,89,91,93,95,97,99,101,103-105,109,111-113,115,117,119-123,125,129-133,135,137-140
+  s_feec3b125db122::t_6338812a2e87c7 107
+apps/docs/content/docs/comments.zh.mdx
+  s_feec3b125db122::t_50722eee03ffe5 58
+apps/docs/content/docs/how-multica-works.mdx
+  s_feec3b125db122::t_a4b3181045cfc4 3,6,8,10,12-15,17,19,21-25,27,29,31,35-37
+apps/docs/content/docs/channels.zh.mdx
+  s_feec3b125db122::t_fa214c7fe21bb3 3,8,12-18,20,26,29,31-34,36,38-40,42,44-48,50,52,54-56,58,62,64,68,78,80,82-85,90-91
+apps/docs/content/docs/concepts.zh.mdx
+  s_feec3b125db122::t_2584b4efb8f236 16
+apps/docs/content/docs/lark-bot-integration.zh.mdx
+  s_feec3b125db122::t_2584b4efb8f236 8
+apps/docs/content/docs/tasks.mdx
+  s_feec3b125db122::t_44242754105bd3 3,8,12,14,16-19,21,23,25,27,29,31,33,35-37,40,43,45,47,49,51,53,57-59
+AGENTS.md
+  s_feec3b125db122::t_ed7c086ba0a6b0 191,193-197
+  s_feec3b125db122::t_6908e63c59a220 1,14,16,18-22
+  s_feec3b125db122::t_2461ea9e5917f9 123-124
+  s_feec3b125db122::t_ce9579ab0f07c6 3,63,285,288-290
+apps/docs/content/docs/issues.mdx
+  s_feec3b125db122::t_e984eaddf2f84d 3,8,10,12-17,19,23,25-28,30,34,36,40-42,44,48,50-53,55-58,62,64,68,70,72,74,76,80,82,86,88,92,95,100-102
+apps/docs/content/docs/cloud-quickstart.zh.mdx
+  s_feec3b125db122::t_2584b4efb8f236 77
+apps/docs/content/docs/comments.mdx
+  s_feec3b125db122::t_50722eee03ffe5 58
+apps/docs/content/docs/cli.zh.mdx
+  s_feec3b125db122::t_4a3e84b78b3a0c 8
+  s_feec3b125db122::t_eefd10e6d4bac0 391
+apps/docs/content/docs/slack-bot-integration.zh.mdx
+  s_feec3b125db122::t_4a3e84b78b3a0c 8
+  s_feec3b125db122::t_99c13177c86c07 85,124,161
+apps/docs/content/docs/agents.zh.mdx
+  s_feec3b125db122::t_cc50cf5b419837 3,8,10,13-21,23,25,27,29,31-34,36,38-40,42,44,46,48,51-53,56,60,63,66,68,70,75-78,80,84-88,90,95-98,100,102,104,106,109,112,116-120
+apps/docs/content/docs/self-host-quickstart.zh.mdx
+  s_feec3b125db122::t_99c13177c86c07 264
+  s_feec3b125db122::t_6338812a2e87c7 352
+apps/docs/content/docs/slack-bot-integration.mdx
+  s_feec3b125db122::t_99c13177c86c07 72
+  s_feec3b125db122::t_4a3e84b78b3a0c 8
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_feec3b125db122::t_b6d9ddd3781af5 6,8,10,12-16,20,22,24-26,28,30,32,34,36,38-41,43,45,47-50,52,54,56,58,62,64,66,68,70-73
+apps/docs/content/docs/antcode-integration.mdx
+  s_feec3b125db122::t_b6d9ddd3781af5 6,10,12-14,16,18,20,22,24-26,28,30,32,34,36,38-41,43,45,47-50,52,54,56,58,60,62,64,66,68,70-73
+apps/docs/content/docs/channels.mdx
+  s_feec3b125db122::t_fa214c7fe21bb3 3,8,12-18,20,26,29,31-34,36,38-40,42,44-48,50,52,54-56,58,62,64,68,78,80,82-85,89-91
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_feec3b125db122::t_939a5b0908f3bb 2-3,8,10-11,14,17,19,21-24,26,28,30,32,34-36,38,40,42,44,46-49,51,54,57,59-64,66,68,70,72,74,76,78,80,82,84-85,87,89,91,93,95,97,99,101,103-105,109,115,117,119-123,125,127,129-133,135,137-140
+apps/docs/content/docs/self-host-quickstart.mdx
+  s_feec3b125db122::t_6338812a2e87c7 353
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_feec3b125db122::t_29e25370523361 3,8,10,12-13,15,17,19,22,25,27,33,37-39,42,44,46,48,50,52,54,56,58,60,62,64,66,68-71,73,75,77,79,83,85-87,89,91,93,95,97-100,102,106-108
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_feec3b125db122::t_2584b4efb8f236 10
+apps/docs/content/docs/cli.mdx
+  s_feec3b125db122::t_eefd10e6d4bac0 403
+apps/docs/content/docs/chat.zh.mdx
+  s_feec3b125db122::t_5f27db28417e78 3,8,10,19,21,23,25,27,30,36,38,40,42,44,46,48,50,52-55,57,61,63,65,67-68,70,72,74-77,79,81,83,85,87-89,91,93-95
+apps/docs/content/docs/workspaces.zh.mdx
+  s_feec3b125db122::t_10c35470848918 3,8,10,13-17,19,23,25-27,29,33,38,43,45,49,55
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_feec3b125db122::t_29e25370523361 3,8,10,12-13,15,17,19,22,27,33,37,39,42,44,46,48,50,52,54,56,58,60,62,64,66,68-71,73,75,77,79,83,85-87,89,91,93,95,97-100,106-108
+apps/docs/content/docs/tasks.zh.mdx
+  s_feec3b125db122::t_44242754105bd3 3,8,12,14,17-19,21,23,25,27,29,31,33,35-37,40,43,45,47,49,51,53,57-59
+apps/docs/content/docs/telegram-bot-integration.zh.mdx
+  s_feec3b125db122::t_07ed62b6df1e7d 3,8,35,39,64
+apps/docs/content/docs/how-multica-works.zh.mdx
+  s_feec3b125db122::t_a4b3181045cfc4 3,6,8,10,12-15,17,19,21-25,27,29,31,35-37
+apps/docs/content/docs/autopilots.mdx
+  s_feec3b125db122::t_424b36a3f97fbb 73
+  s_feec3b125db122::t_67e30107ec07f0 2-3,8,10,12,14-19,21,23,26-29,31,33-35,37,39,41,43,45,49,58-61,64,67,71,75,77,79,81,85,87,91-93
+apps/docs/content/docs/squads.zh.mdx
+  s_feec3b125db122::t_f90213d21355ce 3,8,10,12,14,19-24,26,28,30,32-35,37,39,42-43,45,47,49,51,53,57,59-63,65,67,69-73,75,77,79,81,83,87,90,95-97
+apps/docs/content/docs/feedback.zh.mdx
+  s_feec3b125db122::t_20886387709b00 26,29,34
+apps/docs/content/docs/assigning-issues.zh.mdx
+  s_feec3b125db122::t_06278db46703d1 3,8,10,12,14,18,20,22,24,26,28,30,32,34,36,38,40-42,44,48,51,56-58
+apps/docs/content/docs/security-model.zh.mdx
+  s_feec3b125db122::t_3a1c89faedb791 3,8,10,12,15,18,22,24-26,28,30,32,34,36,38-41,43,45,47,53-59
+apps/docs/content/docs/project-resources.mdx
+  s_feec3b125db122::t_99c13177c86c07 59
+apps/docs/content/docs/skills.mdx
+  s_feec3b125db122::t_20886387709b00 22,45,58,121
+  s_b8c44a3d7019af::t_d2415937359a42 49
+apps/docs/content/docs/squads.mdx
+  s_feec3b125db122::t_f90213d21355ce 3,8,12,14,18-24,26,28,30,32-35,37,41-45,47,49,51,53,57,59-63,65,67,69-73,75,77,79,81,83,85,87,90,95-97
+apps/docs/content/docs/github-integration.zh.mdx
+  s_feec3b125db122::t_cfecd17b2cceb3 32,38,40
+  s_feec3b125db122::t_4a3e84b78b3a0c 54
+  s_feec3b125db122::t_50722eee03ffe5 8,27,82,94,135
+apps/docs/content/docs/telegram-bot-integration.mdx
+  s_feec3b125db122::t_07ed62b6df1e7d 3,8,35,39,64
+apps/docs/content/docs/agents.mdx
+  s_feec3b125db122::t_cc50cf5b419837 3,8,10,13-21,23,25,27,29,31-34,36,38-40,42,44,46,48,51-53,56,60,63,66,68,70,75-78,80,84-88,90,95-98,100,102,104,106,109,112,116-120
+apps/docs/content/docs/issues.zh.mdx
+  s_feec3b125db122::t_e984eaddf2f84d 3,8,10,12-17,19,23,25-28,30,34,36,40-42,44,48,50-53,55,58,62,64,68,70,72,74,76,80,82,86,88,92,95,100-102
+apps/docs/content/docs/troubleshooting.zh.mdx
+  s_feec3b125db122::t_7f98447f90ee2c 3,8,17,24,28,30-34,36,44,46,48,50,52,54-56,64,66,68,70,74,76-80,82,84,86,90,92,94-98,100,102,108,112,118-120,122,129-131,133,136,141,143-144,148,150,152,154-157,161,165,168,174-178,181,188,192-194
+apps/docs/content/docs/chat.mdx
+  s_feec3b125db122::t_5f27db28417e78 3,8,10,17-19,21,23,25,27,30,34,36,38,40,42,46,48,50,52-55,57,61,63,65,67-68,70,72,74-77,79,81,83,85,87-89,91,93-95
+apps/docs/content/docs/workspaces.mdx
+  s_feec3b125db122::t_10c35470848918 3,8,13-17,19,23,25-27,29,33,38,43,45,49,53-55
+apps/docs/content/docs/project-resources.zh.mdx
+  s_feec3b125db122::t_99c13177c86c07 19,58
+apps/docs/content/docs/skills.zh.mdx
+  s_feec3b125db122::t_20886387709b00 22,45,58,121
+  s_b8c44a3d7019af::t_d2415937359a42 49
+apps/docs/content/docs/assigning-issues.mdx
+  s_feec3b125db122::t_06278db46703d1 3,8,10,13-14,18,20,22,24,26,28,32,34,36,38,40-42,44,48,51,56-58
+apps/docs/content/docs/github-integration.mdx
+  s_feec3b125db122::t_50722eee03ffe5 27,135
+  s_feec3b125db122::t_cfecd17b2cceb3 32,40
+apps/docs/content/docs/providers.zh.mdx
+  s_feec3b125db122::t_4a3e84b78b3a0c 8,82
+apps/docs/content/docs/security-model.mdx
+  s_feec3b125db122::t_3a1c89faedb791 3,8,10,12,15,18,22,24-26,28,30,32,34,36,38-41,43,45,47,53-59
+apps/docs/content/docs/troubleshooting.mdx
+  s_feec3b125db122::t_7f98447f90ee2c 3,8,17,24,30-34,36,44,46,48,50,52,54-56,64,66,68,70,74,76-80,82,84,86,88,90,92,94-98,100,102,108,112,118-120,122,126,129-131,133,136,139,141,143-146,148,152,154-157,161,164-165,168,172,174-177,179,181,188,192-194
+apps/docs/content/docs/feedback.mdx
+  s_feec3b125db122::t_20886387709b00 26,29,34
+apps/docs/content/docs/autopilots.zh.mdx
+  s_feec3b125db122::t_424b36a3f97fbb 73
+  s_feec3b125db122::t_67e30107ec07f0 8,14-19,21,26-29,31,33-35,37,39,41,45-46,49,53-55,58-61,64,67,71,75,77,79,81,83,85,87,91-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "fad68eed5ab44a18d15a08c3a993eb91892e2e6e",
+  "prompts": {},
+  "sessions": {
+    "s_b8c44a3d7019af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08974-8223-7673-a312-1edb6f222a28",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    },
+    "s_feec3b125db122": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0ae5a-10d4-7b80-9d39-ceff70b11258",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}
