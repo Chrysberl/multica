@@ -1,0 +1,25 @@
+server/internal/integrations/dingtalk/resolvers.go
+  s_c39bec7d2aeef5::t_0458efa9aabe3d 711,716
+server/internal/integrations/dingtalk/dingtalk_channel_test.go
+  s_c39bec7d2aeef5::t_b0fed458cc2bda 299-332
+server/internal/integrations/dingtalk/resolvers_test.go
+  s_c39bec7d2aeef5::t_0458efa9aabe3d 111-137
+server/internal/integrations/dingtalk/dingtalk_channel.go
+  s_c39bec7d2aeef5::t_b0fed458cc2bda 150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.1",
+  "base_commit_sha": "582739dfff6bb35ff2720f9846965595e83836cf",
+  "prompts": {},
+  "sessions": {
+    "s_c39bec7d2aeef5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a06149-10e9-7881-ad90-530e74a4f59f",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

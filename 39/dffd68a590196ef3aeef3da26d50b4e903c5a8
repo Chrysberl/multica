@@ -1,0 +1,60 @@
+server/internal/handler/issue_external_link.go
+  s_832c6ee712a16a::t_a845b66d89d1b6 93,195-201
+  s_832c6ee712a16a::t_01fbb1049798a9 202
+server/cmd/multica/cmd_issue_dima_test.go
+  s_832c6ee712a16a::t_d1980cdb3c6f83 1-68,70-73,76-78,80-84,86-112,116-122,124-127,130-132,134-138,140-156,160-162,197-204,207-239,262-273
+  s_832c6ee712a16a::t_a845b66d89d1b6 69,79,85,113-115,123,133,139,157-159
+  s_832c6ee712a16a::t_553c7fd22251f9 74-75,128-129,163-196
+  s_832c6ee712a16a::t_92a8797302f21e 240-261
+  s_832c6ee712a16a::t_ee627256be05d3 205-206
+docs/references/issues-source-map.md
+  s_832c6ee712a16a::t_ee627256be05d3 1-14,17-20
+  s_832c6ee712a16a::t_a845b66d89d1b6 15-16
+server/internal/handler/issue_external_link_test.go
+  s_832c6ee712a16a::t_a845b66d89d1b6 75-83,189-235
+  s_832c6ee712a16a::t_9b023bb4455158 236
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_832c6ee712a16a::t_ee627256be05d3 22
+apps/docs/content/docs/cli.zh.mdx
+  s_832c6ee712a16a::t_a845b66d89d1b6 114
+  s_832c6ee712a16a::t_ee627256be05d3 103-107
+  s_832c6ee712a16a::t_73c6aaa0a0ffa0 115
+apps/docs/content/docs/issues.zh.mdx
+  s_832c6ee712a16a::t_ee627256be05d3 38-44,46
+  s_832c6ee712a16a::t_a845b66d89d1b6 45
+  s_832c6ee712a16a::t_9c226af2a55b87 47
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_832c6ee712a16a::t_a845b66d89d1b6 36-39
+  s_832c6ee712a16a::t_ee627256be05d3 5,15-34
+  s_832c6ee712a16a::t_75b5b046a5f719 35
+server/cmd/multica/cmd_issue_dima.go
+  s_832c6ee712a16a::t_f689eddce4450c 21-23
+  s_832c6ee712a16a::t_a845b66d89d1b6 110-113,115
+  s_832c6ee712a16a::t_92a8797302f21e 118-124
+  s_832c6ee712a16a::t_553c7fd22251f9 95-107
+  s_832c6ee712a16a::t_d1980cdb3c6f83 1-20,24-94,108-109,114,116-117,125-248
+apps/docs/content/docs/issues.mdx
+  s_832c6ee712a16a::t_9c226af2a55b87 46
+  s_832c6ee712a16a::t_a845b66d89d1b6 44
+  s_832c6ee712a16a::t_ee627256be05d3 37-43,45
+apps/docs/content/docs/cli.mdx
+  s_832c6ee712a16a::t_ee627256be05d3 102-106
+  s_832c6ee712a16a::t_a845b66d89d1b6 113
+  s_832c6ee712a16a::t_981b73cc2b3961 114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "39dffd68a590196ef3aeef3da26d50b4e903c5a8",
+  "prompts": {},
+  "sessions": {
+    "s_832c6ee712a16a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a40d-eb2e-7f81-b67d-dc5f447729ad",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}
