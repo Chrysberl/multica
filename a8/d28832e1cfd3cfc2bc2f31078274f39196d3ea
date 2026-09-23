@@ -40,6 +40,10 @@ server/internal/service/workflow_v2_context_test.go
   s_1aec35ee9f7d6d::t_c4fbe542ed03af 128-129
 server/pkg/db/generated/workflow_run.sql.go
   s_1aec35ee9f7d6d::t_48da18c7602381 302,308-311,317-331,334,345-346
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_1aec35ee9f7d6d::t_36b141d63754d5 140-141
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  s_1aec35ee9f7d6d::t_36b141d63754d5 23-26,31,51-60,62-63
 ---
 {
   "schema_version": "authorship/3.0.0",
