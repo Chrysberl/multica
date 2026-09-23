@@ -1,0 +1,52 @@
+apps/docs/content/docs/inbox.zh.mdx
+  s_05227173850643::t_ebc38743bc1d7a 44
+server/internal/service/builtin_skills/multica-platform/references/mentions.md
+  s_05227173850643::t_4eb9ad3a2b30f3 109-110,224
+  s_05227173850643::t_004ccf0450cc79 80-82
+packages/views/locales/en/editor.json
+  s_05227173850643::t_ebc38743bc1d7a 78
+apps/docs/content/docs/comments.zh.mdx
+  s_05227173850643::t_ebc38743bc1d7a 38
+packages/views/locales/zh-Hans/editor.json
+  s_05227173850643::t_ebc38743bc1d7a 78
+apps/docs/content/docs/comments.mdx
+  s_05227173850643::t_d8de91ecea3618 38
+apps/docs/content/docs/inbox.mdx
+  s_05227173850643::t_1510f9bbd1dfb5 44
+apps/docs/content/docs/mentioning-agents.mdx
+  s_05227173850643::t_02934bf27f1f0e 77
+apps/docs/content/docs/mentioning-agents.zh.mdx
+  s_05227173850643::t_7b068a8d28dbcb 77
+apps/mobile/components/issue/composer-attachment-row.tsx
+  s_05227173850643::t_078b015f787e60 6
+apps/mobile/components/issue/mention-suggestion-bar.tsx
+  s_05227173850643::t_5b2c3c41f29d23 283
+apps/mobile/components/issue/pickers/mention-picker-body.tsx
+  s_05227173850643::t_d3f32c7890293c 291
+apps/web/features/landing/i18n/en.ts
+  s_05227173850643::t_52fb33beaa811a 3264
+apps/web/features/landing/i18n/zh.ts
+  s_05227173850643::t_e2c11cd24ca331 3259
+packages/views/editor/extensions/mention-suggestion.tsx
+  s_05227173850643::t_c007861112177b 634,742-743
+server/cmd/server/notification_listeners.go
+  s_05227173850643::t_a6c3ffee9e5237 529,580,582,584,586-589
+server/cmd/server/notification_listeners_test.go
+  s_05227173850643::t_7ba74d6e91c3e4 450-530
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2ade8335b97c3124c08a0db2b4caecf1693e46e0",
+  "prompts": {},
+  "sessions": {
+    "s_05227173850643": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0cce1-e127-7f72-99ab-852df66e1f76",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    }
+  }
+}
