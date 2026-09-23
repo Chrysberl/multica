@@ -1,0 +1,21 @@
+apps/docs/content/docs/channels.zh.mdx
+  s_44cddd5ab9599d::t_27ddeb8b9212f0 123,129
+apps/docs/content/docs/channels.mdx
+  s_44cddd5ab9599d::t_27ddeb8b9212f0 122,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "4de897349c0585a4c0e0e609a79305c6ceaf13d1",
+  "prompts": {},
+  "sessions": {
+    "s_44cddd5ab9599d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a085c7-020c-75b2-bd7a-6824ba9cf4ee",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

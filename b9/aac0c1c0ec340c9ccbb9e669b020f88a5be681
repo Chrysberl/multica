@@ -1,0 +1,32 @@
+apps/docs/content/docs/issues.zh.mdx
+  s_832c6ee712a16a::t_16e461059ffed7 34,36
+server/internal/handler/dima_directory.go
+  s_832c6ee712a16a::t_16e461059ffed7 62-64
+packages/views/issues/components/dima-work-item-picker-dialog.tsx
+  s_832c6ee712a16a::t_16e461059ffed7 67-71,267-269
+packages/views/issues/components/issue-detail.test.tsx
+  s_832c6ee712a16a::t_16e461059ffed7 2279
+server/internal/handler/dima_msgbroker_test.go
+  s_832c6ee712a16a::t_16e461059ffed7 1031-1033,1038,1049-1050
+apps/docs/content/docs/issues.mdx
+  s_832c6ee712a16a::t_16e461059ffed7 33,35
+packages/views/issues/components/issue-detail.tsx
+  s_832c6ee712a16a::t_488b5e2dc5061c 3294-3315
+  s_832c6ee712a16a::t_16e461059ffed7 3291-3293,3316-3329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "b9aac0c1c0ec340c9ccbb9e669b020f88a5be681",
+  "prompts": {},
+  "sessions": {
+    "s_832c6ee712a16a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a40d-eb2e-7f81-b67d-dc5f447729ad",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

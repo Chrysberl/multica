@@ -1,0 +1,45 @@
+server/internal/integrations/dima/url_relations_test.go
+  s_832c6ee712a16a::t_a3c52a936e6c1d 1-50
+apps/docs/content/docs/issues.mdx
+  s_832c6ee712a16a::t_653a71b7bdbb1f 46
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_832c6ee712a16a::t_653a71b7bdbb1f 31-34
+docs/references/issues-source-map.md
+  s_832c6ee712a16a::t_653a71b7bdbb1f 13,21,23-24
+server/internal/handler/dima_msgbroker_test.go
+  s_832c6ee712a16a::t_f01ad6f506308c 140,157,165
+server/internal/handler/issue_external_link_test.go
+  s_832c6ee712a16a::t_66398869c8b54f 66-75,122,135,137-138,153,164,180,185-186,194-196,199,203,210,217-218,224,227,230,233-234,236,238-239,243,247-248,254-255,261,264,266,268,270,273-274,276-277,279-280,288
+server/internal/service/autopilot.go
+  s_832c6ee712a16a::t_5bfee50bd0dcf1 48,1058-1061
+server/internal/integrations/dima/url_relations.go
+  s_832c6ee712a16a::t_5bfee50bd0dcf1 1,15-16,18,20,22,24-25,28,31-32,34-36,39,41,43-44,46,50
+  s_832c6ee712a16a::t_a3c52a936e6c1d 9-12,17,33
+  s_832c6ee712a16a::t_b2147d21a2c957 47
+apps/docs/content/docs/issues.zh.mdx
+  s_832c6ee712a16a::t_653a71b7bdbb1f 47
+apps/docs/content/docs/cli.zh.mdx
+  s_832c6ee712a16a::t_653a71b7bdbb1f 114
+server/internal/handler/handler.go
+  s_832c6ee712a16a::t_5bfee50bd0dcf1 591
+server/internal/handler/issue_external_link.go
+  s_832c6ee712a16a::t_5bfee50bd0dcf1 203-219
+apps/docs/content/docs/cli.mdx
+  s_832c6ee712a16a::t_653a71b7bdbb1f 113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "76fed8ad512ee4f360fa75711eb2a583fab620c4",
+  "prompts": {},
+  "sessions": {
+    "s_832c6ee712a16a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a40d-eb2e-7f81-b67d-dc5f447729ad",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

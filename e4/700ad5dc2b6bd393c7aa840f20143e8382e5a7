@@ -1,0 +1,33 @@
+packages/views/locales/en/settings.json
+  s_1fa33c8ad3ffff::t_4febf040473201 704-718
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_1fa33c8ad3ffff::t_4febf040473201 78,91
+packages/views/settings/components/antcode-credential-settings.tsx
+  s_1fa33c8ad3ffff::t_4febf040473201 31,36,45-46,50,53,55,58,74-75,86-87,96
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_1fa33c8ad3ffff::t_4febf040473201 78,91
+packages/views/settings/components/account-tab.test.tsx
+  s_1fa33c8ad3ffff::t_4febf040473201 50-53,96-100,102-107
+  s_1fa33c8ad3ffff::t_38a8bc57c587e6 101
+  s_1fa33c8ad3ffff::t_6dd5539ed1b70a 108
+packages/views/settings/components/account-tab.tsx
+  s_1fa33c8ad3ffff::t_4febf040473201 18,169
+packages/views/locales/zh-Hans/settings.json
+  s_1fa33c8ad3ffff::t_4febf040473201 702-716
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e4700ad5dc2b6bd393c7aa840f20143e8382e5a7",
+  "prompts": {},
+  "sessions": {
+    "s_1fa33c8ad3ffff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08f39-edce-7b91-ae57-deabca999346",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

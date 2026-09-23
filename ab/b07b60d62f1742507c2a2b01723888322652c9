@@ -1,0 +1,63 @@
+apps/docs/content/docs/autopilots.mdx
+  s_6525e486bab1aa::t_eb11194d665acf 381-395
+apps/docs/content/docs/autopilots.zh.mdx
+  s_6525e486bab1aa::t_bd0f02666a9e94 393-402
+apps/docs/content/docs/squads.mdx
+  s_6525e486bab1aa::t_b7bbef647492a2 357
+apps/docs/content/docs/squads.zh.mdx
+  s_6525e486bab1aa::t_d25124e30bbbf6 370
+docs/workflow-design-philosophy.md
+  s_6525e486bab1aa::t_3498586f69c5f8 216-220,249
+docs/workflow-skill-source-map.md
+  s_6525e486bab1aa::t_3b1792b22452eb 12
+server/internal/handler/autopilot.go
+  s_6525e486bab1aa::t_519f67c08a372c 410-414,1139
+server/internal/handler/autopilot_once.go
+  s_6525e486bab1aa::t_18244d905331cd 17-23,27,151,156
+server/internal/handler/workflow_once_response_test.go
+  s_6525e486bab1aa::t_b37fd6514a4e50 27-30
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_6525e486bab1aa::t_dd4e34ba24cb4e 23
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_6525e486bab1aa::t_df82c0ed64e079 18
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_6525e486bab1aa::t_4029301a32e238 62-69
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_6525e486bab1aa::t_51638c062bb72f 73-81
+server/internal/service/workflow_once_response_test.go
+  s_6525e486bab1aa::t_2211c546c82035 19,66-73,78-79,95,143-145,147-164,178
+server/internal/service/workflow_v2_confirmation.go
+  s_6525e486bab1aa::t_198576e7174346 16,188-247
+server/pkg/db/generated/agent.sql.go
+  s_6525e486bab1aa::t_c1ece908c091e6 7808
+server/pkg/db/generated/autopilot.sql.go
+  s_6525e486bab1aa::t_6058ef7d27d032 451,1048,1084,1135,1226,1250-1273,1527,1982,2160,2209,2783
+server/pkg/db/generated/autopilot_counted.sql.go
+  s_6525e486bab1aa::t_a5057a06f0c85d 48,143,248,284
+server/pkg/db/generated/autopilot_once.sql.go
+  s_6525e486bab1aa::t_0e49df5676a26d 35,70,93-105,130,153-165,203,260,304,351
+server/pkg/db/generated/comment.sql.go
+  s_6525e486bab1aa::t_7ecaf734cbb840 1509-1510
+server/pkg/db/generated/models.go
+  s_6525e486bab1aa::t_182462933bde72 645-649
+server/pkg/db/queries/autopilot_once.sql
+  s_6525e486bab1aa::t_78f2da2beaa50b 8,30
+server/pkg/db/queries/comment.sql
+  s_6525e486bab1aa::t_ea9fac98439637 598-599
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "abb07b60d62f1742507c2a2b01723888322652c9",
+  "prompts": {},
+  "sessions": {
+    "s_6525e486bab1aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c865-eefb-7d50-a7be-384e9035f1e6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    }
+  }
+}
