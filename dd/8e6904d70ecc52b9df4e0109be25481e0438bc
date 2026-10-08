@@ -1,0 +1,38 @@
+apps/docs/content/docs/autopilots.mdx
+  h_33a1bf155b9880 219-220
+apps/docs/content/docs/autopilots.zh.mdx
+  h_33a1bf155b9880 239-240
+server/cmd/server/autopilot_grant_exhaustion_test.go
+  h_33a1bf155b9880 1-139
+server/internal/scheduler/jobs_autopilot.go
+  h_33a1bf155b9880 45,119,242,268-279
+server/internal/service/autopilot.go
+  h_33a1bf155b9880 562-592,736-741,755-760,788-793
+server/internal/service/autopilot_runtime_grant_contention_test.go
+  h_33a1bf155b9880 1-279
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 26
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  h_33a1bf155b9880 1-10
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  h_33a1bf155b9880 32-40
+server/migrations/ant_20261008_002_task_runtime_grant_contention.down.sql
+  h_33a1bf155b9880 1-2
+server/migrations/ant_20261008_002_task_runtime_grant_contention.up.sql
+  h_33a1bf155b9880 1-57
+server/pkg/db/generated/autopilot.sql.go
+  h_33a1bf155b9880 2815-2819,2829,2843,2855-2861,2900
+server/pkg/db/queries/autopilot.sql
+  h_33a1bf155b9880 536-540
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "dd8e6904d70ecc52b9df4e0109be25481e0438bc",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
