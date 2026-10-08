@@ -1,0 +1,60 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 26-27
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 123-124
+packages/core/chat/preparation-progress.test.ts
+  h_dd9f7e963c6b73 1-24
+packages/core/chat/preparation-progress.ts
+  h_dd9f7e963c6b73 1-29
+packages/core/realtime/use-realtime-sync.ts
+  h_dd9f7e963c6b73 4,1403-1407,1762
+packages/core/types/chat.ts
+  h_dd9f7e963c6b73 303-305
+packages/views/chat/components/task-status-pill.test.ts
+  h_dd9f7e963c6b73 3,82-98
+packages/views/chat/components/task-status-pill.tsx
+  h_dd9f7e963c6b73 31,66,102,127-131,147,150-151,216
+packages/views/locales/en/chat.json
+  h_dd9f7e963c6b73 215
+packages/views/locales/zh-Hans/chat.json
+  h_dd9f7e963c6b73 211
+server/cmd/server/router.go
+  h_dd9f7e963c6b73 1704-1705
+server/internal/daemon/client.go
+  h_dd9f7e963c6b73 204,1181-1183,1188,1224-1226
+server/internal/daemon/daemon.go
+  h_dd9f7e963c6b73 5497-5509
+server/internal/daemon/group_history.go
+  h_dd9f7e963c6b73 1-108
+server/internal/daemon/group_history_test.go
+  h_dd9f7e963c6b73 1-155
+server/internal/daemon/types.go
+  h_dd9f7e963c6b73 83,152
+server/internal/handler/agent.go
+  h_dd9f7e963c6b73 502
+server/internal/handler/daemon.go
+  h_dd9f7e963c6b73 3193
+server/internal/handler/daemon_group_history.go
+  h_dd9f7e963c6b73 1-168
+server/internal/handler/daemon_group_history_test.go
+  h_dd9f7e963c6b73 1-185
+server/internal/handler/dws_group_context.go
+  h_dd9f7e963c6b73 8,16,232-256
+server/internal/service/task_group_history.go
+  h_dd9f7e963c6b73 1-38
+server/pkg/protocol/group_history.go
+  h_dd9f7e963c6b73 1-20
+server/pkg/protocol/messages.go
+  h_dd9f7e963c6b73 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "b9b6fb49795bed746b12a8354a70acc337b0bde4",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
