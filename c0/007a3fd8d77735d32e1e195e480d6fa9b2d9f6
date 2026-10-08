@@ -1,0 +1,52 @@
+packages/views/workflows/components/workflow-editor.tsx
+  s_19232f9256cfad::t_df5285a3675414 5,30,124-125,265-273,332-350
+  s_19232f9256cfad::t_86183efc09b5f5 351
+apps/docs/content/docs/squads.mdx
+  s_19232f9256cfad::t_343ec2e3d9fcce 174-175
+apps/docs/content/docs/squads.zh.mdx
+  s_19232f9256cfad::t_524702517ad6e2 187-188
+docs/pr-assets/workflow-output-warnings/README.md
+  s_19232f9256cfad::t_829f7ac48db476 1-9
+docs/workflow-skill-source-map.md
+  s_19232f9256cfad::t_c31a0301d8b8ad 11
+packages/core/api/workflow-schemas.test.ts
+  s_19232f9256cfad::t_80305fdddb6c0d 19-28
+packages/core/api/workflow-schemas.ts
+  s_19232f9256cfad::t_95c040080f0f4f 135-138
+packages/views/locales/en/workflows.json
+  s_19232f9256cfad::t_cb61b503289d31 171-172
+packages/views/locales/zh-Hans/workflows.json
+  s_19232f9256cfad::t_81e3ec9f457a60 171-172
+packages/views/workflows/components/workflow-editor.test.tsx
+  s_19232f9256cfad::t_dd2a66ea2a4ba3 78,128-158
+server/internal/handler/workflow.go
+  s_19232f9256cfad::t_ff1ace1825e24e 51
+server/internal/handler/workflow_authoring_test.go
+  s_19232f9256cfad::t_8f6d1e401a477b 7,11-55
+server/internal/handler/workflow_openapi.yaml
+  s_19232f9256cfad::t_9d2e75ff4cdf4b 44-52
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_19232f9256cfad::t_1d1d8882caaedc 16
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  s_19232f9256cfad::t_d1d4a7f2d9dae4 12-16
+server/internal/service/workflow_def.go
+  s_19232f9256cfad::t_d97c8ce7a87e5b 934-962
+server/internal/service/workflow_def_test.go
+  s_19232f9256cfad::t_c4b053e893c76a 896-928
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "c0007a3fd8d77735d32e1e195e480d6fa9b2d9f6",
+  "prompts": {},
+  "sessions": {
+    "s_19232f9256cfad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0cda9-11f2-7520-86da-bb573746ac6c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    }
+  }
+}
