@@ -1,0 +1,92 @@
+apps/docs/content/docs/mentioning-agents.mdx
+  h_47ba07107010da 102
+apps/docs/content/docs/mentioning-agents.zh.mdx
+  h_47ba07107010da 102
+apps/docs/content/docs/squads.mdx
+  h_47ba07107010da 284-286
+apps/docs/content/docs/squads.zh.mdx
+  h_47ba07107010da 291-293
+docs/workflow-skill-source-map.md
+  h_47ba07107010da 11
+packages/core/api/client.test.ts
+  h_47ba07107010da 6,13-44
+packages/core/api/client.ts
+  h_47ba07107010da 3169-3178
+packages/core/api/schemas.ts
+  h_47ba07107010da 2435
+packages/core/issues/mutations.ts
+  h_47ba07107010da 1258-1274
+packages/core/issues/run-steering.test.ts
+  h_47ba07107010da 30-39
+packages/core/issues/run-steering.ts
+  h_47ba07107010da 49-59
+packages/core/types/agent.ts
+  h_47ba07107010da 308-309
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  h_47ba07107010da 10,33-34,280,288,311-312,320,360-361,366,380-454,457
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  h_47ba07107010da 17,19-21,148-151,396,1042-1052,1056,1058-1073,1084,1090-1092,1750-1751
+packages/views/common/task-transcript/follow-up.test.ts
+  h_47ba07107010da 17,137-153
+packages/views/common/task-transcript/follow-up.ts
+  h_47ba07107010da 36-37,71-80
+packages/views/common/task-transcript/transcript-button.test.tsx
+  h_47ba07107010da 40,42,48,107-112
+packages/views/common/task-transcript/transcript-button.tsx
+  h_47ba07107010da 37-39,83
+packages/views/common/task-transcript/transcript-follow-up-composer.tsx
+  h_47ba07107010da 15,24,28,64
+packages/views/issues/components/comment-composers.test.tsx
+  h_47ba07107010da 487-509
+packages/views/issues/components/comment-input.tsx
+  h_47ba07107010da 32,46,98-99
+packages/views/issues/components/inline-comment-run.test.tsx
+  h_47ba07107010da 25,77,221,226
+packages/views/issues/components/inline-comment-run.tsx
+  h_47ba07107010da 146
+packages/views/issues/components/issue-detail.test.tsx
+  h_47ba07107010da 378,400,858,1167-1203
+packages/views/issues/components/issue-detail.tsx
+  h_47ba07107010da 4059-4061,4082-4083,4087-4088
+packages/views/issues/hooks/use-recipient-actions.ts
+  h_47ba07107010da 89,101
+packages/views/locales/en/agents.json
+  h_47ba07107010da 1075-1076
+packages/views/locales/zh-Hans/agents.json
+  h_47ba07107010da 1054-1055
+server/internal/handler/aci_pipeline.go
+  h_47ba07107010da 207
+server/internal/handler/comment.go
+  h_47ba07107010da 2195,2197,2203-2207,2446,2463,2465-2467,4223
+server/internal/handler/task_supplement.go
+  h_47ba07107010da 9,19-34
+server/internal/handler/task_supplement_test.go
+  h_47ba07107010da 172,176,185-186,191-192,194-197,199-201,203-207,209-212
+server/internal/handler/workflow_steer_test.go
+  h_47ba07107010da 1-103
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_47ba07107010da 123-128
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_47ba07107010da 52-65
+server/internal/service/workflow_supplement_test.go
+  h_47ba07107010da 12,15,18-115
+server/pkg/db/generated/comment.sql.go
+  h_47ba07107010da 1599-1608
+server/pkg/db/generated/supplement.sql.go
+  h_47ba07107010da 108-114,261-273,277-280,291,326,365,370,792
+server/pkg/db/queries/comment.sql
+  h_47ba07107010da 591-600
+server/pkg/db/queries/supplement.sql
+  h_47ba07107010da 5,39-52,58,127-133,162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2e9197269185e601b2c8227a9961b2a4d7342e59",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}
