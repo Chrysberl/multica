@@ -1,0 +1,16 @@
+conf/docker/scripts/admin/bin/start.sh
+  h_dd9f7e963c6b73 241-250
+scripts/issue-msgbroker-deploy-config.test.sh
+  h_dd9f7e963c6b73 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ef2f923609cc479ea68a00450cb7f0c25f447073",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

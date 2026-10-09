@@ -1,0 +1,20 @@
+conf/docker/scripts/admin/bin/mirror-dingtalk-log.sh
+  h_dd9f7e963c6b73 6-8,10
+server/cmd/server/issue_status_msgbroker.go
+  h_dd9f7e963c6b73 24
+server/internal/issuecompletion/worker.go
+  h_dd9f7e963c6b73 162,210,219-220,225-227,231,238,249-260,262
+server/internal/issuecompletion/worker_test.go
+  h_dd9f7e963c6b73 4,11,202-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "df8bb548a8597c4f8afa0340bc01556a17d9b83f",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
