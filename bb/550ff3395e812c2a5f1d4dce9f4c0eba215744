@@ -1,0 +1,42 @@
+apps/docs/content/docs/issues.mdx
+  h_33a1bf155b9880 192
+apps/docs/content/docs/issues.zh.mdx
+  h_33a1bf155b9880 196
+apps/docs/content/docs/squads.mdx
+  h_33a1bf155b9880 280
+apps/docs/content/docs/squads.zh.mdx
+  h_33a1bf155b9880 287
+docs/workflow-skill-source-map.md
+  h_33a1bf155b9880 66-67
+docs/workflow-wakeup-compatibility-audit.md
+  h_33a1bf155b9880 18-25
+server/internal/handler/daemon.go
+  h_33a1bf155b9880 5162-5167
+server/internal/handler/daemon_workflow_completion_reconcile_test.go
+  h_33a1bf155b9880 271-290,362,364,391-405,411,414-420,433-439
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 22
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_33a1bf155b9880 392-394
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_33a1bf155b9880 27-28
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_33a1bf155b9880 16-18
+server/internal/service/issue_wakeup_system.go
+  h_33a1bf155b9880 694-696,700-706,713-724
+server/internal/service/issue_wakeup_workflow_test.go
+  h_33a1bf155b9880 16,18,111-112,180-183,185-211,238-242
+server/internal/service/workflow_v2_leader.go
+  h_33a1bf155b9880 187-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "bb550ff3395e812c2a5f1d4dce9f4c0eba215744",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
