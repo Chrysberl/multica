@@ -1,0 +1,20 @@
+server/pkg/db/generated/models.go
+  s_832c6ee712a16a::t_92336b4147b3b1 956-965
+  s_832c6ee712a16a::t_d91ff6dd0c59cb 966-967
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "1c83332f1f307deca9d2a5460b32ec8510f1e8f9",
+  "prompts": {},
+  "sessions": {
+    "s_832c6ee712a16a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a40d-eb2e-7f81-b67d-dc5f447729ad",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

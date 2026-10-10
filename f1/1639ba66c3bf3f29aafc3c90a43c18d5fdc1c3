@@ -1,0 +1,281 @@
+.env.example
+  s_08d456b7db4f24::t_9c55377dc11387 484-485,488
+apps/docs/content/docs/auth-tokens.mdx
+  s_08d456b7db4f24::t_2c644d9e674349 16-27
+apps/docs/content/docs/auth-tokens.zh.mdx
+  s_08d456b7db4f24::t_53584422e7728a 16-27
+apps/docs/content/docs/autopilots.mdx
+  s_08d456b7db4f24::t_fdc51b6413df5e 147-148,167-170,221-222
+apps/docs/content/docs/autopilots.zh.mdx
+  s_08d456b7db4f24::t_df9a8c14d43bee 166-167,186-189,242-243
+apps/docs/content/docs/comments.mdx
+  s_08d456b7db4f24::t_1a325606a67628 20,38
+apps/docs/content/docs/comments.zh.mdx
+  s_08d456b7db4f24::t_d35d6e9fb8cc84 20,38
+apps/docs/content/docs/environment-variables.mdx
+  s_08d456b7db4f24::t_36a5f9a2186677 169,171
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_08d456b7db4f24::t_0c67918202f1c9 169,171
+apps/docs/content/docs/inbox.mdx
+  s_08d456b7db4f24::t_3d06fdbdfaf523 44
+apps/docs/content/docs/inbox.zh.mdx
+  s_08d456b7db4f24::t_86d169c314cee3 44
+apps/docs/content/docs/issues.mdx
+  s_08d456b7db4f24::t_43ff605f10bc8f 140-141
+apps/docs/content/docs/issues.zh.mdx
+  s_08d456b7db4f24::t_73153931c6c03d 141-142
+apps/docs/content/docs/mentioning-agents.mdx
+  s_08d456b7db4f24::t_fdee8ad19ca28c 77
+apps/docs/content/docs/mentioning-agents.zh.mdx
+  s_08d456b7db4f24::t_59e917f3d4cbdb 77
+apps/docs/content/docs/squads.mdx
+  s_08d456b7db4f24::t_1c243ffa147739 171,222-238,264-265
+apps/docs/content/docs/squads.zh.mdx
+  s_08d456b7db4f24::t_ebec86eccbf836 184,235-251,271-272
+apps/mobile/components/issue/composer-attachment-row.tsx
+  s_08d456b7db4f24::t_a08d01f9c8d0d4 6
+apps/mobile/components/issue/mention-suggestion-bar.tsx
+  s_08d456b7db4f24::t_b537c5333683ad 283
+apps/mobile/components/issue/pickers/mention-picker-body.tsx
+  s_08d456b7db4f24::t_ed234825287f3e 291
+apps/web/features/landing/i18n/en.ts
+  s_08d456b7db4f24::t_017b3e7e5235ca 3264
+apps/web/features/landing/i18n/zh.ts
+  s_08d456b7db4f24::t_d24c9617cc1b47 3259
+apps/web/platform/navigation.test.tsx
+  s_08d456b7db4f24::t_07a871836dd0d9 50-61
+apps/web/platform/navigation.tsx
+  s_08d456b7db4f24::t_91045efe762e31 80
+conf/docker/Dockerfile
+  s_08d456b7db4f24::t_10a4c36cd04f4b 8-10,62-63
+conf/docker/scripts/admin/bin/start.sh
+  s_08d456b7db4f24::t_13cb2fad29d6b3 95,107,225,227
+docs/workflow-design-philosophy.md
+  s_08d456b7db4f24::t_50a36a1294ff6f 166-169,217-222,250-252
+docs/workflow-skill-source-map.md
+  s_08d456b7db4f24::t_c071b97cdaf121 12,15,37
+e2e/workflow-inputs.spec.ts
+  s_08d456b7db4f24::t_0de900e3a50c4c 1-189
+packages/core/api/client.ts
+  s_08d456b7db4f24::t_90d82df07aff97 1,3575,3578-3580
+packages/core/api/dima-activity.test.ts
+  s_08d456b7db4f24::t_d6b8de30df61a8 2,6-27
+packages/core/api/hrorg-search.test.ts
+  s_08d456b7db4f24::t_06859fa7671bb4 1-22
+packages/core/api/schemas.ts
+  s_08d456b7db4f24::t_fddec48cb5d400 2968,2978,2981-2983,2987-2988,2992-3011,3014-3015
+packages/core/autopilots/dima-queries.ts
+  s_08d456b7db4f24::t_30916828dbdfbd 69-79
+packages/core/autopilots/index.ts
+  s_08d456b7db4f24::t_5c1e50405e96ce 30
+packages/core/types/autopilot.ts
+  s_08d456b7db4f24::t_9083c13cac9449 158,168,179,187-188
+packages/core/workflows/source.test.ts
+  s_08d456b7db4f24::t_4d53ed8df5ba9a 70
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_08d456b7db4f24::t_184a5df45aa8e3 490
+packages/views/autopilots/components/autopilot-dialog-i18n.test.ts
+  s_08d456b7db4f24::t_999f9b76b52338 6-7,12,26,33,40-41,46-47,60,67,74-93
+packages/views/autopilots/components/autopilot-dialog-toast.ts
+  s_08d456b7db4f24::t_87ae2939edffca 2,9,23-35
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_08d456b7db4f24::t_83fca93046acc3 89,94,257-262,412-417,488-489,585
+packages/views/autopilots/components/autopilot-dialog.validation.test.tsx
+  s_08d456b7db4f24::t_63ceb03f669ccf 3,6,24-27,135,141,144,149,161-195
+packages/views/autopilots/components/dima-reply-account-picker.test.tsx
+  s_08d456b7db4f24::t_6b8e767330812e 1-73
+packages/views/autopilots/components/dima-reply-account-picker.tsx
+  s_08d456b7db4f24::t_225fb22857b727 1-74
+packages/views/autopilots/components/dima-trigger-activity.test.tsx
+  s_08d456b7db4f24::t_2c28a26d9dc36c 2,8,12-13,58-157,160,166,174-175,178,181-182
+packages/views/autopilots/components/dima-trigger-section.test.ts
+  s_08d456b7db4f24::t_9d497216d1b994 6,26-44,80
+packages/views/autopilots/components/dima-trigger-section.tsx
+  s_08d456b7db4f24::t_2cffce26e77208 3,6,22,34,45,60,75,85,96-103,105-114,117-118,120,171,174-181,184,187,190,193,196,227,250-252,265-267,278-279,288-293,299,302-305,373,375,377-399,414,421-423,428,434-453,495-496,511-512,553-554,570,575,580,611,622-624
+packages/views/editor/extensions/mention-suggestion.tsx
+  s_08d456b7db4f24::t_3caeadd07dfbaa 634,742-743
+packages/views/issues/components/comment-card.tsx
+  s_08d456b7db4f24::t_1ec26e91ef0d38 53,1057-1059,1104-1106,1178
+packages/views/issues/components/issue-detail-route.test.tsx
+  s_08d456b7db4f24::t_ddef30cb06bf5e 7,13,32-42,46-49,57,83-85,95-97,123-125,137-140,156-300
+packages/views/issues/components/issue-detail-route.tsx
+  s_08d456b7db4f24::t_b5499f5aba8ca1 3,8,57-62,71-84,89-92,95,114-126,145-154
+packages/views/issues/components/issue-detail.test.tsx
+  s_08d456b7db4f24::t_5edd9add8e35d0 11,736,743,791-794,808-812,820,1369,1390-1397,1410,1414-1596,3903-3925,3928-3988,3990-4004,4136-4137,4231-4338
+packages/views/issues/components/issue-detail.tsx
+  s_08d456b7db4f24::t_26251579b7113a 1176,1179,1181-1183,1185,1206-1237,1561-1586,1675,1679,2634-2640,2649-2653,2740,2769,2780-2785,2804-2807,2809-2814,2836-2860,3075-3079,3116-3120,4123-4159,4197-4198
+packages/views/locales/en/autopilots.json
+  s_08d456b7db4f24::t_e1b1095ce14df8 178,297-298,301-302,364-382,384
+packages/views/locales/en/editor.json
+  s_08d456b7db4f24::t_57ecef84bb6ca0 78
+packages/views/locales/zh-Hans/autopilots.json
+  s_08d456b7db4f24::t_c80f4a086ce1c3 178,297-298,301-302,364-382,384
+packages/views/locales/zh-Hans/editor.json
+  s_08d456b7db4f24::t_73397aeb3adcb5 78
+packages/views/navigation/context.tsx
+  s_08d456b7db4f24::t_dbdeb24fa2627a 49-50
+packages/views/navigation/types.ts
+  s_08d456b7db4f24::t_97039d504f17d2 3
+packages/views/squads/components/squad-detail-page.test.tsx
+  s_08d456b7db4f24::t_456f54762bc709 6,40-43,59-119
+packages/views/squads/components/squad-detail-page.tsx
+  s_08d456b7db4f24::t_b1a56357b2029e 1500-1503,1542
+packages/views/workflows/components/workflow-editor.test.tsx
+  s_08d456b7db4f24::t_e32454c04556e7 135
+scripts/dima-deploy-config.test.sh
+  s_08d456b7db4f24::t_761fbb07a3e2ea 1-40
+server/cmd/multica/cmd_autopilot_dima.go
+  s_08d456b7db4f24::t_d3032986688ad3 27,58-61,201,268
+server/cmd/multica/cmd_autopilot_dima_test.go
+  s_08d456b7db4f24::t_fd43e1706a3ccf 44-59
+server/cmd/server/autopilot_listeners_test.go
+  s_08d456b7db4f24::t_0cde48ef845139 351-390
+server/cmd/server/integration_test.go
+  s_08d456b7db4f24::t_61c049f2be21c0 23,445-458
+server/cmd/server/notification_listeners.go
+  s_08d456b7db4f24::t_1b11d5d8220808 529,580,582,584,586-589
+server/cmd/server/notification_listeners_test.go
+  s_08d456b7db4f24::t_d1bb0a80c607cc 450-530
+server/cmd/server/router.go
+  s_08d456b7db4f24::t_2ac2ed1ab6bd38 144-150,1608-1609,1611-1617,1762,1772
+server/internal/auth/cookie.go
+  s_08d456b7db4f24::t_3a1d100f8176d2 23
+server/internal/handler/auth_buc.go
+  s_08d456b7db4f24::t_2d6bb012c83c4b 29,31-32,35-40,205,297-300,310,312,315-320,322,324-327,332,357-359,364-371,373,382,399,407,419,428,435,442-466,475
+server/internal/handler/auth_buc_test.go
+  s_08d456b7db4f24::t_00edc078d9f167 7,18,692-731,774-857
+server/internal/handler/auth_google_error_code_test.go
+  s_08d456b7db4f24::t_b2f28cda13d7dc 309
+server/internal/handler/autopilot.go
+  s_08d456b7db4f24::t_41b7f39afb9940 44-49,411-414,1472-1485,1924-1927,1933,2468-2471,2473,2542-2545,2551
+server/internal/handler/daemon.go
+  s_08d456b7db4f24::t_710e5328707289 4407-4409,4432,4447-4473
+server/internal/handler/daemon_test.go
+  s_08d456b7db4f24::t_0780219eb276f8 2998,3000-3002
+server/internal/handler/daemon_workflow_completion_reconcile_test.go
+  s_08d456b7db4f24::t_5f622fb8fe59bc 7-9,22-28,131-157,162-163,180,211-221
+server/internal/handler/dima_architect.go
+  s_08d456b7db4f24::t_b5f9e8ddd2692d 1-42
+server/internal/handler/dima_architect_assignment_test.go
+  s_08d456b7db4f24::t_d416af32eb0e3b 1-190
+server/internal/handler/dima_architect_test.go
+  s_08d456b7db4f24::t_8bde0ceeabc812 1-472
+server/internal/handler/dima_directory.go
+  s_08d456b7db4f24::t_7fbc0da3cd52c9 12,15,20-21,59,65-69,71-75,163-165,178-202,255-263,280,292-302
+server/internal/handler/dima_msgbroker.go
+  s_08d456b7db4f24::t_05b43394c7f26c 234-237,264-279,343-371,401,419-443,452,469,515-517,543-545,619-622,624
+server/internal/handler/dima_msgbroker_test.go
+  s_08d456b7db4f24::t_97e9af4195f004 23,54-60
+server/internal/handler/dima_targets.go
+  s_08d456b7db4f24::t_75c1dc91f9aef7 129,144-145,156-161,166-168,175-181
+server/internal/handler/dima_targets_test.go
+  s_08d456b7db4f24::t_93e153afd3b146 133,142-159
+server/internal/handler/issue_dima_explicit_target_test.go
+  s_08d456b7db4f24::t_db79f8e208ed73 113
+server/internal/handler/webhook_delivery_worker.go
+  s_08d456b7db4f24::t_a7ef857459ad92 217-266
+server/internal/handler/workflow_completion_mention_test.go
+  s_08d456b7db4f24::t_5da39ac11fc7f8 1-146
+server/internal/integrations/dima/activity.go
+  s_08d456b7db4f24::t_857c4e39598a9a 15,20-22,29,39-43,252-267
+server/internal/integrations/dima/agent_assignment.go
+  s_08d456b7db4f24::t_e99fd92f9470f1 26-34,42-45,49,52-55,68,74-87,108,117-120,161-163,165,167-173,179-187,190-192,194,197-199,211,214-216
+server/internal/integrations/dima/agent_assignment_test.go
+  s_08d456b7db4f24::t_3ec9d6214ec955 124-129
+server/internal/integrations/dima/architect.go
+  s_08d456b7db4f24::t_3d14f8acdab95a 1-57
+server/internal/integrations/dima/architect_assignment_test.go
+  s_08d456b7db4f24::t_4fe68ca95b8e25 1-63
+server/internal/integrations/dima/architect_test.go
+  s_08d456b7db4f24::t_475bfc35d137d6 1-99
+server/internal/integrations/dima/client.go
+  s_08d456b7db4f24::t_364e3b70ba371d 205,210
+server/internal/integrations/dima/client_test.go
+  s_08d456b7db4f24::t_75b6918ac670bb 550-623
+server/internal/integrations/dima/types.go
+  s_08d456b7db4f24::t_902a6a6960113f 300-308,315,330,371-378,411,414,418,433-436,475,521
+server/internal/middleware/auth.go
+  s_08d456b7db4f24::t_e4c9ee3b5dfd24 8,35-41,45-46,60,89-116,332-395
+server/internal/middleware/auth_test.go
+  s_08d456b7db4f24::t_d2b9dec7c4c09d 64,84-295,495,530,573,598,627,665,689
+server/internal/middleware/ratelimit.go
+  s_08d456b7db4f24::t_a48d759d2acc30 66,74-107
+server/internal/middleware/ratelimit_test.go
+  s_08d456b7db4f24::t_040a023bc06704 30-64
+server/internal/service/autopilot.go
+  s_08d456b7db4f24::t_7c6d376f09b19c 1312-1313,1382-1384,1387,1391-1393
+server/internal/service/autopilot_issue_recovery_test.go
+  s_08d456b7db4f24::t_f1da655f6d1687 1-215
+server/internal/service/autopilot_issue_sync.go
+  s_08d456b7db4f24::t_1fad6d3025ead4 1-91
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_08d456b7db4f24::t_552ed9484401f5 15-17,21
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_08d456b7db4f24::t_eb97f2300a6a97 61-64
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_57909ab6b441d0::t_9d4d1cd9e03d0d 26
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_08d456b7db4f24::t_34877bd7679c54 23-31
+server/internal/service/builtin_skills/multica-platform/references/mentions.md
+  s_08d456b7db4f24::t_df40546c4b618d 80-82,109-110,224
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_08d456b7db4f24::t_7ec90785d4b239 15,72-76,93-99
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  s_08d456b7db4f24::t_378ae721423fda 23-26,31,51-60,62-63
+server/internal/service/workflow_def.go
+  s_08d456b7db4f24::t_3c754781a557d7 47-50,60-101,609-632,1031-1034,1046,1055,1060-1065
+server/internal/service/workflow_def_test.go
+  s_08d456b7db4f24::t_d6ab6e0394ab62 480-508,771,773
+server/internal/service/workflow_once_response_test.go
+  s_08d456b7db4f24::t_0f6a25d822e4cd 1-212
+server/internal/service/workflow_source_convert.go
+  s_08d456b7db4f24::t_8a2341c60a7444 74-98
+server/internal/service/workflow_v2_confirmation.go
+  s_08d456b7db4f24::t_2089f4979aaf2f 16-17,52-54,78,133-136,188-247,315-336,338
+server/internal/service/workflow_v2_context.go
+  s_08d456b7db4f24::t_5ef36849330d2b 35-36,47-85,134-150,309,320-321,327
+server/internal/service/workflow_v2_context_test.go
+  s_08d456b7db4f24::t_7d5beabbe2fa00 99,106-129
+server/internal/service/workflow_v2_execute.go
+  s_08d456b7db4f24::t_cd8d17b2c94d79 15,55,109-121,145,254-279,285-298
+server/internal/service/workflow_v2_execute_test.go
+  s_08d456b7db4f24::t_2a529e5dc58d2e 132-183
+server/internal/service/workflow_v2_reconcile.go
+  s_08d456b7db4f24::t_001b477f8c6db2 149-151
+server/pkg/db/generated/autopilot.sql.go
+  s_08d456b7db4f24::t_249a2ccaf7ac8f 728-767,902-943,1315-1317,1319-1320,1322,1328-1331,1364-1369,1881-1929,2793,2798
+server/pkg/db/generated/comment.sql.go
+  s_08d456b7db4f24::t_35a9a978e05949 1502-1515
+server/pkg/db/generated/workflow_run.sql.go
+  s_08d456b7db4f24::t_95619def56c699 302,308-311,317-331,334,345-346
+server/pkg/db/queries/autopilot.sql
+  s_08d456b7db4f24::t_d366c0de4c152c 287-288,291-292,526,531,673-697
+server/pkg/db/queries/comment.sql
+  s_08d456b7db4f24::t_4d268c84c59aad 591-604
+server/pkg/db/queries/workflow_run.sql
+  s_08d456b7db4f24::t_11e231b2673d40 47,50,56-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f11639ba66c3bf3f29aafc3c90a43c18d5fdc1c3",
+  "prompts": {},
+  "sessions": {
+    "s_08d456b7db4f24": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c371-3e65-7ac1-987e-61864bd38ac5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_57909ab6b441d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c87f-6ec1-7a10-b246-a58984298680",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

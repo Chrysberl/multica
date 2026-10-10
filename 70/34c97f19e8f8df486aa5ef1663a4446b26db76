@@ -1,0 +1,31 @@
+apps/docs/content/docs/squads.mdx
+  s_ddb2dc79ce912f::t_7029ba5d7a6087 248-249
+apps/docs/content/docs/squads.zh.mdx
+  s_ddb2dc79ce912f::t_c4f63f210ecc05 255-256
+docs/workflow-skill-source-map.md
+  s_ddb2dc79ce912f::t_65cf73a1c1a8fc 37
+server/internal/handler/daemon.go
+  s_ddb2dc79ce912f::t_2e8e668bad4b68 4406-4408,4446-4472
+server/internal/handler/daemon_test.go
+  s_ddb2dc79ce912f::t_77123e346166d2 2998,3000-3002
+server/internal/handler/workflow_completion_mention_test.go
+  s_ddb2dc79ce912f::t_786a8e8f2db27d 1-146
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_ddb2dc79ce912f::t_571290ac1a23f3 94-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "7034c97f19e8f8df486aa5ef1663a4446b26db76",
+  "prompts": {},
+  "sessions": {
+    "s_ddb2dc79ce912f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0cd78-18bf-7001-978e-c7df52434e76",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    }
+  }
+}

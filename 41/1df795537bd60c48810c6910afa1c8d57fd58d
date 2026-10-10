@@ -1,0 +1,20 @@
+apps/docs/content/docs/mentioning-agents.mdx
+  h_47ba07107010da 102
+apps/docs/content/docs/mentioning-agents.zh.mdx
+  h_47ba07107010da 102
+packages/views/locales/en/agents.json
+  h_47ba07107010da 1076
+packages/views/locales/zh-Hans/agents.json
+  h_47ba07107010da 1055
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "411df795537bd60c48810c6910afa1c8d57fd58d",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}
