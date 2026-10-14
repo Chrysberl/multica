@@ -1,0 +1,20 @@
+server/internal/service/autopilot_delivery_ownership_test.go
+  h_d9dee50117b31f 6,277-344
+server/migrations/ant_20261014_002_webhook_input_ownership.up.sql
+  h_d9dee50117b31f 57-69,77,100-105
+server/pkg/db/generated/webhook_delivery.sql.go
+  h_d9dee50117b31f 127-132
+server/pkg/db/queries/webhook_delivery.sql
+  h_d9dee50117b31f 90-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "aa84be8fa15f43fa032032fcd61ae63c6551b753",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
