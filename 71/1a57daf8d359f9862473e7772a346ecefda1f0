@@ -1,0 +1,21 @@
+specs/workflow-step-retry/TECH.md
+  s_bbbcfae8b88d63::t_fa6e914af030d7 27,31
+specs/workflow-step-retry/VALIDATION.md
+  s_bbbcfae8b88d63::t_fa6e914af030d7 18-35,42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "711a57daf8d359f9862473e7772a346ecefda1f0",
+  "prompts": {},
+  "sessions": {
+    "s_bbbcfae8b88d63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13f71-dc6e-7641-9d7d-f2dd45f4fb3e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}
