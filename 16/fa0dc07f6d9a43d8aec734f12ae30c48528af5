@@ -1,0 +1,242 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 406-491
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 419-504
+docs/workflow-design-philosophy.md
+  h_736e25de75185c 46,49-51,58,63,65-68,77-79,110-111,127,153-154,160-168,172-177,192-193,199-203,212,227-228,241,243-248,258-259,268-275,322-325,336-349,359,368-369
+docs/workflow-node-hooks-proposal.md
+  h_736e25de75185c 1-714
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 67-76
+packages/core/api/client.ts
+  h_736e25de75185c 633,5472-5494
+packages/core/api/workflow-schemas.test.ts
+  h_736e25de75185c 5-7,185-209
+packages/core/api/workflow-schemas.ts
+  h_736e25de75185c 153,175-176,287-288,319-346
+packages/core/workflows/index.ts
+  h_736e25de75185c 44-46
+packages/core/workflows/mutations.ts
+  h_736e25de75185c 82-103
+packages/core/workflows/queries.ts
+  h_736e25de75185c 40-48
+packages/core/workflows/source.test.ts
+  h_736e25de75185c 585-606
+packages/core/workflows/source.ts
+  h_736e25de75185c 187-188
+packages/views/locales/en/workflows.json
+  h_736e25de75185c 39-40,274-289
+packages/views/locales/zh-Hans/workflows.json
+  h_736e25de75185c 39-40,274-289
+packages/views/workflows/components/workflow-hooks-panel.tsx
+  h_736e25de75185c 1-61
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  h_736e25de75185c 50,281-282
+server/cmd/migrate/main.go
+  h_736e25de75185c 175-181,529-530
+server/cmd/multica/cmd_workflow.go
+  h_736e25de75185c 423,429-431
+server/cmd/multica/cmd_workflow_hook.go
+  h_736e25de75185c 1-148
+server/cmd/server/router.go
+  h_736e25de75185c 2538-2541
+server/internal/daemon/client.go
+  h_736e25de75185c 206,659,662,664-666
+server/internal/daemon/daemon.go
+  h_736e25de75185c 235-245,6328-6338,6482,7798-7806,7826-7835,7842-7844,8309-8314,8377-8412,8536-8541,8774-8783,9181
+server/internal/daemon/execenv/local_worktree.go
+  h_736e25de75185c 525-530,689-698,723-739
+server/internal/daemon/gc.go
+  h_736e25de75185c 412-414
+server/internal/daemon/prompt.go
+  h_736e25de75185c 255-257
+server/internal/daemon/terminal_report_queue.go
+  h_736e25de75185c 46-59,137-150,171-182
+server/internal/daemon/terminal_report_queue_test.go
+  h_736e25de75185c 29-38
+server/internal/daemon/types.go
+  h_736e25de75185c 5,84,337-339
+server/internal/daemon/workflow_hooks.go
+  h_736e25de75185c 1-384
+server/internal/daemon/workflow_hooks_test.go
+  h_736e25de75185c 1-227
+server/internal/handler/agent.go
+  h_736e25de75185c 381-396,921-926
+server/internal/handler/daemon.go
+  h_736e25de75185c 2399-2402,3850,3874-3893,4465-4469,4542-4554
+server/internal/handler/file.go
+  h_736e25de75185c 22,659-664
+server/internal/handler/task_payload_nul_test.go
+  h_736e25de75185c 80-116
+server/internal/handler/workflow_hooks.go
+  h_736e25de75185c 1-171
+server/internal/handler/workflow_openapi.yaml
+  h_736e25de75185c 4,51-55,212-302,359-389,433,459-461,582-583
+server/internal/handler/workflow_v2.go
+  h_736e25de75185c 43-44,254,311-312,336,717
+server/internal/middleware/auth.go
+  h_736e25de75185c 176-179
+server/internal/middleware/workflow_hook.go
+  h_736e25de75185c 1-98
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_736e25de75185c 8-22,90-92
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_736e25de75185c 77-86
+server/internal/service/builtin_skills/multica-workflows/references/hooks.md
+  h_736e25de75185c 1-64
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_736e25de75185c 220-305
+server/internal/service/task.go
+  h_736e25de75185c 3982-3984,4389-4395,4421-4427,5579,5633-5635,6273,6950-6952,7884-7886
+server/internal/service/task_channel_media_race_test.go
+  h_736e25de75185c 587,622
+server/internal/service/task_workflow_v2.go
+  h_736e25de75185c 17,96-98,304-335
+server/internal/service/workflow_advance.go
+  h_736e25de75185c 34,44,59
+server/internal/service/workflow_dag_advance.go
+  h_736e25de75185c 33-35,186-188,448-450
+server/internal/service/workflow_def.go
+  h_736e25de75185c 123-127,357-387,627-628,1073-1075,1079-1087,1100-1121
+server/internal/service/workflow_delegated_recovery.go
+  h_736e25de75185c 185
+server/internal/service/workflow_execution_source.go
+  h_736e25de75185c 32-44,129,132-138,164-166,179
+server/internal/service/workflow_hooks.go
+  h_736e25de75185c 1-460
+server/internal/service/workflow_hooks_control.go
+  h_736e25de75185c 1-302
+server/internal/service/workflow_hooks_def.go
+  h_736e25de75185c 1-386
+server/internal/service/workflow_hooks_execute.go
+  h_736e25de75185c 1-714
+server/internal/service/workflow_hooks_profile.go
+  h_736e25de75185c 1-69
+server/internal/service/workflow_hooks_test.go
+  h_736e25de75185c 1-770
+server/internal/service/workflow_source_convert.go
+  h_736e25de75185c 23-25,35-36
+server/internal/service/workflow_v2_activation.go
+  h_736e25de75185c 17,334-335,339-340,438-444
+server/internal/service/workflow_v2_confirmation.go
+  h_736e25de75185c 5,63-65,111-113,161-175
+server/internal/service/workflow_v2_context.go
+  h_736e25de75185c 35,215-223,292-299,304-308,323-349,355
+server/internal/service/workflow_v2_control.go
+  h_736e25de75185c 126
+server/internal/service/workflow_v2_eject.go
+  h_736e25de75185c 139,206-212,238-243
+server/internal/service/workflow_v2_execute.go
+  h_736e25de75185c 293
+server/internal/service/workflow_v2_reconcile.go
+  h_736e25de75185c 35,115-117
+server/internal/service/workflow_v2_signal.go
+  h_736e25de75185c 51-52,149-151,158-160,258-274,328-330,630-632,798-802
+server/internal/service/workflow_v2_store.go
+  h_736e25de75185c 19-29,117,127-129,248-251,333-341
+server/internal/service/workflow_v2_task_failure.go
+  h_736e25de75185c 90-94,113,170,223-236
+server/migrations/ant_20261015_001_workflow_hooks.down.sql
+  h_736e25de75185c 1-4
+server/migrations/ant_20261015_001_workflow_hooks.up.sql
+  h_736e25de75185c 1-33
+server/migrations/ant_20261015_002_workflow_hook_id_index.down.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_002_workflow_hook_id_index.up.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_003_workflow_hook_primary_key.down.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_003_workflow_hook_primary_key.up.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_004_workflow_hook_sequence_index.down.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_004_workflow_hook_sequence_index.up.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_005_workflow_hook_active_index.down.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_005_workflow_hook_active_index.up.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_006_workflow_hook_task_index.down.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_006_workflow_hook_task_index.up.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_007_workflow_hook_pending_index.down.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_007_workflow_hook_pending_index.up.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_008_workflow_hook_workflow_guard.down.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_008_workflow_hook_workflow_guard.up.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_009_workflow_hook_thread_guard.down.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_009_workflow_hook_thread_guard.up.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_010_workflow_hook_retire_guard.down.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_010_workflow_hook_retire_guard.up.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_011_workflow_hook_retire_guard.down.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261015_011_workflow_hook_retire_guard.up.sql
+  h_736e25de75185c 1
+server/pkg/db/generated/agent.sql.go
+  h_736e25de75185c 1692-1695,4913,4926,4946,5229,5276,5712,5728,5765,5803,5841,8603,8722,8854,9610-9613,9738-9741,10045
+server/pkg/db/generated/comment.sql.go
+  h_736e25de75185c 1568
+server/pkg/db/generated/models.go
+  h_736e25de75185c 113,2400-2415,2484-2485
+server/pkg/db/generated/workflow_hook.sql.go
+  h_736e25de75185c 1-894
+server/pkg/db/generated/workflow_run.sql.go
+  h_736e25de75185c 140,195-196,403,468-469,593,637-638,644,684-685,1207,1244-1245,1251,1289-1290,1296,1334-1335,1395,1443-1444,1466-1468,1652,1697-1698,1847,1890-1891
+server/pkg/db/generated/workspace_delete.sql.go
+  h_736e25de75185c 731-733
+server/pkg/db/queries/agent.sql
+  h_736e25de75185c 572,1129-1132,1266-1269,1312-1315,1542,1555,1575,1660,1686,2341,2356,2370,2387,2402,2484,2540,2571
+server/pkg/db/queries/workflow_hook.sql
+  h_736e25de75185c 1-84
+server/pkg/db/queries/workflow_run.sql
+  h_736e25de75185c 131-133
+server/pkg/db/queries/workspace_delete.sql
+  h_736e25de75185c 250-252
+server/pkg/protocol/workflow_hook.go
+  h_736e25de75185c 1-28
+specs/workflow-node-hooks/LIVE-RESULTS.md
+  h_736e25de75185c 1-48
+specs/workflow-node-hooks/PHILOSOPHY.patch
+  h_736e25de75185c 1-233
+specs/workflow-node-hooks/PRODUCT.md
+  h_736e25de75185c 1-27
+specs/workflow-node-hooks/TECH.md
+  h_736e25de75185c 1-132
+specs/workflow-node-hooks/VALIDATION.md
+  h_736e25de75185c 1-39
+specs/workflow-node-hooks/examples/afu-skip.yaml
+  h_736e25de75185c 1-49
+specs/workflow-node-hooks/examples/payment-branches.yaml
+  h_736e25de75185c 1-94
+specs/workflow-node-hooks/examples/payment-metrics.yaml
+  h_736e25de75185c 1-57
+specs/workflow-node-hooks/local-e2e/.gitignore
+  h_736e25de75185c 1-5
+specs/workflow-node-hooks/local-e2e/README.md
+  h_736e25de75185c 1-22
+specs/workflow-node-hooks/local-e2e/live.py
+  h_736e25de75185c 1-162
+specs/workflow-node-hooks/local-e2e/mock_metrics.py
+  h_736e25de75185c 1-60
+specs/workflow-node-hooks/local-e2e/verify.py
+  h_736e25de75185c 1-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "16fa0dc07f6d9a43d8aec734f12ae30c48528af5",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}
