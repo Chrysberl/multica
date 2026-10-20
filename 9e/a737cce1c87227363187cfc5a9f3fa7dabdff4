@@ -1,0 +1,206 @@
+apps/docs/content/docs/aci-pipeline-integration.mdx
+  h_dd9f7e963c6b73 33,37,44-45,62,66
+apps/docs/content/docs/aci-pipeline-integration.zh.mdx
+  h_dd9f7e963c6b73 33,37,44-45,62,66
+apps/docs/content/docs/agents.mdx
+  h_dd9f7e963c6b73 145-149,177
+apps/docs/content/docs/agents.zh.mdx
+  h_dd9f7e963c6b73 149-153,181
+apps/docs/content/docs/cli.mdx
+  h_dd9f7e963c6b73 141-142,154,156-157,167-168
+apps/docs/content/docs/cli.zh.mdx
+  h_dd9f7e963c6b73 138-139,151,153-154,164-165
+apps/docs/content/docs/cloud-quickstart.mdx
+  h_dd9f7e963c6b73 14,16-18,25
+apps/docs/content/docs/cloud-quickstart.zh.mdx
+  h_dd9f7e963c6b73 14,16-18,25
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_dd9f7e963c6b73 8
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_dd9f7e963c6b73 10
+apps/docs/content/docs/meta.json
+  h_dd9f7e963c6b73 50
+apps/docs/content/docs/meta.zh.json
+  h_dd9f7e963c6b73 51
+apps/docs/content/docs/mobile-app.mdx
+  h_dd9f7e963c6b73 93
+apps/docs/content/docs/mobile-app.zh.mdx
+  h_dd9f7e963c6b73 93
+apps/docs/content/docs/self-host-quickstart.mdx
+  h_dd9f7e963c6b73 393
+apps/docs/content/docs/self-host-quickstart.zh.mdx
+  h_dd9f7e963c6b73 393
+apps/docs/content/docs/squads.mdx
+  h_dd9f7e963c6b73 262,276-277
+apps/docs/content/docs/squads.zh.mdx
+  h_dd9f7e963c6b73 269,283-284
+apps/docs/content/docs/tutorial.mdx
+  h_dd9f7e963c6b73 43-45,53-55
+apps/docs/content/docs/tutorial.zh.mdx
+  h_dd9f7e963c6b73 44-46,54-56
+apps/docs/content/docs/workspaces.mdx
+  h_dd9f7e963c6b73 33-34,41
+apps/docs/content/docs/workspaces.zh.mdx
+  h_dd9f7e963c6b73 38-39,46
+apps/docs/lib/source.ts
+  h_dd9f7e963c6b73 5-8,11-18
+apps/web/app/(auth)/login/page.tsx
+  h_dd9f7e963c6b73 39-41,287,299
+apps/web/features/landing/i18n/en.ts
+  h_dd9f7e963c6b73 5-7,243-245
+apps/web/features/landing/i18n/zh.ts
+  h_dd9f7e963c6b73 5-7,243-245
+docs/references/issues-source-map.md
+  h_dd9f7e963c6b73 28-34
+docs/workflow-design-philosophy.md
+  h_dd9f7e963c6b73 217-223,252-253
+docs/workflow-skill-source-map.md
+  h_dd9f7e963c6b73 12
+packages/core/api/schemas.test.ts
+  h_dd9f7e963c6b73 1106-1113
+packages/core/api/schemas.ts
+  h_dd9f7e963c6b73 2284
+packages/core/types/agent.ts
+  h_dd9f7e963c6b73 281-282
+packages/views/agents/components/agents-page.tsx
+  h_dd9f7e963c6b73 399
+packages/views/layout/help-launcher.test.tsx
+  h_dd9f7e963c6b73 94,96-98,101,106,109,114-115
+packages/views/layout/help-launcher.tsx
+  h_dd9f7e963c6b73 29-30,112
+packages/views/locales/en/market.json
+  h_dd9f7e963c6b73 31-32
+packages/views/locales/en/onboarding.json
+  h_dd9f7e963c6b73 269-270
+packages/views/locales/en/runtimes.json
+  h_dd9f7e963c6b73 532
+packages/views/locales/zh-Hans/market.json
+  h_dd9f7e963c6b73 31-32
+packages/views/locales/zh-Hans/onboarding.json
+  h_dd9f7e963c6b73 267-268
+packages/views/locales/zh-Hans/runtimes.json
+  h_dd9f7e963c6b73 516
+packages/views/market/market-page.test.ts
+  h_dd9f7e963c6b73 19
+packages/views/market/market-page.tsx
+  h_dd9f7e963c6b73 6,17,34-35,57,244-247,278,285,309-317,550-554,564-580,683-687,711-724
+packages/views/market/personal-market-agent-dialog.tsx
+  h_dd9f7e963c6b73 514,529,533
+packages/views/onboarding/onboarding-flow.tsx
+  h_dd9f7e963c6b73 242,408-410
+packages/views/onboarding/steps/step-platform-fork.test.tsx
+  h_dd9f7e963c6b73 115,117-118,207-208
+packages/views/onboarding/steps/step-platform-fork.tsx
+  h_dd9f7e963c6b73 39,43,56-57,159-161,631-642
+packages/views/runtimes/components/default-runtime-settings.test.tsx
+  h_dd9f7e963c6b73 40,63,255-264
+packages/views/runtimes/components/default-runtime-settings.tsx
+  h_dd9f7e963c6b73 49
+packages/views/runtimes/components/runtime-detail-visibility.test.tsx
+  h_dd9f7e963c6b73 249-250
+packages/views/runtimes/components/runtime-detail.tsx
+  h_dd9f7e963c6b73 129
+packages/views/runtimes/components/runtime-list.tsx
+  h_dd9f7e963c6b73 780
+server/cmd/migrate/main.go
+  h_dd9f7e963c6b73 341-343
+server/cmd/multica/cmd_agent.go
+  h_dd9f7e963c6b73 156,541-543,937,945
+server/cmd/multica/cmd_discovery_query_test.go
+  h_dd9f7e963c6b73 1-59
+server/cmd/multica/cmd_issue.go
+  h_dd9f7e963c6b73 2600,2623
+server/cmd/multica/cmd_squad.go
+  h_dd9f7e963c6b73 6,39-43,629
+server/cmd/multica/task_session_output_test.go
+  h_dd9f7e963c6b73 1-55
+server/internal/handler/aci_pipeline.go
+  h_dd9f7e963c6b73 22,30,34-41,58-68,90-94,128-155,157,159-160,165,168-174,176-183,193-261,263-299
+server/internal/handler/aci_pipeline_comment.go
+  h_dd9f7e963c6b73 12,19-21,24-33,152-159,177-239,242-243,246,248,257-264,268-381,387,389,394,399,405,411,417
+server/internal/handler/aci_pipeline_test.go
+  h_dd9f7e963c6b73 19,78-212,232-451
+server/internal/handler/agent.go
+  h_dd9f7e963c6b73 379,815-818,844,1285
+server/internal/handler/agent_access.go
+  h_dd9f7e963c6b73 9,55
+server/internal/handler/daemon.go
+  h_dd9f7e963c6b73 4431-4435
+server/internal/handler/daemon_workflow_completion_reconcile_test.go
+  h_dd9f7e963c6b73 22,131-151,170-178
+server/internal/handler/discovery_endpoint_test.go
+  h_dd9f7e963c6b73 1-60
+server/internal/handler/discovery_filter_test.go
+  h_dd9f7e963c6b73 1-38
+server/internal/handler/github.go
+  h_dd9f7e963c6b73 1794-1795
+server/internal/handler/github_test.go
+  h_dd9f7e963c6b73 67-71
+server/internal/handler/runtime_default_test.go
+  h_dd9f7e963c6b73 24
+server/internal/handler/search.go
+  h_dd9f7e963c6b73 9,18-100
+server/internal/handler/squad.go
+  h_dd9f7e963c6b73 409
+server/internal/handler/task_context.go
+  h_dd9f7e963c6b73 21
+server/internal/handler/task_session_response_test.go
+  h_dd9f7e963c6b73 1-67
+server/internal/service/agent_invocation.go
+  h_dd9f7e963c6b73 1-78
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_dd9f7e963c6b73 22,87-88
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_dd9f7e963c6b73 8-14
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_dd9f7e963c6b73 80-83
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_dd9f7e963c6b73 292-302
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_dd9f7e963c6b73 72-78
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_dd9f7e963c6b73 34-37,49-69
+server/internal/service/runtime_selector_test.go
+  h_dd9f7e963c6b73 29,245-250,253,300-352
+server/internal/service/workflow_comment_continuation_test.go
+  h_dd9f7e963c6b73 18-27,32-47,51-53,63,90,92-93,95-98,109-124,135-150,157,162-163,172,188-195,198,202-214,221-235,279,284,288,292-296,301,304
+server/internal/service/workflow_v2_confirmation.go
+  h_dd9f7e963c6b73 16,48,52-53,120,127-129,131,181-184,194-229,233,236-237,239,266-269,345-346,355-370,395-427
+server/internal/service/workflow_v2_execute_test.go
+  h_dd9f7e963c6b73 2535
+server/internal/service/workflow_v2_leader.go
+  h_dd9f7e963c6b73 22
+server/migrations/ant_20260928_001_aci_pipeline_status_dispatched.down.sql
+  h_dd9f7e963c6b73 1-2
+server/migrations/ant_20260928_001_aci_pipeline_status_dispatched.up.sql
+  h_dd9f7e963c6b73 1-2
+server/pkg/db/generated/aci_workspace_subscription.sql.go
+  h_dd9f7e963c6b73 14-39,67-89,105,132
+server/pkg/db/generated/antcode.sql.go
+  h_dd9f7e963c6b73 260-285,327-371
+server/pkg/db/generated/comment.sql.go
+  h_dd9f7e963c6b73 871-913,1519-1527
+server/pkg/db/generated/default_runtime.sql.go
+  h_dd9f7e963c6b73 101
+server/pkg/db/generated/models.go
+  h_dd9f7e963c6b73 20
+server/pkg/db/queries/aci_workspace_subscription.sql
+  h_dd9f7e963c6b73 36-49
+server/pkg/db/queries/antcode.sql
+  h_dd9f7e963c6b73 51-69
+server/pkg/db/queries/comment.sql
+  h_dd9f7e963c6b73 508-515,573-581
+server/pkg/db/queries/default_runtime.sql
+  h_dd9f7e963c6b73 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "9ea737cce1c87227363187cfc5a9f3fa7dabdff4",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

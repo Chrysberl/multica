@@ -1,0 +1,14 @@
+docs/upstream-sync.md
+  h_33a1bf155b9880 115-123,130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "061aaf6da53fab71241c4bc43e3c85358420f421",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
