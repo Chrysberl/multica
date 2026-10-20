@@ -1,0 +1,24 @@
+server/cmd/server/main.go
+  h_d9dee50117b31f 986-988
+server/internal/handler/antcode_checks.go
+  h_d9dee50117b31f 33,47
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 2130-2132,2873-2877,2957-2961
+server/internal/handler/autopilot_antcode_hooks.go
+  h_d9dee50117b31f 17-19,71-125,137
+server/internal/handler/autopilot_antcode_hooks_test.go
+  h_d9dee50117b31f 23,63
+server/internal/scheduler/jobs_antcode_checks.go
+  h_d9dee50117b31f 9,23-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e6d5553447ea86688e8c85482dfaa91780c52ef2",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
