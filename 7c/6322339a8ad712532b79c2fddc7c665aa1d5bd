@@ -1,0 +1,24 @@
+server/internal/migrations/autopilot_reuse_retirement_test.go
+  h_d9dee50117b31f 106-143
+server/migrations/ant_20261021_003_drop_autopilot_reuse_flag.down.sql
+  h_d9dee50117b31f 1-2
+server/migrations/ant_20261021_003_drop_autopilot_reuse_flag.up.sql
+  h_d9dee50117b31f 1-2
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 106,791,822,1720,1890,1998,2052,2449,2519
+server/pkg/db/generated/autopilot_antcode.sql.go
+  h_d9dee50117b31f 66
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  h_d9dee50117b31f 365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "7c6322339a8ad712532b79c2fddc7c665aa1d5bd",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
