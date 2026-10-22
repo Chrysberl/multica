@@ -1,0 +1,18 @@
+packages/views/autopilots/components/antcode-mark.tsx
+  h_d9dee50117b31f 1-17
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_d9dee50117b31f 81,407,782
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 61,1375
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "bd19d1493279e490c2499edcb4734a5cabcd6fb5",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
