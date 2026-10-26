@@ -1,0 +1,40 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 254-256
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 398-400
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 11
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_736e25de75185c 197-204
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_736e25de75185c 147-163
+server/internal/service/workflow_v2_activation.go
+  h_736e25de75185c 124-125,400-416
+server/internal/service/workflow_v2_execute_test.go
+  h_736e25de75185c 992-993,1170-1171,1874
+server/internal/service/workflow_v2_initial_park_test.go
+  h_736e25de75185c 4,6,11,15-79
+server/internal/service/workflow_v2_source.go
+  h_736e25de75185c 146-147,151,160,162,184-209,211-212,214-216,218-223,225,228-231,233-235,237,239,241,269-270
+server/internal/service/workflow_v2_source_evidence_test.go
+  h_736e25de75185c 61-62,65-72,74-99,101,103,105-113,115-133,135-136,138-139,141-142,145-149,151-152
+server/internal/service/workflow_v2_source_mixed_test.go
+  h_736e25de75185c 13,71,74,86,89
+server/internal/service/workflow_v2_source_rebind_test.go
+  h_736e25de75185c 141-142
+server/internal/service/workflow_v2_source_test.go
+  h_736e25de75185c 164,172,180,192-209,212-230,343,354,460-472,474-478,482-483,486,488-528,532-533,535-575
+specs/multica-ad-245/TECH.md
+  h_736e25de75185c 7-10,13-14,18-42,48-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "d2a57770d7dac00cea8a59901bdf538931eb55a9",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

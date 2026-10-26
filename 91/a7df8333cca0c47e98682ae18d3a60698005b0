@@ -1,0 +1,78 @@
+server/internal/handler/auth_google_error_code_test.go
+  s_7f327caf9ddbbc::t_ff6c6a7a7a80ec 309
+server/internal/middleware/ratelimit.go
+  s_7f327caf9ddbbc::t_4a3be27781b7fc 66,74-106
+  s_7f327caf9ddbbc::t_f99fbc5cd90773 107
+.env.example
+  s_7f327caf9ddbbc::t_7f34b3b12d3833 480-481
+  s_7f327caf9ddbbc::t_d89fc1c12b6dc1 484
+server/internal/middleware/auth.go
+  s_7f327caf9ddbbc::t_0becb0b637dda6 92
+  s_7f327caf9ddbbc::t_b69fd860236280 335-337,348,351,353
+  s_7f327caf9ddbbc::t_ff6c6a7a7a80ec 8,60,94-96,100-101,332-334,338-347,349-350,352,354-355,357,379
+  s_7f327caf9ddbbc::t_68cf277be75f29 89-91,356,358-378,380-394
+  s_7f327caf9ddbbc::t_3a665d3e9b6ebe 35-41,45-46,93,97-99,102-116
+  s_7f327caf9ddbbc::t_b2e9910720077f 395
+server/internal/handler/auth_buc.go
+  s_7f327caf9ddbbc::t_8fdfaabe688e4a 31-32,35-40,297-300,310,315-320,322,326-327,364-370
+  s_7f327caf9ddbbc::t_3a665d3e9b6ebe 205,325,357-358,371,373,382,399,407,419,428,435,442-447,454-461,463-466,475
+  s_7f327caf9ddbbc::t_70fe6805000d51 29
+  s_7f327caf9ddbbc::t_70a07c83e932a3 312,324,332
+  s_7f327caf9ddbbc::t_0becb0b637dda6 359,448-453,462
+server/internal/handler/issue_dima_explicit_target_test.go
+  s_7f327caf9ddbbc::t_ff6c6a7a7a80ec 113
+server/internal/auth/cookie.go
+  s_7f327caf9ddbbc::t_3a665d3e9b6ebe 23
+apps/docs/content/docs/auth-tokens.mdx
+  s_7f327caf9ddbbc::t_fa27af090b8a0e 27
+  s_7f327caf9ddbbc::t_be1f3ac6e4ded3 16
+  s_7f327caf9ddbbc::t_9b9b9945cc198d 17,25-26
+  s_7f327caf9ddbbc::t_976747904909df 18-24
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_7f327caf9ddbbc::t_d89fc1c12b6dc1 169,171
+server/internal/middleware/auth_test.go
+  s_7f327caf9ddbbc::t_1141d071e8640a 218-227,238
+  s_7f327caf9ddbbc::t_ec80d3f5f180e4 164-166,168,170-173,177-183,186,189-193,198-217,228-237,239-249
+  s_7f327caf9ddbbc::t_93a5ab39cb46c0 255-287,289-292
+  s_7f327caf9ddbbc::t_ff6c6a7a7a80ec 64,495,530,573,598,627,665,689
+  s_7f327caf9ddbbc::t_17fba7d056c1ff 85-163,250-254,288,293-295
+  s_7f327caf9ddbbc::t_b69fd860236280 84,167,169,174-176,184-185,187-188,194-197
+server/cmd/server/integration_test.go
+  s_7f327caf9ddbbc::t_2b42e3df2ca4e4 453,456-458
+  s_7f327caf9ddbbc::t_ccea1d5eef7cdf 23
+  s_7f327caf9ddbbc::t_4c2cc7810e24b8 445-452,454-455
+server/internal/middleware/ratelimit_test.go
+  s_7f327caf9ddbbc::t_7b50495fa542ea 30-64
+apps/docs/content/docs/environment-variables.mdx
+  s_7f327caf9ddbbc::t_d89fc1c12b6dc1 169,171
+server/internal/handler/auth_buc_test.go
+  s_7f327caf9ddbbc::t_575251e44e00dd 777,785-786,795-796,805-807
+  s_7f327caf9ddbbc::t_9b9b9945cc198d 18,774-776,778-784,787-794,797-804,808-834
+  s_7f327caf9ddbbc::t_d2145b1ecc6dc7 692-731,835-856
+  s_7f327caf9ddbbc::t_c3fc3f7f3a9d83 7
+  s_7f327caf9ddbbc::t_de95c864e61f8b 857
+server/cmd/server/router.go
+  s_7f327caf9ddbbc::t_ef46a5357782c6 144-150,1574-1575,1578
+  s_7f327caf9ddbbc::t_d89fc1c12b6dc1 1577,1579-1583,1728,1738
+apps/docs/content/docs/auth-tokens.zh.mdx
+  s_7f327caf9ddbbc::t_fa27af090b8a0e 27
+  s_7f327caf9ddbbc::t_9b9b9945cc198d 17,25-26
+  s_7f327caf9ddbbc::t_be1f3ac6e4ded3 16
+  s_7f327caf9ddbbc::t_976747904909df 18-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "91a7df8333cca0c47e98682ae18d3a60698005b0",
+  "prompts": {},
+  "sessions": {
+    "s_7f327caf9ddbbc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0cc08-6fa3-7dc0-8de2-94bf8b24b122",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

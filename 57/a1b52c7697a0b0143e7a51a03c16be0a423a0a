@@ -1,0 +1,27 @@
+server/internal/handler/daemon.go
+  s_6525e486bab1aa::t_8c4dd0251afcd0 4431
+server/internal/handler/daemon_workflow_completion_reconcile_test.go
+  s_6525e486bab1aa::t_68caf8748f8119 7-9,22-28,131-157,162-163,180,211-221
+server/internal/service/workflow_once_response_test.go
+  s_6525e486bab1aa::t_ca7f723765b332 19,78-79,98-100,106-134,154
+server/internal/service/workflow_v2_confirmation.go
+  s_6525e486bab1aa::t_e7c1ced8d9578c 315-336,338
+server/internal/service/workflow_v2_reconcile.go
+  s_6525e486bab1aa::t_23f1b2bce48c79 149-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "57a1b52c7697a0b0143e7a51a03c16be0a423a0a",
+  "prompts": {},
+  "sessions": {
+    "s_6525e486bab1aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c865-eefb-7d50-a7be-384e9035f1e6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,245 @@
+server/cmd/server/router.go
+  s_801900b32f3a72::t_ab179e2c1a7934 1444
+  s_6c4674d246b8ed::t_df9c45e4ba83c8 1442
+packages/views/market/market-page.tsx
+  s_f599d85215dbfc::t_2b264efc4932ae 224
+  s_f599d85215dbfc::t_d91b24f0ae2e26 223
+packages/core/api/client.ts
+  s_801900b32f3a72::t_ab179e2c1a7934 5020-5026
+  s_801900b32f3a72::t_fb566cbaad5366 247,483
+  s_6c4674d246b8ed::t_70409773744b91 5003-5012
+  s_a2679562bff86e::t_e2eaf47ff66f8b 5100-5104
+server/pkg/db/queries/market.sql
+  s_6c4674d246b8ed::t_4c18fcdc9e817a 269
+  s_801900b32f3a72::t_ab179e2c1a7934 183-190
+  s_6c4674d246b8ed::t_3412d59bbdef44 264-268,270-271
+  s_a2679562bff86e::t_39f4d2d2753149 211,213
+packages/core/types/index.ts
+  s_801900b32f3a72::t_ab179e2c1a7934 382
+server/internal/handler/market.go
+  s_6c4674d246b8ed::t_3412d59bbdef44 51,387,408-422,428-429,431-435,437-447,449-457,461-465,467,469,586
+  s_6c4674d246b8ed::t_1b35940c988b93 111-113,127
+  s_801900b32f3a72::t_ab179e2c1a7934 99-105,468,564-585,645
+  s_a2679562bff86e::t_6e0963f11c99a8 93,600,606-607,633-643,646,651,1555
+  s_a2679562bff86e::t_75749fc3b5c4bc 403
+  s_08b60594b9df64::t_30e59a87d9585a 644
+  s_6c4674d246b8ed::t_4c18fcdc9e817a 110,114-126,128-129,390-392,423-427,430,448
+  s_6c4674d246b8ed::t_df9c45e4ba83c8 436,458-460,466
+  s_6c4674d246b8ed::t_d3f3b460cc8c59 470
+  s_6c4674d246b8ed::t_70266a9fbc976f 587
+apps/docs/content/docs/agents.mdx
+  s_801900b32f3a72::t_373c2b2ecca854 47-48
+  s_6c4674d246b8ed::t_04ab2255649431 40
+  s_08b60594b9df64::t_8e5d5d549c2640 36,38
+  s_6c4674d246b8ed::t_d9b8ac9bebaa27 50-51
+  s_6c4674d246b8ed::t_4bbcfa28755ed2 46
+  s_c202636b505a31::t_f83145c98c4137 44
+  s_f599d85215dbfc::t_2b264efc4932ae 62
+  s_08b60594b9df64::t_ba8b8a613cc021 52
+  s_08b60594b9df64::t_6404463dfa570c 42-43
+  s_c202636b505a31::t_d7cfaff8774248 45,49
+packages/core/market/mutations.ts
+  s_801900b32f3a72::t_ab179e2c1a7934 37
+  s_6c4674d246b8ed::t_70409773744b91 66-88
+  s_a2679562bff86e::t_e2eaf47ff66f8b 43-44
+server/migrations/ant_20260909_001_resource_comment_replies.up.sql
+  s_a2679562bff86e::t_39f4d2d2753149 1-2
+server/migrations/ant_20260909_001_resource_comment_replies.down.sql
+  s_a2679562bff86e::t_39f4d2d2753149 1-2
+server/internal/handler/market_unit_test.go
+  s_08b60594b9df64::t_2940a81585079d 130,140
+  s_6c4674d246b8ed::t_b5b8f9e041f0b7 182-192,194-198,200,202,206-208
+  s_6c4674d246b8ed::t_1b35940c988b93 193,199,201,203-205
+  s_08b60594b9df64::t_861163c9f558ca 117-129,131-139,141-160,162-181
+  s_6c4674d246b8ed::t_bf923edc612077 209-230,232-298
+  s_6c4674d246b8ed::t_4c18fcdc9e817a 231
+  s_08b60594b9df64::t_c03d2598fb8975 161
+packages/core/api/client.test.ts
+  s_6c4674d246b8ed::t_569cbc4e87ca1a 2723-2757,2798
+  s_a2679562bff86e::t_0a8e994f505a96 2758,2778-2796
+  s_08b60594b9df64::t_f8f1a73fffc343 2797,2799
+packages/views/locales/zh-Hans/market.json
+  s_a2679562bff86e::t_e28a4e66bff006 182-185
+  s_801900b32f3a72::t_373c2b2ecca854 83-91,93
+  s_6c4674d246b8ed::t_3d4896ef338af6 53-58
+  s_801900b32f3a72::t_fdc33b89553c6b 92
+packages/core/api/schemas.ts
+  s_6c4674d246b8ed::t_70409773744b91 166
+  s_801900b32f3a72::t_ab179e2c1a7934 176-184
+  s_a2679562bff86e::t_e2eaf47ff66f8b 213
+packages/core/market/queries.ts
+  s_801900b32f3a72::t_ab179e2c1a7934 24,60-61
+  s_801900b32f3a72::t_db345b1b027fe7 62-63
+packages/views/market/market-detail-page.tsx
+  s_6c4674d246b8ed::t_3f27bb267d7721 217-218
+  s_a2679562bff86e::t_fc5d47e7bd9048 430-431,450-452,455-459,461-465,468-472,474-477
+  s_08b60594b9df64::t_ba8b8a613cc021 659,678,707,719
+  s_08b60594b9df64::t_dde2043e0dba1d 141
+  s_08b60594b9df64::t_96d502396567ad 295,307,318-322,2142,2148-2149
+  s_08b60594b9df64::t_8ee7eb890fc6ed 509-513,518-519,523-529,532-560
+  s_f599d85215dbfc::t_55d4fed2b1310c 1609
+  s_801900b32f3a72::t_fd015795579b00 1643-1646,1648-1659,1706
+  s_801900b32f3a72::t_fdc33b89553c6b 724
+  s_c202636b505a31::t_f83145c98c4137 1694
+  s_08b60594b9df64::t_ccfedf0a356970 165-169,173-181,460,2173
+  s_6c4674d246b8ed::t_2638fa877c592a 51,182-216,219-281,727
+  s_801900b32f3a72::t_062076cae53a43 11,16,37,39,62,64,626-658,660-669,671-677,679-706,708-718,720-723,725-726
+  s_801900b32f3a72::t_20b78ab13d87d9 65,282,561,610-625,729,1143-1144,1333,1549,1647
+  s_08b60594b9df64::t_8f7708d06436a5 12,294,306,364-365,375-380
+  s_6c4674d246b8ed::t_df9c45e4ba83c8 1629,1631
+  s_f599d85215dbfc::t_2b264efc4932ae 1600
+  s_6c4674d246b8ed::t_c5c52ce68495a1 2167
+  s_801900b32f3a72::t_9ee79663913941 139-140,142-146,1642,1667,1711-1716
+  s_a2679562bff86e::t_465081640403cf 728,1149,1186-1189,1302-1303,1305,1308-1313,1558,2126-2141,2143-2147,2150-2160,2170-2172,2174-2231
+  s_f4df602ff640ef::t_09c6e8d14aebb8 846
+  s_801900b32f3a72::t_4051f5de12ebc2 921,940,1677
+  s_a2679562bff86e::t_7be882f16e30f7 30,293,305,507-508,514-517,520-522,530-531
+  s_f599d85215dbfc::t_fa8e2d5aef2875 670
+  s_a2679562bff86e::t_079aea533e1d57 432-433,435
+  s_801900b32f3a72::t_66731826eadf45 1174-1181,1334,1545-1548,1550-1557
+  s_08b60594b9df64::t_30e59a87d9585a 1304
+  s_f599d85215dbfc::t_d91b24f0ae2e26 1598-1599,1601
+  s_08b60594b9df64::t_8e5d5d549c2640 362,434
+  s_f4df602ff640ef::t_53b5f40bfced2a 1710
+  s_08b60594b9df64::t_38384c48ab6b37 170-172,436-449,454,467,473
+  s_08b60594b9df64::t_62e3eb255ae2f0 453,466
+  s_6c4674d246b8ed::t_db8599a9e9909e 1211,1622-1628,1630,1632-1634
+  s_801900b32f3a72::t_5400284d2605b3 283
+  s_801900b32f3a72::t_7f9b5e27eaf158 562
+  s_801900b32f3a72::t_f10cae444a4c13 730
+  s_a2679562bff86e::t_dad5da749292f6 1559
+apps/docs/content/docs/squads.zh.mdx
+  s_08b60594b9df64::t_fb1cbf40a36fbd 48
+  s_f599d85215dbfc::t_2b264efc4932ae 54
+  s_08b60594b9df64::t_6404463dfa570c 50-51
+  s_6c4674d246b8ed::t_d9b8ac9bebaa27 42
+  s_6c4674d246b8ed::t_4bbcfa28755ed2 40
+  s_08b60594b9df64::t_ba8b8a613cc021 46-47
+  s_08b60594b9df64::t_62e3eb255ae2f0 49
+  s_801900b32f3a72::t_98f047e8dbc33c 52-53
+  s_08b60594b9df64::t_8e5d5d549c2640 44
+  s_6c4674d246b8ed::t_4a3a20d52ea372 45
+packages/views/locales/en/market.json
+  s_a2679562bff86e::t_e28a4e66bff006 182-185
+  s_6c4674d246b8ed::t_3d4896ef338af6 53-58
+  s_801900b32f3a72::t_373c2b2ecca854 83-91,93
+  s_801900b32f3a72::t_fdc33b89553c6b 92
+packages/core/api/schemas.test.ts
+  s_6c4674d246b8ed::t_569cbc4e87ca1a 175-195
+  s_801900b32f3a72::t_7e11b811851d5a 83,213-226
+  s_a2679562bff86e::t_0a8e994f505a96 208,212
+apps/docs/content/docs/squads.mdx
+  s_08b60594b9df64::t_62e3eb255ae2f0 49
+  s_08b60594b9df64::t_ba8b8a613cc021 46-47
+  s_08b60594b9df64::t_fb1cbf40a36fbd 48
+  s_08b60594b9df64::t_6404463dfa570c 50-51
+  s_08b60594b9df64::t_8e5d5d549c2640 44
+  s_f599d85215dbfc::t_2b264efc4932ae 54
+  s_6c4674d246b8ed::t_4bbcfa28755ed2 40
+  s_6c4674d246b8ed::t_d9b8ac9bebaa27 42
+  s_801900b32f3a72::t_98f047e8dbc33c 52-53
+  s_6c4674d246b8ed::t_6b6067c0c0d027 45
+packages/views/market/market-detail-page.test.ts
+  s_801900b32f3a72::t_4051f5de12ebc2 236,250,264-269
+  s_801900b32f3a72::t_20b78ab13d87d9 16,274-300
+  s_801900b32f3a72::t_b6c19ac18012f1 301-302
+packages/views/market/market-comment-row.test.tsx
+  s_08b60594b9df64::t_38384c48ab6b37 142-146,165-175,187
+  s_08b60594b9df64::t_8e5d5d549c2640 178,185
+  s_08b60594b9df64::t_20ad81c7e68741 176,294-341,343
+  s_a2679562bff86e::t_35867076542d26 79,89,94,134,141,158,179-180,190-191,273-293,342,344
+  s_a2679562bff86e::t_079aea533e1d57 181-182,184,188
+  s_08b60594b9df64::t_62e3eb255ae2f0 98-104
+  s_08b60594b9df64::t_ccfedf0a356970 183,186,189
+  s_6c4674d246b8ed::t_04ab2255649431 210-213
+  s_6c4674d246b8ed::t_500d6b09bb42fe 48-52,232-272
+  s_08b60594b9df64::t_eb4b66712645f0 105-122
+  s_08b60594b9df64::t_7dfec0db204b91 177
+server/pkg/db/generated/models.go
+  s_a2679562bff86e::t_bb0774df9c3653 1486
+server/pkg/db/generated/market.sql.go
+  s_801900b32f3a72::t_73c6347614a83c 1670,1706-1741,1746,1748-1749
+  s_6c4674d246b8ed::t_feed4260940df2 1751,2132-2136,2138-2142,2144-2147,2149-2168
+  s_6c4674d246b8ed::t_2eddc0c6c8075d 2137,2143,2148
+  s_a2679562bff86e::t_bb0774df9c3653 550,552-553,564,576,593,1159,1179,1633,1664,1692,2062,2088,2229,2254
+  s_6c4674d246b8ed::t_8a863425647e1a 1742-1745,1747,1750,1752
+packages/core/types/market.ts
+  s_a2679562bff86e::t_e2eaf47ff66f8b 86
+  s_801900b32f3a72::t_ab179e2c1a7934 91-97
+  s_6c4674d246b8ed::t_70409773744b91 36
+apps/docs/content/docs/agents.zh.mdx
+  s_c202636b505a31::t_f83145c98c4137 44
+  s_801900b32f3a72::t_373c2b2ecca854 47-48
+  s_08b60594b9df64::t_6404463dfa570c 42-43
+  s_6c4674d246b8ed::t_4bbcfa28755ed2 46
+  s_f599d85215dbfc::t_2b264efc4932ae 62
+  s_08b60594b9df64::t_ba8b8a613cc021 52
+  s_08b60594b9df64::t_8e5d5d549c2640 36,38
+  s_08b60594b9df64::t_fb1cbf40a36fbd 40
+  s_6c4674d246b8ed::t_d9b8ac9bebaa27 50-51
+  s_c202636b505a31::t_9c38dfe98d8a1b 45,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.25",
+  "base_commit_sha": "8f303965084407f2e61ce4dcaf7bf48168e3a6d0",
+  "prompts": {},
+  "sessions": {
+    "s_08b60594b9df64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08558-88f7-7472-83ed-93c3caebb466",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_6c4674d246b8ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0856a-7c68-7233-b84d-8dc2c49fd70e",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_801900b32f3a72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08521-d35b-7a01-859e-485a652dc002",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_a2679562bff86e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08554-acfe-74b0-98b9-5993d7cf71b9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_c202636b505a31": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08587-7cd1-77c0-89a9-269e449f252d",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_f4df602ff640ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0854a-305f-75e2-a871-2e5c39c7d7b2",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_f599d85215dbfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0852e-0f1a-7792-a22c-e5b6f0497be9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

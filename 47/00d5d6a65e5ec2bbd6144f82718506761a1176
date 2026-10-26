@@ -1,0 +1,128 @@
+apps/docs/content/docs/antcode-integration.mdx
+  h_47ba07107010da 8,16,20,30,42,52,56-59
+apps/docs/content/docs/antcode-integration.zh.mdx
+  h_47ba07107010da 8,16,20,30,42,52,56-59
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_47ba07107010da 91
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_47ba07107010da 96
+apps/docs/content/docs/github-integration.mdx
+  h_47ba07107010da 12,14,16,18,20,46,62,156
+apps/docs/content/docs/github-integration.zh.mdx
+  h_47ba07107010da 13,15,17,19,21,48,64,159
+apps/docs/content/docs/issues.mdx
+  h_47ba07107010da 154,156-158
+apps/docs/content/docs/issues.zh.mdx
+  h_47ba07107010da 157,159-161
+apps/docs/content/docs/mentioning-agents.mdx
+  h_47ba07107010da 71-72
+apps/docs/content/docs/mentioning-agents.zh.mdx
+  h_47ba07107010da 71-72
+docs/workflow-skill-source-map.md
+  h_47ba07107010da 12,39
+packages/core/issues/stores/index.ts
+  h_47ba07107010da 2
+packages/core/issues/stores/timeline-view-store.test.ts
+  h_47ba07107010da 1-43
+packages/core/issues/stores/timeline-view-store.ts
+  h_47ba07107010da 3-5,7-11,13-32
+packages/views/issues/components/execution-log-section.test.tsx
+  h_47ba07107010da 6,12,17-18,78-79,507,518-531,533-557,578
+packages/views/issues/components/execution-log-section.tsx
+  h_47ba07107010da 4,7,46-47,93-97,99,158-162,204,207-213,225,244,269,283-287
+packages/views/issues/components/issue-detail.test.tsx
+  h_47ba07107010da 478-480,3146,3167,3170-3173,3206-3207,3230-3247
+packages/views/issues/components/issue-detail.tsx
+  h_47ba07107010da 1433,1438,1444-1448,1569-1571,3752,3756,3760
+packages/views/issues/components/issue-runs-dialog.tsx
+  h_47ba07107010da 4,7,87,95,130-147
+packages/views/issues/components/issue-timeline-view.tsx
+  h_47ba07107010da 16,52,126,133,296-307
+packages/views/issues/components/pull-requests-section.tsx
+  h_47ba07107010da 60
+packages/views/locales/en/issues.json
+  h_47ba07107010da 1046,1176
+packages/views/locales/zh-Hans/issues.json
+  h_47ba07107010da 1007,1136
+packages/views/settings/components/antcode-repositories-tab.tsx
+  h_47ba07107010da 915
+packages/views/settings/components/code-tab.test.tsx
+  h_47ba07107010da 3,8-9,14,16,25-27,33,43-44,47-51,54,59
+packages/views/settings/components/code-tab.tsx
+  h_47ba07107010da 5,29
+packages/views/settings/components/labs-tab.test.tsx
+  h_47ba07107010da 143,148,163,258-259,262,265,268-269
+packages/views/settings/components/settings-navigation.test.ts
+  h_47ba07107010da 26,44
+packages/views/settings/components/settings-navigation.ts
+  h_47ba07107010da 44,46,48,65
+packages/views/settings/components/settings-page.test.tsx
+  h_47ba07107010da 239-246
+packages/views/settings/components/use-settings-search-index.ts
+  h_47ba07107010da 164
+server/cmd/multica/antcc_supplement_hook.go
+  h_47ba07107010da 1-86
+server/cmd/multica/antcc_supplement_hook_test.go
+  h_47ba07107010da 1-58
+server/cmd/multica/main.go
+  h_47ba07107010da 102-107
+server/internal/daemon/antcc_supplement.go
+  h_47ba07107010da 1,4,7-8,13-17,20-22,25-29,31-73
+server/internal/daemon/antcc_supplement_test.go
+  h_47ba07107010da 1-61
+server/internal/daemon/daemon.go
+  h_47ba07107010da 8305,8357,9041-9049,9062
+server/internal/daemon/execenv/antcc_supplement.go
+  h_47ba07107010da 4,6-8,12,14,16,18-22,24-25,27,29-31,33-34,36-38,40-42,44-48,50-51,53,55-58
+server/internal/daemon/execenv/antcc_supplement_test.go
+  h_47ba07107010da 1-47
+server/internal/daemon/execenv/execenv.go
+  h_47ba07107010da 58-63,630-634,835-839,925-927,1055
+server/internal/daemon/execenv/runtime_config.go
+  h_47ba07107010da 183
+server/internal/daemon/health.go
+  h_47ba07107010da 129,407
+server/internal/daemon/types.go
+  h_47ba07107010da 109
+server/internal/handler/agent.go
+  h_47ba07107010da 411
+server/internal/handler/antcode_webhook_test.go
+  h_47ba07107010da 100,102,156-157,169-233
+server/internal/handler/comment_steer_test.go
+  h_47ba07107010da 89-109,113,117-118,121
+server/internal/handler/github_test.go
+  h_47ba07107010da 1658
+server/internal/handler/pr_auto_complete.go
+  h_47ba07107010da 394,396
+server/internal/handler/task_supplement_test.go
+  h_47ba07107010da 250-253
+server/pkg/agent/agent.go
+  h_47ba07107010da 517-519
+server/pkg/agent/claude.go
+  h_47ba07107010da 119
+server/pkg/agent/claude_deadlock_test.go
+  h_47ba07107010da 65-67
+server/pkg/agent/claude_supplement_test.go
+  h_47ba07107010da 396-433
+server/pkg/agent/version.go
+  h_47ba07107010da 317,324-326
+server/pkg/agent/version_test.go
+  h_47ba07107010da 14,16,18-19,168-171,175-178,184-187
+server/pkg/db/generated/supplement.sql.go
+  h_47ba07107010da 107,268,758
+server/pkg/db/queries/supplement.sql
+  h_47ba07107010da 18,51,117
+server/pkg/protocol/messages.go
+  h_47ba07107010da 6-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "4700d5d6a65e5ec2bbd6144f82718506761a1176",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

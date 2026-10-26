@@ -1,0 +1,124 @@
+server/internal/integrations/dima/client_test.go
+  s_832c6ee712a16a::t_a212bfb01484de 258-291
+  s_832c6ee712a16a::t_579c17eb9bd2d7 302-304
+  s_832c6ee712a16a::t_a012815d97b87c 201-225,228,233-257,292-301,305-309,311-323
+  s_832c6ee712a16a::t_9f5112b1ce2e6b 226-227,229-232,310
+packages/core/types/autopilot.ts
+  s_832c6ee712a16a::t_5fc4c7b4b51e63 139,153-172
+  s_832c6ee712a16a::t_4c9952213a5887 173
+packages/core/autopilots/dima-queries.ts
+  s_832c6ee712a16a::t_5fc4c7b4b51e63 14-20,75-93
+  s_832c6ee712a16a::t_120a0005d5bd58 94-96
+packages/core/api/client.ts
+  s_832c6ee712a16a::t_5fc4c7b4b51e63 165-166,397-399,3027-3052,3054-3058
+  s_832c6ee712a16a::t_97474cd3219413 3053
+  s_832c6ee712a16a::t_24e5827b2ab7eb 3059
+packages/views/issues/components/dima-work-item-picker-dialog.tsx
+  s_832c6ee712a16a::t_757416dcb7c91c 1-4,6-41,43-64,66-79,84-88,90-96,99,101-103,105-110,115-126,129-131,138-155,157-190,192,194-200,202-220,240-278,280-282,284-341
+  s_832c6ee712a16a::t_60b67473b129a4 5,65,80-83,111-114,127-128,132-137,221-239,279,283
+  s_832c6ee712a16a::t_34df848c662272 89
+  s_832c6ee712a16a::t_6a84c38cebdb60 42,156,191,193,201
+  s_832c6ee712a16a::t_d70cea5bb23fc9 97-98,100,104
+packages/views/locales/zh-Hans/issues.json
+  s_832c6ee712a16a::t_60b67473b129a4 390
+  s_832c6ee712a16a::t_2fbd4741f021ca 379-389,391-408
+apps/docs/content/docs/issues.zh.mdx
+  s_832c6ee712a16a::t_6fe7acfbf95bb3 32-37
+server/pkg/db/generated/issue_external_link.sql.go
+  s_832c6ee712a16a::t_21f6e12ba91e8a 149,161-165
+  s_832c6ee712a16a::t_9f5112b1ce2e6b 79-98,148,150-160,166
+packages/core/issues/mutations.ts
+  s_832c6ee712a16a::t_5fc4c7b4b51e63 115-137
+packages/core/api/schemas.test.ts
+  s_832c6ee712a16a::t_7997a584f7804d 47,58,1817-1822,1830-1851
+  s_832c6ee712a16a::t_01f157f5b92f5f 1852-1853
+packages/core/autopilots/index.ts
+  s_832c6ee712a16a::t_5fc4c7b4b51e63 30
+server/internal/handler/issue_external_link_test.go
+  s_832c6ee712a16a::t_a212bfb01484de 15,123-132,134-137,141-155
+  s_832c6ee712a16a::t_9f76342efeac49 13,27-40,43,66,95,113,174,179
+  s_832c6ee712a16a::t_24553f77c7dd49 1-10,12,14,16-26,41-42,44-65,67-94,96-112,114-122,156-173,175-178,180-202
+  s_832c6ee712a16a::t_23b5f27b8a7790 11,133
+  s_832c6ee712a16a::t_ddce8d2ef400a7 138-140
+packages/core/realtime/use-realtime-sync.ts
+  s_832c6ee712a16a::t_a99209a37fa805 81,956,1046,1052,1723
+  s_832c6ee712a16a::t_a212bfb01484de 1047-1051
+server/internal/integrations/dima/types.go
+  s_832c6ee712a16a::t_ad4ed5e365c59a 245-277
+server/internal/handler/dima_directory.go
+  s_832c6ee712a16a::t_d1560d224e4752 23-26,32,65
+  s_832c6ee712a16a::t_a99209a37fa805 70,83
+  s_832c6ee712a16a::t_69ab935dba7d3a 62-64
+server/internal/integrations/dima/client.go
+  s_832c6ee712a16a::t_23b5f27b8a7790 393-397
+  s_832c6ee712a16a::t_a212bfb01484de 406-411
+  s_832c6ee712a16a::t_9f5112b1ce2e6b 458
+  s_832c6ee712a16a::t_0e7d965ce5db40 464-478
+  s_832c6ee712a16a::t_71e08696cbc82d 342-344
+  s_832c6ee712a16a::t_ad4ed5e365c59a 38,301-341,345-386,392,399-405,412-413,415-425,427-457,459-463,479-480,482-487,489-494
+  s_832c6ee712a16a::t_a99209a37fa805 387-391,398,414,426,481,488
+  s_832c6ee712a16a::t_52bdf34bec8c05 495
+packages/core/types/events.ts
+  s_832c6ee712a16a::t_a99209a37fa805 16,140-143,578
+packages/views/issues/components/dima-work-item-picker-dialog.test.tsx
+  s_832c6ee712a16a::t_ede1b86136963a 102-122
+  s_832c6ee712a16a::t_817c2e6d29ebfa 1-101,123
+packages/core/types/index.ts
+  s_832c6ee712a16a::t_5fc4c7b4b51e63 334-335
+  s_832c6ee712a16a::t_97474cd3219413 11
+server/internal/handler/dima_msgbroker_test.go
+  s_832c6ee712a16a::t_d1560d224e4752 32-33,68
+  s_832c6ee712a16a::t_0cfe014a5c2fa8 1031-1033
+  s_832c6ee712a16a::t_ce4f1f0856c889 1034,1039,1042-1043,1045-1051
+  s_832c6ee712a16a::t_10b1395467db9c 1044
+  s_832c6ee712a16a::t_a212bfb01484de 999-1003,1052-1065
+  s_832c6ee712a16a::t_24553f77c7dd49 34-35,63-67
+  s_832c6ee712a16a::t_f9dc910394bcf2 69-70
+server/internal/handler/issue_external_link.go
+  s_832c6ee712a16a::t_0defb489244403 6,92
+  s_832c6ee712a16a::t_d1560d224e4752 1-5,7-15,17,20-91,93-133,135-182,188-218
+  s_832c6ee712a16a::t_a99209a37fa805 16,19,183-187
+  s_832c6ee712a16a::t_f4038e82d6ed60 18
+  s_832c6ee712a16a::t_71e08696cbc82d 134
+packages/views/locales/en/issues.json
+  s_832c6ee712a16a::t_2fbd4741f021ca 385-395,397-414
+  s_832c6ee712a16a::t_60b67473b129a4 396
+apps/docs/content/docs/issues.mdx
+  s_832c6ee712a16a::t_6fe7acfbf95bb3 31-36
+packages/views/issues/components/issue-detail.test.tsx
+  s_832c6ee712a16a::t_bea8432c629538 394-405,836-841,2281-2292
+  s_832c6ee712a16a::t_1522ee9baca81d 2293-2294
+server/pkg/db/queries/issue_external_link.sql
+  s_832c6ee712a16a::t_71e08696cbc82d 22
+  s_832c6ee712a16a::t_ad4ed5e365c59a 21,23-34
+server/cmd/server/router.go
+  s_832c6ee712a16a::t_d1560d224e4752 2116,2176
+server/pkg/protocol/events.go
+  s_832c6ee712a16a::t_23b5f27b8a7790 6-10,12
+  s_832c6ee712a16a::t_a99209a37fa805 11
+packages/views/issues/components/issue-detail.tsx
+  s_832c6ee712a16a::t_08e46165b4d6b0 1625-1628,3260,3263,3295,3332
+  s_832c6ee712a16a::t_d92ecd83a1683b 111,160,1436,1624
+  s_832c6ee712a16a::t_3ca6243a1e9e60 3261-3262,3286-3294,3296-3299,3329-3331,3333-3334
+  s_832c6ee712a16a::t_f29726dfb30626 3335
+packages/core/api/schemas.ts
+  s_832c6ee712a16a::t_5fc4c7b4b51e63 2673,2687-2727,2729-2731
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  s_832c6ee712a16a::t_a212bfb01484de 272-288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "06ce9f4c658bb5916d349d98b839af09606d1205",
+  "prompts": {},
+  "sessions": {
+    "s_832c6ee712a16a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a40d-eb2e-7f81-b67d-dc5f447729ad",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

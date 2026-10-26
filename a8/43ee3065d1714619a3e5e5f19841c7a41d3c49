@@ -1,0 +1,42 @@
+apps/docs/content/docs/antcode-integration.mdx
+  h_47ba07107010da 60-61
+apps/docs/content/docs/antcode-integration.zh.mdx
+  h_47ba07107010da 60-61
+docs/references/issues-source-map.md
+  h_47ba07107010da 35-40
+server/cmd/server/main.go
+  h_47ba07107010da 971-973
+server/internal/handler/antcode_checks.go
+  h_47ba07107010da 1-120
+server/internal/handler/antcode_checks_test.go
+  h_47ba07107010da 1-115
+server/internal/integrations/antcode/check_suites.go
+  h_47ba07107010da 1-45
+server/internal/integrations/antcode/check_suites_test.go
+  h_47ba07107010da 1-53
+server/internal/integrations/antcode/client.go
+  h_47ba07107010da 146-192
+server/internal/scheduler/jobs_antcode_checks.go
+  h_47ba07107010da 1-21
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_47ba07107010da 504-507
+server/internal/service/issue_wakeup_condition.go
+  h_47ba07107010da 278-306
+server/internal/service/issue_wakeup_condition_test.go
+  h_47ba07107010da 194-235
+server/pkg/db/generated/vcs.sql.go
+  h_47ba07107010da 393
+server/pkg/db/queries/vcs.sql
+  h_47ba07107010da 125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a843ee3065d1714619a3e5e5f19841c7a41d3c49",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

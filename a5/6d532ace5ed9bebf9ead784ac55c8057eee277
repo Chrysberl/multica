@@ -1,0 +1,256 @@
+.env.example
+  h_33a1bf155b9880 234-236
+apps/desktop/src/renderer/src/components/desktop-runtimes-page.tsx
+  h_33a1bf155b9880 3,21,25
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_33a1bf155b9880 127,132,135-151
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_33a1bf155b9880 132,137,140-156
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_33a1bf155b9880 87-88
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_33a1bf155b9880 81-82
+apps/docs/content/docs/issues.mdx
+  h_33a1bf155b9880 37-40
+apps/docs/content/docs/issues.zh.mdx
+  h_33a1bf155b9880 38-41
+apps/docs/content/docs/mentioning-agents.mdx
+  h_33a1bf155b9880 102
+apps/docs/content/docs/mentioning-agents.zh.mdx
+  h_33a1bf155b9880 102
+apps/docs/content/docs/squads.mdx
+  h_33a1bf155b9880 175-176,286-288
+apps/docs/content/docs/squads.zh.mdx
+  h_33a1bf155b9880 188-189,293-295
+docs/design-docs/active/2026-10-08-poolab-container-upgrade.md
+  h_33a1bf155b9880 1-72
+docs/workflow-skill-source-map.md
+  h_33a1bf155b9880 12,16
+packages/core/api/client.test.ts
+  h_33a1bf155b9880 6,13-44,46-68,96-120,1598-1608
+packages/core/api/client.ts
+  h_33a1bf155b9880 178,440,3169-3178,3543,3545-3552,3566-3574,3936-3939,4300
+packages/core/api/schemas.ts
+  h_33a1bf155b9880 2435,3249-3255
+packages/core/autopilots/dima-queries.ts
+  h_33a1bf155b9880 3,17,19,25,36,38-39,109,125-133
+packages/core/autopilots/index.ts
+  h_33a1bf155b9880 32
+packages/core/chat/queries.test.ts
+  h_33a1bf155b9880 1-8,14,24-25,27-32,34-68,71-83,85-97
+packages/core/chat/queries.ts
+  h_33a1bf155b9880 3,77,79-81,132-141,143-146
+packages/core/issues/mutations.ts
+  h_33a1bf155b9880 1258-1274
+packages/core/issues/run-steering.test.ts
+  h_33a1bf155b9880 30-39
+packages/core/issues/run-steering.ts
+  h_33a1bf155b9880 49-59
+packages/core/runtimes/index.ts
+  h_33a1bf155b9880 17
+packages/core/runtimes/poolab-polling.test.tsx
+  h_33a1bf155b9880 1-88
+packages/core/runtimes/poolab-setup.test.tsx
+  h_33a1bf155b9880 1-136
+packages/core/runtimes/poolab-upgrade-observation.test.tsx
+  h_33a1bf155b9880 1-78
+packages/core/runtimes/poolab-upgrade.test.ts
+  h_33a1bf155b9880 1-53
+packages/core/runtimes/poolab-upgrade.ts
+  h_33a1bf155b9880 1-101
+packages/core/runtimes/poolab.test.ts
+  h_33a1bf155b9880 1,8-9,13,16-58
+packages/core/runtimes/poolab.ts
+  h_33a1bf155b9880 7,55-109,134,149-152,159,179,194-257,267,278-279,282,285-290,297-298,307
+packages/core/types/agent.ts
+  h_33a1bf155b9880 308-309
+packages/core/types/api.ts
+  h_33a1bf155b9880 31-32
+packages/core/types/autopilot.ts
+  h_33a1bf155b9880 218-224,235,238-241
+packages/core/types/index.ts
+  h_33a1bf155b9880 345
+packages/core/workspace/mutations.ts
+  h_33a1bf155b9880 2-3,15-27
+packages/views/autopilots/components/dima-multi-select.tsx
+  h_33a1bf155b9880 30,43,48,61,106,118-119,123,172-175,179
+packages/views/chat/chat-page.test.tsx
+  h_33a1bf155b9880 114-116,145-191,266,271-281,293,306,315,349,359,389
+packages/views/chat/chat-page.tsx
+  h_33a1bf155b9880 77,81
+packages/views/chat/components/use-chat-controller.test.tsx
+  h_33a1bf155b9880 2-5,69,82,123-124,177,185-191,193-196,200-202,209,216-219,280-424,1061,1063-1070,1072,1317,1324-1325,1328,1337-1338
+packages/views/chat/components/use-chat-controller.ts
+  h_33a1bf155b9880 23,208,227,232-250,257-260,265-268,281-292,294-296,453,479,509,514-517,520-525,529-538
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  h_33a1bf155b9880 10,33-34,280,288,311-312,320,360-361,366,380-454,457
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  h_33a1bf155b9880 17,19-21,148-151,396,1042-1052,1056,1058-1073,1084,1090-1092,1750-1751
+packages/views/common/task-transcript/follow-up.test.ts
+  h_33a1bf155b9880 17,137-153
+packages/views/common/task-transcript/follow-up.ts
+  h_33a1bf155b9880 36-37,71-80
+packages/views/common/task-transcript/transcript-button.test.tsx
+  h_33a1bf155b9880 40,42,48,107-112
+packages/views/common/task-transcript/transcript-button.tsx
+  h_33a1bf155b9880 37-39,83
+packages/views/common/task-transcript/transcript-follow-up-composer.tsx
+  h_33a1bf155b9880 15,24,28,64
+packages/views/issues/components/comment-composers.test.tsx
+  h_33a1bf155b9880 487-509
+packages/views/issues/components/comment-input.tsx
+  h_33a1bf155b9880 32,46,98-99
+packages/views/issues/components/dima-description.test.ts
+  h_33a1bf155b9880 1-56
+packages/views/issues/components/dima-description.ts
+  h_33a1bf155b9880 1-55
+packages/views/issues/components/dima-import-errors.ts
+  h_33a1bf155b9880 1-6
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  h_33a1bf155b9880 3,7,30-37,74,81-83,85,88-90,92,96-99,120-121,126,128,131-132,137,140-141,143-144,149,152-153,156-157,162,181-182,187,209-210,215,240,249,253-254,259,263-282,315-316,332-495
+packages/views/issues/components/dima-work-item-picker.tsx
+  h_33a1bf155b9880 4-5,9-10,13,19,39-40,44-45,49-58,65,70-71,76-80,84-92,102-106,110-112,116-127,132,135-138,146-149,151-154,162-186,192-199,203-208,211-270,286,289-295,298-320,329-330,342-354,356-359,362-374,376-378,381-406,409-410,412,414,418,421-437,439,441,448,455,461,467-484,488,490,495,504,526,541,546-551,584-600,613,617
+packages/views/issues/components/inline-comment-run.test.tsx
+  h_33a1bf155b9880 25,77,221,226
+packages/views/issues/components/inline-comment-run.tsx
+  h_33a1bf155b9880 146
+packages/views/issues/components/issue-detail.test.tsx
+  h_33a1bf155b9880 378,400,858,1167-1203
+packages/views/issues/components/issue-detail.tsx
+  h_33a1bf155b9880 4059-4061,4082-4083,4087-4088
+packages/views/issues/components/issues-page.test.tsx
+  h_33a1bf155b9880 2,8-19,315-321,726-737,771-858
+packages/views/issues/components/issues-page.tsx
+  h_33a1bf155b9880 3-8,12,19,25-27,36,44,56-69,87-142,146-152,158-159,163-164,172
+packages/views/issues/hooks/use-recipient-actions.ts
+  h_33a1bf155b9880 89,101
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 1075-1076
+packages/views/locales/en/issues.json
+  h_33a1bf155b9880 2-5
+packages/views/locales/en/modals.json
+  h_33a1bf155b9880 216-217,222-237,242,245,256-271
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 509-511,529-571
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 1054-1055
+packages/views/locales/zh-Hans/issues.json
+  h_33a1bf155b9880 2-5
+packages/views/locales/zh-Hans/modals.json
+  h_33a1bf155b9880 214-215,220-235,240,243,254-269
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 493-495,513-555
+packages/views/runtimes/components/connect-remote-dialog.test.tsx
+  h_33a1bf155b9880 41-55,91-92,96,102,108,125-141
+packages/views/runtimes/components/connect-remote-dialog.tsx
+  h_33a1bf155b9880 122-123,138,146,167,169,216,230-231,235-236,254
+packages/views/runtimes/components/poolab-runtime-step.test.tsx
+  h_33a1bf155b9880 2,8-9,12-14,25-30,74-77,83-147
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  h_33a1bf155b9880 13-16,21,38-40,53-54,59-60,64-83,138,142,152,167-171,193,222-225,292-293,299-301,344-350,375-376,382-383,386-387,393-394,397-398,402-413,415-425,427-437,439-460
+packages/views/runtimes/components/poolab-upgrade-dialog.test.tsx
+  h_33a1bf155b9880 1-108
+packages/views/runtimes/components/poolab-upgrade-dialog.tsx
+  h_33a1bf155b9880 1-96
+packages/views/runtimes/components/poolab-upgrade-progress.tsx
+  h_33a1bf155b9880 1-27
+server/cmd/migrate/workflow_definition_limit_test.go
+  h_33a1bf155b9880 1-88
+server/cmd/multica/cmd_chat.go
+  h_33a1bf155b9880 18,23-24,26-28,88
+server/cmd/multica/cmd_chat_test.go
+  h_33a1bf155b9880 62-65
+server/cmd/server/router.go
+  h_33a1bf155b9880 2282-2287,2302
+server/internal/featureflags/keys.go
+  h_33a1bf155b9880 14-15,109
+server/internal/featureflags/keys_test.go
+  h_33a1bf155b9880 8-14
+server/internal/handler/aci_pipeline.go
+  h_33a1bf155b9880 207
+server/internal/handler/chat.go
+  h_33a1bf155b9880 161-164,185,188
+server/internal/handler/chat_global_admin_test.go
+  h_33a1bf155b9880 80,104,106,116-117,120-131,155-178,180
+server/internal/handler/comment.go
+  h_33a1bf155b9880 2195,2197,2203-2207,2446,2463,2465-2467,4223
+server/internal/handler/dima_directory.go
+  h_33a1bf155b9880 111,126
+server/internal/handler/handler.go
+  h_33a1bf155b9880 484
+server/internal/handler/issue_external_link.go
+  h_33a1bf155b9880 36-84,125-128,136-138,147-191
+server/internal/handler/issue_external_link_test.go
+  h_33a1bf155b9880 99-168
+server/internal/handler/poolab.go
+  h_33a1bf155b9880 1-173
+server/internal/handler/poolab_test.go
+  h_33a1bf155b9880 1-203
+server/internal/handler/squad_creator_scope_test.go
+  h_33a1bf155b9880 298,309,316
+server/internal/handler/task_supplement.go
+  h_33a1bf155b9880 9,19-34
+server/internal/handler/task_supplement_test.go
+  h_33a1bf155b9880 172,176,185-186,191-192,194-197,199-201,203-207,209-212
+server/internal/handler/workflow_steer_test.go
+  h_33a1bf155b9880 1-103
+server/internal/integrations/channel/engine/router.go
+  h_33a1bf155b9880 375-393
+server/internal/integrations/channel/engine/router_public_chat_test.go
+  h_33a1bf155b9880 1-126
+server/internal/integrations/dima/client.go
+  h_33a1bf155b9880 369,445-461
+server/internal/integrations/dima/client_test.go
+  h_33a1bf155b9880 290-327,543
+server/internal/integrations/dima/types.go
+  h_33a1bf155b9880 261,266-269
+server/internal/integrations/poolab/client.go
+  h_33a1bf155b9880 1-234
+server/internal/integrations/poolab/client_test.go
+  h_33a1bf155b9880 1-258
+server/internal/integrations/poolab/ownership.go
+  h_33a1bf155b9880 1-38
+server/internal/integrations/poolab/ownership_test.go
+  h_33a1bf155b9880 1-38
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_33a1bf155b9880 15,134-139
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_33a1bf155b9880 12-14
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_33a1bf155b9880 62-75
+server/internal/service/workflow_def.go
+  h_33a1bf155b9880 337,340
+server/internal/service/workflow_def_test.go
+  h_33a1bf155b9880 288,292,316,319,325,328,334
+server/internal/service/workflow_execution_source.go
+  h_33a1bf155b9880 99
+server/internal/service/workflow_execution_source_test.go
+  h_33a1bf155b9880 18,35,56,80,255-275
+server/internal/service/workflow_supplement_test.go
+  h_33a1bf155b9880 12,15,18-115
+server/internal/service/workflow_v2_execute_test.go
+  h_33a1bf155b9880 184-217
+server/migrations/ant_20261009_001_workflow_definition_size.down.sql
+  h_33a1bf155b9880 1-5
+server/migrations/ant_20261009_001_workflow_definition_size.up.sql
+  h_33a1bf155b9880 1-3
+server/pkg/db/generated/comment.sql.go
+  h_33a1bf155b9880 1599-1608
+server/pkg/db/generated/supplement.sql.go
+  h_33a1bf155b9880 108-114,261-273,277-280,291,326,365,370,792
+server/pkg/db/queries/comment.sql
+  h_33a1bf155b9880 591-600
+server/pkg/db/queries/supplement.sql
+  h_33a1bf155b9880 5,39-52,58,127-133,162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a56d532ace5ed9bebf9ead784ac55c8057eee277",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

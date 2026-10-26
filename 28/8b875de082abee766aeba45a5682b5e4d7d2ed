@@ -1,0 +1,48 @@
+apps/docs/content/docs/autopilots.mdx
+  h_33a1bf155b9880 42-43
+apps/docs/content/docs/autopilots.zh.mdx
+  h_33a1bf155b9880 362
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_33a1bf155b9880 143-144
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_33a1bf155b9880 148-149
+server/internal/handler/daemon.go
+  h_33a1bf155b9880 1975-1994
+server/internal/handler/daemon_claim_recovery_hint_test.go
+  h_33a1bf155b9880 1-65
+server/internal/handler/daemon_reclaim_private_access_test.go
+  h_33a1bf155b9880 1-73
+server/internal/scheduler/lease_cancellation_test.go
+  h_33a1bf155b9880 1-99
+server/internal/scheduler/manager.go
+  h_33a1bf155b9880 348,372-376,451,465-466
+server/internal/service/agent_ready.go
+  h_33a1bf155b9880 167-172
+server/internal/service/autopilot.go
+  h_33a1bf155b9880 1313-1316,1318,1320-1321,1323-1329
+server/internal/service/autopilot_dynamic_routing_test.go
+  h_33a1bf155b9880 153-216
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 26
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  h_33a1bf155b9880 11-13
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  h_33a1bf155b9880 134-135
+server/internal/service/runtime_claim_access_test.go
+  h_33a1bf155b9880 181
+server/pkg/db/generated/agent.sql.go
+  h_33a1bf155b9880 6009-6026,9587-9588,9711-9712
+server/pkg/db/queries/agent.sql
+  h_33a1bf155b9880 1246-1247,1288-1289,2798-2807
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "288b875de082abee766aeba45a5682b5e4d7d2ed",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

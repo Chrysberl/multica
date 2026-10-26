@@ -1,0 +1,28 @@
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_47ba07107010da 127,132
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_47ba07107010da 132,137
+docs/design-docs/active/2026-10-08-poolab-container-upgrade.md
+  h_47ba07107010da 56-63
+packages/core/runtimes/poolab-setup.test.tsx
+  h_47ba07107010da 1-136
+packages/core/runtimes/poolab.ts
+  h_47ba07107010da 134,149-152,159,179,194-257,267,282,285-290,297-298,307
+packages/views/locales/en/runtimes.json
+  h_47ba07107010da 509-511
+packages/views/locales/zh-Hans/runtimes.json
+  h_47ba07107010da 493-495
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  h_47ba07107010da 67-70,167-171,193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "44b45a3d71267ba48d161b766e9f8ce268df9e2c",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

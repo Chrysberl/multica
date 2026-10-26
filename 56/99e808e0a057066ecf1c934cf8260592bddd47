@@ -1,0 +1,16 @@
+server/internal/integrations/dima/architect.go
+  h_dd9f7e963c6b73 9
+server/internal/integrations/dima/architect_test.go
+  h_dd9f7e963c6b73 47-53,72-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5699e808e0a057066ecf1c934cf8260592bddd47",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
