@@ -1,0 +1,120 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 20-31
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 15-26
+packages/views/agents/components/agent-profile-card.test.tsx
+  h_33a1bf155b9880 45-47,63,65-68,144-148,155-176
+packages/views/agents/components/agent-profile-card.tsx
+  h_33a1bf155b9880 5-7,181-194
+packages/views/agents/components/agents-page.test.tsx
+  h_33a1bf155b9880 10,22-26,63,65-66,68-71,108,286-290,517-540
+packages/views/agents/components/agents-page.tsx
+  h_33a1bf155b9880 9,23-24,675-690
+packages/views/agents/components/tabs/pre-start-scripts-tab.test.tsx
+  h_33a1bf155b9880 14-16,114,140-151
+packages/views/agents/components/tabs/pre-start-scripts-tab.tsx
+  h_33a1bf155b9880 5-7,88-90,95-97
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 547-548
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 536-537
+server/cmd/server/router.go
+  h_33a1bf155b9880 1069
+server/internal/antdingtalk/dingtalk/issue_chat.go
+  h_33a1bf155b9880 39,47-49,90-98
+server/internal/antdingtalk/dingtalk/issue_chat_pool_test.go
+  h_33a1bf155b9880 1-98
+server/internal/antdingtalk/dingtalk/issue_chat_test.go
+  h_33a1bf155b9880 249-272
+server/internal/daemon/pool_workdir_resume_test.go
+  h_33a1bf155b9880 1-88
+server/internal/handler/agent_workflow_import.go
+  h_33a1bf155b9880 132,136-152
+server/internal/handler/autopilot.go
+  h_33a1bf155b9880 2473
+server/internal/handler/comment.go
+  h_33a1bf155b9880 1610
+server/internal/handler/daemon.go
+  h_33a1bf155b9880 2588,2761-2775,2777,2779,3171,3173,3182,3205
+server/internal/handler/issue.go
+  h_33a1bf155b9880 2858,2867-2873,2879-2883,3021,3027,3135-3136,3139-3145
+server/internal/handler/runtime_pool_agent_test.go
+  h_33a1bf155b9880 143,183
+server/internal/handler/runtime_pool_configuration_entrypoints_test.go
+  h_33a1bf155b9880 1-103
+server/internal/handler/runtime_pool_requesting_user_test.go
+  h_33a1bf155b9880 1-94
+server/internal/handler/runtime_pool_resume_scope_test.go
+  h_33a1bf155b9880 1-116
+server/internal/handler/runtime_pool_selection_entrypoints_test.go
+  h_33a1bf155b9880 1-206
+server/internal/handler/source_context.go
+  h_33a1bf155b9880 806,810-817,828
+server/internal/handler/squad.go
+  h_33a1bf155b9880 985
+server/internal/poolab/worker_command.go
+  h_33a1bf155b9880 42-45
+server/internal/service/autopilot.go
+  h_33a1bf155b9880 1321
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 32
+server/internal/service/builtin_skills/multica-platform/references/runtime-pools-source-map.md
+  h_33a1bf155b9880 13-17,35-36,39
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 202-203,391-394
+server/internal/service/issue_wakeup.go
+  h_33a1bf155b9880 4,629,714,716-722,725,772,1082-1085,1236,1239-1245,1257-1259
+server/internal/service/issue_wakeup_pool_test.go
+  h_33a1bf155b9880 1-310
+server/internal/service/issue_wakeup_system.go
+  h_33a1bf155b9880 4,335,437-439,441,445-449,526,822-828
+server/internal/service/native_channel.go
+  h_33a1bf155b9880 14
+server/internal/service/runtime_claim_access_test.go
+  h_33a1bf155b9880 181,322-351
+server/internal/service/runtime_claim_boundaries_test.go
+  h_33a1bf155b9880 170,185
+server/internal/service/runtime_fixed_grant_test.go
+  h_33a1bf155b9880 58
+server/internal/service/runtime_policy_roundtrip_test.go
+  h_33a1bf155b9880 37
+server/internal/service/runtime_pool_channel_routing_test.go
+  h_33a1bf155b9880 1-113
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 52-63,428
+server/internal/service/runtime_pool_dispatcher_test.go
+  h_33a1bf155b9880 108-129
+server/internal/service/runtime_pool_selector.go
+  h_33a1bf155b9880 39,47,52,55,59
+server/internal/service/runtime_pool_workflow_test.go
+  h_33a1bf155b9880 6-7,9,21,78,102-131,147-152,157-160,164-179
+server/internal/service/runtime_selector.go
+  h_33a1bf155b9880 48-49,53-55,57-64,66-84
+server/internal/service/runtime_selector_revalidate_test.go
+  h_33a1bf155b9880 1-96
+server/internal/service/runtime_selector_test.go
+  h_33a1bf155b9880 44,75,142,146,162,176,196,200,208,211,215
+server/internal/service/task.go
+  h_33a1bf155b9880 364,1192,1354,1528,1729,2211,2543,6967
+server/internal/service/task_workflow_v2.go
+  h_33a1bf155b9880 327
+server/internal/service/workflow_delegated_recovery_test.go
+  h_33a1bf155b9880 85
+server/internal/service/workflow_dynamic_routing_test.go
+  h_33a1bf155b9880 92,115,190,226
+server/pkg/db/generated/agent.sql.go
+  h_33a1bf155b9880 5291-5292,5312,5318-5319,5321-5326
+server/pkg/db/queries/agent.sql
+  h_33a1bf155b9880 1663-1664,1669-1670
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "d5e763b6e03741af70927eacf64ec7baa9addcfc",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
