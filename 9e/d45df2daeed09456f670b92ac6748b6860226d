@@ -1,0 +1,26 @@
+conf/docker/nginx.conf
+  h_33a1bf155b9880 62,69,75-86
+server/internal/daemon/daemon.go
+  h_33a1bf155b9880 7570-7573,7588-7591,8201,8819-8820,8965,9618
+server/internal/daemon/daemon_script.go
+  h_33a1bf155b9880 117-119
+server/internal/daemon/pool_workdir_resume_test.go
+  h_33a1bf155b9880 17
+server/internal/daemon/pool_worker.go
+  h_33a1bf155b9880 142-145,153-154,244
+server/internal/daemon/pool_worker_hooks.go
+  h_33a1bf155b9880 1-79
+server/internal/daemon/pool_worker_test.go
+  h_33a1bf155b9880 50,52,303-308,310,322,341-342
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9ed45df2daeed09456f670b92ac6748b6860226d",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
