@@ -1,0 +1,16 @@
+packages/core/api/runtime-pool-schema.ts
+  h_33a1bf155b9880 104
+server/internal/daemon/daemon_test.go
+  h_33a1bf155b9880 3918,3921-3937,3941-3942,3944-3946,3948-3954
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ce9b27e42ec1b4d9b75b61f3e8497ae4a68fa498",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

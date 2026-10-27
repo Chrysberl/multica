@@ -1,0 +1,38 @@
+server/internal/handler/runtime_pool_execution_test.go
+  h_33a1bf155b9880 187
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 59,61,76
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  h_33a1bf155b9880 20-21,23-29,31-37,39-40,43-44,46-47,50,54,59,66,69-70,73-99,103-104,109-112
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_33a1bf155b9880 8,108-133
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 202,2043
+packages/views/agents/components/agent-detail-inspector.tsx
+  h_33a1bf155b9880 466-473
+server/internal/handler/runtime_pool_agent_test.go
+  h_33a1bf155b9880 30-35,49,61,130-132
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 22,57,59,72
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 42,49,51-54,61-62,215
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  h_33a1bf155b9880 160,162-166
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 171,2025
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  h_33a1bf155b9880 4,8,27-28,30-35,37-39,41-52,54,56-63,70-76
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  h_33a1bf155b9880 57,63,66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "b47c55e0351028104430bb046d61205f767396ce",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 68,70,72-74
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 64,66,68-70
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 2007,2012,2022-2024
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 2025,2030,2035,2040-2042
+packages/views/runtime-pools/pool-capacity.tsx
+  h_33a1bf155b9880 3,11,44
+packages/views/runtime-pools/pool-quota-fields.tsx
+  h_33a1bf155b9880 15,17,22,31,46,48-52
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 10-11,16,26,279-289
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_33a1bf155b9880 14,79-80,109
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 11-12,25,49,181,183-184,205-221
+packages/views/runtime-pools/pool-settings.tsx
+  h_33a1bf155b9880 3,18,32,36-43,53,107-108,114,123-124,127,146,180,197,199
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  h_33a1bf155b9880 53-54,84
+packages/views/settings/components/settings-navigation.test.ts
+  h_33a1bf155b9880 74
+packages/views/settings/components/settings-navigation.ts
+  h_33a1bf155b9880 92
+server/cmd/server/main.go
+  h_33a1bf155b9880 793
+server/cmd/server/runtime_pool_quota.go
+  h_33a1bf155b9880 8,10-11,45-57
+server/internal/handler/handler.go
+  h_33a1bf155b9880 489
+server/internal/handler/runtime_pool_quota.go
+  h_33a1bf155b9880 138-139,142-171,191-195
+server/internal/handler/runtime_pool_quota_test.go
+  h_33a1bf155b9880 7-8,292-382
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_33a1bf155b9880 76
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 330
+server/internal/service/runtime_pool_binding.go
+  h_33a1bf155b9880 20,22
+server/internal/service/runtime_pool_binding_test.go
+  h_33a1bf155b9880 61,76,81,85,108,119
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "7ce62062703b35214a4497b7f3b584a76fa7de0a",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

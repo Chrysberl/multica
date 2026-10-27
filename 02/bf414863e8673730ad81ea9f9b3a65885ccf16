@@ -1,0 +1,46 @@
+apps/docs/content/docs/environment-variables.mdx
+  h_33a1bf155b9880 58
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_33a1bf155b9880 56,58
+docs/engineering/issue-wakeups.md
+  h_33a1bf155b9880 473,631
+packages/views/autopilots/components/workspace-wakeups.test.tsx
+  h_33a1bf155b9880 340
+packages/views/locales/en/issues.json
+  h_33a1bf155b9880 1588,1612
+packages/views/locales/zh-Hans/issues.json
+  h_33a1bf155b9880 1538,1561
+server/cmd/multica/cmd_issue_wakeup.go
+  h_33a1bf155b9880 24
+server/cmd/server/main.go
+  h_33a1bf155b9880 307-320,491-495,795
+server/cmd/server/router.go
+  h_33a1bf155b9880 286-289,570
+server/cmd/server/router_wakeup_config_test.go
+  h_33a1bf155b9880 4-5,14-61
+server/internal/service/issue_wakeup.go
+  h_33a1bf155b9880 1046,1057
+server/internal/service/issue_wakeup_activity.go
+  h_33a1bf155b9880 16-17,19,225-231
+server/internal/service/issue_wakeup_hourly_config_test.go
+  h_33a1bf155b9880 18
+server/internal/service/issue_wakeup_safety_test.go
+  h_33a1bf155b9880 55
+server/internal/service/issue_wakeup_system.go
+  h_33a1bf155b9880 671,678,795,802
+server/internal/service/issue_wakeup_workflow_test.go
+  h_33a1bf155b9880 75
+server/internal/service/task.go
+  h_33a1bf155b9880 48-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "02bf414863e8673730ad81ea9f9b3a65885ccf16",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

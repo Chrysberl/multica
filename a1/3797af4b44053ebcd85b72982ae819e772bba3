@@ -1,0 +1,192 @@
+apps/docs/content/docs/antcode-integration.mdx
+  h_33a1bf155b9880 76-80
+apps/docs/content/docs/antcode-integration.zh.mdx
+  h_33a1bf155b9880 76-80
+apps/docs/content/docs/autopilots.mdx
+  h_33a1bf155b9880 32-64,248,290-297
+apps/docs/content/docs/autopilots.zh.mdx
+  h_33a1bf155b9880 67-99,261,303-310
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_33a1bf155b9880 311-312
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_33a1bf155b9880 312-313
+docs/references/default-runtime-source-map.md
+  h_33a1bf155b9880 5,15
+packages/core/api/client.test.ts
+  h_33a1bf155b9880 2050-2051
+packages/core/api/client.ts
+  h_33a1bf155b9880 1-2,5548-5564,5568-5572,5576-5580
+packages/core/api/schemas.ts
+  h_33a1bf155b9880 695,3374-3391,3464
+packages/core/autopilots/antcode-queries.ts
+  h_33a1bf155b9880 1-24
+packages/core/autopilots/antcode-schema.test.ts
+  h_33a1bf155b9880 1-36
+packages/core/autopilots/index.ts
+  h_33a1bf155b9880 38
+packages/core/types/autopilot.ts
+  h_33a1bf155b9880 281-303,331,377,423,425,439
+packages/core/types/index.ts
+  h_33a1bf155b9880 327-330
+packages/views/autopilots/components/add-trigger-dialog-state.test.ts
+  h_33a1bf155b9880 11-18,24
+packages/views/autopilots/components/add-trigger-dialog-state.ts
+  h_33a1bf155b9880 8,12,14-18
+packages/views/autopilots/components/antcode-event-filters.tsx
+  h_33a1bf155b9880 1-114
+packages/views/autopilots/components/antcode-trigger-section.test.tsx
+  h_33a1bf155b9880 1-34
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  h_33a1bf155b9880 1-65
+packages/views/autopilots/components/autopilot-detail-page.dima-trigger.test.tsx
+  h_33a1bf155b9880 13
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_33a1bf155b9880 26,68,80,365,384,433,439-440,468,619,625,636,638-641,673-674,699-705,751-752,757,765,775,787,818-819,849,852,1242,1328
+packages/views/autopilots/components/autopilot-dialog.project.test.tsx
+  h_33a1bf155b9880 6,8-9,70-75,140,142,157,160,170-172,183,195-196,201-234,305-339
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_33a1bf155b9880 60-62,244-247,250,257,271,433-440,448,450,455,478-479,501-508,521-525,534,552-555,927-928,1360-1361,1373-1375
+packages/views/autopilots/components/autopilots-page.test.tsx
+  h_33a1bf155b9880 4,252
+packages/views/autopilots/components/autopilots-page.tsx
+  h_33a1bf155b9880 327
+packages/views/autopilots/components/dima-multi-select.tsx
+  h_33a1bf155b9880 57,156
+packages/views/autopilots/components/dima-trigger-section.tsx
+  h_33a1bf155b9880 19,639,758-764
+packages/views/autopilots/components/trigger-condition-controls.tsx
+  h_33a1bf155b9880 1-222
+packages/views/locales/en/autopilots.json
+  h_33a1bf155b9880 300-301,746-819
+packages/views/locales/zh-Hans/autopilots.json
+  h_33a1bf155b9880 300-301,742-815
+server/cmd/server/main.go
+  h_33a1bf155b9880 992-994
+server/cmd/server/router.go
+  h_33a1bf155b9880 2529-2530
+server/internal/antdingtalk/dingtalk/group_card.go
+  h_33a1bf155b9880 121
+server/internal/antdingtalk/dingtalk/group_card_test.go
+  h_33a1bf155b9880 13,53-55,60
+server/internal/antdingtalk/dingtalk/outbound.go
+  h_33a1bf155b9880 146
+server/internal/antdingtalk/dingtalk/outbound_test.go
+  h_33a1bf155b9880 10,169,192-194,212
+server/internal/antdingtalk/notification_test.go
+  h_33a1bf155b9880 130,151-153,159
+server/internal/daemon/execenv/execenv_test.go
+  h_33a1bf155b9880 6722
+server/internal/daemon/execenv/windows_envroot_exceptions.go
+  h_33a1bf155b9880 17,21
+server/internal/daemon/execenv/windows_envroot_exceptions_test.go
+  h_33a1bf155b9880 22,34,37-51,54,57-58,61,63,70-73,124
+server/internal/handler/antcode.go
+  h_33a1bf155b9880 732-742
+server/internal/handler/antcode_webhook.go
+  h_33a1bf155b9880 16-17,44,53-55,67-79
+server/internal/handler/antcode_webhook_test.go
+  h_33a1bf155b9880 906-929
+server/internal/handler/autopilot.go
+  h_33a1bf155b9880 189-190,313-318,420,481-482,523-524,959-966,1092,1532-1539,1545-1550,1705-1709,1715-1719,1946-1962,2031-2044,2260,2517-2540,2630-2637,2696-2712,2733,2751-2756,2761-2765,2827-2834,2844-2849,2854-2858,2898,2970
+server/internal/handler/autopilot_antcode.go
+  h_33a1bf155b9880 1-147
+server/internal/handler/autopilot_antcode_filters.go
+  h_33a1bf155b9880 1-102
+server/internal/handler/autopilot_antcode_filters_test.go
+  h_33a1bf155b9880 1-78
+server/internal/handler/autopilot_antcode_hooks.go
+  h_33a1bf155b9880 1-251
+server/internal/handler/autopilot_antcode_hooks_test.go
+  h_33a1bf155b9880 1-501
+server/internal/handler/autopilot_antcode_members_test.go
+  h_33a1bf155b9880 1-77
+server/internal/handler/autopilot_antcode_webhook.go
+  h_33a1bf155b9880 1-99
+server/internal/handler/autopilot_antcode_webhook_test.go
+  h_33a1bf155b9880 1-221
+server/internal/handler/autopilot_staged_creation_test.go
+  h_33a1bf155b9880 1-62
+server/internal/handler/dingtalk_project_notification.go
+  h_33a1bf155b9880 30,449,495,499,791
+server/internal/handler/dingtalk_project_notification_test.go
+  h_33a1bf155b9880 163-182,184-207
+server/internal/handler/project.go
+  h_33a1bf155b9880 693-703,711-716
+server/internal/handler/project_resource.go
+  h_33a1bf155b9880 598-610,792-801,895-897,1074-1093
+server/internal/handler/runtime_default_test.go
+  h_33a1bf155b9880 246,248-254,263,266,269
+server/internal/handler/runtime_labs_test.go
+  h_33a1bf155b9880 26,32-43,161-162
+server/internal/handler/webhook_delivery_ownership_test.go
+  h_33a1bf155b9880 1-52
+server/internal/handler/webhook_delivery_worker.go
+  h_33a1bf155b9880 167-168,203-215
+server/internal/integrations/antcode/automation_event.go
+  h_33a1bf155b9880 1-147
+server/internal/integrations/antcode/automation_event_test.go
+  h_33a1bf155b9880 1-38
+server/internal/integrations/antcode/automation_facts.go
+  h_33a1bf155b9880 1-187
+server/internal/integrations/antcode/automation_facts_test.go
+  h_33a1bf155b9880 1-96
+server/internal/integrations/antcode/automation_hook.go
+  h_33a1bf155b9880 1-46
+server/internal/integrations/antcode/members.go
+  h_33a1bf155b9880 1-56
+server/internal/integrations/antcode/members_test.go
+  h_33a1bf155b9880 1-58
+server/internal/migrations/antcode_repository_events_migration_test.go
+  h_33a1bf155b9880 1-69
+server/internal/scheduler/jobs_antcode_checks.go
+  h_33a1bf155b9880 9,23-38
+server/internal/service/autopilot_antcode_filters.go
+  h_33a1bf155b9880 1-148
+server/internal/service/autopilot_antcode_filters_test.go
+  h_33a1bf155b9880 1-159
+server/internal/service/autopilot_antcode_scope.go
+  h_33a1bf155b9880 1-151
+server/internal/service/autopilot_antcode_scope_test.go
+  h_33a1bf155b9880 1-14
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_33a1bf155b9880 3,28,33-34,42,53,63,79
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_33a1bf155b9880 3-10,55-61
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_33a1bf155b9880 64-77
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 91-92
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_33a1bf155b9880 118-120,130,142
+server/migrations/ant_20261015_001_antcode_repository_events.down.sql
+  h_33a1bf155b9880 1-11
+server/migrations/ant_20261015_001_antcode_repository_events.up.sql
+  h_33a1bf155b9880 1-11
+server/pkg/db/generated/autopilot.sql.go
+  h_33a1bf155b9880 450,459-462,479,501,532,1149,1180,1186,1232,1238,1269,1305,1331,1381,1425,1642,1683,1701-1702,2149,2187,2328,2368,2378,2418,2960,2963,2978,2994,3021
+server/pkg/db/generated/autopilot_antcode.sql.go
+  h_33a1bf155b9880 1-100
+server/pkg/db/generated/autopilot_counted.sql.go
+  h_33a1bf155b9880 48,78,145,195,251,281,288,330
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  h_33a1bf155b9880 190,226
+server/pkg/db/generated/autopilot_once.sql.go
+  h_33a1bf155b9880 35,65,204,249,262,292,307,339,355,391
+server/pkg/db/generated/models.go
+  h_33a1bf155b9880 713
+server/pkg/db/queries/autopilot.sql
+  h_33a1bf155b9880 18-19,200,209,252
+server/pkg/db/queries/autopilot_antcode.sql
+  h_33a1bf155b9880 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a13797af4b44053ebcd85b72982ae819e772bba3",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
