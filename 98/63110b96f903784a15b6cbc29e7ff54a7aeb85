@@ -1,0 +1,24 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 49
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 48
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 702,719
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 683,700
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 3,333-342
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 333
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "9863110b96f903784a15b6cbc29e7ff54a7aeb85",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

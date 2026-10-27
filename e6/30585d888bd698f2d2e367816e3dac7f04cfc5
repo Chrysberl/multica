@@ -1,0 +1,24 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 40,290
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 75,306
+packages/views/autopilots/components/antcode-event-filters.tsx
+  h_d9dee50117b31f 39
+packages/views/autopilots/components/antcode-trigger-section.test.tsx
+  h_d9dee50117b31f 26,29-30
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  h_d9dee50117b31f 27-29,55-56
+packages/views/autopilots/components/dima-multi-select.tsx
+  h_d9dee50117b31f 57,156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e630585d888bd698f2d2e367816e3dac7f04cfc5",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

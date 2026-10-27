@@ -1,0 +1,16 @@
+packages/core/api/autopilot-once.test.ts
+  h_d9dee50117b31f 1-2,10-16,18-23,26-36,52-89
+packages/core/api/client.ts
+  h_d9dee50117b31f 5298,5304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "fcada57f1f255e787d1f529bf958ec472894b930",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

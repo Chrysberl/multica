@@ -1,0 +1,54 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 70-71
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 107-108
+docs/design-docs/active/2026-09-16-antcode-pr-webhook-task-continuity.md
+  h_d9dee50117b31f 49,170,400,402,433,501,525
+docs/plans/2026-10-13-autopilot-event-continuity.md
+  h_d9dee50117b31f 3-8,70-71
+server/internal/handler/autopilot_dima_reuse_test.go
+  h_d9dee50117b31f 65
+server/internal/handler/autopilot_input_recovery_test.go
+  h_d9dee50117b31f 36,68,88,98,126,153
+server/internal/handler/autopilot_webhook.go
+  h_d9dee50117b31f 502
+server/internal/handler/autopilot_webhook_handler_test.go
+  h_d9dee50117b31f 742
+server/internal/handler/webhook_delivery.go
+  h_d9dee50117b31f 72,113
+server/internal/handler/webhook_delivery_ownership_test.go
+  h_d9dee50117b31f 13,21,26-30,38,69-70
+server/internal/migrations/autopilot_delivery_queue_migration_test.go
+  h_d9dee50117b31f 1-97
+server/internal/service/autopilot_delivery_ownership_test.go
+  h_d9dee50117b31f 10-11,14,16,20,31-32,34-35,42,47-48,58-59,68,72,89,115
+server/internal/service/autopilot_input_pagination_test.go
+  h_d9dee50117b31f 49
+server/migrations/ant_20261020_001_autopilot_delivery_queue.down.sql
+  h_d9dee50117b31f 1-4
+server/migrations/ant_20261020_001_autopilot_delivery_queue.up.sql
+  h_d9dee50117b31f 1-17
+server/migrations/ant_20261020_002_autopilot_delivery_queue_index.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261020_002_autopilot_delivery_queue_index.up.sql
+  h_d9dee50117b31f 1
+server/pkg/db/generated/autopilot_continuity.sql.go
+  h_d9dee50117b31f 829,832,856,863
+server/pkg/db/generated/webhook_delivery.sql.go
+  h_d9dee50117b31f 121,129,190,344,349,701,709
+server/pkg/db/queries/autopilot_continuity.sql
+  h_d9dee50117b31f 17,20,30,37
+server/pkg/db/queries/webhook_delivery.sql
+  h_d9dee50117b31f 80,88,98,103,111,119,134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6f1b79ef641e1c16803a48877a61010aa99cb8db",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

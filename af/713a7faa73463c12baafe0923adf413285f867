@@ -1,0 +1,20 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 168
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 158
+server/internal/handler/runtime_pool_dispatch.go
+  h_33a1bf155b9880 8,53-60
+server/internal/handler/runtime_pool_dispatch_safety_test.go
+  h_33a1bf155b9880 8,21,357-404
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "af713a7faa73463c12baafe0923adf413285f867",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
