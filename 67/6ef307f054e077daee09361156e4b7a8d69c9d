@@ -1,0 +1,29 @@
+server/internal/integrations/dingtalk/inbox_notifier.go
+  s_c2345180b1f9b3::t_0472a8025d0ee8 272
+  s_c2345180b1f9b3::t_8bc5a600d10ccb 271,273-284
+server/internal/integrations/dingtalk/notification_client_test.go
+  s_c2345180b1f9b3::t_1e09c603c4d09b 167-199
+  s_c2345180b1f9b3::t_bccf7388f890bc 79-81,125
+  s_c2345180b1f9b3::t_abc8b1e94432e7 126-134
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  s_c2345180b1f9b3::t_1e09c603c4d09b 167-168
+server/internal/integrations/dingtalk/notification_client.go
+  s_c2345180b1f9b3::t_0472a8025d0ee8 35-47,191,252-269
+  s_c2345180b1f9b3::t_a72042e13fdd57 34,270-271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "676ef307f054e077daee09361156e4b7a8d69c9d",
+  "prompts": {},
+  "sessions": {
+    "s_c2345180b1f9b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18135-cd75-7780-afaf-877a24ec03db",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
