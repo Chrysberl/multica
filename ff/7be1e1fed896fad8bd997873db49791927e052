@@ -1,0 +1,36 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 321-322
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 293-294
+conf/docker/scripts/admin/bin/mirror-dingtalk-log.sh
+  h_dd9f7e963c6b73 13
+scripts/dingtalk-deploy-config.test.sh
+  h_dd9f7e963c6b73 194-195,204-205
+server/internal/antdingtalk/dingtalk/auth_diagnostics.go
+  h_dd9f7e963c6b73 1-96
+server/internal/antdingtalk/dingtalk/auth_diagnostics_test.go
+  h_dd9f7e963c6b73 1-170
+server/internal/antdingtalk/dingtalk/client.go
+  h_dd9f7e963c6b73 42-44,52,113-114
+server/internal/antdingtalk/dingtalk/dingtalk_channel.go
+  h_dd9f7e963c6b73 127-129,259
+server/internal/antdingtalk/dingtalk/token.go
+  h_dd9f7e963c6b73 40-42
+server/internal/antdingtalk/dingtalk/ws_connector.go
+  h_dd9f7e963c6b73 70-75,112,119-128
+server/internal/antdingtalk/dingtalk/ws_endpoint.go
+  h_dd9f7e963c6b73 12,63-66,70,112-115,123-130
+server/internal/antdingtalk/install.go
+  h_dd9f7e963c6b73 159-163,183-196,201,203-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ff7be1e1fed896fad8bd997873db49791927e052",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

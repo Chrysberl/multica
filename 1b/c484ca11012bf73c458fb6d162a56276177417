@@ -1,0 +1,29 @@
+server/internal/integrations/channel/engine/router.go
+  s_57909ab6b441d0::t_0a66344b93a9d9 591,1086,1100,1103-1104
+server/internal/antdingtalk/issue_notification_test.go
+  s_57909ab6b441d0::t_b84a302407aa1c 1-44
+server/internal/antdingtalk/group_discovery.go
+  s_57909ab6b441d0::t_0a66344b93a9d9 40
+server/internal/antdingtalk/issue_notification.go
+  s_57909ab6b441d0::t_0a66344b93a9d9 1-25
+server/internal/integrations/channel/engine/resolvers.go
+  s_57909ab6b441d0::t_0a66344b93a9d9 433-436
+server/internal/integrations/channel/engine/issue_create_adapter_test.go
+  s_57909ab6b441d0::t_b84a302407aa1c 1-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "1bc484ca11012bf73c458fb6d162a56276177417",
+  "prompts": {},
+  "sessions": {
+    "s_57909ab6b441d0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c87f-6ec1-7a10-b246-a58984298680",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,234 @@
+AGENTS.md
+  h_47ba07107010da 207-208
+apps/desktop/src/renderer/src/components/desktop-runtimes-page.tsx
+  h_47ba07107010da 23
+apps/docs/content/docs/aci-pipeline-integration.mdx
+  h_47ba07107010da 27-44,80,84
+apps/docs/content/docs/aci-pipeline-integration.zh.mdx
+  h_47ba07107010da 27-44,80,84
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_47ba07107010da 137
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_47ba07107010da 142
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_47ba07107010da 87-88
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_47ba07107010da 81-82
+apps/docs/content/docs/issues.mdx
+  h_47ba07107010da 39,45-46,148-155
+apps/docs/content/docs/issues.zh.mdx
+  h_47ba07107010da 40,46-47,151-158
+apps/docs/content/docs/squads.mdx
+  h_47ba07107010da 40-41,177-178
+apps/docs/content/docs/squads.zh.mdx
+  h_47ba07107010da 40-41,190-191
+apps/web/app/(auth)/onboarding/page.tsx
+  h_47ba07107010da 89
+apps/web/app/(auth)/workspaces/new/page.tsx
+  h_47ba07107010da 64
+apps/web/app/[workspaceSlug]/(dashboard)/runtimes/page.tsx
+  h_47ba07107010da 10
+docs/design-docs/active/2026-08-26-aci-issue-pipeline-integration.md
+  h_47ba07107010da 298
+docs/design-docs/active/2026-10-08-poolab-container-upgrade.md
+  h_47ba07107010da 48
+docs/engineering/issue-wakeups.md
+  h_47ba07107010da 572-573,583,589,597-625
+docs/workflow-skill-source-map.md
+  h_47ba07107010da 15
+packages/core/api/client.test.ts
+  h_47ba07107010da 46-55
+packages/core/api/client.ts
+  h_47ba07107010da 1388,1431
+packages/core/api/issue-wakeup.test.ts
+  h_47ba07107010da 234-237,240,244-247
+packages/core/api/schemas.ts
+  h_47ba07107010da 4871
+packages/core/issue-views/active-view-store.ts
+  h_47ba07107010da 44
+packages/core/issue-views/baseline.ts
+  h_47ba07107010da 17,108,120
+packages/core/issues/queries.test.ts
+  h_47ba07107010da 332-347
+packages/core/issues/queries.ts
+  h_47ba07107010da 122,128,400,409,440,443-444
+packages/core/issues/stores/view-store-dima-filter.test.ts
+  h_47ba07107010da 1-36
+packages/core/issues/stores/view-store.ts
+  h_47ba07107010da 122,125,141,244-245,371-373,530,536,540-541,715,849
+packages/core/issues/surface/repository.ts
+  h_47ba07107010da 15,21
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  h_47ba07107010da 16,131-139,328,341
+packages/core/realtime/use-realtime-sync.ts
+  h_47ba07107010da 1084
+packages/core/squads/stores/view-store.test.ts
+  h_47ba07107010da 38-66
+packages/core/squads/stores/view-store.ts
+  h_47ba07107010da 12-13,48,51-52,60
+packages/core/types/api.ts
+  h_47ba07107010da 156,248,323
+packages/core/types/issue-wakeup.ts
+  h_47ba07107010da 57
+packages/views/issues/components/dima-description.test.ts
+  h_47ba07107010da 5-40
+packages/views/issues/components/dima-description.ts
+  h_47ba07107010da 12-36,50
+packages/views/issues/components/filter-chips-bar.tsx
+  h_47ba07107010da 12,200,214,277,305-307,370-378
+packages/views/issues/components/issue-detail.tsx
+  h_47ba07107010da 3757
+packages/views/issues/components/issues-header.status-filter.test.tsx
+  h_47ba07107010da 120-134
+packages/views/issues/components/issues-header.tsx
+  h_47ba07107010da 90,142,166,1431,1467,1740-1763,1911,1976
+packages/views/issues/components/pipeline-run-list.test.tsx
+  h_47ba07107010da 26-51
+packages/views/issues/components/pipeline-run-list.tsx
+  h_47ba07107010da 3,45-48,52,106-117
+packages/views/issues/components/save-view-dialog.tsx
+  h_47ba07107010da 597
+packages/views/issues/components/wakeup-activity.test.tsx
+  h_47ba07107010da 42-47
+packages/views/issues/components/wakeup-create.test.tsx
+  h_47ba07107010da 3,5,18,23-25,41,46-47,53,56-59,77,89,92,112,122,133,140,153-154,160-226,232,244-245,247,257
+packages/views/issues/components/wakeup-create.tsx
+  h_47ba07107010da 12,22,175,385,393,456-457,559-616
+packages/views/issues/components/wakeup-draft.test.ts
+  h_47ba07107010da 78-94
+packages/views/issues/components/wakeup-draft.ts
+  h_47ba07107010da 42,83-84,103,134-135,191-198
+packages/views/issues/components/wakeup-presentation.ts
+  h_47ba07107010da 240-243
+packages/views/issues/components/wakeups-section.tsx
+  h_47ba07107010da 5,58-59
+packages/views/issues/surface/use-issue-surface-controller.ts
+  h_47ba07107010da 228,405,475,515,694,713,746
+packages/views/issues/surface/use-issue-surface-data.ts
+  h_47ba07107010da 117,148,157
+packages/views/locales/en/issues.json
+  h_47ba07107010da 161-163,440-442,1423-1433,1502-1503,1522-1523
+packages/views/locales/en/squads.json
+  h_47ba07107010da 163
+packages/views/locales/zh-Hans/issues.json
+  h_47ba07107010da 158-160,433-434,1376-1386,1453-1454,1473-1474
+packages/views/locales/zh-Hans/squads.json
+  h_47ba07107010da 160
+packages/views/runtimes/components/poolab-runtime-step.test.tsx
+  h_47ba07107010da 98-99,103-106
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  h_47ba07107010da 64,71-72,75,77,136,150,222,297,341,392,410-413,418-419,425,428,434-438,440-445,447,449-453
+packages/views/squads/components/squad-list-toolbar.test.tsx
+  h_47ba07107010da 1,24-25,42-77
+packages/views/squads/components/squad-list-toolbar.tsx
+  h_47ba07107010da 4,60,63,88-89,105-106,117,132-135,177-202
+packages/views/squads/components/squads-page.test.tsx
+  h_47ba07107010da 15,23,77,227,233,237-278
+packages/views/squads/components/squads-page.tsx
+  h_47ba07107010da 660-673,677-683,711,755-756
+server/cmd/migrate/main.go
+  h_47ba07107010da 390-391
+server/cmd/migrate/workflow_definition_limit_test.go
+  h_47ba07107010da 1-88
+server/cmd/multica/cmd_issue_wakeup.go
+  h_47ba07107010da 24,77,84-85,295-304
+server/cmd/multica/cmd_issue_wakeup_test.go
+  h_47ba07107010da 180-181,198-199
+server/internal/featureflags/keys.go
+  h_47ba07107010da 14,66-68,148,152
+server/internal/featureflags/keys_test.go
+  h_47ba07107010da 6-7,10-16
+server/internal/handler/aci_pipeline.go
+  h_47ba07107010da 422-430,466,481,484,487-488,505,508,511,518
+server/internal/handler/aci_pipeline_wakeup.go
+  h_47ba07107010da 1-38
+server/internal/handler/aci_pipeline_wakeup_test.go
+  h_47ba07107010da 1-203
+server/internal/handler/issue.go
+  h_47ba07107010da 1397-1404,1434,1719,2085-2090
+server/internal/handler/issue_dima_filter.go
+  h_47ba07107010da 1-29
+server/internal/handler/issue_dima_filter_test.go
+  h_47ba07107010da 1-172
+server/internal/handler/issue_table_query.go
+  h_47ba07107010da 125,675
+server/internal/handler/poolab_test.go
+  h_47ba07107010da 30,34-38,44
+server/internal/handler/squad_creator_scope_test.go
+  h_47ba07107010da 298,309,316
+server/internal/handler/workspace_delete_manifest_test.go
+  h_47ba07107010da 94
+server/internal/integrations/channel/engine/router.go
+  h_47ba07107010da 375-393
+server/internal/integrations/channel/engine/router_public_chat_test.go
+  h_47ba07107010da 1-126
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_47ba07107010da 22
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_47ba07107010da 19-36
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_47ba07107010da 33-34,490
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_47ba07107010da 15
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_47ba07107010da 12-14
+server/internal/service/issue_wakeup.go
+  h_47ba07107010da 454-457,840
+server/internal/service/issue_wakeup_aci_pipeline_test.go
+  h_47ba07107010da 1-284
+server/internal/service/issue_wakeup_condition.go
+  h_47ba07107010da 11,28-30,32,49-50,180-195,217,360-366,449-451
+server/internal/service/issue_wakeup_condition_test.go
+  h_47ba07107010da 242
+server/internal/service/workflow_def.go
+  h_47ba07107010da 337,340
+server/internal/service/workflow_def_test.go
+  h_47ba07107010da 288,292,316,319,325,328,334
+server/internal/service/workflow_execution_source.go
+  h_47ba07107010da 99
+server/internal/service/workflow_execution_source_test.go
+  h_47ba07107010da 18,35,56,80,255-275
+server/internal/service/workflow_v2_execute_test.go
+  h_47ba07107010da 184-217
+server/migrations/ant_20261009_001_aci_pipeline_event.down.sql
+  h_47ba07107010da 1
+server/migrations/ant_20261009_001_aci_pipeline_event.up.sql
+  h_47ba07107010da 1-11
+server/migrations/ant_20261009_001_workflow_definition_size.down.sql
+  h_47ba07107010da 1-5
+server/migrations/ant_20261009_001_workflow_definition_size.up.sql
+  h_47ba07107010da 1-3
+server/migrations/ant_20261009_002_aci_pipeline_event_uidx.down.sql
+  h_47ba07107010da 1
+server/migrations/ant_20261009_002_aci_pipeline_event_uidx.up.sql
+  h_47ba07107010da 1
+server/migrations/ant_20261009_003_aci_pipeline_event_issue_idx.down.sql
+  h_47ba07107010da 1
+server/migrations/ant_20261009_003_aci_pipeline_event_issue_idx.up.sql
+  h_47ba07107010da 1
+server/pkg/db/generated/issue.sql.go
+  h_47ba07107010da 507-511,1621-1624,1642,1645,1683,1687,1695,1702,1711,1726,1770
+server/pkg/db/generated/issue_pipeline_run.sql.go
+  h_47ba07107010da 201-248
+server/pkg/db/generated/models.go
+  h_47ba07107010da 14-24
+server/pkg/db/generated/workspace_delete.sql.go
+  h_47ba07107010da 260-262
+server/pkg/db/queries/issue.sql
+  h_47ba07107010da 534-538,572-575
+server/pkg/db/queries/issue_pipeline_run.sql
+  h_47ba07107010da 76-97
+server/pkg/db/queries/workspace_delete.sql
+  h_47ba07107010da 652-654
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "fb2823095be07c6f4b44d622c3deb9d34f052f96",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

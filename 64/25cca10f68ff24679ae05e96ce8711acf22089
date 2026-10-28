@@ -1,0 +1,20 @@
+apps/docs/content/docs/issues.mdx
+  h_47ba07107010da 37-38
+apps/docs/content/docs/issues.zh.mdx
+  h_47ba07107010da 38-39
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  h_47ba07107010da 82-84
+packages/views/issues/components/dima-work-item-picker.tsx
+  h_47ba07107010da 19,286,289-295,298,406,484,537,580
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6425cca10f68ff24679ae05e96ce8711acf22089",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

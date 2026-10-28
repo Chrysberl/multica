@@ -1,0 +1,19 @@
+AGENTS.md
+  s_feec3b125db122::t_876631880584ae 1,3,14,16,18-22,63,123-124,191,193-197,285,288-290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "91928884c564f1af2c59354a61e93dde28573597",
+  "prompts": {},
+  "sessions": {
+    "s_feec3b125db122": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0ae5a-10d4-7b80-9d39-ceff70b11258",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

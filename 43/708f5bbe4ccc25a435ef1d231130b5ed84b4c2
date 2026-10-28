@@ -1,0 +1,34 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 72
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 68
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 2009
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 2027
+packages/views/runtime-pools/pool-quota-editor.test.tsx
+  h_33a1bf155b9880 71-78
+packages/views/runtime-pools/pool-quota-editor.tsx
+  h_33a1bf155b9880 42,44,52,58,70,74
+server/internal/handler/runtime_pool_quota.go
+  h_33a1bf155b9880 121-124
+server/internal/handler/runtime_pool_quota_test.go
+  h_33a1bf155b9880 204-218
+server/internal/poolab/quota.go
+  h_33a1bf155b9880 40-43,99
+server/internal/poolab/quota_test.go
+  h_33a1bf155b9880 6,134-137,140-142,144,146-149,151-152,172,185
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 331
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "43708f5bbe4ccc25a435ef1d231130b5ed84b4c2",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

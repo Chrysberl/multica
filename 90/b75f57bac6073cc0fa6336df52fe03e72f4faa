@@ -1,0 +1,22 @@
+server/internal/service/autopilot_issue_event.go
+  h_d9dee50117b31f 289,297-306,319,322-324,328,334
+server/migrations/ant_20261026_001_autopilot_issue_event_pause_async.down.sql
+  h_d9dee50117b31f 1-27
+server/migrations/ant_20261026_001_autopilot_issue_event_pause_async.up.sql
+  h_d9dee50117b31f 1-13
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 615-636,638-640
+server/pkg/db/queries/autopilot.sql
+  h_d9dee50117b31f 899-924
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "90b75f57bac6073cc0fa6336df52fe03e72f4faa",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

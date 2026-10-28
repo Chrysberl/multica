@@ -1,0 +1,46 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 253-255
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 266-268
+docs/workflow-design-philosophy.md
+  h_736e25de75185c 216-219
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 19
+e2e/workflow-inputs.spec.ts
+  h_736e25de75185c 67,91-96,101-105,133,135-136,159-160,174,183
+packages/core/workflows/source.test.ts
+  h_736e25de75185c 71
+packages/core/workflows/source.ts
+  h_736e25de75185c 18
+packages/views/workflows/components/workflow-editor.test.tsx
+  h_736e25de75185c 223,241-260
+server/internal/handler/workflow_authoring_test.go
+  h_736e25de75185c 7,11-48
+server/internal/handler/workflow_input_authoring_test.go
+  h_736e25de75185c 1-64
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_736e25de75185c 25-26
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_736e25de75185c 137-152
+server/internal/service/workflow_def.go
+  h_736e25de75185c 61-69,103-108,642,1036,1038-1048
+server/internal/service/workflow_def_test.go
+  h_736e25de75185c 485,507,512-564
+server/internal/service/workflow_v2_execute_test.go
+  h_736e25de75185c 133,185-242
+specs/workflow-input-defaults/PRODUCT.md
+  h_736e25de75185c 1-17
+specs/workflow-input-defaults/TECH.md
+  h_736e25de75185c 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "801a72b8b33dc91e34e3a6faa5e66d3cda1628a8",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

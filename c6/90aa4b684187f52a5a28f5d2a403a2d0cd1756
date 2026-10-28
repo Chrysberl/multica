@@ -1,0 +1,18 @@
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 311
+packages/views/autopilots/components/autopilot-detail-page.lifecycle.test.tsx
+  h_d9dee50117b31f 19,25
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_d9dee50117b31f 7,59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "c690aa4b684187f52a5a28f5d2a403a2d0cd1756",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+server/internal/handler/daemon_batch_claim_finalize_test.go
+  s_76d78db2ea5df5::t_e31b956fcf8093 96
+  s_76d78db2ea5df5::t_72e13406c9f0d8 160,166,190
+  s_76d78db2ea5df5::t_12dcd476976703 9-11,23-95,97-159,161-165,167-189,191
+  s_76d78db2ea5df5::t_06b7f26fa40f81 192
+server/pkg/db/queries/native_channel.sql
+  s_76d78db2ea5df5::t_e31b956fcf8093 130-131
+  s_76d78db2ea5df5::t_7e16cdbb0620df 124,136-139
+server/internal/service/task.go
+  s_76d78db2ea5df5::t_e31b956fcf8093 3910-3911
+  s_76d78db2ea5df5::t_7e16cdbb0620df 3909,3912-3913,3955
+server/internal/handler/daemon.go
+  s_76d78db2ea5df5::t_7e16cdbb0620df 1673-1677,1859-1871,3752-3765
+server/pkg/db/generated/native_channel.sql.go
+  s_76d78db2ea5df5::t_ef70c43243f297 473-476,479-480,1102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "32504df9d689859bd016928704469db2c1c6a605",
+  "prompts": {},
+  "sessions": {
+    "s_76d78db2ea5df5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c246-5c1e-7c71-9915-d7e519a1f826",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

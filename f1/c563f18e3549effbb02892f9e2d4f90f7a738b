@@ -1,0 +1,22 @@
+e2e/workflow-inputs.spec.ts
+  s_1aec35ee9f7d6d::t_c02509f15aac3c 1-109,111-118,120-158,161-189
+  s_1aec35ee9f7d6d::t_b2e04520599126 159-160
+  s_1aec35ee9f7d6d::t_d4b2e07131b492 110
+  s_1aec35ee9f7d6d::t_ccaf119ecda631 119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f1c563f18e3549effbb02892f9e2d4f90f7a738b",
+  "prompts": {},
+  "sessions": {
+    "s_1aec35ee9f7d6d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0cc30-514c-77a1-9e7c-0bae334be4a8",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    }
+  }
+}

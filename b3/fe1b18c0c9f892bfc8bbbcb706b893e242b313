@@ -1,0 +1,80 @@
+apps/docs/content/docs/autopilots.mdx
+  h_33a1bf155b9880 79
+apps/docs/content/docs/autopilots.zh.mdx
+  h_33a1bf155b9880 59
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 28-29
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 23-24
+docs/workflow-skill-source-map.md
+  h_33a1bf155b9880 38
+server/internal/handler/autopilot.go
+  h_33a1bf155b9880 2345,2415,2442-2447,2449,2452,3204
+server/internal/handler/comment.go
+  h_33a1bf155b9880 1607-1610,2232,2610,3386,3585,3662
+server/internal/handler/issue.go
+  h_33a1bf155b9880 2858,3114,3117,3120-3121,4537
+server/internal/handler/runtime_admission.go
+  h_33a1bf155b9880 1-16
+server/internal/handler/runtime_pool_autopilot_test.go
+  h_33a1bf155b9880 11,25-26
+server/internal/handler/runtime_pool_dispatch.go
+  h_33a1bf155b9880 47
+server/internal/handler/source_context.go
+  h_33a1bf155b9880 810-813
+server/internal/handler/squad.go
+  h_33a1bf155b9880 122,716
+server/internal/service/autopilot.go
+  h_33a1bf155b9880 1326-1327,1331
+server/internal/service/autopilot_dynamic_routing_test.go
+  h_33a1bf155b9880 126-160
+server/internal/service/issue_trigger.go
+  h_33a1bf155b9880 150
+server/internal/service/issue_wakeup.go
+  h_33a1bf155b9880 629,1236
+server/internal/service/issue_wakeup_system.go
+  h_33a1bf155b9880 335
+server/internal/service/runtime_admission.go
+  h_33a1bf155b9880 1-71
+server/internal/service/runtime_capabilities.go
+  h_33a1bf155b9880 1-118
+server/internal/service/runtime_capabilities_test.go
+  h_33a1bf155b9880 1-29
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 619-629
+server/internal/service/runtime_pool_selector.go
+  h_33a1bf155b9880 108,110,114,118,123,127,130,133,136,138-142,146-148,151-155
+server/internal/service/runtime_pool_workflow_test.go
+  h_33a1bf155b9880 20-93,112-125
+server/internal/service/runtime_selector.go
+  h_33a1bf155b9880 24-32,111-114,116
+server/internal/service/runtime_selector_revalidate_test.go
+  h_33a1bf155b9880 5,15-48
+server/internal/service/task.go
+  h_33a1bf155b9880 1331,1506,1674,1837,1976,2116,2528,6614
+server/internal/service/task_workflow_v2.go
+  h_33a1bf155b9880 37,103,114,231,234-236,238,249,310,323,327-332
+server/internal/service/workflow_delegated_recovery.go
+  h_33a1bf155b9880 22,42-43,144-145
+server/internal/service/workflow_delegated_recovery_test.go
+  h_33a1bf155b9880 21-132
+server/internal/service/workflow_node_dispatch.go
+  h_33a1bf155b9880 413
+server/internal/service/workflow_v2_activation.go
+  h_33a1bf155b9880 383
+server/internal/service/workflow_v2_leader.go
+  h_33a1bf155b9880 133
+server/internal/service/workflow_v2_task_failure.go
+  h_33a1bf155b9880 25-32,158-160,163-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.3",
+  "base_commit_sha": "b3fe1b18c0c9f892bfc8bbbcb706b893e242b313",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

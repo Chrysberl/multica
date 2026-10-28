@@ -1,0 +1,50 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 586-595
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 571-575
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 79-80,83-84
+server/cmd/migrate/README.md
+  h_736e25de75185c 55-62
+server/cmd/migrate/main.go
+  h_736e25de75185c 582-585,598-599,653-658,660-667,694-702
+server/cmd/migrate/node_hooks_test.go
+  h_736e25de75185c 6,14,21,25,29,34,39,43,48,52,72,75-77,81,85,90-100
+server/internal/handler/comment.go
+  h_736e25de75185c 2512,2524-2526
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_736e25de75185c 211-221
+server/internal/service/task_workflow_v2.go
+  h_736e25de75185c 51,136-143,170-179,187-191,202-209,365
+server/internal/service/workflow_node_admission_test.go
+  h_736e25de75185c 1-441
+server/internal/service/workflow_node_dispatch.go
+  h_736e25de75185c 6,11,128-134,161-167,208-214,221-248,380-382,405-407
+server/internal/service/workflow_node_replay_test.go
+  h_736e25de75185c 177-187,289-293
+server/internal/service/workflow_v2_confirmation.go
+  h_736e25de75185c 160-165,189-193
+server/pkg/db/generated/agent.sql.go
+  h_736e25de75185c 2451,2454-2456,2458,2460,2462-2464,2466-2467,2482-2484,2489-2515,2544,8839,8850-8860,8867-8868,10117,10128-10129,10134
+server/pkg/db/generated/workflow_node_hook.sql.go
+  h_736e25de75185c 327-348,570-608
+server/pkg/db/queries/agent.sql
+  h_736e25de75185c 459,462,491,501,512-513,518,550,561-571,578-579
+server/pkg/db/queries/workflow_node_hook.sql
+  h_736e25de75185c 41-65
+specs/workflow-node-hooks/PRODUCT.md
+  h_736e25de75185c 65-71
+specs/workflow-node-hooks/TECH.md
+  h_736e25de75185c 21,83-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "06e19a5ee140ba545f03fa8907dad6c08a6d1177",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

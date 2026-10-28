@@ -1,0 +1,568 @@
+apps/docs/content/docs/agents-create.mdx
+  h_736e25de75185c 83
+apps/docs/content/docs/agents-create.zh.mdx
+  h_736e25de75185c 83
+apps/docs/content/docs/agents.mdx
+  h_736e25de75185c 12-13,27-33,135-139,141,143-145,151-152,163-164,166,168,172,182-183,186,188,190,200,202,206,212,225-244,306-307
+apps/docs/content/docs/agents.zh.mdx
+  h_736e25de75185c 12-13,33-39,139-143,145,147-149,155-156,167,169,171,173,177,187-188,191,193,195,201,205,207,211,217,230-249,305-306
+apps/docs/content/docs/antcode-integration.mdx
+  h_736e25de75185c 76-80
+apps/docs/content/docs/antcode-integration.zh.mdx
+  h_736e25de75185c 76-80
+apps/docs/content/docs/autopilots.mdx
+  h_736e25de75185c 32-64,248,290-297
+apps/docs/content/docs/autopilots.zh.mdx
+  h_736e25de75185c 67-99,261,303-310
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_736e25de75185c 299-320
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_736e25de75185c 304-319
+apps/docs/content/docs/issues.mdx
+  h_736e25de75185c 51
+apps/docs/content/docs/skills.mdx
+  h_736e25de75185c 12-17,37,41,44,47-52,55-57,59,63,68-82,84-101,134,140-150,162,208,212,214
+apps/docs/content/docs/skills.zh.mdx
+  h_736e25de75185c 12-17,35,39,42,45-50,53-55,57,61,66-80,82-99,132,138-148,160,206,210,212
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 32-37,42-43,72,76
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 32-37,42-43,72,76
+apps/docs/content/docs/tutorial.mdx
+  h_736e25de75185c 282
+apps/docs/content/docs/tutorial.zh.mdx
+  h_736e25de75185c 283
+packages/core/agents/clone-mutation.test.ts
+  h_736e25de75185c 1-394
+packages/core/agents/clone-mutation.ts
+  h_736e25de75185c 1-179
+packages/core/agents/clone.test.ts
+  h_736e25de75185c 1-266
+packages/core/agents/clone.ts
+  h_736e25de75185c 1-137
+packages/core/agents/draft.ts
+  h_736e25de75185c 39,57
+packages/core/agents/index.ts
+  h_736e25de75185c 22-23
+packages/core/agents/queries.ts
+  h_736e25de75185c 3,9-16
+packages/core/agents/stored-draft.test.ts
+  h_736e25de75185c 22
+packages/core/agents/stored-draft.ts
+  h_736e25de75185c 20-23,51-54
+packages/core/api/client.test.ts
+  h_736e25de75185c 6,13-107,565-592,2050-2051,3201-3237,3528-3534
+packages/core/api/client.ts
+  h_736e25de75185c 2-3,16,85-90,291,586-591,2178,2183,2196-2199,2203,4150-4153,4160-4163,4166-4167,4169,4172-4174,4184-4188,4192,4196-4287,5366-5367,5373-5374,5393-5394,5401-5402,5549-5565,5569-5573,5577-5581,6591-6594,6600,6602-6603,6634-6645,6779
+packages/core/api/index.ts
+  h_736e25de75185c 18
+packages/core/api/market-managed.test.ts
+  h_736e25de75185c 1-66
+packages/core/api/schemas.test.ts
+  h_736e25de75185c 4,108-112,131-161,183-189,337-364
+packages/core/api/schemas.ts
+  h_736e25de75185c 695,2908-2911,3017-3030,3040,3044,3374-3391,3464,4847-4950
+packages/core/autopilots/antcode-queries.ts
+  h_736e25de75185c 1-24
+packages/core/autopilots/antcode-schema.test.ts
+  h_736e25de75185c 1-36
+packages/core/autopilots/index.ts
+  h_736e25de75185c 38
+packages/core/market/mutations.ts
+  h_736e25de75185c 6,24-43,199,209
+packages/core/market/queries.test.ts
+  h_736e25de75185c 1-17
+packages/core/market/queries.ts
+  h_736e25de75185c 3,6,21,45-46,57-59
+packages/core/market/withdraw.test.tsx
+  h_736e25de75185c 1-55
+packages/core/paths/consistency.test.ts
+  h_736e25de75185c 25,31,53,59
+packages/core/permissions/rules.test.ts
+  h_736e25de75185c 13,342-370
+packages/core/permissions/rules.ts
+  h_736e25de75185c 143-153
+packages/core/permissions/use-resource-permissions.ts
+  h_736e25de75185c 10,62,67,72
+packages/core/skills/index.ts
+  h_736e25de75185c 3
+packages/core/skills/market.ts
+  h_736e25de75185c 1-107
+packages/core/skills/stores/index.ts
+  h_736e25de75185c 16
+packages/core/skills/stores/market-picker-store.test.ts
+  h_736e25de75185c 1-46
+packages/core/skills/stores/market-picker-store.ts
+  h_736e25de75185c 1-31
+packages/core/skills/stores/view-store.test.ts
+  h_736e25de75185c 58-164
+packages/core/skills/stores/view-store.ts
+  h_736e25de75185c 46-47,75-76,152-158,164-173,192-195,199-202,207
+packages/core/squads/clone.test.ts
+  h_736e25de75185c 1-344
+packages/core/squads/clone.ts
+  h_736e25de75185c 1-182
+packages/core/squads/index.ts
+  h_736e25de75185c 2
+packages/core/types/agent.ts
+  h_736e25de75185c 768
+packages/core/types/autopilot.ts
+  h_736e25de75185c 281-303,331,377,423,425,439
+packages/core/types/index.ts
+  h_736e25de75185c 95-102,327-330,436,438-440
+packages/core/types/market.ts
+  h_736e25de75185c 2,6-28,89
+packages/core/types/skill-market.ts
+  h_736e25de75185c 1-61
+packages/core/workspace/align-project-selection.ts
+  h_736e25de75185c 40
+packages/core/workspace/alignment.ts
+  h_736e25de75185c 209
+packages/core/workspace/queries.ts
+  h_736e25de75185c 149,152
+packages/ui/components/ui/sonner.tsx
+  h_736e25de75185c 18-19
+packages/ui/styles/tokens.css
+  h_736e25de75185c 35,37-38,245,247-248,250,322,324-325,327,388,442
+packages/views/agents/components/agent-card.test.tsx
+  h_736e25de75185c 122
+packages/views/agents/components/agent-detail-page.test.tsx
+  h_736e25de75185c 52,135-138,241,250-309,346
+packages/views/agents/components/agent-detail-page.tsx
+  h_736e25de75185c 34,144-151,385,388,415,521,536,607-611
+packages/views/agents/components/agent-overview-summary.test.tsx
+  h_736e25de75185c 16-19
+packages/views/agents/components/agent-overview-summary.tsx
+  h_736e25de75185c 4-5,16,35-38,113-123
+packages/views/agents/components/agent-row-actions.tsx
+  h_736e25de75185c 7,18,42,84,100,102-103,189-194,216-224
+packages/views/agents/components/agent-scope-tabs.test.tsx
+  h_736e25de75185c 1,5
+packages/views/agents/components/agent-scope-tabs.tsx
+  h_736e25de75185c 3
+packages/views/agents/components/agents-page.test.tsx
+  h_736e25de75185c 3,435,442,445,485-487,489-490
+packages/views/agents/components/agents-page.tsx
+  h_736e25de75185c 83,112-113,124,129,134-135,137,389,391-393,528,589-590,689,761,799,805-806,810,815,857,861,895,1007,1079,1116,1120-1121,1123,1135,1653
+packages/views/agents/components/clone-agent-dialog.test.tsx
+  h_736e25de75185c 1-466
+packages/views/agents/components/clone-agent-dialog.tsx
+  h_736e25de75185c 1-381
+packages/views/agents/components/create-agent-dialog.tsx
+  h_736e25de75185c 157,308-322,521-522
+packages/views/agents/components/inspector/runtime-picker.tsx
+  h_736e25de75185c 44,54,256
+packages/views/agents/components/skill-add-dialog.test.tsx
+  h_736e25de75185c 93
+packages/views/agents/components/skill-multi-select.test.tsx
+  h_736e25de75185c 1-116
+packages/views/agents/components/skill-multi-select.tsx
+  h_736e25de75185c 4,6,9,11-12,14,20,22-23,26,30-31,36-37,40,42-45,48-54,57-58,60-63,65,67-68,70-74,76-148
+packages/views/agents/components/skill-picker-list.test.tsx
+  h_736e25de75185c 1-27
+packages/views/agents/components/skill-picker-list.tsx
+  h_736e25de75185c 6-7,78,98,106,116,152
+packages/views/agents/components/tabs/skills-tab.test.tsx
+  h_736e25de75185c 5,11,13,18,49,84-87,160-213,218-219,231-300,305
+packages/views/agents/components/tabs/skills-tab.tsx
+  h_736e25de75185c 45-49,86,182,192-206,220,237-250,429,520-521,523-524,526,533-535,539-541,568-576,594-602
+packages/views/agents/create/agent-configuration-panel.tsx
+  h_736e25de75185c 199-200
+packages/views/agents/create/use-create-agent-submit.test.tsx
+  h_736e25de75185c 15,45,100,104-126
+packages/views/agents/create/use-create-agent-submit.ts
+  h_736e25de75185c 87-105,131-132
+packages/views/autopilots/components/add-trigger-dialog-state.test.ts
+  h_736e25de75185c 11-18,24
+packages/views/autopilots/components/add-trigger-dialog-state.ts
+  h_736e25de75185c 8,12,14-18
+packages/views/autopilots/components/antcode-event-filters.tsx
+  h_736e25de75185c 1-114
+packages/views/autopilots/components/antcode-trigger-section.test.tsx
+  h_736e25de75185c 1-34
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  h_736e25de75185c 1-65
+packages/views/autopilots/components/autopilot-detail-page.dima-trigger.test.tsx
+  h_736e25de75185c 13
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_736e25de75185c 26,68,80,365,384,433,439-440,468,619,625,636,638-641,673-674,699-705,751-752,757,765,775,787,818-819,849,852,1242,1328
+packages/views/autopilots/components/autopilot-dialog.project.test.tsx
+  h_736e25de75185c 6,8-9,70-75,140,142,157,160,170-172,183,195-196,201-234,305-339
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_736e25de75185c 60-62,244-247,250,257,271,433-440,448,450,455,478-479,501-508,521-525,534,552-555,927-928,1360-1361,1373-1375
+packages/views/autopilots/components/autopilots-page.test.tsx
+  h_736e25de75185c 4,252
+packages/views/autopilots/components/autopilots-page.tsx
+  h_736e25de75185c 327
+packages/views/autopilots/components/dima-multi-select.tsx
+  h_736e25de75185c 57,156
+packages/views/autopilots/components/dima-trigger-section.tsx
+  h_736e25de75185c 19,639,758-764
+packages/views/autopilots/components/trigger-condition-controls.tsx
+  h_736e25de75185c 1-222
+packages/views/common/avatar-upload-control.tsx
+  h_736e25de75185c 4,33,96-98
+packages/views/common/pagination.test.tsx
+  h_736e25de75185c 1-37
+packages/views/common/pagination.tsx
+  h_736e25de75185c 1-37
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  h_736e25de75185c 248-249,265-266
+packages/views/issues/components/dima-work-item-picker.tsx
+  h_736e25de75185c 3,40,626
+packages/views/labels/resource-label-picker.test.tsx
+  h_736e25de75185c 5-17,37-57
+packages/views/labels/resource-label-picker.tsx
+  h_736e25de75185c 7,24-25,32-33,39-40,44,59,68,83,86-88,99-104,111,136-149
+packages/views/layout/app-sidebar.test.tsx
+  h_736e25de75185c 170,297-314
+packages/views/layout/app-sidebar.tsx
+  h_736e25de75185c 126,142,170-173,459,910-934
+packages/views/locales/en/agents.json
+  h_736e25de75185c 122,156-189,224,515-520,825-828,856-857,860
+packages/views/locales/en/autopilots.json
+  h_736e25de75185c 300-301,746-819
+packages/views/locales/en/common.json
+  h_736e25de75185c 2-9
+packages/views/locales/en/labels.json
+  h_736e25de75185c 11-12
+packages/views/locales/en/layout.json
+  h_736e25de75185c 11,16,63
+packages/views/locales/en/market.json
+  h_736e25de75185c 2-21,23-26,30-35,43,52,64,81,129-130,155,179-186,193,198,229,244,246,264,296-315,318,320-323
+packages/views/locales/en/skills.json
+  h_736e25de75185c 2-7,36,47,57-122,135-137,147-149,160-170,248-250,274-284,292,329,338-339,345-352,354-360,369,377,408-412,415,435-448,526-527
+packages/views/locales/en/squads.json
+  h_736e25de75185c 23-26,47-81
+packages/views/locales/zh-Hans/agents.json
+  h_736e25de75185c 117,147-180,215,505-510,813-816,844-845,848
+packages/views/locales/zh-Hans/autopilots.json
+  h_736e25de75185c 300-301,742-815
+packages/views/locales/zh-Hans/common.json
+  h_736e25de75185c 2-9
+packages/views/locales/zh-Hans/labels.json
+  h_736e25de75185c 11-12
+packages/views/locales/zh-Hans/layout.json
+  h_736e25de75185c 11,16,63
+packages/views/locales/zh-Hans/market.json
+  h_736e25de75185c 2-21,23-26,30-35,43,52,64,81,129-130,155,179-186,193,198,229,243,245,263,295-314,317,319-322
+packages/views/locales/zh-Hans/skills.json
+  h_736e25de75185c 2-7,36,47,57-120,133-135,145-147,158-166,236-238,261-271,279,315,322-323,328-335,337-343,351,359,389-393,396,416-429,505-506
+packages/views/locales/zh-Hans/squads.json
+  h_736e25de75185c 23-26,47-81
+packages/views/market/managed-market-agents.tsx
+  h_736e25de75185c 1-44
+packages/views/market/market-capabilities-panel.test.tsx
+  h_736e25de75185c 46-48,50-53,65-67,74-75,77,80-81,88,97-102
+packages/views/market/market-card.render.test.tsx
+  h_736e25de75185c 1-85
+packages/views/market/market-card.tsx
+  h_736e25de75185c 1-140
+packages/views/market/market-comment-row.test.tsx
+  h_736e25de75185c 98-103
+packages/views/market/market-detail-page.test.ts
+  h_736e25de75185c 67,83,256,259,283
+packages/views/market/market-detail-page.tsx
+  h_736e25de75185c 3,10,18,37,86,108,118,154-155,160,222,235,313,360,404,505,531,539,548-549,560-561,652,691,703,708,711,750,838,841,845,848,865,871,885,895,897-904,914,1183,1386-1388,1489,1498,1503,1507,1531,1541-1547,1549,1577,1580,1613-1617,1619-1625,1642-1643,1667-1675,1679-1686,1693,1712,1716-1717,1719-1721,1759,1761,1852-1866,2177,2194,2215-2218,2284,2307
+packages/views/market/market-install-dialog.render.test.tsx
+  h_736e25de75185c 6-8,29,33-34,36,38,40-41,46,56,63,70-131
+packages/views/market/market-install-dialog.test.ts
+  h_736e25de75185c 5,25-34,37-47
+packages/views/market/market-install-dialog.tsx
+  h_736e25de75185c 12-13,42,112,116-122,124-126,357,390,401,405,412,418,468,475,496,499-501,504-505,513-515,519-548,551-562,564-576,578-594,596-624,627,629-637,639,641-653,655-665,667-670,672-673,675-691,693-694,696-699,701-891,894-907,909-923
+packages/views/market/market-page.render.test.tsx
+  h_736e25de75185c 1-7,9,11-13,15-79,81-90,92-95,97-111,113-119,122-125,128-377
+packages/views/market/market-page.test.ts
+  h_736e25de75185c 19,47
+packages/views/market/market-page.tsx
+  h_736e25de75185c 3,5,7,19,28,33,37,50,52-54,117-119,135-141,177,181,186,203,235-239,243,272-274,365,397,402,406,414-419,422-472,483,485-486,495,498-528,530,552,559-565,570-571,574,576,588,608
+packages/views/market/market-visibility-badge.test.tsx
+  h_736e25de75185c 1,4,9-10,17,24,27-30,40-56
+packages/views/market/market-visibility-badge.tsx
+  h_736e25de75185c 3,17,20-22,27-29,31-34,36
+packages/views/market/personal-market-agent-dialog.render.test.tsx
+  h_736e25de75185c 1-204
+packages/views/market/personal-market-agent-dialog.test.ts
+  h_736e25de75185c 54-55
+packages/views/market/personal-market-agent-dialog.tsx
+  h_736e25de75185c 6-7,23,42-51,82,156,221,245-251,253-255,257,421,434,480-486,509,578,588,598,611-614,631,650-666,728-730,893-898,1047-1060
+packages/views/market/personal-market-agent-version-dialog.render.test.tsx
+  h_736e25de75185c 1-118
+packages/views/market/personal-market-agent-version-dialog.test.ts
+  h_736e25de75185c 4,11,97,109-121,126-143
+packages/views/market/personal-market-agent-version-dialog.tsx
+  h_736e25de75185c 10,32,44,46-50,55-62,94,145,150,177,179,252,283,365-374
+packages/views/market/personal-market-skill-version-field.test.tsx
+  h_736e25de75185c 12,20,26-32
+packages/views/market/withdraw-market-agent-action.test.tsx
+  h_736e25de75185c 1-118
+packages/views/market/withdraw-market-agent-action.tsx
+  h_736e25de75185c 1-85
+packages/views/skills/components/create-skill-dialog.test.tsx
+  h_736e25de75185c 5,11-12,17-20,24,42,106,111,117-121,128-212,235,244,253-254
+packages/views/skills/components/create-skill-dialog.tsx
+  h_736e25de75185c 49,144,149,183,191-194,203,274-406,510,514-515,519,525-526,530,591,595,708,732,735-737,744
+packages/views/skills/components/file-viewer.tsx
+  h_736e25de75185c 4,35,45-46,79,104-107
+packages/views/skills/components/market-skill-conflict-dialog.tsx
+  h_736e25de75185c 1-125
+packages/views/skills/components/market-skill-version.tsx
+  h_736e25de75185c 1-66
+packages/views/skills/components/refresh-skill-dialog.test.tsx
+  h_736e25de75185c 4-5,21-23,40-41,50-51,56,64-85
+packages/views/skills/components/refresh-skill-dialog.tsx
+  h_736e25de75185c 29,34,67-68,111,113-115,139
+packages/views/skills/components/skill-avatar.test.tsx
+  h_736e25de75185c 1-43
+packages/views/skills/components/skill-avatar.tsx
+  h_736e25de75185c 1-43
+packages/views/skills/components/skill-card.test.tsx
+  h_736e25de75185c 12-17
+packages/views/skills/components/skill-detail-page.test.tsx
+  h_736e25de75185c 4,37-45,61,88,91,97,105-107,114,116,126,174,194-211,215-224,226-227,232,236-266,269-270,273-274,276,284-360,400,413,429,444,459,474,486,489-490,493,501,505,508-509,513,531-543,546-547,555-656,673-680,702-709,732,739,741,744,750,756,762-763,777,779,797,799,807,876,878-879,886,891
+packages/views/skills/components/skill-detail-page.tsx
+  h_736e25de75185c 17,19,21-26,91,95,177,180,295,301-302,309-310,319-330,332-349,351-370,389,401,403-404,415,424-430,437-452,459,462-463,467-468,473-481,483-487,489-491,493-497,499-520,523,525-541,546,549,604,613,630,723,789-791,797,812,819,826,843-847,871-874,915-919,997,1014-1064,1203,1205-1206,1210-1212,1221-1229,1233,1287-1331,1347,1354-1358,1364,1384-1387,1389-1416,1418,1425,1468-1512,1575-1581
+packages/views/skills/components/skill-list-actions.test.tsx
+  h_736e25de75185c 7,17,23,142-225
+packages/views/skills/components/skill-list-actions.tsx
+  h_736e25de75185c 16,56,98,100,110,142,166,181,200,202,223,234,239-249,258-280,316,318-320,325,331,344,346-350,370,383,393,419,422
+packages/views/skills/components/skill-list-filter.ts
+  h_736e25de75185c 2-3,10,25
+packages/views/skills/components/skill-list-toolbar.test.tsx
+  h_736e25de75185c 12-17
+packages/views/skills/components/skill-list-toolbar.tsx
+  h_736e25de75185c 60,102-103,116,206-207,233-235
+packages/views/skills/components/skill-lock-indicator.test.tsx
+  h_736e25de75185c 38,44
+packages/views/skills/components/skill-lock-indicator.tsx
+  h_736e25de75185c 31-32,47-53
+packages/views/skills/components/skill-market-category-tree.tsx
+  h_736e25de75185c 1-36
+packages/views/skills/components/skill-market-dialog.test.tsx
+  h_736e25de75185c 1-624
+packages/views/skills/components/skill-market-dialog.tsx
+  h_736e25de75185c 1-357
+packages/views/skills/components/skill-market-recommended-mark.tsx
+  h_736e25de75185c 1-17
+packages/views/skills/components/skill-name.test.tsx
+  h_736e25de75185c 1-99
+packages/views/skills/components/skill-name.tsx
+  h_736e25de75185c 1-68
+packages/views/skills/components/skill-scope-tabs.test.tsx
+  h_736e25de75185c 13,23,27,43-83
+packages/views/skills/components/skills-page-filter-predicate.test.ts
+  h_736e25de75185c 56-74
+packages/views/skills/components/skills-page.source-link.test.tsx
+  h_736e25de75185c 44,258,266-267
+packages/views/skills/components/skills-page.test.tsx
+  h_736e25de75185c 4-5,18,24,38,102,114-117,180-182,186-404,410-411,459-475,502,510-511
+packages/views/skills/components/skills-page.tsx
+  h_736e25de75185c 9,11,36,39-44,75-80,96,98,113,122,140-141,143,145,150,152,157-158,160,174,195-197,209-210,215-344,387-388,390-417,651-657,715-718,725,809,821,849-851,862,864,866,871-873,950-951,1018,1020-1023,1025,1044-1046,1055-1057,1076-1079,1100,1151,1173,1199-1200,1254,1294,1326,1333,1383,1385-1386,1390
+packages/views/skills/index.ts
+  h_736e25de75185c 1
+packages/views/skills/lib/origin.test.ts
+  h_736e25de75185c 4,7,9,12-42,146-179,181-183,225-231,241-252
+packages/views/skills/lib/origin.ts
+  h_736e25de75185c 12,55-70,85-90,95,99-101,112-119,130-135
+packages/views/squads/components/clone-squad-dialog.test.tsx
+  h_736e25de75185c 1-157
+packages/views/squads/components/clone-squad-dialog.tsx
+  h_736e25de75185c 1-157
+packages/views/squads/components/squad-card.test.tsx
+  h_736e25de75185c 3,16-20,49-60
+packages/views/squads/components/squads-page.test.tsx
+  h_736e25de75185c 4,114-117,242-278
+packages/views/squads/components/squads-page.tsx
+  h_736e25de75185c 6-7,52,74,321,323,438,444-445,457,463,477-507,515-518,747,751,893,895
+server/cmd/server/main.go
+  h_736e25de75185c 992-994
+server/cmd/server/router.go
+  h_736e25de75185c 1949-1950,1964-1975,2529-2530
+server/internal/antdingtalk/dingtalk/group_card.go
+  h_736e25de75185c 121
+server/internal/antdingtalk/dingtalk/group_card_test.go
+  h_736e25de75185c 13,53-55,60
+server/internal/antdingtalk/dingtalk/outbound.go
+  h_736e25de75185c 146
+server/internal/antdingtalk/dingtalk/outbound_test.go
+  h_736e25de75185c 10,169,192-194,212
+server/internal/antdingtalk/notification_test.go
+  h_736e25de75185c 130,151-153,159
+server/internal/daemon/execenv/execenv.go
+  h_736e25de75185c 13,1619,1623-1625,1776-1777,1779-1790,1793,1796-1798,1800,1803
+server/internal/daemon/execenv/execenv_test.go
+  h_736e25de75185c 6716-6795
+server/internal/daemon/execenv/windows_envroot_exceptions.go
+  h_736e25de75185c 1-26
+server/internal/daemon/execenv/windows_envroot_exceptions_test.go
+  h_736e25de75185c 1-170
+server/internal/handler/antcode.go
+  h_736e25de75185c 732-742
+server/internal/handler/antcode_webhook.go
+  h_736e25de75185c 16-17,44,53-55,67-79
+server/internal/handler/antcode_webhook_test.go
+  h_736e25de75185c 906-929
+server/internal/handler/autopilot.go
+  h_736e25de75185c 189-190,313-318,420,481-482,523-524,959-966,1092,1532-1539,1545-1550,1705-1709,1715-1719,1946-1962,2031-2044,2260,2517-2540,2630-2637,2696-2712,2733,2751-2756,2761-2765,2827-2834,2844-2849,2854-2858,2898,2970
+server/internal/handler/autopilot_antcode.go
+  h_736e25de75185c 1-147
+server/internal/handler/autopilot_antcode_filters.go
+  h_736e25de75185c 1-102
+server/internal/handler/autopilot_antcode_filters_test.go
+  h_736e25de75185c 1-78
+server/internal/handler/autopilot_antcode_hooks.go
+  h_736e25de75185c 1-251
+server/internal/handler/autopilot_antcode_hooks_test.go
+  h_736e25de75185c 1-501
+server/internal/handler/autopilot_antcode_members_test.go
+  h_736e25de75185c 1-77
+server/internal/handler/autopilot_antcode_webhook.go
+  h_736e25de75185c 1-99
+server/internal/handler/autopilot_antcode_webhook_test.go
+  h_736e25de75185c 1-221
+server/internal/handler/autopilot_staged_creation_test.go
+  h_736e25de75185c 1-62
+server/internal/handler/dingtalk_project_notification.go
+  h_736e25de75185c 30,449,495,499,791
+server/internal/handler/dingtalk_project_notification_test.go
+  h_736e25de75185c 163-182,184-207
+server/internal/handler/market.go
+  h_736e25de75185c 324-327,335-337,349-364,382-385,407-413,419-425,477-484,499-501,514,527,591,605,686-689,699-701,717-719,722-738,742-745,897-902,1072-1074,1156,1161,1167,1370-1371,1392-1393,1396,1399-1403,1405,1408,1418,1555,1558-1561,1564,1567-1568,1571,1579-1580,1584,1600-1601,1607,1611,1616-1623,1625-1626,1634,1642,1645-1648,1653,1656,1660,1662-1665,1668-1669,1678-1704,1722,1729-1734,1784-1788,1790-1793,1797-1800,1854,1866-1876,1902,1904-1907,2098,2141
+server/internal/handler/market_agent_restore.go
+  h_736e25de75185c 1-154
+server/internal/handler/market_agent_restore_test.go
+  h_736e25de75185c 1-263
+server/internal/handler/market_managed_test.go
+  h_736e25de75185c 1-361
+server/internal/handler/market_personal.go
+  h_736e25de75185c 35-44,408,496,501,515,641-662,681-687,740-744,769,811-815,834,903,1016-1017,1045
+server/internal/handler/market_personal_publication_test.go
+  h_736e25de75185c 1-201
+server/internal/handler/market_skill_conflicts.go
+  h_736e25de75185c 1-186
+server/internal/handler/market_skill_conflicts_test.go
+  h_736e25de75185c 1-460
+server/internal/handler/market_skill_copy_test.go
+  h_736e25de75185c 5,14,34,42-47,76,82-85,93,99,103-108,113-114,118-119,122-123,134,176
+server/internal/handler/market_skill_latest_test.go
+  h_736e25de75185c 74,82,86,105,116-119,133,155-156,160,214,224,236-244,249
+server/internal/handler/market_skill_pinned_test.go
+  h_736e25de75185c 1-143
+server/internal/handler/market_skill_refresh_admin_test.go
+  h_736e25de75185c 84
+server/internal/handler/market_skill_refresh_worker.go
+  h_736e25de75185c 39,122-154,179-183,187-192,200,202,208-209,213,228,236,252,255-256,259-260,266,272,284-286,289,292-294,299,308,325-326,335,337-338,342-363
+server/internal/handler/market_skill_refresh_worker_test.go
+  h_736e25de75185c 33-58,97-101,111-113,116,124-125,132-133,146-151,154,157,169-197,201,246-262,468
+server/internal/handler/market_unit_test.go
+  h_736e25de75185c 72-78,80-86,90,120,132,136,140,150-156,160,183,185,197,199-203,205-207,211,221-242,244,261,269,285-286,288-292,294-296,298-300,303,306,315-316,318-320,323,325-326,330,346-351,1127-1128,1535,1753-1782,1802-1804,1827,1832
+server/internal/handler/market_upgrade_worker.go
+  h_736e25de75185c 205,218
+server/internal/handler/market_withdraw.go
+  h_736e25de75185c 1-88
+server/internal/handler/project.go
+  h_736e25de75185c 693-703,711-716
+server/internal/handler/project_resource.go
+  h_736e25de75185c 598-610,792-801,895-897,1074-1093
+server/internal/handler/skill_import_antskill.go
+  h_736e25de75185c 111-125,175-184,230
+server/internal/handler/skill_import_antskill_test.go
+  h_736e25de75185c 256,259,314,317-319,326-335
+server/internal/handler/skill_market.go
+  h_736e25de75185c 1-744
+server/internal/handler/skill_market_add_test.go
+  h_736e25de75185c 1-390
+server/internal/handler/skill_market_test.go
+  h_736e25de75185c 1-87
+server/internal/handler/skill_refresh.go
+  h_736e25de75185c 13,136,152-155,221-267
+server/internal/handler/skill_refresh_market_test.go
+  h_736e25de75185c 1-418
+server/internal/handler/skill_refresh_test.go
+  h_736e25de75185c 487,498-499
+server/internal/handler/webhook_delivery_ownership_test.go
+  h_736e25de75185c 1-52
+server/internal/handler/webhook_delivery_worker.go
+  h_736e25de75185c 167-168,203-215
+server/internal/integrations/antcode/automation_event.go
+  h_736e25de75185c 1-147
+server/internal/integrations/antcode/automation_event_test.go
+  h_736e25de75185c 1-38
+server/internal/integrations/antcode/automation_facts.go
+  h_736e25de75185c 1-187
+server/internal/integrations/antcode/automation_facts_test.go
+  h_736e25de75185c 1-96
+server/internal/integrations/antcode/automation_hook.go
+  h_736e25de75185c 1-46
+server/internal/integrations/antcode/members.go
+  h_736e25de75185c 1-56
+server/internal/integrations/antcode/members_test.go
+  h_736e25de75185c 1-58
+server/internal/migrations/antcode_repository_events_migration_test.go
+  h_736e25de75185c 1-69
+server/internal/scheduler/jobs_antcode_checks.go
+  h_736e25de75185c 9,23-38
+server/internal/service/autopilot_antcode_filters.go
+  h_736e25de75185c 1-148
+server/internal/service/autopilot_antcode_filters_test.go
+  h_736e25de75185c 1-159
+server/internal/service/autopilot_antcode_scope.go
+  h_736e25de75185c 1-151
+server/internal/service/autopilot_antcode_scope_test.go
+  h_736e25de75185c 1-14
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_736e25de75185c 3,28,33-34,84
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_736e25de75185c 3-10,55-61
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_736e25de75185c 64-77
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_736e25de75185c 28,33
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_736e25de75185c 9-23
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_736e25de75185c 17-59
+server/internal/service/builtin_skills/multica-platform/references/skill-import-source-map.md
+  h_736e25de75185c 1-18
+server/internal/service/builtin_skills/multica-platform/references/skill-import.md
+  h_736e25de75185c 80-86,90-91,298-299,304-320,366-376
+server/migrations/ant_20261015_001_antcode_repository_events.down.sql
+  h_736e25de75185c 1-11
+server/migrations/ant_20261015_001_antcode_repository_events.up.sql
+  h_736e25de75185c 1-11
+server/pkg/db/generated/autopilot.sql.go
+  h_736e25de75185c 450,459-462,479,501,532,1149,1180,1186,1232,1238,1269,1305,1331,1381,1425,1642,1683,1701-1702,2149,2187,2328,2368,2378,2418,2960,2963,2978,2994,3021
+server/pkg/db/generated/autopilot_antcode.sql.go
+  h_736e25de75185c 1-100
+server/pkg/db/generated/autopilot_counted.sql.go
+  h_736e25de75185c 48,78,145,195,251,281,288,330
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  h_736e25de75185c 190,226
+server/pkg/db/generated/autopilot_once.sql.go
+  h_736e25de75185c 35,65,204,249,262,292,307,339,355,391
+server/pkg/db/generated/market.sql.go
+  h_736e25de75185c 741-785,1002,1006-1008,1033,1378,1390,1397-1399,1403,1489,1533,1577,1579-1580,1590-1597,1600,1607-1610,1631-1636,1816,1818-1819,1829,1832-1842,1855-1864,1899,1901,1903,2137-2145,2228-2275,2290-2316,2380-2435,2925-2951
+server/pkg/db/generated/models.go
+  h_736e25de75185c 713
+server/pkg/db/generated/skill.sql.go
+  h_736e25de75185c 175-203
+server/pkg/db/queries/autopilot.sql
+  h_736e25de75185c 18-19,200,209,252
+server/pkg/db/queries/autopilot_antcode.sql
+  h_736e25de75185c 1-9
+server/pkg/db/queries/market.sql
+  h_736e25de75185c 11,13-14,27-33,63,65-66,79-85,87,106-108,143,233-245,421-451,479-504,661-678,731,749
+server/pkg/db/queries/skill.sql
+  h_736e25de75185c 26-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "7ab2519d7264358bef54b2f9452e4645d0d7c6fb",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

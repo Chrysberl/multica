@@ -1,0 +1,36 @@
+packages/views/skills/lib/origin.test.ts
+  s_1fa33c8ad3ffff::t_b0c8114c3b5ff0 37-38
+packages/views/skills/components/create-skill-dialog.tsx
+  s_1fa33c8ad3ffff::t_b0c8114c3b5ff0 253
+server/internal/handler/skill_import_antskill_test.go
+  s_1fa33c8ad3ffff::t_b0c8114c3b5ff0 187,217
+apps/docs/content/docs/skills.mdx
+  s_1fa33c8ad3ffff::t_b0c8114c3b5ff0 53-54
+apps/docs/content/docs/skills.zh.mdx
+  s_1fa33c8ad3ffff::t_b0c8114c3b5ff0 51-52
+packages/views/skills/lib/origin.ts
+  s_1fa33c8ad3ffff::t_b0c8114c3b5ff0 72-73
+server/internal/handler/skill.go
+  s_1fa33c8ad3ffff::t_b0c8114c3b5ff0 961,968
+server/internal/service/builtin_skills/multica-platform/references/skill-import.md
+  s_1fa33c8ad3ffff::t_b0c8114c3b5ff0 59,66-67
+packages/views/skills/components/create-skill-dialog.test.tsx
+  s_1fa33c8ad3ffff::t_b0c8114c3b5ff0 99-100,122-123
+  s_1fa33c8ad3ffff::t_8b33bcc13cdbc9 124-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "7787940a1eb400db3f967ea22f59d122a519f7ec",
+  "prompts": {},
+  "sessions": {
+    "s_1fa33c8ad3ffff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08f39-edce-7b91-ae57-deabca999346",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+server/cmd/server/router_dima_auth_test.go
+  s_832c6ee712a16a::t_005ef2ff61872d 1-52
+docs/references/issues-source-map.md
+  s_832c6ee712a16a::t_005ef2ff61872d 19-20
+  s_832c6ee712a16a::t_73aa25223d07c5 15
+  s_832c6ee712a16a::t_d26ec5d4ae5f4e 16-18
+server/internal/handler/actor_guards_test.go
+  s_832c6ee712a16a::t_d26ec5d4ae5f4e 90-97,104
+  s_832c6ee712a16a::t_73aa25223d07c5 89,98-103,105-132
+apps/docs/content/docs/cli.mdx
+  s_832c6ee712a16a::t_73aa25223d07c5 113
+apps/docs/content/docs/cli.zh.mdx
+  s_832c6ee712a16a::t_73aa25223d07c5 114
+apps/docs/content/docs/issues.zh.mdx
+  s_832c6ee712a16a::t_73aa25223d07c5 45
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_832c6ee712a16a::t_73aa25223d07c5 36-38
+server/cmd/server/router.go
+  s_832c6ee712a16a::t_73aa25223d07c5 2176
+apps/docs/content/docs/issues.mdx
+  s_832c6ee712a16a::t_73aa25223d07c5 44
+server/internal/handler/actor_guards.go
+  s_832c6ee712a16a::t_73aa25223d07c5 109-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "d1e169370f26726d0fa6c839839dea59afbbc562",
+  "prompts": {},
+  "sessions": {
+    "s_832c6ee712a16a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a40d-eb2e-7f81-b67d-dc5f447729ad",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

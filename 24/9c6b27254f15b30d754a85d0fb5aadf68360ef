@@ -1,0 +1,20 @@
+server/internal/service/autopilot_issue_event.go
+  h_d9dee50117b31f 294,298,307,322,329-331,471-497
+server/internal/service/autopilot_issue_event_recovery_test.go
+  h_d9dee50117b31f 1-106
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 633-634
+server/pkg/db/queries/autopilot.sql
+  h_d9dee50117b31f 917-918
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "249c6b27254f15b30d754a85d0fb5aadf68360ef",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
