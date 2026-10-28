@@ -1,0 +1,16 @@
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  h_33a1bf155b9880 42
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  h_33a1bf155b9880 9,52-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7432f3deec8f3e7ed60c8030f4ef354f4dd60309",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

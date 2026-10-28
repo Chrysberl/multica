@@ -1,0 +1,16 @@
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  h_33a1bf155b9880 175
+server/pkg/db/queries/runtime_pool_launch.sql
+  h_33a1bf155b9880 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "70a7c2bc44ed3a5f05e09858c310994621f7971f",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
