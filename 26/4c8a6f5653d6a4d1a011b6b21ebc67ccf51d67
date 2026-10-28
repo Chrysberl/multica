@@ -1,0 +1,20 @@
+packages/core/api/pool-quota-schema.ts
+  h_33a1bf155b9880 12
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 28,174,197,343-354
+packages/views/runtime-pools/pool-settings.tsx
+  h_33a1bf155b9880 137,173-174,240
+server/internal/handler/runtime_pool_quota.go
+  h_33a1bf155b9880 66-70,73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "264c8a6f5653d6a4d1a011b6b21ebc67ccf51d67",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

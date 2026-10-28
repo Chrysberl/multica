@@ -1,0 +1,16 @@
+.agents/skills/antcode-pr/SKILL.md
+  h_d9dee50117b31f 3,26-36,69-74
+AGENTS.md
+  h_d9dee50117b31f 337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6a2c86f32297679dbd0f7cb5a6475ebc9a1c5d9d",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

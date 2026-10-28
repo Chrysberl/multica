@@ -1,0 +1,14 @@
+AGENTS.md
+  h_33a1bf155b9880 53-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "b745f435d5974970bf7b5a24a8d91a74c97a65fd",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

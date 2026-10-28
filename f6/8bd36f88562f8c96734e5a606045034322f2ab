@@ -1,0 +1,36 @@
+apps/docs/content/docs/github-integration.mdx
+  h_47ba07107010da 18,68
+apps/docs/content/docs/github-integration.zh.mdx
+  h_47ba07107010da 19,70
+apps/docs/content/docs/issues.mdx
+  h_47ba07107010da 103
+apps/docs/content/docs/issues.zh.mdx
+  h_47ba07107010da 104
+apps/docs/content/docs/vcs-integration.mdx
+  h_47ba07107010da 17
+apps/docs/content/docs/vcs-integration.zh.mdx
+  h_47ba07107010da 89
+packages/core/github/settings.test.ts
+  h_47ba07107010da 83-88,99-100,106-107
+packages/core/github/settings.ts
+  h_47ba07107010da 36-38,50
+packages/views/settings/components/issue-statuses-tab.test.tsx
+  h_47ba07107010da 137,140-146
+packages/views/settings/components/pr-merge-status-row.test.tsx
+  h_47ba07107010da 73,75,78,80
+server/internal/handler/github_test.go
+  h_47ba07107010da 981-982,991,1435,1450-1473,1499,1579-1583,1588-1589,1611-1613,1616,1619
+server/internal/handler/pr_auto_complete.go
+  h_47ba07107010da 89,100-101,120-121,123,134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f68bd36f88562f8c96734e5a606045034322f2ab",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

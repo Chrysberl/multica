@@ -1,0 +1,24 @@
+packages/core/agents/draft.test.ts
+  h_33a1bf155b9880 369,373-374
+packages/core/agents/draft.ts
+  h_33a1bf155b9880 265-267
+packages/core/types/agent.ts
+  h_33a1bf155b9880 715-716
+server/internal/handler/agent.go
+  h_33a1bf155b9880 1445,1587-1601
+server/internal/handler/runtime_pool_agent_credentials.go
+  h_33a1bf155b9880 20-43
+server/internal/handler/runtime_pool_agent_test.go
+  h_33a1bf155b9880 9,465-487
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1464a0241d159bc34bc1696fc2b7c6be31d829fd",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

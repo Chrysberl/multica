@@ -1,0 +1,477 @@
+packages/views/locales/zh-Hans/market.json
+  s_598079438b2cc3::t_ea70e8f40218c5 55,238,306
+  s_ea06af048d0601::t_794397bfb15015 3-5
+  s_f1f6416922d924::t_e77e127c336844 6
+  s_598079438b2cc3::t_f9c722a452c664 38
+packages/views/skills/components/skill-list-actions.tsx
+  s_ae60e835b05d4b::t_30590f92c893ab 278-279,324
+  s_ae60e835b05d4b::t_2e83f0c4f707e8 16,97,99,109,141,199,201,222,233,238-248,257-277,315,317-319,330,343,346,367,380,390,416,419
+apps/docs/content/docs/squads.mdx
+  s_598079438b2cc3::t_ea70e8f40218c5 60,64
+packages/views/market/market-page.tsx
+  s_ea06af048d0601::t_794397bfb15015 3,284-285,571-574,576-577,579-582,584,590-596,598-599,602-605,607-613
+  s_598079438b2cc3::t_5f1979746cc26d 561
+  s_ea06af048d0601::t_659b25d9cd8a5d 614-618,620-621,632,644
+  s_598079438b2cc3::t_fb989e62d2ca7a 552-553
+  s_86dabd9366c93e::t_1025966de7b19b 212-213,216
+  s_86dabd9366c93e::t_51ca5e963da33d 211
+  s_598079438b2cc3::t_37e02683977082 575,578,597,600
+  s_febab4613fe0a1::t_260de4fe56f1eb 583,585-588
+  s_446fc5eee2940b::t_701b01686b6052 201
+  s_f1f6416922d924::t_e77e127c336844 17,27-28,282,309-317,550-551,554-556,693-705
+  s_f1f6416922d924::t_7f4e5802790614 706
+  s_446fc5eee2940b::t_53ccbdce128282 6,243-246
+packages/views/skills/components/skill-detail-page.tsx
+  s_446fc5eee2940b::t_aa91bdca5f6fc8 440
+  s_ae60e835b05d4b::t_84a087143f0733 516
+  s_3052629ee4174f::t_b9692f371e199e 444-449
+  s_ae60e835b05d4b::t_40dd441067120c 476
+  s_f1f6416922d924::t_8bc3552216c225 536
+  s_ae60e835b05d4b::t_f2af2bc04973ea 486
+  s_ea06af048d0601::t_fa36618062ba6f 607,616,726
+  s_86dabd9366c93e::t_90c54d8f1102c3 492,494
+  s_446fc5eee2940b::t_d87daa2c36bf06 846-850
+  s_ae60e835b05d4b::t_c28c4f1f96885b 1383-1401
+  s_ae60e835b05d4b::t_2e83f0c4f707e8 92,506,800,1557-1561
+  s_446fc5eee2940b::t_b3e0be45311130 1478
+  s_ae60e835b05d4b::t_45f53c3e1b1dd8 1494
+  s_ae60e835b05d4b::t_78435cca552fc2 21-23,316,477,918-922,1279,1281-1288,1290-1298
+  s_3052629ee4174f::t_cfe8ade377a64e 404,406-407,427-433,441-443,450-454,502-503,542,1404
+  s_86dabd9366c93e::t_875e1561b3c1af 19,365-370,372
+  s_ae60e835b05d4b::t_adabea33bb2aad 510-515,526,528-535,538-541,543-544,1316,1493
+  s_ae60e835b05d4b::t_69bec7a1f721dd 517-523
+  s_f1f6416922d924::t_d024905370e973 418
+  s_86dabd9366c93e::t_d4a9d8295d4f2e 392
+  s_ae60e835b05d4b::t_edb5786b405324 493,496
+  s_ea06af048d0601::t_a0335bb9cb749e 324-333,335-352,354-364,371,373,1376-1380
+  s_446fc5eee2940b::t_8cfbb0635837c5 25-26,480-483,793-794,1018-1056,1280,1289,1299,1314,1373,1411,1454-1455,1457,1459-1477,1479-1492
+  s_f1f6416922d924::t_911816dd0f6367 1333,1340-1344
+  s_598079438b2cc3::t_4c7f1928bc2128 1456,1458
+  s_ae60e835b05d4b::t_cb6b278b6c9232 1562-1563
+  s_446fc5eee2940b::t_333cf82321f573 317-323
+  s_f1f6416922d924::t_86cd079c26dbe2 17,537
+  s_ae60e835b05d4b::t_4a8f817ebe8e7a 177,180,462,465-466,470-471,484,487-491,497-500,504-505,507-509,549,552,815,822,829,1202,1204-1205,1317,1370-1372,1382,1402
+  s_86dabd9366c93e::t_27f2629993dc78 1300-1313
+  s_446fc5eee2940b::t_a98addc6ed35f6 1350
+  s_446fc5eee2940b::t_5ea7ec3b33e506 792,874-877,1000,1017,1057-1063
+  s_ae60e835b05d4b::t_63bf1c30f24892 24,1217-1220,1375,1381
+  s_ae60e835b05d4b::t_8e27606999d198 1278
+  s_446fc5eee2940b::t_0ffd16a2f886ff 455,1315
+  s_446fc5eee2940b::t_f3962f0ad13a74 633
+packages/views/issues/components/dima-work-item-picker.tsx
+  s_0e59c8aac295d7::t_f008800a521814 3,36,334
+packages/views/market/market-page.render.test.tsx
+  s_ea06af048d0601::t_362cb5a2666593 55
+  s_ea06af048d0601::t_659b25d9cd8a5d 9-12,56,62
+  s_ea06af048d0601::t_0221e3325bdc55 39,45-46,51-54,57-61
+  s_f1f6416922d924::t_7399bacbe32085 1-8,13-38,40-44,47-50,63-68
+packages/core/skills/stores/view-store.ts
+  s_3052629ee4174f::t_b1d87f793ba3a4 74-75,160-169
+  s_f1f6416922d924::t_d5a15095b962e7 47-48
+packages/views/skills/components/file-viewer.tsx
+  s_ea06af048d0601::t_fa36618062ba6f 4,35,45-46,79,104-107
+packages/views/locales/en/skills.json
+  s_446fc5eee2940b::t_5ea7ec3b33e506 303,305
+  s_163d7e2383247e::t_87860d0ed07cb3 55-56
+  s_f1f6416922d924::t_b8209d2237959d 105
+  s_3052629ee4174f::t_8a3bade1abde04 306
+  s_3052629ee4174f::t_dc1635dcfad877 75
+  s_ae60e835b05d4b::t_30590f92c893ab 134-137
+  s_163d7e2383247e::t_d67efdfbf47dc5 59
+  s_446fc5eee2940b::t_726239cd766d0f 88
+  s_0e59c8aac295d7::t_cc4f671f293e01 52-53
+  s_3052629ee4174f::t_494bfefc9d2a8a 76
+  s_86dabd9366c93e::t_62bcabd1a4bd87 54,69,308-309,318,357
+  s_ae60e835b05d4b::t_4a8f817ebe8e7a 288-289,324
+  s_446fc5eee2940b::t_8cfbb0635837c5 295-301
+  s_ae60e835b05d4b::t_2cdd457814ac70 307
+  s_f1f6416922d924::t_d024905370e973 128-129,457-458
+  s_446fc5eee2940b::t_a98addc6ed35f6 304
+  s_ae60e835b05d4b::t_d41c07ce8fc4d2 130-133,138
+  s_10ce1a286ca39d::t_2418e17dd8ae2e 70
+  s_86dabd9366c93e::t_875e1561b3c1af 279
+packages/views/locales/en/market.json
+  s_ea06af048d0601::t_794397bfb15015 3-5
+  s_598079438b2cc3::t_f9c722a452c664 38
+  s_f1f6416922d924::t_e77e127c336844 6
+  s_598079438b2cc3::t_ea70e8f40218c5 55,239,307
+packages/views/skills/components/skill-avatar.test.tsx
+  s_f1f6416922d924::t_7a572d0c87c87b 1-43
+packages/views/labels/resource-label-picker.test.tsx
+  s_ae60e835b05d4b::t_2ca1cdbf35cb0d 46-57
+  s_febab4613fe0a1::t_7c79a31446463b 5-17,37-44
+packages/views/skills/components/skill-market-page.tsx
+  s_163d7e2383247e::t_03e6451318e10d 315,403
+  s_163d7e2383247e::t_87860d0ed07cb3 307-308,343-344,347-352,354-356
+  s_446fc5eee2940b::t_47513c5a56a102 618
+  s_446fc5eee2940b::t_726239cd766d0f 620
+  s_0e59c8aac295d7::t_573a3c378258be 268,291
+  s_0e59c8aac295d7::t_378b9ca177cdf4 345,353,412,420-422
+  s_163d7e2383247e::t_bfc3ece985e2f4 237-238,243-244,252-253,255,257,262-263,278-287
+  s_598079438b2cc3::t_5f1979746cc26d 333
+  s_86dabd9366c93e::t_2b54d6d92a6431 423,619,621-631,633-655,657-675,681
+  s_86dabd9366c93e::t_bdd13bbe88bf48 676-677
+  s_163d7e2383247e::t_04412cf542bb6b 312-314
+  s_163d7e2383247e::t_80d6723fabfd77 339
+  s_0e59c8aac295d7::t_5851474ede4346 361
+  s_0e59c8aac295d7::t_0587d7a852aecf 373-374,393-394,397-399,406,429,431-441
+  s_3052629ee4174f::t_494bfefc9d2a8a 145,166,170
+  s_0e59c8aac295d7::t_20a22ae7195801 407-411
+  s_ae60e835b05d4b::t_78435cca552fc2 3-4
+  s_516d64a584d996::t_79227127918a79 196
+  s_163d7e2383247e::t_3ad7ae7bf0602c 156,163,179-181
+  s_0e59c8aac295d7::t_9e3eccafa9842c 413-419
+  s_3052629ee4174f::t_4b5a031e3bf5ad 167-168
+  s_3052629ee4174f::t_dc1635dcfad877 146
+  s_598079438b2cc3::t_b3c31aa522cbca 567
+  s_163d7e2383247e::t_f4d5278035cafc 15
+  s_0e59c8aac295d7::t_b62f514ae33a81 52-56,310-311,362,400
+  s_0e59c8aac295d7::t_c7726170b9ef30 370-372
+  s_598079438b2cc3::t_23b2b91ba928f1 582
+  s_516d64a584d996::t_d9356170788298 208,223
+  s_0e59c8aac295d7::t_7f83d9c8f5ef15 389-392
+  s_86dabd9366c93e::t_1432173d82956b 346,379
+  s_10ce1a286ca39d::t_2418e17dd8ae2e 124
+  s_163d7e2383247e::t_9db55758639223 340-342,375-378,380-388
+  s_86dabd9366c93e::t_348160d47f10c4 5,18,488,501,554-555,563-566,568-581,587-588,591,617,682
+  s_0e59c8aac295d7::t_cc4f671f293e01 11,269-277,288-290,292-298,304,328,360,363-367,395-396,401-402,404-405
+  s_0e59c8aac295d7::t_f008800a521814 48-49,442
+  s_10ce1a286ca39d::t_adba96b2ef2724 118-123,125-144,183
+  s_0e59c8aac295d7::t_9417e6af2109ea 369
+packages/views/skills/components/skill-list-actions.test.tsx
+  s_ae60e835b05d4b::t_9dada565443064 7,23,142-220,222-225
+  s_ae60e835b05d4b::t_69bec7a1f721dd 221
+  s_ae60e835b05d4b::t_aa16a1b2438243 17
+packages/views/common/pagination.test.tsx
+  s_0e59c8aac295d7::t_c05616ebf08f48 1-37
+packages/views/skills/components/create-skill-dialog.tsx
+  s_ea06af048d0601::t_1eb4feb5e4a6df 354,358-359,363,369-370,374,550
+packages/views/locales/zh-Hans/skills.json
+  s_446fc5eee2940b::t_726239cd766d0f 88
+  s_f1f6416922d924::t_d024905370e973 128-129,438-439
+  s_3052629ee4174f::t_494bfefc9d2a8a 76
+  s_516d64a584d996::t_8130487f260cda 69
+  s_163d7e2383247e::t_d67efdfbf47dc5 59
+  s_446fc5eee2940b::t_8cfbb0635837c5 280-286
+  s_ae60e835b05d4b::t_30590f92c893ab 134-135
+  s_446fc5eee2940b::t_ff13511305e764 54,293-294,302,340
+  s_3052629ee4174f::t_dc1635dcfad877 75
+  s_163d7e2383247e::t_87860d0ed07cb3 55-56
+  s_10ce1a286ca39d::t_2418e17dd8ae2e 70
+  s_ae60e835b05d4b::t_4a8f817ebe8e7a 274-275,308
+  s_446fc5eee2940b::t_5ea7ec3b33e506 288,290
+  s_ae60e835b05d4b::t_d41c07ce8fc4d2 130-133,136
+  s_446fc5eee2940b::t_a98addc6ed35f6 289
+  s_ae60e835b05d4b::t_2cdd457814ac70 292
+  s_f1f6416922d924::t_b8209d2237959d 105
+  s_0e59c8aac295d7::t_cc4f671f293e01 52-53
+  s_3052629ee4174f::t_8a3bade1abde04 291
+  s_446fc5eee2940b::t_b564a3b7df3038 267
+apps/docs/content/docs/issues.mdx
+  s_0e59c8aac295d7::t_1afd4201269562 35
+packages/views/skills/components/skill-market-recommended-mark.tsx
+  s_3052629ee4174f::t_168d5fb507c281 12
+  s_ae60e835b05d4b::t_78435cca552fc2 1-11,13-17
+packages/views/skills/components/skill-lock-indicator.tsx
+  s_ae60e835b05d4b::t_f94374a0693617 50
+  s_f1f6416922d924::t_7a052565c33427 31-32,47-49,51-53
+packages/views/skills/components/create-skill-dialog.test.tsx
+  s_ea06af048d0601::t_1eb4feb5e4a6df 169-170
+packages/views/market/market-visibility-badge.test.tsx
+  s_598079438b2cc3::t_adec46e043681a 29,33-34
+packages/views/market/market-detail-page.tsx
+  s_fb951889c56cd0::t_b85f94d7693284 17,744,832,835,839,842,879,889,891-898,1843-1845,1857
+  s_febab4613fe0a1::t_e9b0257c118599 150
+  s_febab4613fe0a1::t_872906d06a2dc6 1710-1712
+  s_598079438b2cc3::t_427513bdfae4da 1628-1634
+  s_446fc5eee2940b::t_daad09b9d2c6d5 525,533,542-543,554-555,1594
+  s_febab4613fe0a1::t_738d445ecb699d 2205-2206
+  s_febab4613fe0a1::t_cbd1412c799998 697,705
+  s_0e59c8aac295d7::t_f008800a521814 3,685
+  s_febab4613fe0a1::t_79f05929e89bcf 859
+  s_fb951889c56cd0::t_604c7dd5959ca7 1846-1856
+  s_febab4613fe0a1::t_95efae44275c35 865
+  s_febab4613fe0a1::t_804a883b2674fe 156,646,1752,2207
+  s_febab4613fe0a1::t_e99ab7e3f7d972 151
+packages/ui/styles/tokens.css
+  s_ea06af048d0601::t_2ace01ea30dee4 220,296
+  s_516d64a584d996::t_79227127918a79 35
+  s_3052629ee4174f::t_168d5fb507c281 37-38,222-223,298-299
+  s_598079438b2cc3::t_adec46e043681a 225,301,362,416
+packages/views/agents/components/agent-card.test.tsx
+  s_fb951889c56cd0::t_c50d56660fccef 122
+packages/views/agents/components/agents-page.tsx
+  s_fb951889c56cd0::t_4b14d68bfab167 127,1005
+  s_86dabd9366c93e::t_42ef65659d25f7 395
+packages/views/labels/resource-label-picker.tsx
+  s_446fc5eee2940b::t_b3e0be45311130 24,33,40,83,86-88
+  s_febab4613fe0a1::t_854a305534e65c 101-102
+  s_febab4613fe0a1::t_918a72940d6bae 7,25,44,137-149
+  s_febab4613fe0a1::t_32293b8618dcfe 99-100,103-104,111,136
+  s_ae60e835b05d4b::t_78435cca552fc2 32,39,59,68
+packages/views/common/avatar-upload-control.tsx
+  s_446fc5eee2940b::t_8cfbb0635837c5 4,33,96-98
+packages/views/skills/components/skills-page.test.tsx
+  s_f1f6416922d924::t_9784ddfd50c093 4-5,179-185,187-191,193,204-205
+  s_ae60e835b05d4b::t_07bcd07680b285 232
+  s_f1f6416922d924::t_c0fa4af1fb3939 37
+  s_ae60e835b05d4b::t_6d73d57a31ef16 225,231
+  s_ae60e835b05d4b::t_5af198aab388f0 222,240,242-247
+  s_ae60e835b05d4b::t_b8c58971f1514e 248-251
+  s_ae60e835b05d4b::t_8c33050450951e 215,220-221,223-224,226-230,233-239,241,252
+  s_f1f6416922d924::t_5a698e1e2971fd 186,192,194-203
+  s_3052629ee4174f::t_388a2b3db29f8d 18,102,206-214,216-219,253-254
+packages/views/locales/en/common.json
+  s_0e59c8aac295d7::t_f008800a521814 2-9
+packages/views/skills/components/skills-page.source-link.test.tsx
+  s_f1f6416922d924::t_c0fa4af1fb3939 42
+packages/views/skills/components/skill-detail-page.test.tsx
+  s_446fc5eee2940b::t_a8f4e95c5ef21c 4,125,194-195,213-214,216,219,221,251,452,454-455,459,463,465,467,469,506,510-511,517,530-531,533-534,543,653
+  s_86dabd9366c93e::t_500dc45f5f9982 196-200,202-209,215
+  s_446fc5eee2940b::t_b564a3b7df3038 201
+  s_f1f6416922d924::t_911816dd0f6367 225,258,267,274
+  s_ae60e835b05d4b::t_63bf1c30f24892 553,571-577,600-606
+  s_446fc5eee2940b::t_ddd86d30ceb596 104-106,411,414,426,429-430,460-462,475,477,507-509,515,547,550,638,641,676,696,704
+  s_ae60e835b05d4b::t_d41c07ce8fc4d2 115
+  s_f1f6416922d924::t_d024905370e973 60,87,173,234-244,246-248
+  s_ae60e835b05d4b::t_adabea33bb2aad 321,334,350,365,380,395,434,659,788
+  s_ae60e835b05d4b::t_2ca1cdbf35cb0d 38-45,193,220,250,468,516,519-529,536,538-542
+  s_ae60e835b05d4b::t_4a8f817ebe8e7a 217,222,224,230,268,271-272,407,629,647,660,773,775-776,783
+  s_ae60e835b05d4b::t_c28c4f1f96885b 252-257,259-264
+  s_ae60e835b05d4b::t_2cdd457814ac70 535
+  s_446fc5eee2940b::t_547293008c0eeb 218
+  s_3052629ee4174f::t_c0877cc98fef22 249
+  s_446fc5eee2940b::t_a98addc6ed35f6 113,410,422,453,456-458,466,474,483-505,512,532,537,546,636,674,694
+  s_3052629ee4174f::t_8a3bade1abde04 245
+  s_446fc5eee2940b::t_55faf5d55c493b 464,470-473,476,478-482,513-514
+  s_ae60e835b05d4b::t_31afe84dc285af 518
+packages/views/skills/components/skill-lock-indicator.test.tsx
+  s_ae60e835b05d4b::t_edb5786b405324 38,44
+packages/views/market/market-page.test.ts
+  s_446fc5eee2940b::t_53ccbdce128282 19
+apps/docs/content/docs/agents.zh.mdx
+  s_ea06af048d0601::t_0221e3325bdc55 133-135
+  s_febab4613fe0a1::t_0ceba79623c920 169-170
+  s_febab4613fe0a1::t_fd4941ed47982f 155
+  s_598079438b2cc3::t_3a758216185977 151
+  s_febab4613fe0a1::t_f81d5d70fc4f19 13,154
+  s_86dabd9366c93e::t_1025966de7b19b 159
+  s_febab4613fe0a1::t_965c76655ce576 153,173
+  s_446fc5eee2940b::t_daad09b9d2c6d5 197
+  s_f1f6416922d924::t_7399bacbe32085 136
+  s_446fc5eee2940b::t_4f830c21f1a9eb 12
+packages/views/skills/components/skill-market-detail-page.test.tsx
+  s_ea06af048d0601::t_1df018d99e3446 34-36,38
+  s_446fc5eee2940b::t_726239cd766d0f 55
+  s_86dabd9366c93e::t_e060338e1e34ab 1-33,37,39-54,56-70
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  s_0e59c8aac295d7::t_1d9e2d24190042 203-204,220-221
+packages/views/common/pagination.tsx
+  s_0e59c8aac295d7::t_f008800a521814 1-37
+packages/views/market/market-capabilities-panel.test.tsx
+  s_fb951889c56cd0::t_b85f94d7693284 46-48,50-53,72-73,75,78,86
+  s_fb951889c56cd0::t_1ff666ed8ff410 95-100
+apps/docs/content/docs/agents.mdx
+  s_febab4613fe0a1::t_6751030872f8b4 13,150
+  s_446fc5eee2940b::t_daad09b9d2c6d5 193
+  s_febab4613fe0a1::t_fd4941ed47982f 151
+  s_86dabd9366c93e::t_1025966de7b19b 155
+  s_f1f6416922d924::t_7399bacbe32085 130
+  s_446fc5eee2940b::t_4f830c21f1a9eb 12
+  s_598079438b2cc3::t_3a758216185977 147
+  s_febab4613fe0a1::t_965c76655ce576 149,169
+  s_ea06af048d0601::t_659b25d9cd8a5d 129
+  s_ea06af048d0601::t_0221e3325bdc55 131-132
+  s_febab4613fe0a1::t_0ceba79623c920 165-166
+packages/views/skills/components/skill-market-page.test.tsx
+  s_10ce1a286ca39d::t_31e3a92a872bd1 162,168
+  s_163d7e2383247e::t_022d73ce94dc16 100,104-107,110-111,113-119
+  s_3052629ee4174f::t_cab8f530463b43 7,9-16,20,28-32,34-38,43-47,49-50
+  s_3052629ee4174f::t_494bfefc9d2a8a 33,39-42,48
+  s_10ce1a286ca39d::t_d1b8a52e6bfe7d 21,145-161,163-167,169-170
+  s_0e59c8aac295d7::t_b62f514ae33a81 22,131-144
+  s_0e59c8aac295d7::t_6d9482ba1551ee 1,3-6,8,17,19,93-99,101,103,108-109,112,120-124,126-130
+  s_3052629ee4174f::t_b9106b909b8956 51
+  s_0e59c8aac295d7::t_573a3c378258be 102,125
+packages/views/locales/zh-Hans/common.json
+  s_0e59c8aac295d7::t_f008800a521814 2-9
+packages/views/market/market-visibility-badge.tsx
+  s_598079438b2cc3::t_adec46e043681a 26
+packages/views/locales/zh-Hans/labels.json
+  s_febab4613fe0a1::t_ddd735c8a0f6b3 11-12
+apps/docs/content/docs/skills.mdx
+  s_f1f6416922d924::t_d5a15095b962e7 108-109
+  s_3052629ee4174f::t_87f85504ee3227 63
+  s_516d64a584d996::t_4452a7e0759d4a 67
+  s_f1f6416922d924::t_d024905370e973 115-116
+  s_ea06af048d0601::t_1eb4feb5e4a6df 46-47
+  s_febab4613fe0a1::t_ddd735c8a0f6b3 16
+  s_446fc5eee2940b::t_ea356a255850fe 65
+  s_ea06af048d0601::t_fa36618062ba6f 14-15
+  s_f1f6416922d924::t_6dd26071460a60 110-111
+  s_ae60e835b05d4b::t_dd7d869d74b80e 114
+  s_446fc5eee2940b::t_f3962f0ad13a74 128
+  s_febab4613fe0a1::t_c612aca04dad72 12-13,17,37,41,62,113
+  s_ea06af048d0601::t_94649bc2c807cc 102
+  s_f1f6416922d924::t_7c7974b94679d7 112
+  s_10ce1a286ca39d::t_adba96b2ef2724 61
+packages/views/locales/en/labels.json
+  s_febab4613fe0a1::t_ddd735c8a0f6b3 11-12
+packages/views/market/market-detail-page.test.ts
+  s_fb951889c56cd0::t_b85f94d7693284 256
+  s_598079438b2cc3::t_ea70e8f40218c5 259,283
+packages/core/skills/stores/view-store.test.ts
+  s_3052629ee4174f::t_388a2b3db29f8d 56-74
+packages/ui/components/ui/sonner.tsx
+  s_ea06af048d0601::t_838244dbc52436 18
+  s_ea06af048d0601::t_580806bb643b9b 19
+packages/views/skills/components/skills-page.tsx
+  s_f1f6416922d924::t_9784ddfd50c093 84,190
+  s_f1f6416922d924::t_7c7974b94679d7 118,136-137,146,154,156,783,795,1316,1323
+  s_f1f6416922d924::t_d5a15095b962e7 74,1015-1017
+  s_f1f6416922d924::t_c0fa4af1fb3939 363-388,625-628
+  s_f1f6416922d924::t_6dd26071460a60 94,360-362,389,623-624,629
+  s_ea06af048d0601::t_76aaae7ea0a8b3 35,242,245,248-249,251-252,255,261,264,268,271,277,280,284,287
+  s_f1f6416922d924::t_08ad531271cdd6 109,148,153,170
+  s_ea06af048d0601::t_7b0a706f38a6d9 250
+  s_3052629ee4174f::t_b1d87f793ba3a4 139,141,357-358,823-825,836,838,840,845-847,1284
+packages/views/skills/components/skill-avatar.tsx
+  s_f1f6416922d924::t_6dd26071460a60 1-2,4-9,11-16,18,20-34,42-43
+  s_f1f6416922d924::t_7a572d0c87c87b 3,19,36-41
+  s_446fc5eee2940b::t_8cfbb0635837c5 10,17,35
+apps/docs/content/docs/issues.zh.mdx
+  s_0e59c8aac295d7::t_1afd4201269562 36
+packages/views/skills/components/skill-list-toolbar.tsx
+  s_f1f6416922d924::t_d5a15095b962e7 15,89-90,103,180-181
+apps/docs/content/docs/squads.zh.mdx
+  s_598079438b2cc3::t_ea70e8f40218c5 60,64
+apps/docs/content/docs/skills.zh.mdx
+  s_3052629ee4174f::t_87f85504ee3227 61
+  s_febab4613fe0a1::t_ddd735c8a0f6b3 16
+  s_516d64a584d996::t_8130487f260cda 65
+  s_f1f6416922d924::t_d5a15095b962e7 106-107
+  s_ae60e835b05d4b::t_dd7d869d74b80e 112
+  s_ea06af048d0601::t_1eb4feb5e4a6df 44-45
+  s_febab4613fe0a1::t_a04c8a997be8d8 12-13,17,35,39,60,111
+  s_446fc5eee2940b::t_f3962f0ad13a74 126
+  s_f1f6416922d924::t_6dd26071460a60 108-109
+  s_10ce1a286ca39d::t_b315c093e0bcb7 59
+  s_3052629ee4174f::t_8a3bade1abde04 114
+  s_446fc5eee2940b::t_ea356a255850fe 63
+  s_ea06af048d0601::t_94649bc2c807cc 100
+  s_f1f6416922d924::t_d024905370e973 113
+  s_f1f6416922d924::t_7c7974b94679d7 110
+  s_ea06af048d0601::t_fa36618062ba6f 14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "37b8c3364b2a5c38dbe6b3606ffa8acc75697e9c",
+  "prompts": {},
+  "sessions": {
+    "s_0e59c8aac295d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e5e1-5f5d-73d3-a787-1a12868d8f78",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_10ce1a286ca39d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e69a-cea5-7e71-bb2d-d0cd730e9a45",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_163d7e2383247e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e611-7dd0-75e1-b8a1-8bf2a058e976",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_3052629ee4174f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6a2-5902-7de3-84d0-59b2f55b7799",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_446fc5eee2940b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6f1-f9d7-7190-8482-36f39b539d52",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_516d64a584d996": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e69e-f673-7b71-bf7c-091df485a8c5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_598079438b2cc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6ea-5b9e-71c1-9460-31b3fa4f2445",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_86dabd9366c93e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6e8-d069-7f80-aca8-1565627992b2",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_ae60e835b05d4b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6ae-2a51-7e40-9ddd-12f9af791d3a",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_ea06af048d0601": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6b4-9124-7363-a96f-4bb4cdc078fd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_f1f6416922d924": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6a6-6651-7af1-af64-af71fddfb554",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_fb951889c56cd0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e706-d9fa-7c41-a0e4-1344a85ebd37",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_febab4613fe0a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e71e-9c4d-7e23-ba2a-eb6756492006",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    }
+  }
+}

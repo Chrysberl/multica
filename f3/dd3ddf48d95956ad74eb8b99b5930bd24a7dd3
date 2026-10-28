@@ -1,0 +1,48 @@
+.env.example
+  h_dd9f7e963c6b73 87-88
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 16,125,293,301
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 101,103,113,133
+server/internal/antdingtalk/dingtalk/inbound.go
+  h_dd9f7e963c6b73 76,112-113,150,158,162,168,172,175,209,211,227,287,291,310-318
+server/internal/antdingtalk/dingtalk/inbound_card.go
+  h_dd9f7e963c6b73 1-149
+server/internal/antdingtalk/dingtalk/inbound_card_test.go
+  h_dd9f7e963c6b73 1-162
+server/internal/antdingtalk/dingtalk/inbound_opaque_test.go
+  h_dd9f7e963c6b73 1-101
+server/internal/antdingtalk/dingtalk/inbound_quote.go
+  h_dd9f7e963c6b73 1,11-17,19-21,24-33,36-42,44-49,51-58,61-68,71-104,107-116,118-122,124-128,130-132,134-141,143-148,150-163,165-170,172-175,177-180,182-192,195-208,211-220,222-224,226-233,236-258,261-287,290-323,325-335,337,340-365,367-373,375-394,396
+server/internal/antdingtalk/dingtalk/inbound_quote_aliases_test.go
+  h_dd9f7e963c6b73 1-95
+server/internal/antdingtalk/dingtalk/inbound_quote_author_test.go
+  h_dd9f7e963c6b73 1-103
+server/internal/antdingtalk/dingtalk/inbound_quote_contract_test.go
+  h_dd9f7e963c6b73 1-102
+server/internal/antdingtalk/dingtalk/inbound_quote_router_test.go
+  h_dd9f7e963c6b73 1,5,71-72,81,84-97,103-104,112-113,119-121,124-130,132
+server/internal/antdingtalk/dingtalk/inbound_quote_test.go
+  h_dd9f7e963c6b73 1-41
+server/internal/antdingtalk/dingtalk/media_quote_test.go
+  h_dd9f7e963c6b73 1,8-9,12-19,21-23,26-32,36-54,56-59,61-69,73-93,95-96,98-120,124-128,131-138
+server/internal/antdingtalk/dingtalk/testdata/quoted_bot_channels.json
+  h_dd9f7e963c6b73 1-122
+server/internal/antdingtalk/dingtalk/testdata/quoted_card_link_group.json
+  h_dd9f7e963c6b73 1-68
+server/internal/antdingtalk/dingtalk/testdata/quoted_card_link_private.json
+  h_dd9f7e963c6b73 1-60
+server/internal/antdingtalk/dingtalk/testdata/quoted_interactive_card.json
+  h_dd9f7e963c6b73 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f3dd3ddf48d95956ad74eb8b99b5930bd24a7dd3",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+apps/docs/content/docs/squads.mdx
+  s_19232f9256cfad::t_ba3274c20dc44b 171,224-240
+apps/docs/content/docs/squads.zh.mdx
+  s_19232f9256cfad::t_165a9f9067c943 184,237-253
+docs/workflow-design-philosophy.md
+  s_19232f9256cfad::t_5d51476be4396a 166-169
+docs/workflow-skill-source-map.md
+  s_19232f9256cfad::t_f78f97f19b0f81 16
+e2e/workflow-inputs.spec.ts
+  s_19232f9256cfad::t_c1392873a5ab75 1-189
+packages/core/workflows/source.test.ts
+  s_19232f9256cfad::t_0125116b9eae2e 70
+packages/views/workflows/components/workflow-editor.test.tsx
+  s_19232f9256cfad::t_49014dd0d323d7 167
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_19232f9256cfad::t_25b3e21cdd21d7 15-16
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  s_19232f9256cfad::t_e370e24cc406f6 28-31,36,56-65,67-68
+server/internal/service/workflow_def.go
+  s_19232f9256cfad::t_04c735a49e34fd 47-50,60-101,609-632,1060-1063,1075,1084,1089-1094
+server/internal/service/workflow_def_test.go
+  s_19232f9256cfad::t_fa8a169906591e 480-508,771,773
+server/internal/service/workflow_source_convert.go
+  s_19232f9256cfad::t_9cd3bd5c67cc6a 74-98
+server/internal/service/workflow_v2_context.go
+  s_19232f9256cfad::t_e47a00af0b3178 35-36,47-85,134-150,309,320-321,327
+server/internal/service/workflow_v2_context_test.go
+  s_19232f9256cfad::t_d259d12fe40168 99,106-129
+server/internal/service/workflow_v2_execute.go
+  s_19232f9256cfad::t_0f82021805dd0e 15,55,109-121,145,254-279,285-298
+server/internal/service/workflow_v2_execute_test.go
+  s_19232f9256cfad::t_109989e776bf9d 132-183
+server/pkg/db/generated/workflow_run.sql.go
+  s_19232f9256cfad::t_32ece38e7fb027 302,308-311,317-331,334,345-346
+server/pkg/db/queries/workflow_run.sql
+  s_19232f9256cfad::t_b5ae9a05a771ca 47,50,56-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "3948e6cb741cb575e671eecc5a39304e7ca8f2c4",
+  "prompts": {},
+  "sessions": {
+    "s_19232f9256cfad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0cda9-11f2-7520-86da-bb573746ac6c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    }
+  }
+}

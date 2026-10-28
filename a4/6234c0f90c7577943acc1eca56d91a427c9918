@@ -1,0 +1,54 @@
+apps/docs/content/docs/agents.mdx
+  h_cee4b617ddf76c 147-148,159
+apps/docs/content/docs/agents.zh.mdx
+  h_cee4b617ddf76c 151-152,163
+apps/docs/content/docs/squads.mdx
+  h_cee4b617ddf76c 72
+apps/docs/content/docs/squads.zh.mdx
+  h_cee4b617ddf76c 72
+packages/core/api/client.ts
+  h_cee4b617ddf76c 6081,6084
+packages/core/api/market-managed.test.ts
+  h_cee4b617ddf76c 47-59
+packages/views/locales/en/market.json
+  h_cee4b617ddf76c 180-181
+packages/views/locales/zh-Hans/market.json
+  h_cee4b617ddf76c 180-181
+packages/views/market/market-detail-page.tsx
+  h_cee4b617ddf76c 1538-1544
+packages/views/market/market-install-dialog.test.ts
+  h_cee4b617ddf76c 25-34,37,39-45
+packages/views/market/market-install-dialog.tsx
+  h_cee4b617ddf76c 121-122,900
+packages/views/market/market-page.tsx
+  h_cee4b617ddf76c 7,117-119
+packages/views/market/personal-market-agent-dialog.render.test.tsx
+  h_cee4b617ddf76c 139-155
+packages/views/market/personal-market-agent-dialog.tsx
+  h_cee4b617ddf76c 476-482,881-886
+server/internal/handler/market.go
+  h_cee4b617ddf76c 407-413,423,897-902,1773,1781
+server/internal/handler/market_agent_restore.go
+  h_cee4b617ddf76c 13,18,21,24,29,34,43,57,63,68,71,74,78,81,86,96,105,109,115,118,122,127,133,140,144,153
+server/internal/handler/market_agent_restore_test.go
+  h_cee4b617ddf76c 24,41-42,83,85-89,137-154,158,166,175,178-181
+server/internal/handler/market_personal_publication_test.go
+  h_cee4b617ddf76c 129-201
+server/internal/handler/market_unit_test.go
+  h_cee4b617ddf76c 1523
+server/pkg/db/generated/market.sql.go
+  h_cee4b617ddf76c 741-785,1846-1848,1868,1909,2239,2241-2257
+server/pkg/db/queries/market.sql
+  h_cee4b617ddf76c 87,233-245,429,431-447
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a46234c0f90c7577943acc1eca56d91a427c9918",
+  "prompts": {},
+  "humans": {
+    "h_cee4b617ddf76c": {
+      "author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

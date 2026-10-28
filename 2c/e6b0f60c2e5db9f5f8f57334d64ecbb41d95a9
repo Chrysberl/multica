@@ -1,0 +1,34 @@
+server/cmd/server/autopilot_failure_monitor.go
+  h_d9dee50117b31f 137,152-155
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 2112-2120,2198-2207,2264-2271,2702-2715,2819-2823
+server/internal/handler/autopilot_continuity_test.go
+  h_d9dee50117b31f 5,9,130-195
+server/internal/service/autopilot.go
+  h_d9dee50117b31f 1826,1838
+server/internal/service/autopilot_admission_consistency_test.go
+  h_d9dee50117b31f 1-154
+server/internal/service/autopilot_continuity.go
+  h_d9dee50117b31f 72-81
+server/internal/service/autopilot_quota.go
+  h_d9dee50117b31f 109-110,122,132,230,433-443
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 2455-2468,2471-2492,2497,2499
+server/pkg/db/generated/autopilot_continuity.sql.go
+  h_d9dee50117b31f 356-393
+server/pkg/db/queries/autopilot.sql
+  h_d9dee50117b31f 819-832
+server/pkg/db/queries/autopilot_continuity.sql
+  h_d9dee50117b31f 58-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2ce6b0f60c2e5db9f5f8f57334d64ecbb41d95a9",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

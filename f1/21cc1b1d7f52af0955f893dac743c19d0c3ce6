@@ -1,0 +1,84 @@
+apps/docs/content/docs/agents-create.mdx
+  h_d9dee50117b31f 47,99,191
+apps/docs/content/docs/agents-create.zh.mdx
+  h_d9dee50117b31f 47,99,189
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_d9dee50117b31f 6,8-10,311-312
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_d9dee50117b31f 6-8,12,312-313
+docs/references/default-runtime-source-map.md
+  h_d9dee50117b31f 5,15
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_d9dee50117b31f 32-34,208-209,211
+packages/views/agents/components/agent-detail-inspector.tsx
+  h_d9dee50117b31f 83
+packages/views/agents/components/create-agent-dialog.test.tsx
+  h_d9dee50117b31f 181,186-187,189
+packages/views/agents/components/create-agent-dialog.tsx
+  h_d9dee50117b31f 4,175,412-415
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  h_d9dee50117b31f 39,57,113-115
+packages/views/agents/create/agent-configuration-panel.tsx
+  h_d9dee50117b31f 36,88,208
+packages/views/agents/create/use-create-agent-form.test.tsx
+  h_d9dee50117b31f 21,28
+packages/views/agents/create/use-create-agent-form.ts
+  h_d9dee50117b31f 20,156
+packages/views/agents/create/use-create-agent-submit.test.tsx
+  h_d9dee50117b31f 127,135-136
+packages/views/autopilots/components/antcode-mark.tsx
+  h_d9dee50117b31f 1-17
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_d9dee50117b31f 83,409,797
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 61,1410
+packages/views/settings/components/labs-tab.test.tsx
+  h_d9dee50117b31f 99-100,102,126
+server/internal/antdingtalk/dingtalk/group_card.go
+  h_d9dee50117b31f 121
+server/internal/antdingtalk/dingtalk/group_card_test.go
+  h_d9dee50117b31f 13,53-55,60
+server/internal/antdingtalk/dingtalk/outbound.go
+  h_d9dee50117b31f 146
+server/internal/antdingtalk/dingtalk/outbound_test.go
+  h_d9dee50117b31f 10,169,192-194,212
+server/internal/antdingtalk/notification_test.go
+  h_d9dee50117b31f 130,151-153,159
+server/internal/daemon/execenv/execenv_test.go
+  h_d9dee50117b31f 6722
+server/internal/daemon/execenv/windows_envroot_exceptions.go
+  h_d9dee50117b31f 17,21
+server/internal/daemon/execenv/windows_envroot_exceptions_test.go
+  h_d9dee50117b31f 22,34,37-51,54,57-58,61,63,70-73,124
+server/internal/handler/agent.go
+  h_d9dee50117b31f 1573,2128
+server/internal/handler/dingtalk_project_notification.go
+  h_d9dee50117b31f 30,449,495,499,791
+server/internal/handler/dingtalk_project_notification_test.go
+  h_d9dee50117b31f 163-182,184-207
+server/internal/handler/runtime_default.go
+  h_d9dee50117b31f 13
+server/internal/handler/runtime_default_test.go
+  h_d9dee50117b31f 62,86,246,248-254,263,266,269
+server/internal/handler/runtime_labs_test.go
+  h_d9dee50117b31f 16,26,29,32-36,38-44,109,112-114,125,161-162,241,271-287
+server/internal/handler/workspace_labs.go
+  h_d9dee50117b31f 16-17,145
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_d9dee50117b31f 35,42,53,63
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_d9dee50117b31f 91-92
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_d9dee50117b31f 118-120,130,142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f121cc1b1d7f52af0955f893dac743c19d0c3ce6",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

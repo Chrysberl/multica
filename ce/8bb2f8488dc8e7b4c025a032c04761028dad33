@@ -1,0 +1,61 @@
+docs/design-docs/active/2026-08-05-antskill-intranet-download.md
+  s_2c9937ccf62d7c::t_1016a9aadbdd1e 11-12,15-17
+apps/docs/content/docs/tasks.mdx
+  s_2c9937ccf62d7c::t_0954014a420c8f 88-89
+packages/views/issues/components/issue-agent-header-chip.tsx
+  s_2c9937ccf62d7c::t_8edffaaa6b0c1d 106
+apps/docs/content/docs/tasks.zh.mdx
+  s_2c9937ccf62d7c::t_0954014a420c8f 84-85
+server/internal/handler/skill_refresh.go
+  s_2c9937ccf62d7c::t_374cb9c7384801 22,65-66,98-99,164
+  s_2c9937ccf62d7c::t_1016a9aadbdd1e 77-82
+apps/docs/content/docs/skills.zh.mdx
+  s_2c9937ccf62d7c::t_893bad9a1bfdb0 49
+packages/views/skills/components/refresh-skill-dialog.test.tsx
+  s_2c9937ccf62d7c::t_7c6349f1645672 76-86
+packages/views/skills/lib/origin.ts
+  s_2c9937ccf62d7c::t_374cb9c7384801 43-46,60-69
+packages/views/skills/components/refresh-skill-dialog.tsx
+  s_2c9937ccf62d7c::t_374cb9c7384801 36
+packages/views/locales/zh-Hans/skills.json
+  s_2c9937ccf62d7c::t_374cb9c7384801 174
+server/internal/handler/skill_refresh_test.go
+  s_2c9937ccf62d7c::t_7c6349f1645672 5-6,430,444,471,483-535
+  s_2c9937ccf62d7c::t_311fa066ea5a5a 424-426
+  s_2c9937ccf62d7c::t_e95c0a8a5da624 427,436-443
+  s_2c9937ccf62d7c::t_93d8b0b0bdbd7d 445-446,536
+apps/docs/content/docs/skills.mdx
+  s_2c9937ccf62d7c::t_893bad9a1bfdb0 51
+packages/views/skills/lib/origin.test.ts
+  s_2c9937ccf62d7c::t_7c6349f1645672 3,23-33,35,37,39,41-44,104-113
+  s_2c9937ccf62d7c::t_3058618eb2c435 34,36,38,40
+  s_2c9937ccf62d7c::t_1016a9aadbdd1e 62-64,68-73
+  s_2c9937ccf62d7c::t_c4053ee4e187e9 114
+packages/views/issues/components/issue-agent-header-chip.test.tsx
+  s_2c9937ccf62d7c::t_931e54210e677c 260-262
+  s_2c9937ccf62d7c::t_064bf48246170a 104,108,111,251-259
+  s_2c9937ccf62d7c::t_1b43f1c2041df7 263-264
+server/internal/service/builtin_skills/multica-skill-importing/SKILL.md
+  s_2c9937ccf62d7c::t_893bad9a1bfdb0 261-263
+server/internal/service/builtin_skills/multica-skill-importing/references/skill-importing-source-map.md
+  s_2c9937ccf62d7c::t_893bad9a1bfdb0 151
+  s_2c9937ccf62d7c::t_143ea50df522fa 148-149,152,154-155
+packages/views/locales/en/skills.json
+  s_2c9937ccf62d7c::t_374cb9c7384801 183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ce8bb2f8488dc8e7b4c025a032c04761028dad33",
+  "prompts": {},
+  "sessions": {
+    "s_2c9937ccf62d7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07b1d-4529-7ec3-8c0e-15ccf4a29517",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

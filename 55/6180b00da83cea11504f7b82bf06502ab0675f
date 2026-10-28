@@ -1,0 +1,20 @@
+server/internal/daemon/pool_worker.go
+  h_33a1bf155b9880 212-218
+server/internal/daemon/pool_worker_test.go
+  h_33a1bf155b9880 4,92-131
+server/internal/middleware/runtime_pool_worker.go
+  h_33a1bf155b9880 5,9,42-46
+server/internal/middleware/runtime_pool_worker_test.go
+  h_33a1bf155b9880 4-6,9,11-15,18-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "556180b00da83cea11504f7b82bf06502ab0675f",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
