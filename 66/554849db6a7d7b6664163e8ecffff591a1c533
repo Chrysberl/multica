@@ -1,0 +1,38 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 611-622
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 490-497
+server/internal/handler/runtime_pool_dispatch.go
+  h_33a1bf155b9880 27
+server/internal/handler/runtime_pool_dispatch_safety_test.go
+  h_33a1bf155b9880 1-306
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 28
+server/internal/service/builtin_skills/multica-platform/references/runtime-pools-source-map.md
+  h_33a1bf155b9880 28
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 203-209
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 175,232-234,321-323,348-350,389-395,416-449
+server/internal/service/task.go
+  h_33a1bf155b9880 3671-3674,3720-3721,3803-3833,3871-3872,3907,3939-3941,3949
+server/pkg/db/generated/agent.sql.go
+  h_33a1bf155b9880 1692-1695,1713,1762-1763,1782-1783,9613-9616,9618,9636,9648-9649,9663-9664
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  h_33a1bf155b9880 15-25,28-41,92,154-168,173
+server/pkg/db/queries/agent.sql
+  h_33a1bf155b9880 1129-1132,1266-1269
+server/pkg/db/queries/runtime_pool_launch.sql
+  h_33a1bf155b9880 9-23,28,42-52,63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "66554849db6a7d7b6664163e8ecffff591a1c533",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
