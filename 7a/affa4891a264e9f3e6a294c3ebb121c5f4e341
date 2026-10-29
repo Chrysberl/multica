@@ -1,0 +1,71 @@
+apps/docs/content/docs/cli.mdx
+  s_1ad7a1e8d11e84::t_5fa03358438a64 171-187,381
+apps/docs/content/docs/cli.zh.mdx
+  s_1ad7a1e8d11e84::t_84d629a47aa30c 167-183,352
+apps/docs/content/docs/issues.mdx
+  s_1ad7a1e8d11e84::t_7ae952639194cd 188-189
+apps/docs/content/docs/issues.zh.mdx
+  s_1ad7a1e8d11e84::t_47e9d8c6497f53 191-192
+docs/workflow-skill-source-map.md
+  s_1ad7a1e8d11e84::t_b4d134445d1b07 15
+e2e/iframe-external-link-bridge.spec.ts
+  s_1ad7a1e8d11e84::t_cc5c553a989f30 1-69
+packages/views/attachments/attachment-preview-page.test.tsx
+  s_1ad7a1e8d11e84::t_a35603fd71e9a1 1,132,140,159
+packages/views/attachments/attachment-preview-page.tsx
+  s_1ad7a1e8d11e84::t_ac2f7349358437 42,142,146,148-149
+packages/views/editor/attachment-preview-modal.test.tsx
+  s_1ad7a1e8d11e84::t_286e48fe073e4a 1,363-364,366,385,410
+packages/views/editor/code-block-iframe.test.tsx
+  s_1ad7a1e8d11e84::t_3c9bc3438b3f36 1-80
+packages/views/editor/code-block-iframe.tsx
+  s_1ad7a1e8d11e84::t_db3ace8a53e524 16-17,25,27-28,52-72,75,80
+packages/views/editor/extensions/code-block-view.test.tsx
+  s_1ad7a1e8d11e84::t_895c56420ea574 23-24
+packages/views/editor/utils/iframe-external-link-bridge.ts
+  s_1ad7a1e8d11e84::t_07cc0e248d4884 1-38
+server/cmd/multica/cmd_issue.go
+  s_1ad7a1e8d11e84::t_ba6099fc0d9b14 709-710,2612-2615,2636-2638,2771
+server/cmd/multica/cmd_issue_comment_steer.go
+  s_1ad7a1e8d11e84::t_b70a4259c7357c 1-136
+server/cmd/multica/cmd_issue_comment_steer_test.go
+  s_1ad7a1e8d11e84::t_6423440537c20f 1-211
+server/cmd/multica/cmd_issue_test.go
+  s_1ad7a1e8d11e84::t_2450f0ad0157cf 564-565
+server/cmd/server/comment_steer_integration_test.go
+  s_1ad7a1e8d11e84::t_fd698b310a9045 1-43
+server/cmd/server/router.go
+  s_1ad7a1e8d11e84::t_dcc3a42fa6eab0 2427
+server/internal/handler/comment.go
+  s_1ad7a1e8d11e84::t_83234b7ecef20d 663,669,1504-1506,1850-1853,1995-2002,2119,2185-2190
+server/internal/handler/comment_steer.go
+  s_1ad7a1e8d11e84::t_74adc4191ebd0e 1-104
+server/internal/handler/comment_steer_auto_test.go
+  s_1ad7a1e8d11e84::t_015e370d4e273a 1-274
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_1ad7a1e8d11e84::t_a681f95410c912 26
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_1ad7a1e8d11e84::t_96be4cab557595 15-22
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_1ad7a1e8d11e84::t_052da21fe5e3f9 350-379
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_1ad7a1e8d11e84::t_e718670b1c21d5 15
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_1ad7a1e8d11e84::t_ede8c0e9431741 67-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7aaffa4891a264e9f3e6a294c3ebb121c5f4e341",
+  "prompts": {},
+  "sessions": {
+    "s_1ad7a1e8d11e84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18052-95d8-74e3-9d66-30090e6a4cfa",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
