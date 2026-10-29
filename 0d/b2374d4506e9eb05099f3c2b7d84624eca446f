@@ -1,0 +1,16 @@
+server/cmd/multica/cmd_autopilot_dima.go
+  h_33a1bf155b9880 253-255
+server/cmd/multica/cmd_autopilot_dima_test.go
+  h_33a1bf155b9880 24-25,33,44-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0db2374d4506e9eb05099f3c2b7d84624eca446f",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+server/internal/handler/comment_steer_auto_test.go
+  s_9e3ff5560de7c9::t_97e1118496c4e3 60-98
+server/internal/handler/comment.go
+  s_9e3ff5560de7c9::t_185e73c5c5ab78 663,669
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4cb4054c732c48be823a61ca1cd6b901e1c42385",
+  "prompts": {},
+  "sessions": {
+    "s_9e3ff5560de7c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18603-6201-78b2-a666-972c05596085",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}
