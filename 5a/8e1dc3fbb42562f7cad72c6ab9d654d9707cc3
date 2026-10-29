@@ -1,0 +1,42 @@
+server/migrations/ant_20261029_001_run_only_notification_issue_nullable.up.sql
+  s_3299a3e5913b13::t_c6e8c7033f6405 1-2
+server/pkg/db/queries/dingtalk_issue_notification.sql
+  s_3299a3e5913b13::t_3a9d25538cff27 72-91
+server/migrations/ant_20261029_002_run_only_notification_delivery_uidx.down.sql
+  s_3299a3e5913b13::t_c6e8c7033f6405 1
+server/migrations/ant_20261029_002_run_only_notification_delivery_uidx.up.sql
+  s_3299a3e5913b13::t_c6e8c7033f6405 1-3
+server/migrations/ant_20261029_001_run_only_notification_issue_nullable.down.sql
+  s_3299a3e5913b13::t_c6e8c7033f6405 1-2
+server/internal/handler/dingtalk_project_notification.go
+  s_3299a3e5913b13::t_65217ae07cd253 407-413,415-416,455-457,459-462,467
+  s_3299a3e5913b13::t_8397c89e25f8f4 348,356,398
+  s_3299a3e5913b13::t_c6ce39f10b307f 414
+  s_3299a3e5913b13::t_224c7ae86b51f5 766-780
+  s_3299a3e5913b13::t_be9c630ae51e4d 347
+  s_3299a3e5913b13::t_86cd862d5e66a3 345,349-355,357-376,378-397,399-401
+  s_3299a3e5913b13::t_00fd7a34b173d0 458
+  s_3299a3e5913b13::t_0fe09972fa90b6 565-575
+  s_3299a3e5913b13::t_ee9ffc54dcff09 674-679
+server/internal/handler/dingtalk_project_notification_test.go
+  s_3299a3e5913b13::t_09965970037835 90,110,157,369
+  s_3299a3e5913b13::t_c0309c6f7380fc 214-338
+server/pkg/db/generated/dingtalk_issue_notification.sql.go
+  s_3299a3e5913b13::t_accfd03785a4af 420-492
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5a8e1dc3fbb42562f7cad72c6ab9d654d9707cc3",
+  "prompts": {},
+  "sessions": {
+    "s_3299a3e5913b13": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186b5-bac5-75e0-a1b1-f48fae2b8ae3",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
