@@ -1,0 +1,52 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 78
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 63
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  h_33a1bf155b9880 34,38,53,57,76,79-81,94,118-125
+packages/views/agents/components/runtime-routing-settings.tsx
+  h_33a1bf155b9880 9,27-32,44,46-48,74,88,98,101-117
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  h_33a1bf155b9880 49,61
+packages/views/agents/create/pool-runtime-fields.tsx
+  h_33a1bf155b9880 27,49,53,78
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 458,461,463-467,545,547,553,555-556,559,561,567-569
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 643,645-646,648,651,683,721,740-744
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 1957-1962,1993,1999-2001,2035-2037
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 448,451,453-457,534,536,542,544-545,548,550,556-558
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 624,626-627,629,632,664,681,692,701,705,720-726
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 1946-1951,1979,1985-1987,2021-2023
+packages/views/runtime-pools/pool-capacity.tsx
+  h_33a1bf155b9880 28,33
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  h_33a1bf155b9880 10,25,68-102
+packages/views/runtime-pools/pool-execution-config.tsx
+  h_33a1bf155b9880 8,12,15,18-59,63,68,70-71,74-87,130,133-138
+packages/views/runtime-pools/pool-quota-fields.tsx
+  h_33a1bf155b9880 1-97
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_33a1bf155b9880 62-64,66-68,70-71,73,133,139
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 118-121,129-141,170-181
+packages/views/runtime-pools/pool-settings.tsx
+  h_33a1bf155b9880 21,126-132,260,270-275,277-278,314-315,318-320,326,336-349
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  h_33a1bf155b9880 77-78,94-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fce444d7da4c6c89cdf563c358f445e5b719dc37",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
