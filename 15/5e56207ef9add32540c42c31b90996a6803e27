@@ -1,0 +1,31 @@
+apps/docs/content/docs/squads.mdx
+  s_d860ac0b32959b::t_5f5e99a0186097 305
+packages/views/workflows/components/workflow-dag-board.test.tsx
+  s_d860ac0b32959b::t_97cfbda61501c0 170,180-181,194-196
+  s_d860ac0b32959b::t_48c7281018faf5 199-206
+  s_d860ac0b32959b::t_6898ac9e607dec 8,68-86,182-193,197
+  s_d860ac0b32959b::t_045815cf66a8be 198
+apps/docs/content/docs/squads.zh.mdx
+  s_d860ac0b32959b::t_5f5e99a0186097 308
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_d860ac0b32959b::t_6898ac9e607dec 128
+packages/views/workflows/components/workflow-dag-board.tsx
+  s_d860ac0b32959b::t_17bf4eee0d46f5 241-244,444
+  s_d860ac0b32959b::t_6898ac9e607dec 64-65,69-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "155e56207ef9add32540c42c31b90996a6803e27",
+  "prompts": {},
+  "sessions": {
+    "s_d860ac0b32959b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a162c3-7aee-7721-b1d5-b6143921ec16",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

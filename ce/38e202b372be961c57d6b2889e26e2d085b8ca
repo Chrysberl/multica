@@ -1,0 +1,32 @@
+apps/docs/content/docs/squads.mdx
+  h_9bd5a639df3eb2 324
+apps/docs/content/docs/squads.zh.mdx
+  h_9bd5a639df3eb2 327
+e2e/workflow-run-controls.spec.ts
+  h_9bd5a639df3eb2 56-79
+packages/core/modals/store.ts
+  h_9bd5a639df3eb2 16
+packages/views/issues/actions/__tests__/use-issue-actions.test.tsx
+  h_9bd5a639df3eb2 47-58,165-167,182-243
+packages/views/issues/actions/use-issue-actions.ts
+  h_9bd5a639df3eb2 4-5,14,72-73,75-77,89-125,127-150,152,154
+packages/views/issues/components/issue-detail.tsx
+  h_9bd5a639df3eb2 3756
+packages/views/modals/registry.tsx
+  h_9bd5a639df3eb2 13,65-69
+packages/views/modals/workflow-status-change.test.tsx
+  h_9bd5a639df3eb2 1-45
+packages/views/modals/workflow-status-change.tsx
+  h_9bd5a639df3eb2 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ce38e202b372be961c57d6b2889e26e2d085b8ca",
+  "prompts": {},
+  "humans": {
+    "h_9bd5a639df3eb2": {
+      "author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}
