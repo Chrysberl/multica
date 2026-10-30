@@ -1,0 +1,22 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 31
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 30
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 674-676
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 657-659
+packages/views/runtime-pools/pool-capacity.tsx
+  h_33a1bf155b9880 22-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "44edc1f881f51f54d928b3bac24bbf682b6342b0",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

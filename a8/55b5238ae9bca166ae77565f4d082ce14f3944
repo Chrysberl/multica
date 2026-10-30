@@ -1,0 +1,87 @@
+server/pkg/db/queries/autopilot_usage.sql
+  s_c705677de3556b::t_05d83f613d4953 1-5,10-15,17-20,22-24,28-53,55-67
+  s_c705677de3556b::t_a11a31df7d4df5 6-9,16,21,25-27,68-71
+  s_c705677de3556b::t_f38232ff0e5b7c 54
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_c705677de3556b::t_e9a144d54cb64b 18,222,243,1282
+packages/core/api/client.ts
+  s_c705677de3556b::t_8a16f6fbee83c5 173,5585,5587
+  s_c705677de3556b::t_ff43410958dacf 409-410,5579-5584,5586,5588-5589
+server/cmd/server/router.go
+  s_c705677de3556b::t_ff43410958dacf 2544
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_c705677de3556b::t_e3c75b4824e1ec 6-29
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  s_c705677de3556b::t_e3c75b4824e1ec 1-8
+packages/views/locales/zh-Hans/autopilots.json
+  s_c705677de3556b::t_e9a144d54cb64b 2-23
+packages/views/locales/en/autopilots.json
+  s_c705677de3556b::t_e9a144d54cb64b 2-23
+apps/docs/content/docs/autopilots.mdx
+  s_c705677de3556b::t_e9a144d54cb64b 18-27
+packages/core/types/autopilot.ts
+  s_c705677de3556b::t_ff43410958dacf 356-375,377
+packages/core/types/index.ts
+  s_c705677de3556b::t_ff43410958dacf 348
+packages/core/autopilots/queries.ts
+  s_c705677de3556b::t_ff43410958dacf 12-13,54-64
+server/internal/handler/autopilot_usage_test.go
+  s_c705677de3556b::t_ca0389084e9d63 53-55,80
+  s_c705677de3556b::t_f2193bed0fa746 159-208
+  s_c705677de3556b::t_8ff2abebf8910c 1-51,57-79,81-123,127-132,145-158
+  s_c705677de3556b::t_cee64b57779eb1 52
+  s_c705677de3556b::t_769f16b677ccd6 56
+  s_c705677de3556b::t_a11a31df7d4df5 133-144
+  s_c705677de3556b::t_6e41214a9e00a7 124-126
+server/pkg/db/generated/autopilot_usage.sql.go
+  s_c705677de3556b::t_d850cb16c517d8 64-92
+  s_c705677de3556b::t_e9e643e45904df 1-63,93-153
+packages/core/api/autopilot-token-usage.test.ts
+  s_c705677de3556b::t_0a1648878cbf0a 1-22,30-49
+  s_c705677de3556b::t_8a16f6fbee83c5 23-29
+specs/ad-440/PRODUCT.md
+  s_c705677de3556b::t_05d83f613d4953 1-14
+specs/ad-440/TECH.md
+  s_c705677de3556b::t_05d83f613d4953 1-9,13-25
+  s_c705677de3556b::t_f2193bed0fa746 12
+  s_c705677de3556b::t_a11a31df7d4df5 10
+  s_c705677de3556b::t_ca0389084e9d63 11
+server/internal/handler/autopilot.go
+  s_c705677de3556b::t_013f65af409984 209-213
+  s_c705677de3556b::t_ff43410958dacf 3093-3100,3105-3106,3114
+  s_c705677de3556b::t_f2193bed0fa746 3101-3104
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_c705677de3556b::t_e3c75b4824e1ec 30
+apps/docs/content/docs/autopilots.zh.mdx
+  s_c705677de3556b::t_e9a144d54cb64b 18-27
+packages/core/api/schemas.ts
+  s_c705677de3556b::t_ff43410958dacf 3527-3546,3554,3571-3574
+  s_c705677de3556b::t_72d162181339a2 3525-3526
+  s_c705677de3556b::t_2bc80e1e75d270 3575
+packages/views/autopilots/components/autopilot-token-usage.test.tsx
+  s_c705677de3556b::t_cdbf31b4a590ed 11-12,94,101
+  s_c705677de3556b::t_0a1648878cbf0a 1-10,13-93,95-100,102-103
+server/internal/handler/autopilot_usage.go
+  s_c705677de3556b::t_013f65af409984 68
+  s_c705677de3556b::t_a11a31df7d4df5 54,57,107
+  s_c705677de3556b::t_ff43410958dacf 1-53,55-56,58-67,69-106,108-115
+packages/views/autopilots/components/autopilot-token-usage.tsx
+  s_c705677de3556b::t_e9a144d54cb64b 1-13,17-106
+  s_c705677de3556b::t_cdbf31b4a590ed 14-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a855b5238ae9bca166ae77565f4d082ce14f3944",
+  "prompts": {},
+  "sessions": {
+    "s_c705677de3556b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a181c9-724a-7880-a334-5dcd8998f592",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

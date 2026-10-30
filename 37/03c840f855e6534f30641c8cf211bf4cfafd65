@@ -1,0 +1,28 @@
+packages/core/agents/draft.test.ts
+  h_33a1bf155b9880 384,386-388
+packages/core/api/runtime-pool-schema.test.ts
+  h_33a1bf155b9880 33,35-37,46-47
+packages/core/api/runtime-pool-schema.ts
+  h_33a1bf155b9880 63
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  h_33a1bf155b9880 12
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  h_33a1bf155b9880 25,73
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 32
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 17
+packages/views/settings/components/settings-page.test.tsx
+  h_33a1bf155b9880 478-482,484-485,487
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3703c840f855e6534f30641c8cf211bf4cfafd65",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
