@@ -1,6 +1,7 @@
 packages/views/settings/components/dingtalk-tab.test.tsx
   s_4fd687774a0ae0::t_033e3ea9b0c818 1332
   s_4fd687774a0ae0::t_10193b5433f8d6 1205,1215,1335-1337,1354,1362,1405,1413
+  s_4fd687774a0ae0::t_7c0e5e09267aac 1214,1353
 packages/views/locales/zh-Hans/settings.json
   s_4fd687774a0ae0::t_3d901c5113093b 1118-1122,1132
 server/internal/antdingtalk/notification.go
