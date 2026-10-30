@@ -1,0 +1,18 @@
+scripts/pool-worker-bootstrap.sh
+  h_33a1bf155b9880 57,67
+scripts/pool-worker-bootstrap.test.sh
+  h_33a1bf155b9880 63-67
+server/migrations/ant_20261030_001_pool_mount_contract.up.sql
+  h_33a1bf155b9880 122,132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "03f4ece2607639d6a3d62eb272fe62f8e23f990d",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+server/internal/service/runtime_pool_dispatcher_test.go
+  s_2328bb477f0aa2::t_7bb0085fdd49f5 48-67
+server/internal/service/runtime_pool_dispatcher.go
+  s_2328bb477f0aa2::t_8d0c880ebfa77e 130-133,169-179
+  s_2328bb477f0aa2::t_318812b9ee0124 180-181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fb813ce9de2065c15dd08c5a0f2c8a5663892e6c",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+packages/views/settings/components/dingtalk-tab.test.tsx
+  s_4fd687774a0ae0::t_033e3ea9b0c818 718
+  s_4fd687774a0ae0::t_10193b5433f8d6 594,603,721-723,739,747,789,797
+packages/views/locales/zh-Hans/settings.json
+  s_4fd687774a0ae0::t_3d901c5113093b 931-935,945
+server/internal/antdingtalk/notification.go
+  s_4fd687774a0ae0::t_606fc96cb7a91e 83-85
+server/internal/antdingtalk/notification_test.go
+  s_4fd687774a0ae0::t_606fc96cb7a91e 96-102
+packages/core/types/dingtalk.ts
+  s_4fd687774a0ae0::t_606fc96cb7a91e 154,165
+packages/views/settings/components/dingtalk-tab.tsx
+  s_4fd687774a0ae0::t_1ec19e8cea9178 765-767
+  s_4fd687774a0ae0::t_6ff29c72e32b15 61,305,585,589-592,602,713,779-784,890-892,902,907-911
+packages/views/locales/en/settings.json
+  s_4fd687774a0ae0::t_3d901c5113093b 935-939,949
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5fb7171e062a031395287664cef4a22c5cb9c7f6",
+  "prompts": {},
+  "sessions": {
+    "s_4fd687774a0ae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18ae5-908c-75a3-96c3-bad45b7cee39",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
