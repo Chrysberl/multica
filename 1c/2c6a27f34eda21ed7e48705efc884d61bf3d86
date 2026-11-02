@@ -1,0 +1,948 @@
+.aci/stable-deploy.yml
+  h_9bd5a639df3eb2 4,24,36
+apps/desktop/src/renderer/src/components/workspace-route-layout.test.tsx
+  h_9bd5a639df3eb2 3,16,23,29-32,105-110,128,149,173-174,183-217
+apps/desktop/src/renderer/src/components/workspace-route-layout.tsx
+  h_9bd5a639df3eb2 15,76,86,90,92,96-98,198-207
+apps/docs/content/docs/agents-create.mdx
+  h_9bd5a639df3eb2 47,99,101
+apps/docs/content/docs/agents-create.zh.mdx
+  h_9bd5a639df3eb2 47,99,101
+apps/docs/content/docs/agents.mdx
+  h_9bd5a639df3eb2 25,38-39
+apps/docs/content/docs/agents.zh.mdx
+  h_9bd5a639df3eb2 31,44-45,172
+apps/docs/content/docs/autopilots.mdx
+  h_9bd5a639df3eb2 79
+apps/docs/content/docs/autopilots.zh.mdx
+  h_9bd5a639df3eb2 59
+apps/docs/content/docs/cli.mdx
+  h_9bd5a639df3eb2 171-187,252-257,381
+apps/docs/content/docs/cli.zh.mdx
+  h_9bd5a639df3eb2 167-183,233-236,352
+apps/docs/content/docs/comments.mdx
+  h_9bd5a639df3eb2 18-19
+apps/docs/content/docs/comments.zh.mdx
+  h_9bd5a639df3eb2 18-19
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_9bd5a639df3eb2 26,30,32
+apps/docs/content/docs/developers/architecture.mdx
+  h_9bd5a639df3eb2 134-152
+apps/docs/content/docs/developers/architecture.zh.mdx
+  h_9bd5a639df3eb2 134-147
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_9bd5a639df3eb2 93,189,261
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_9bd5a639df3eb2 87,209,289
+apps/docs/content/docs/issues.mdx
+  h_9bd5a639df3eb2 59,190-191
+apps/docs/content/docs/issues.zh.mdx
+  h_9bd5a639df3eb2 54,56,60,193-194
+apps/docs/content/docs/meta.json
+  h_9bd5a639df3eb2 36
+apps/docs/content/docs/meta.zh.json
+  h_9bd5a639df3eb2 37
+apps/docs/content/docs/runtime-pools.mdx
+  h_9bd5a639df3eb2 1-799
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_9bd5a639df3eb2 1-652
+apps/docs/content/docs/tasks.mdx
+  h_9bd5a639df3eb2 131,139,148-149,155-158
+apps/docs/content/docs/tasks.zh.mdx
+  h_9bd5a639df3eb2 168,176,185-186,192-195
+apps/web/app/[workspaceSlug]/layout.test.tsx
+  h_9bd5a639df3eb2 2,10,15-16,47-62,137-138,144,154-184
+apps/web/app/[workspaceSlug]/layout.tsx
+  h_9bd5a639df3eb2 12,51-53,55,59,63,65,118-127
+conf/docker/nginx.conf
+  h_9bd5a639df3eb2 60-74
+conf/docker/scripts/admin/bin/start.sh
+  h_9bd5a639df3eb2 279-281
+docs/task-failure-reasons.md
+  h_9bd5a639df3eb2 1-119
+docs/workflow-skill-source-map.md
+  h_9bd5a639df3eb2 16
+e2e/iframe-external-link-bridge.spec.ts
+  h_9bd5a639df3eb2 1-69
+packages/core/agents/derive-presence.test.ts
+  h_9bd5a639df3eb2 86-91,95
+packages/core/agents/derive-presence.ts
+  h_9bd5a639df3eb2 15,126-127,136
+packages/core/agents/draft.test.ts
+  h_9bd5a639df3eb2 5,344-387
+packages/core/agents/draft.ts
+  h_9bd5a639df3eb2 3,34-36,83-84,193-196,211-212,215-216,237-238,252-254,264-269
+packages/core/agents/index.ts
+  h_9bd5a639df3eb2 3
+packages/core/agents/model-credentials.test.ts
+  h_9bd5a639df3eb2 1-13
+packages/core/agents/model-credentials.ts
+  h_9bd5a639df3eb2 1-21
+packages/core/agents/runtime-binding.test.ts
+  h_9bd5a639df3eb2 5-12
+packages/core/agents/runtime-binding.ts
+  h_9bd5a639df3eb2 3-8,20
+packages/core/agents/stored-draft.test.ts
+  h_9bd5a639df3eb2 76-88
+packages/core/agents/stored-draft.ts
+  h_9bd5a639df3eb2 11,48
+packages/core/agents/types.ts
+  h_9bd5a639df3eb2 66-67
+packages/core/api/client.test.ts
+  h_9bd5a639df3eb2 245,256,4563-4582
+packages/core/api/client.ts
+  h_9bd5a639df3eb2 1-4,80-81,565,1315-1317,1323-1332,2433-2507,3751
+packages/core/api/codefuse-authorization.test.ts
+  h_9bd5a639df3eb2 1-25
+packages/core/api/codefuse-authorization.ts
+  h_9bd5a639df3eb2 1-46
+packages/core/api/pool-capacity-schema.test.ts
+  h_9bd5a639df3eb2 1-12
+packages/core/api/pool-capacity-schema.ts
+  h_9bd5a639df3eb2 1-13
+packages/core/api/pool-quota-schema.test.ts
+  h_9bd5a639df3eb2 1-33
+packages/core/api/pool-quota-schema.ts
+  h_9bd5a639df3eb2 1-23
+packages/core/api/pool-spec-schema.test.ts
+  h_9bd5a639df3eb2 1-35
+packages/core/api/pool-spec-schema.ts
+  h_9bd5a639df3eb2 1-25
+packages/core/api/runtime-pool-schema.test.ts
+  h_9bd5a639df3eb2 1-111
+packages/core/api/runtime-pool-schema.ts
+  h_9bd5a639df3eb2 1-123
+packages/core/api/runtime-pools.test.ts
+  h_9bd5a639df3eb2 1-56
+packages/core/api/schemas.test.ts
+  h_9bd5a639df3eb2 1362-1367,2409-2417
+packages/core/api/schemas.ts
+  h_9bd5a639df3eb2 2487,2531,3275-3277,3704-3707
+packages/core/auth/codefuse.test.tsx
+  h_9bd5a639df3eb2 1-44
+packages/core/auth/codefuse.ts
+  h_9bd5a639df3eb2 1-40
+packages/core/auth/index.ts
+  h_9bd5a639df3eb2 41-42
+packages/core/dashboard/failure-class.test.ts
+  h_9bd5a639df3eb2 26-27
+packages/core/dashboard/failure-class.ts
+  h_9bd5a639df3eb2 79-80
+packages/core/global-admins/index.ts
+  h_9bd5a639df3eb2 5-6
+packages/core/global-admins/queries.test.ts
+  h_9bd5a639df3eb2 1-36
+packages/core/global-admins/queries.ts
+  h_9bd5a639df3eb2 3,28-57
+packages/core/package.json
+  h_9bd5a639df3eb2 78
+packages/core/paths/hooks.tsx
+  h_9bd5a639df3eb2 7,55-56,64-66,71
+packages/core/paths/workspace-resolution.test.tsx
+  h_9bd5a639df3eb2 1-35
+packages/core/runtime-pools/index.ts
+  h_9bd5a639df3eb2 1-115
+packages/core/runtimes/view-store.ts
+  h_9bd5a639df3eb2 12
+packages/core/types/agent.ts
+  h_9bd5a639df3eb2 405,472-473,715-716,763,815-816,860-864
+packages/core/types/autopilot.ts
+  h_9bd5a639df3eb2 200-203,207,261
+packages/core/types/index.ts
+  h_9bd5a639df3eb2 107-109,366
+packages/core/types/workspace.ts
+  h_9bd5a639df3eb2 191-202
+packages/views/agents/components/agent-card.test.tsx
+  h_9bd5a639df3eb2 3,59,67,71
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_9bd5a639df3eb2 8,15,17-19,26,57,97-100,108,120-346,377-378,380-381,384-386,391,396,398,400-401,405-408,430,452-453,485-486
+packages/views/agents/components/agent-detail-inspector.tsx
+  h_9bd5a639df3eb2 11,17,21-22,24,26-32,34-43,62-63,104-114,116-117,184-204,210,235-293,348-371,412-427,435-442,445-453,479-480,482-485,487-491,494,514,520-521,530-535,540,544-545,550-557
+packages/views/agents/components/agent-detail-page.test.tsx
+  h_9bd5a639df3eb2 12,35,42-51,76,82-89,185,248-249,514-599,703-744
+packages/views/agents/components/agent-detail-page.tsx
+  h_9bd5a639df3eb2 27,31-32,173-179,213-222,232,239,561-570,648-651
+packages/views/agents/components/agent-overview-summary.test.tsx
+  h_9bd5a639df3eb2 4-5,7,12,17,19,21,23,28-62
+packages/views/agents/components/agent-overview-summary.tsx
+  h_9bd5a639df3eb2 4,11-13,38-47,77-82
+packages/views/agents/components/agent-presence-indicator.test.tsx
+  h_9bd5a639df3eb2 1-2,7-14,18,21,24
+packages/views/agents/components/agent-presence-indicator.tsx
+  h_9bd5a639df3eb2 4-6,41,51-52,57-59
+packages/views/agents/components/agent-profile-card.test.tsx
+  h_9bd5a639df3eb2 45-48,64,66-69,92,145-150,157-180
+packages/views/agents/components/agent-profile-card.tsx
+  h_9bd5a639df3eb2 3,6-8,151,156-157,163,184-197
+packages/views/agents/components/agents-page.test.tsx
+  h_9bd5a639df3eb2 10,22-26,63,65-66,68-71,108,286-290,517-540
+packages/views/agents/components/agents-page.tsx
+  h_9bd5a639df3eb2 9,23-24,673-688
+packages/views/agents/components/create-agent-dialog.tsx
+  h_9bd5a639df3eb2 413-414
+packages/views/agents/components/dynamic-execution-fields.test.tsx
+  h_9bd5a639df3eb2 72,135-136,142-157
+packages/views/agents/components/dynamic-execution-fields.tsx
+  h_9bd5a639df3eb2 19,21,31-32,35,55-57,59,66,75,77,109,115,124,143,145
+packages/views/agents/components/runtime-policy-picker.tsx
+  h_9bd5a639df3eb2 7-14,18-21,27-28,30-31,34-38,43
+packages/views/agents/components/runtime-routing-execution-fields.tsx
+  h_9bd5a639df3eb2 1-50
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  h_9bd5a639df3eb2 1-175
+packages/views/agents/components/runtime-routing-settings.tsx
+  h_9bd5a639df3eb2 1-135
+packages/views/agents/components/tabs/activity-tab.tsx
+  h_9bd5a639df3eb2 3-5,574-575,653-654
+packages/views/agents/components/tabs/pre-start-scripts-tab.test.tsx
+  h_9bd5a639df3eb2 14-16,114,140-151
+packages/views/agents/components/tabs/pre-start-scripts-tab.tsx
+  h_9bd5a639df3eb2 5-7,88-90,95-97
+packages/views/agents/components/tabs/task-failure.test.ts
+  h_9bd5a639df3eb2 240-253
+packages/views/agents/components/tabs/task-failure.ts
+  h_9bd5a639df3eb2 47-48,75,77-79,100,103
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  h_9bd5a639df3eb2 6-8,10,18-25,50-52,61,67,71-115,184-222
+packages/views/agents/create/agent-configuration-panel.tsx
+  h_9bd5a639df3eb2 4,13-14,40-42,59,73,85-89,217,221,223-229,233-267,269-280
+packages/views/agents/create/manual-create-agent-page.tsx
+  h_9bd5a639df3eb2 142
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  h_9bd5a639df3eb2 1-108
+packages/views/agents/create/pool-runtime-fields.tsx
+  h_9bd5a639df3eb2 1-90
+packages/views/agents/create/use-create-agent-form.test.tsx
+  h_9bd5a639df3eb2 6,10,15,21,76-95
+packages/views/agents/create/use-create-agent-form.ts
+  h_9bd5a639df3eb2 17-18,20-21,84,98,128,135,162-166
+packages/views/agents/create/use-create-agent-submit.test.tsx
+  h_9bd5a639df3eb2 8,100,106-125,216-236
+packages/views/agents/create/use-create-agent-submit.ts
+  h_9bd5a639df3eb2 6,8-9,68,70-78,86
+packages/views/attachments/attachment-preview-page.test.tsx
+  h_9bd5a639df3eb2 1,132,140,159
+packages/views/attachments/attachment-preview-page.tsx
+  h_9bd5a639df3eb2 42,142,146,148-149
+packages/views/autopilots/components/autopilot-detail-page.lifecycle.test.tsx
+  h_9bd5a639df3eb2 66,79,82,168-173
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_9bd5a639df3eb2 81,152,176-177,201
+packages/views/autopilots/components/dima-multi-select.test.ts
+  h_9bd5a639df3eb2 22-32
+packages/views/chat/components/chat-message-list.test.tsx
+  h_9bd5a639df3eb2 809-818
+packages/views/chat/components/chat-message-list.tsx
+  h_9bd5a639df3eb2 1008-1010
+packages/views/common/actor-avatar.tsx
+  h_9bd5a639df3eb2 4-6,254,259-263
+packages/views/common/agent-status-dot-i18n.test.tsx
+  h_9bd5a639df3eb2 12-13,20,43,63-64,66-77,80,87,105
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  h_9bd5a639df3eb2 1948-2010
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  h_9bd5a639df3eb2 104,442,445-451,466-473,503,505-506,831,844,1237-1238,1280-1282,1284,1289,1428,1431,1440-1441,1504,1509,1583-1591
+packages/views/common/task-transcript/build-timeline.test.ts
+  h_9bd5a639df3eb2 7,195-213
+packages/views/common/task-transcript/build-timeline.ts
+  h_9bd5a639df3eb2 171-186
+packages/views/editor/attachment-preview-modal.test.tsx
+  h_9bd5a639df3eb2 1,363-364,366,385,410
+packages/views/editor/code-block-iframe.test.tsx
+  h_9bd5a639df3eb2 1-80
+packages/views/editor/code-block-iframe.tsx
+  h_9bd5a639df3eb2 16-17,25,27-28,52-72,75,80
+packages/views/editor/extensions/code-block-view.test.tsx
+  h_9bd5a639df3eb2 23-24
+packages/views/editor/utils/iframe-external-link-bridge.ts
+  h_9bd5a639df3eb2 1-38
+packages/views/issues/components/dima-status-filter.tsx
+  h_9bd5a639df3eb2 1-107
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  h_9bd5a639df3eb2 33-41,45,85-135,213
+packages/views/issues/components/dima-work-item-picker.tsx
+  h_9bd5a639df3eb2 14,48,59,83,115,136-137,152,218,237,386,409-430,450-455,457-458,463,467,480
+packages/views/issues/components/issue-detail.test.tsx
+  h_9bd5a639df3eb2 4443-4538
+packages/views/issues/components/issue-detail.tsx
+  h_9bd5a639df3eb2 2956,2991,3031-3062
+packages/views/issues/components/pickers/property-picker.tsx
+  h_9bd5a639df3eb2 269
+packages/views/issues/components/task-run-labels.ts
+  h_9bd5a639df3eb2 98
+packages/views/layout/dashboard-guard.tsx
+  h_9bd5a639df3eb2 4-6,31-33
+packages/views/layout/use-dashboard-guard.ts
+  h_9bd5a639df3eb2 11,15,49,56-57,61
+packages/views/locales/en/agents.json
+  h_9bd5a639df3eb2 260-264,462,465,467-471,473,545-573,1063-1066,1220-1221,1232-1238
+packages/views/locales/en/chat.json
+  h_9bd5a639df3eb2 60-62
+packages/views/locales/en/modals.json
+  h_9bd5a639df3eb2 255
+packages/views/locales/en/runtimes.json
+  h_9bd5a639df3eb2 643,645-646,648,651,655-747
+packages/views/locales/en/settings.json
+  h_9bd5a639df3eb2 171,1944-2065,2148-2165
+packages/views/locales/en/workspace.json
+  h_9bd5a639df3eb2 28-32
+packages/views/locales/zh-Hans/agents.json
+  h_9bd5a639df3eb2 251-255,452,455-461,534-562,1048-1051,1199-1200,1211-1217
+packages/views/locales/zh-Hans/chat.json
+  h_9bd5a639df3eb2 58-60
+packages/views/locales/zh-Hans/modals.json
+  h_9bd5a639df3eb2 252-253
+packages/views/locales/zh-Hans/runtimes.json
+  h_9bd5a639df3eb2 624,626-627,629,632,636-727
+packages/views/locales/zh-Hans/settings.json
+  h_9bd5a639df3eb2 170,1933-2051,2134-2151
+packages/views/locales/zh-Hans/workspace.json
+  h_9bd5a639df3eb2 28-32
+packages/views/market/market-install-dialog.tsx
+  h_9bd5a639df3eb2 640-641
+packages/views/package.json
+  h_9bd5a639df3eb2 46
+packages/views/runtime-pools/pool-capacity.test.tsx
+  h_9bd5a639df3eb2 1-68
+packages/views/runtime-pools/pool-capacity.tsx
+  h_9bd5a639df3eb2 1-61
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  h_9bd5a639df3eb2 1-138
+packages/views/runtime-pools/pool-execution-config.tsx
+  h_9bd5a639df3eb2 1-149
+packages/views/runtime-pools/pool-quota-fields.test.tsx
+  h_9bd5a639df3eb2 1-63
+packages/views/runtime-pools/pool-quota-fields.tsx
+  h_9bd5a639df3eb2 1-114
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_9bd5a639df3eb2 1-318
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_9bd5a639df3eb2 1-240
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_9bd5a639df3eb2 1-336
+packages/views/runtime-pools/pool-settings.tsx
+  h_9bd5a639df3eb2 1-367
+packages/views/runtime-pools/pool-spec-fields.tsx
+  h_9bd5a639df3eb2 1-65
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  h_9bd5a639df3eb2 1-179
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  h_9bd5a639df3eb2 1-154
+packages/views/runtimes/components/provider-logo.tsx
+  h_9bd5a639df3eb2 391
+packages/views/runtimes/components/runtimes-page.pools.test.tsx
+  h_9bd5a639df3eb2 1-110
+packages/views/runtimes/components/runtimes-page.tsx
+  h_9bd5a639df3eb2 7,74-76,118-125,196,246,260-267,269,276-280,483,491-492,508-522,526,543
+packages/views/settings/components/codefuse-authorization.test.tsx
+  h_9bd5a639df3eb2 1-28
+packages/views/settings/components/codefuse-authorization.tsx
+  h_9bd5a639df3eb2 1-52
+packages/views/settings/components/dingtalk-tab.test.tsx
+  h_9bd5a639df3eb2 65,263-266,605-643
+packages/views/settings/components/dingtalk-tab.tsx
+  h_9bd5a639df3eb2 525-527,536,538,549-553,564-565,773,1360,1374,1528,1539
+packages/views/settings/components/settings-navigation.test.ts
+  h_9bd5a639df3eb2 74
+packages/views/settings/components/settings-navigation.ts
+  h_9bd5a639df3eb2 92
+packages/views/settings/components/settings-page.test.tsx
+  h_9bd5a639df3eb2 19,41-42,45,64,105,442-458,478-482,484-485,487-504
+packages/views/settings/components/settings-page.tsx
+  h_9bd5a639df3eb2 46,76-77,104,124,162,189-194
+packages/views/settings/components/use-auto-save.test.tsx
+  h_9bd5a639df3eb2 2,129-164
+packages/views/settings/components/use-auto-save.ts
+  h_9bd5a639df3eb2 68-69,90,95-96,119-123
+packages/views/settings/components/use-settings-search-index.ts
+  h_9bd5a639df3eb2 39
+packages/views/workspace/workspace-load-error.test.tsx
+  h_9bd5a639df3eb2 1-16
+packages/views/workspace/workspace-load-error.tsx
+  h_9bd5a639df3eb2 1-21
+scripts/pool-entrypoint.sh
+  h_9bd5a639df3eb2 1-56
+scripts/pool-home-setup.sh
+  h_9bd5a639df3eb2 1-64
+scripts/pool-home-setup.test.sh
+  h_9bd5a639df3eb2 1-109
+scripts/pool-runtime-env.sh
+  h_9bd5a639df3eb2 1-47
+scripts/pool-worker-bootstrap.sh
+  h_9bd5a639df3eb2 1-79
+scripts/pool-worker-bootstrap.test.sh
+  h_9bd5a639df3eb2 1-126
+scripts/poolab-git-setup.sh
+  h_9bd5a639df3eb2 1-95
+server/cmd/migrate/codefuse_secret_test.go
+  h_9bd5a639df3eb2 1-42
+server/cmd/migrate/main.go
+  h_9bd5a639df3eb2 175-176,235-242
+server/cmd/migrate/runtime_pool_run_upgrade_test.go
+  h_9bd5a639df3eb2 1-44
+server/cmd/multica/cmd_autopilot_dima.go
+  h_9bd5a639df3eb2 253-255
+server/cmd/multica/cmd_autopilot_dima_test.go
+  h_9bd5a639df3eb2 24-25,33,44-48
+server/cmd/multica/cmd_issue.go
+  h_9bd5a639df3eb2 709-710,2612-2615,2636-2638,2771
+server/cmd/multica/cmd_issue_comment_steer.go
+  h_9bd5a639df3eb2 1-136
+server/cmd/multica/cmd_issue_comment_steer_test.go
+  h_9bd5a639df3eb2 1-211
+server/cmd/multica/cmd_issue_test.go
+  h_9bd5a639df3eb2 564-565
+server/cmd/multica/cmd_worker.go
+  h_9bd5a639df3eb2 1-62
+server/cmd/multica/cmd_worker_test.go
+  h_9bd5a639df3eb2 1-17
+server/cmd/server/comment_steer_integration_test.go
+  h_9bd5a639df3eb2 1-43
+server/cmd/server/main.go
+  h_9bd5a639df3eb2 791-799,861
+server/cmd/server/router.go
+  h_9bd5a639df3eb2 6,1070,1495-1504,1795-1796,1829-1830,1897-1899,1906-1916,2198,2407,2662-2669
+server/cmd/server/runtime_pool_config.go
+  h_9bd5a639df3eb2 1-51
+server/cmd/server/runtime_pool_dispatcher.go
+  h_9bd5a639df3eb2 1-98
+server/cmd/server/runtime_pool_dispatcher_test.go
+  h_9bd5a639df3eb2 1-140
+server/cmd/server/runtime_pool_quota.go
+  h_9bd5a639df3eb2 1-47
+server/cmd/server/runtime_pool_spec.go
+  h_9bd5a639df3eb2 1-27
+server/internal/antdingtalk/dingtalk/issue_chat.go
+  h_9bd5a639df3eb2 39,47-49,90-98
+server/internal/antdingtalk/dingtalk/issue_chat_pool_test.go
+  h_9bd5a639df3eb2 1-98
+server/internal/antdingtalk/dingtalk/issue_chat_test.go
+  h_9bd5a639df3eb2 249-272
+server/internal/antdingtalk/dingtalk/replier.go
+  h_9bd5a639df3eb2 46-47
+server/internal/antdingtalk/dingtalk/replier_test.go
+  h_9bd5a639df3eb2 171,177
+server/internal/auth/jwt.go
+  h_9bd5a639df3eb2 116-125
+server/internal/daemon/config.go
+  h_9bd5a639df3eb2 118
+server/internal/daemon/daemon.go
+  h_9bd5a639df3eb2 5874-5883,8038,8209,8815-8817,8961,9614,9616
+server/internal/daemon/daemon_script.go
+  h_9bd5a639df3eb2 117-120
+server/internal/daemon/daemon_test.go
+  h_9bd5a639df3eb2 3918,3921-3937,3941-3942,3944-3946,3948-3954,5641-5685
+server/internal/daemon/environment_prepare_failure_test.go
+  h_9bd5a639df3eb2 23-24
+server/internal/daemon/execenv/isolation_test.go
+  h_9bd5a639df3eb2 123-155
+server/internal/daemon/execenv/pool_task_home.go
+  h_9bd5a639df3eb2 1-91
+server/internal/daemon/execenv/pool_task_home_test.go
+  h_9bd5a639df3eb2 1-111
+server/internal/daemon/execenv/task_home_test.go
+  h_9bd5a639df3eb2 123-145
+server/internal/daemon/pool_workdir_resume_test.go
+  h_9bd5a639df3eb2 1-89
+server/internal/daemon/pool_worker.go
+  h_9bd5a639df3eb2 1-292
+server/internal/daemon/pool_worker_env.go
+  h_9bd5a639df3eb2 1-45
+server/internal/daemon/pool_worker_env_test.go
+  h_9bd5a639df3eb2 1-123
+server/internal/daemon/pool_worker_hooks.go
+  h_9bd5a639df3eb2 1-63
+server/internal/daemon/pool_worker_terminal_test.go
+  h_9bd5a639df3eb2 1-103
+server/internal/daemon/pool_worker_test.go
+  h_9bd5a639df3eb2 1-347
+server/internal/daemon/repocache/identity_test.go
+  h_9bd5a639df3eb2 176
+server/internal/featureflags/keys.go
+  h_9bd5a639df3eb2 10,86-90,133
+server/internal/featureflags/runtime_pools_test.go
+  h_9bd5a639df3eb2 1-24
+server/internal/handler/agent.go
+  h_9bd5a639df3eb2 25,218,1445,1579-1601,1607-1608,1614,1648-1651,1685,1807-1809,1896,1925,2162-2182,2188-2190,2193-2194,2196-2237,2240-2252,2261-2267,2271-2274,2333-2335,2421,2621,2626-2656,2763-2780,3059-3062
+server/internal/handler/agent_owner_transfer_test.go
+  h_9bd5a639df3eb2 1-73
+server/internal/handler/agent_workflow_import.go
+  h_9bd5a639df3eb2 132,136-152
+server/internal/handler/autopilot.go
+  h_9bd5a639df3eb2 2332,2402,2429-2434,2436,2439,3191-3194
+server/internal/handler/autopilot_trigger_error_test.go
+  h_9bd5a639df3eb2 5,14,88-141
+server/internal/handler/codefuse_authorization.go
+  h_9bd5a639df3eb2 1-125
+server/internal/handler/codefuse_authorization_test.go
+  h_9bd5a639df3eb2 1-212
+server/internal/handler/comment.go
+  h_9bd5a639df3eb2 663,669,1504-1506,1611,1614,1857-1860,1993-2000,2121,2187-2192,2273,2651,3434,3633,3710
+server/internal/handler/comment_steer.go
+  h_9bd5a639df3eb2 1-104
+server/internal/handler/comment_steer_auto_test.go
+  h_9bd5a639df3eb2 1-274
+server/internal/handler/daemon.go
+  h_9bd5a639df3eb2 106-109,144-148,167-170,440-443,1840-1842,2554,2568,2587-2588,2592,2761-2775,2777,2779,3174,3183,3206,3993-3996
+server/internal/handler/daemon_ws.go
+  h_9bd5a639df3eb2 73-76
+server/internal/handler/dima_directory.go
+  h_9bd5a639df3eb2 296-298
+server/internal/handler/dingtalk.go
+  h_9bd5a639df3eb2 751-752,785-805
+server/internal/handler/dingtalk_test.go
+  h_9bd5a639df3eb2 784-859
+server/internal/handler/global_admin.go
+  h_9bd5a639df3eb2 7,12,144-156,287-350
+server/internal/handler/global_admin_test.go
+  h_9bd5a639df3eb2 6,9-10,381-461
+server/internal/handler/handler.go
+  h_9bd5a639df3eb2 47,252,486-496
+server/internal/handler/handler_test.go
+  h_9bd5a639df3eb2 45-47
+server/internal/handler/issue.go
+  h_9bd5a639df3eb2 2858,2995,3001,3109-3110,3113-3114,3117,3120-3121,4537
+server/internal/handler/issue_child_done.go
+  h_9bd5a639df3eb2 665,727
+server/internal/handler/issue_external_link.go
+  h_9bd5a639df3eb2 42-46,81-84,157
+server/internal/handler/issue_external_link_test.go
+  h_9bd5a639df3eb2 7,10,12,110,118,257-282
+server/internal/handler/issue_trigger.go
+  h_9bd5a639df3eb2 227,238,298-299,304-305
+server/internal/handler/mika_onboarding.go
+  h_9bd5a639df3eb2 111
+server/internal/handler/native_channel.go
+  h_9bd5a639df3eb2 689
+server/internal/handler/runtime.go
+  h_9bd5a639df3eb2 915,1001-1005
+server/internal/handler/runtime_admission.go
+  h_9bd5a639df3eb2 1-16
+server/internal/handler/runtime_pool.go
+  h_9bd5a639df3eb2 1-347
+server/internal/handler/runtime_pool_agent.go
+  h_9bd5a639df3eb2 1-51
+server/internal/handler/runtime_pool_agent_credentials.go
+  h_9bd5a639df3eb2 1-99
+server/internal/handler/runtime_pool_agent_limit.go
+  h_9bd5a639df3eb2 1-90
+server/internal/handler/runtime_pool_agent_test.go
+  h_9bd5a639df3eb2 1-688
+server/internal/handler/runtime_pool_autopilot_test.go
+  h_9bd5a639df3eb2 1-57
+server/internal/handler/runtime_pool_capacity.go
+  h_9bd5a639df3eb2 1-73
+server/internal/handler/runtime_pool_capacity_test.go
+  h_9bd5a639df3eb2 1-138
+server/internal/handler/runtime_pool_configuration_entrypoints_test.go
+  h_9bd5a639df3eb2 1-103
+server/internal/handler/runtime_pool_dispatch.go
+  h_9bd5a639df3eb2 1-83
+server/internal/handler/runtime_pool_dispatch_safety_test.go
+  h_9bd5a639df3eb2 1-707
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_9bd5a639df3eb2 1-524
+server/internal/handler/runtime_pool_execution_test.go
+  h_9bd5a639df3eb2 1-299
+server/internal/handler/runtime_pool_history.go
+  h_9bd5a639df3eb2 1-120
+server/internal/handler/runtime_pool_history_test.go
+  h_9bd5a639df3eb2 1-241
+server/internal/handler/runtime_pool_quota.go
+  h_9bd5a639df3eb2 1-301
+server/internal/handler/runtime_pool_quota_test.go
+  h_9bd5a639df3eb2 1-413
+server/internal/handler/runtime_pool_requesting_user_test.go
+  h_9bd5a639df3eb2 1-94
+server/internal/handler/runtime_pool_resume_scope_test.go
+  h_9bd5a639df3eb2 1-116
+server/internal/handler/runtime_pool_selection_entrypoints_test.go
+  h_9bd5a639df3eb2 1-285
+server/internal/handler/runtime_pool_shared_binding_test.go
+  h_9bd5a639df3eb2 1-108
+server/internal/handler/runtime_pool_spec.go
+  h_9bd5a639df3eb2 1-212
+server/internal/handler/runtime_pool_spec_test.go
+  h_9bd5a639df3eb2 1-362
+server/internal/handler/runtime_pool_test.go
+  h_9bd5a639df3eb2 1-428
+server/internal/handler/runtime_pool_worker.go
+  h_9bd5a639df3eb2 1-117
+server/internal/handler/runtime_pool_workspace_test.go
+  h_9bd5a639df3eb2 1-251
+server/internal/handler/source_context.go
+  h_9bd5a639df3eb2 806,810-811,824
+server/internal/handler/squad.go
+  h_9bd5a639df3eb2 128,728,997
+server/internal/handler/task_context.go
+  h_9bd5a639df3eb2 7,9,15,108-114,116
+server/internal/handler/task_context_test.go
+  h_9bd5a639df3eb2 5,11,14,238-288
+server/internal/handler/workspace.go
+  h_9bd5a639df3eb2 1710-1713
+server/internal/handler/workspace_delete_manifest_test.go
+  h_9bd5a639df3eb2 130-134
+server/internal/integrations/antcode/members.go
+  h_9bd5a639df3eb2 22
+server/internal/integrations/antcode/members_test.go
+  h_9bd5a639df3eb2 7,21,24-30,33-42,45,48-52,54,75-125
+server/internal/integrations/dima/client.go
+  h_9bd5a639df3eb2 216-220,222-225,248,259,470,758-781
+server/internal/integrations/dima/client_test.go
+  h_9bd5a639df3eb2 131,151-155,161-174,326,332-333,335,342-345
+server/internal/integrations/dima/types.go
+  h_9bd5a639df3eb2 270
+server/internal/middleware/runtime_pool_worker.go
+  h_9bd5a639df3eb2 1-104
+server/internal/middleware/runtime_pool_worker_test.go
+  h_9bd5a639df3eb2 1-131
+server/internal/poolab/agents.go
+  h_9bd5a639df3eb2 1-137
+server/internal/poolab/agents_test.go
+  h_9bd5a639df3eb2 1-110
+server/internal/poolab/authorization.go
+  h_9bd5a639df3eb2 1-52
+server/internal/poolab/authorization_test.go
+  h_9bd5a639df3eb2 1-56
+server/internal/poolab/capacity.go
+  h_9bd5a639df3eb2 1-56
+server/internal/poolab/capacity_test.go
+  h_9bd5a639df3eb2 1-45
+server/internal/poolab/client.go
+  h_9bd5a639df3eb2 1-355
+server/internal/poolab/client_test.go
+  h_9bd5a639df3eb2 1-366
+server/internal/poolab/codefuse_init.sh
+  h_9bd5a639df3eb2 1-52
+server/internal/poolab/codefuse_init_test.go
+  h_9bd5a639df3eb2 1-99
+server/internal/poolab/command.go
+  h_9bd5a639df3eb2 1-31
+server/internal/poolab/command_test.go
+  h_9bd5a639df3eb2 1-56
+server/internal/poolab/config.go
+  h_9bd5a639df3eb2 1-111
+server/internal/poolab/config_test.go
+  h_9bd5a639df3eb2 1-45
+server/internal/poolab/quota.go
+  h_9bd5a639df3eb2 1-137
+server/internal/poolab/quota_setup.go
+  h_9bd5a639df3eb2 1-130
+server/internal/poolab/quota_setup_test.go
+  h_9bd5a639df3eb2 1-194
+server/internal/poolab/quota_test.go
+  h_9bd5a639df3eb2 1-187
+server/internal/poolab/spec.go
+  h_9bd5a639df3eb2 1-217
+server/internal/poolab/spec_test.go
+  h_9bd5a639df3eb2 1-188
+server/internal/poolab/startup_scripts.go
+  h_9bd5a639df3eb2 1-129
+server/internal/poolab/startup_scripts_test.go
+  h_9bd5a639df3eb2 1-79
+server/internal/poolab/worker_command.go
+  h_9bd5a639df3eb2 1-94
+server/internal/poolab/worker_command_test.go
+  h_9bd5a639df3eb2 1-223
+server/internal/poolab/workspace_limits_test.go
+  h_9bd5a639df3eb2 1-24
+server/internal/service/agent_ready.go
+  h_9bd5a639df3eb2 140
+server/internal/service/autopilot.go
+  h_9bd5a639df3eb2 929-936,1329,1334-1335,1339,1350,1379-1381
+server/internal/service/autopilot_dynamic_routing_test.go
+  h_9bd5a639df3eb2 126-160
+server/internal/service/autopilot_project_notification_test.go
+  h_9bd5a639df3eb2 1-126
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_9bd5a639df3eb2 27
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_9bd5a639df3eb2 76-77
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  h_9bd5a639df3eb2 76-83
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_9bd5a639df3eb2 20-27,34
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_9bd5a639df3eb2 27-30
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_9bd5a639df3eb2 147-164
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  h_9bd5a639df3eb2 15-22
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_9bd5a639df3eb2 350-379
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_9bd5a639df3eb2 209-226
+server/internal/service/builtin_skills/multica-platform/references/workspace-directory-source-map.md
+  h_9bd5a639df3eb2 1-9
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_9bd5a639df3eb2 15
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_9bd5a639df3eb2 67-79
+server/internal/service/codefuse_authorization.go
+  h_9bd5a639df3eb2 1-65
+server/internal/service/issue_trigger.go
+  h_9bd5a639df3eb2 150
+server/internal/service/issue_wakeup.go
+  h_9bd5a639df3eb2 4,629,714,716-722,725,772,1082-1085,1227,1230-1236,1248-1250
+server/internal/service/issue_wakeup_join.go
+  h_9bd5a639df3eb2 398-400
+server/internal/service/issue_wakeup_pool_test.go
+  h_9bd5a639df3eb2 1-314
+server/internal/service/issue_wakeup_system.go
+  h_9bd5a639df3eb2 4,335,437-439,441,445-449,526,822-828
+server/internal/service/native_channel.go
+  h_9bd5a639df3eb2 14
+server/internal/service/runtime_admission.go
+  h_9bd5a639df3eb2 1-150
+server/internal/service/runtime_admission_test.go
+  h_9bd5a639df3eb2 1-263
+server/internal/service/runtime_capabilities.go
+  h_9bd5a639df3eb2 1-130
+server/internal/service/runtime_capabilities_test.go
+  h_9bd5a639df3eb2 1-32
+server/internal/service/runtime_claim_access_test.go
+  h_9bd5a639df3eb2 181,322-351
+server/internal/service/runtime_claim_boundaries_test.go
+  h_9bd5a639df3eb2 170,185
+server/internal/service/runtime_fixed_grant_test.go
+  h_9bd5a639df3eb2 58
+server/internal/service/runtime_policy_roundtrip_test.go
+  h_9bd5a639df3eb2 37
+server/internal/service/runtime_pool_authorization.go
+  h_9bd5a639df3eb2 1-42
+server/internal/service/runtime_pool_binding.go
+  h_9bd5a639df3eb2 1-161
+server/internal/service/runtime_pool_binding_test.go
+  h_9bd5a639df3eb2 1-214
+server/internal/service/runtime_pool_channel_routing_test.go
+  h_9bd5a639df3eb2 1-113
+server/internal/service/runtime_pool_delivery.go
+  h_9bd5a639df3eb2 1-92
+server/internal/service/runtime_pool_delivery_test.go
+  h_9bd5a639df3eb2 1-41
+server/internal/service/runtime_pool_dispatcher.go
+  h_9bd5a639df3eb2 1-738
+server/internal/service/runtime_pool_dispatcher_closure_test.go
+  h_9bd5a639df3eb2 1-38
+server/internal/service/runtime_pool_dispatcher_test.go
+  h_9bd5a639df3eb2 1-115
+server/internal/service/runtime_pool_selector.go
+  h_9bd5a639df3eb2 1-229
+server/internal/service/runtime_pool_selector_test.go
+  h_9bd5a639df3eb2 1-250
+server/internal/service/runtime_pool_workflow_test.go
+  h_9bd5a639df3eb2 1-267
+server/internal/service/runtime_pool_workspace.go
+  h_9bd5a639df3eb2 1-172
+server/internal/service/runtime_pool_workspace_test.go
+  h_9bd5a639df3eb2 1-23
+server/internal/service/runtime_saved_grant_test.go
+  h_9bd5a639df3eb2 1-58
+server/internal/service/runtime_selector.go
+  h_9bd5a639df3eb2 12,24-32,52-54,57-59,62-96,100,110-118,123-129,142-148
+server/internal/service/runtime_selector_revalidate_test.go
+  h_9bd5a639df3eb2 1-158
+server/internal/service/runtime_selector_test.go
+  h_9bd5a639df3eb2 44,75,142,146,162,176,196,200,208,211,215
+server/internal/service/task.go
+  h_9bd5a639df3eb2 65-66,360-361,365,1193,1332,1355,1387-1418,1507,1529,1535,1562-1564,1678,1733,1755-1757,1765-1767,1846,1863-1867,1990,2130,2225,2542,2557,3690-3693,3711-3714,3739-3740,3822-3852,3890-3891,3926,3958-3960,3968,4040-4066,4071,4093-4097,4121-4125,5835-5839,6633,6986,6991,7012-7014
+server/internal/service/task_workflow_v2.go
+  h_9bd5a639df3eb2 37,106,117,234,237-239,241,252,318,335,339-344
+server/internal/service/unknown_failure_retry_test.go
+  h_9bd5a639df3eb2 1-40
+server/internal/service/workflow_delegated_recovery.go
+  h_9bd5a639df3eb2 22,42-43,144-145
+server/internal/service/workflow_delegated_recovery_test.go
+  h_9bd5a639df3eb2 21-132,186,201-204
+server/internal/service/workflow_dynamic_routing_test.go
+  h_9bd5a639df3eb2 92,115,190,226
+server/internal/service/workflow_node_dispatch.go
+  h_9bd5a639df3eb2 413
+server/internal/service/workflow_v2_activation.go
+  h_9bd5a639df3eb2 383
+server/internal/service/workflow_v2_leader.go
+  h_9bd5a639df3eb2 133
+server/internal/service/workflow_v2_new_session.go
+  h_9bd5a639df3eb2 202
+server/internal/service/workflow_v2_task_failure.go
+  h_9bd5a639df3eb2 32,158-166,200-205
+server/migrations/ant_20261011_001_runtime_pool.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_001_runtime_pool.up.sql
+  h_9bd5a639df3eb2 1-10
+server/migrations/ant_20261011_002_runtime_pool_id.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_002_runtime_pool_id.up.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_003_runtime_pool_claim.down.sql
+  h_9bd5a639df3eb2 1-18
+server/migrations/ant_20261011_003_runtime_pool_claim.up.sql
+  h_9bd5a639df3eb2 1-34
+server/migrations/ant_20261011_004_runtime_pool_run.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_004_runtime_pool_run.up.sql
+  h_9bd5a639df3eb2 1-13
+server/migrations/ant_20261011_005_runtime_pool_run_claim.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_005_runtime_pool_run_claim.up.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_006_runtime_pool_run_token.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_006_runtime_pool_run_token.up.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_007_runtime_pool_agent_token.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_007_runtime_pool_agent_token.up.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_008_runtime_pool_agent_token_index.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_008_runtime_pool_agent_token_index.up.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_009_runtime_pool_launch.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_009_runtime_pool_launch.up.sql
+  h_9bd5a639df3eb2 1-19
+server/migrations/ant_20261011_010_runtime_pool_launch_id.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_010_runtime_pool_launch_id.up.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_011_runtime_pool_launch_active.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_011_runtime_pool_launch_active.up.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_012_runtime_pool_launch_due.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261011_012_runtime_pool_launch_due.up.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261020_003_runtime_pool_agent_binding.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261020_003_runtime_pool_agent_binding.up.sql
+  h_9bd5a639df3eb2 1-9
+server/migrations/ant_20261020_004_runtime_pool_agent_binding_unique.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261020_004_runtime_pool_agent_binding_unique.up.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261022_001_runtime_pool_quota_setup.down.sql
+  h_9bd5a639df3eb2 1-10
+server/migrations/ant_20261022_001_runtime_pool_quota_setup.up.sql
+  h_9bd5a639df3eb2 1-8
+server/migrations/ant_20261026_003_user_codefuse_authorization.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261026_003_user_codefuse_authorization.up.sql
+  h_9bd5a639df3eb2 1-8
+server/migrations/ant_20261026_004_user_codefuse_authorization_unique.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261026_004_user_codefuse_authorization_unique.up.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261026_005_runtime_pool_run_optional_legacy_columns.down.sql
+  h_9bd5a639df3eb2 1-2
+server/migrations/ant_20261026_005_runtime_pool_run_optional_legacy_columns.up.sql
+  h_9bd5a639df3eb2 1-15
+server/migrations/ant_20261026_006_codefuse_platform_secret.down.sql
+  h_9bd5a639df3eb2 1-2
+server/migrations/ant_20261026_006_codefuse_platform_secret.up.sql
+  h_9bd5a639df3eb2 1-4
+server/migrations/ant_20261027_001_runtime_pool_dispatch_release.down.sql
+  h_9bd5a639df3eb2 1-2
+server/migrations/ant_20261027_001_runtime_pool_dispatch_release.up.sql
+  h_9bd5a639df3eb2 1-5
+server/migrations/ant_20261027_002_runtime_pool_workspace_binding.down.sql
+  h_9bd5a639df3eb2 1-2
+server/migrations/ant_20261027_002_runtime_pool_workspace_binding.up.sql
+  h_9bd5a639df3eb2 1-9
+server/migrations/ant_20261027_003_runtime_pool_workspace_binding_unique.down.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261027_003_runtime_pool_workspace_binding_unique.up.sql
+  h_9bd5a639df3eb2 1
+server/migrations/ant_20261028_001_pool_startup_scripts.down.sql
+  h_9bd5a639df3eb2 1-2
+server/migrations/ant_20261028_001_pool_startup_scripts.up.sql
+  h_9bd5a639df3eb2 1-404
+server/migrations/ant_20261028_002_pool_platform_config.down.sql
+  h_9bd5a639df3eb2 1-2
+server/migrations/ant_20261028_002_pool_platform_config.up.sql
+  h_9bd5a639df3eb2 1-9
+server/pkg/agent/codex.go
+  h_9bd5a639df3eb2 15,379-391,1130,1260,1276-1292,1294,2111-2112,4390-4391,4394-4399,4401
+server/pkg/agent/codex_antcodex_home_test.go
+  h_9bd5a639df3eb2 1-97
+server/pkg/agent/codex_cleanup_unix_test.go
+  h_9bd5a639df3eb2 18-49
+server/pkg/agent/codex_test.go
+  h_9bd5a639df3eb2 920-923,932-934
+server/pkg/db/generated/agent.sql.go
+  h_9bd5a639df3eb2 1692-1695,1713,1762-1763,1782-1783,5337-5338,9695-9698,9700,9718,9730-9731,9745-9746,10983-10994,11011,11043
+server/pkg/db/generated/default_runtime.sql.go
+  h_9bd5a639df3eb2 70,153
+server/pkg/db/generated/models.go
+  h_9bd5a639df3eb2 2035-2099,2370-2378
+server/pkg/db/generated/runtime.sql.go
+  h_9bd5a639df3eb2 600,790
+server/pkg/db/generated/runtime_pool.sql.go
+  h_9bd5a639df3eb2 1-366
+server/pkg/db/generated/runtime_pool_admin.sql.go
+  h_9bd5a639df3eb2 1-288
+server/pkg/db/generated/runtime_pool_binding.sql.go
+  h_9bd5a639df3eb2 1-140
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  h_9bd5a639df3eb2 1-539
+server/pkg/db/generated/runtime_pool_run.sql.go
+  h_9bd5a639df3eb2 1-154
+server/pkg/db/generated/runtime_pool_workspace.sql.go
+  h_9bd5a639df3eb2 1-234
+server/pkg/db/generated/task_token.sql.go
+  h_9bd5a639df3eb2 73-84
+server/pkg/db/generated/user_codefuse_authorization.sql.go
+  h_9bd5a639df3eb2 1-121
+server/pkg/db/generated/workspace.sql.go
+  h_9bd5a639df3eb2 14-31,443-489
+server/pkg/db/queries/agent.sql
+  h_9bd5a639df3eb2 151,158-160,1136-1139,1273-1276,1683-1684
+server/pkg/db/queries/default_runtime.sql
+  h_9bd5a639df3eb2 6,24
+server/pkg/db/queries/runtime.sql
+  h_9bd5a639df3eb2 518,545
+server/pkg/db/queries/runtime_pool.sql
+  h_9bd5a639df3eb2 1-100
+server/pkg/db/queries/runtime_pool_admin.sql
+  h_9bd5a639df3eb2 1-78
+server/pkg/db/queries/runtime_pool_binding.sql
+  h_9bd5a639df3eb2 1-31
+server/pkg/db/queries/runtime_pool_launch.sql
+  h_9bd5a639df3eb2 1-162
+server/pkg/db/queries/runtime_pool_run.sql
+  h_9bd5a639df3eb2 1-47
+server/pkg/db/queries/runtime_pool_workspace.sql
+  h_9bd5a639df3eb2 1-49
+server/pkg/db/queries/task_token.sql
+  h_9bd5a639df3eb2 7-18
+server/pkg/db/queries/user_codefuse_authorization.sql
+  h_9bd5a639df3eb2 1-22
+server/pkg/db/queries/workspace.sql
+  h_9bd5a639df3eb2 420-432
+server/pkg/redact/multica_token_test.go
+  h_9bd5a639df3eb2 1-15
+server/pkg/redact/redact.go
+  h_9bd5a639df3eb2 17-18
+server/pkg/taskfailure/classify.go
+  h_9bd5a639df3eb2 33-36,47-50,91-93,104-108,117-121,139-141,161-163,173,177-186,194-195,198,200,246,262-264,292-293,330,333-341,347-372,494-496,500,638-644
+server/pkg/taskfailure/classify_test.go
+  h_9bd5a639df3eb2 116,308-310,321-323,327-328,402,405,460,463,589,592
+server/pkg/taskfailure/environment_prepare_test.go
+  h_9bd5a639df3eb2 22-23
+server/pkg/taskfailure/failure.go
+  h_9bd5a639df3eb2 24-25,33,39-41,52,105-107,109-110,268-275,284,326-327
+server/pkg/taskfailure/unknown_errors_test.go
+  h_9bd5a639df3eb2 1-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1c2c6a27f34eda21ed7e48705efc884d61bf3d86",
+  "prompts": {},
+  "humans": {
+    "h_9bd5a639df3eb2": {
+      "author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

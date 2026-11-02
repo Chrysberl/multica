@@ -1,0 +1,16 @@
+server/internal/antdingtalk/dingtalk/replier.go
+  h_dd9f7e963c6b73 46-47
+server/internal/antdingtalk/dingtalk/replier_test.go
+  h_dd9f7e963c6b73 171,177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d2c57d6733f25141822027d4df8981ab68f6da7a",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

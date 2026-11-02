@@ -1,0 +1,44 @@
+packages/views/issues/components/issue-detail.tsx
+  s_5261ecf0aaee65::t_4c3152d09c6eaa 2844-2845,2870,5889-5895,5897-5916,5920
+  s_5261ecf0aaee65::t_860916710d3da2 138,2848-2850,2855,2875,2882,2892-2898,5917
+  s_604d69e5f7cb1f::t_bf5a74151155df 5884,5918-5919,5921
+docs/ui-design-contract.md
+  s_5261ecf0aaee65::t_860916710d3da2 187
+  s_604d69e5f7cb1f::t_90e15f3509833e 188
+packages/views/issues/components/issue-detail.test.tsx
+  s_5261ecf0aaee65::t_4c3152d09c6eaa 1097-1098,1116
+  s_5261ecf0aaee65::t_7535aaa86dc990 1120-1121
+  s_5261ecf0aaee65::t_60fda180d9952c 1091-1096,1099-1115,1117-1119,1122-1140
+apps/docs/content/docs/squads.zh.mdx
+  s_5261ecf0aaee65::t_860916710d3da2 717-718
+packages/views/locales/zh-Hans/issues.json
+  s_5261ecf0aaee65::t_860916710d3da2 542
+apps/docs/content/docs/squads.mdx
+  s_5261ecf0aaee65::t_860916710d3da2 753-754
+packages/views/locales/en/issues.json
+  s_5261ecf0aaee65::t_860916710d3da2 552
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c90e40010fa5f3c4c10e0afd5a5bd8800b75715c",
+  "prompts": {},
+  "sessions": {
+    "s_5261ecf0aaee65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1873a-ddf8-7fc2-820b-5635407fd192",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_604d69e5f7cb1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18a92-611b-7140-a578-38ba3753f9d3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}
