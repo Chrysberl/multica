@@ -1,0 +1,56 @@
+apps/docs/content/docs/squads.mdx
+  h_9bd5a639df3eb2 310,324,344
+apps/docs/content/docs/squads.zh.mdx
+  h_9bd5a639df3eb2 313,327,347
+docs/ui-design-contract.md
+  h_9bd5a639df3eb2 166,171-172
+e2e/workflow-run-controls.spec.ts
+  h_9bd5a639df3eb2 1-194
+packages/core/workflows/mutations.test.tsx
+  h_9bd5a639df3eb2 1-28
+packages/core/workflows/mutations.ts
+  h_9bd5a639df3eb2 33,37-41
+packages/core/workflows/queries.test.tsx
+  h_9bd5a639df3eb2 1-67
+packages/core/workflows/queries.ts
+  h_9bd5a639df3eb2 33-41
+packages/views/issues/components/issue-detail.tsx
+  h_9bd5a639df3eb2 4882
+packages/views/locales/en/workflows.json
+  h_9bd5a639df3eb2 98-99,104-109
+packages/views/locales/zh-Hans/workflows.json
+  h_9bd5a639df3eb2 98-99,104-109
+packages/views/workflows/components/workflow-run-control-dialog.test.tsx
+  h_9bd5a639df3eb2 1-71
+packages/views/workflows/components/workflow-run-control-dialog.tsx
+  h_9bd5a639df3eb2 26-27,32,38-39,44-47,57,72,88-89
+packages/views/workflows/components/workflow-run-events-dialog.test.tsx
+  h_9bd5a639df3eb2 1-64
+packages/views/workflows/components/workflow-run-events-dialog.tsx
+  h_9bd5a639df3eb2 1-64
+packages/views/workflows/components/workflow-run-events.test.tsx
+  h_9bd5a639df3eb2 47-104
+packages/views/workflows/components/workflow-run-events.tsx
+  h_9bd5a639df3eb2 54,82,84,140,143
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  h_9bd5a639df3eb2 133,319,611-612,623,630-631
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  h_9bd5a639df3eb2 54,250-252,254,256,258,435
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  h_9bd5a639df3eb2 276,279
+server/internal/handler/issue.go
+  h_9bd5a639df3eb2 4103
+server/internal/handler/workflow_v2_handler_test.go
+  h_9bd5a639df3eb2 140-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "73723d1f1af67b895d3101a546e5534a8db56c14",
+  "prompts": {},
+  "humans": {
+    "h_9bd5a639df3eb2": {
+      "author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

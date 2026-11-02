@@ -1,0 +1,70 @@
+server/internal/handler/issue_external_link_test.go
+  s_40675e0d1dec5d::t_de30e77737464c 110,118,268-281
+  s_40675e0d1dec5d::t_814a59e45738f6 12
+  s_40675e0d1dec5d::t_22592f3acc7d94 7,10,257-267
+  s_40675e0d1dec5d::t_738d8ca677c554 282
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  s_40675e0d1dec5d::t_3b479de36cf2c2 40
+  s_40675e0d1dec5d::t_de30e77737464c 33-39,41,45,85-115,120,124-125,128,131,133-135,213
+  s_40675e0d1dec5d::t_f7cd661f6e70f6 116-119,121-123,126-127,129-130,132
+apps/docs/content/docs/issues.zh.mdx
+  s_40675e0d1dec5d::t_26a7ea9ac838e5 60
+  s_40675e0d1dec5d::t_ef28f9c9d8391d 54,56
+packages/views/issues/components/dima-status-filter.tsx
+  s_40675e0d1dec5d::t_3b479de36cf2c2 1-3,7-37,46-48,51-57,60-62,68,70,85,88-90,92,106-107
+  s_40675e0d1dec5d::t_26a7ea9ac838e5 4-6,38-45,49-50,58,63-65,67,69,71-83,86-87,91,93-105
+  s_40675e0d1dec5d::t_cd3ab31422d202 59,66,84
+server/internal/integrations/dima/client_test.go
+  s_40675e0d1dec5d::t_de30e77737464c 131,151-155,161-162,164-166,168-174,326,332-333,335,342-345
+  s_40675e0d1dec5d::t_4b3e580127ba92 163,167
+server/internal/handler/issue_external_link.go
+  s_40675e0d1dec5d::t_22592f3acc7d94 42-46,81-84,157
+packages/views/issues/components/dima-work-item-picker.tsx
+  s_40675e0d1dec5d::t_d7b88483767a41 14,48,59,83,115,136-137,152,218,237,386,409-430,450-455,457-458,463,467,480
+apps/docs/content/docs/issues.mdx
+  s_40675e0d1dec5d::t_26a7ea9ac838e5 59
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  s_40675e0d1dec5d::t_22592f3acc7d94 76-83
+packages/core/api/client.test.ts
+  s_40675e0d1dec5d::t_f15eeb570ef3ce 245,256
+packages/core/api/client.ts
+  s_40675e0d1dec5d::t_d5be4c1316219d 3651
+packages/core/api/schemas.test.ts
+  s_40675e0d1dec5d::t_8a02871a258ea9 2403-2411
+packages/core/api/schemas.ts
+  s_40675e0d1dec5d::t_2bff5b43330f1d 3274-3276
+packages/core/types/autopilot.ts
+  s_40675e0d1dec5d::t_7b216f29e0f577 200-203,207,261
+packages/core/types/index.ts
+  s_40675e0d1dec5d::t_131e4c1c7dfb9b 363
+packages/views/locales/en/modals.json
+  s_40675e0d1dec5d::t_f31594f32549d2 255
+packages/views/locales/zh-Hans/modals.json
+  s_40675e0d1dec5d::t_8e53f851c1fcd3 252-253
+server/internal/handler/dima_directory.go
+  s_40675e0d1dec5d::t_4ceb3763073ae2 296-298
+server/internal/integrations/dima/client.go
+  s_40675e0d1dec5d::t_003d2715ad6b04 216-220,222-225,248,259,470,758-781
+server/internal/integrations/dima/types.go
+  s_40675e0d1dec5d::t_59df803fd68689 270
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_40675e0d1dec5d::t_9e1f0f63434ba0 27
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_40675e0d1dec5d::t_da2200aae761c5 76-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "516b8129c8d6ec261d03a1786e5ef430e8fe2904",
+  "prompts": {},
+  "sessions": {
+    "s_40675e0d1dec5d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1816e-bf4c-7891-9320-acd62603d293",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

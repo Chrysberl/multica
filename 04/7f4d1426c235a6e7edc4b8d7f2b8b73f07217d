@@ -1,0 +1,33 @@
+scripts/pool-entrypoint.contract.test.sh
+  s_2328bb477f0aa2::t_cc6e1e03e15b46 2,5-44
+scripts/pool-entrypoint.sh
+  s_2328bb477f0aa2::t_6a5b4e381484fc 13-19,21
+apps/docs/content/docs/developers/architecture.mdx
+  s_2328bb477f0aa2::t_bf09f916ef2fc5 144-145,166
+apps/docs/content/docs/developers/architecture.zh.mdx
+  s_2328bb477f0aa2::t_07f15851f24936 143-144,161
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_cfb0f8d56eb87b 163,569,571-574,655-656,744-745,749-750
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_b7ddc1f484a3e8 150,483,485-487,546,611-612,615-616
+server/migrations/ant_20261030_004_pool_mount_preparation.down.sql
+  s_2328bb477f0aa2::t_66bf6294cc173b 1-2
+server/migrations/ant_20261030_004_pool_mount_preparation.up.sql
+  s_2328bb477f0aa2::t_9a2d44a0860ffa 1-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "047f4d1426c235a6e7edc4b8d7f2b8b73f07217d",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bb4774c9b5232b1d4f4a4f25b3c54643b83b319b",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
