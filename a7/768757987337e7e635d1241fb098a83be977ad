@@ -1,0 +1,21 @@
+server/internal/middleware/task_token_workspace_test.go
+  s_c5697ccf70d79a::t_063a2aa84c28f3 33-34,41,68-78,82-83,87-93,260-262,264,267-290
+  s_c5697ccf70d79a::t_677d83925212c8 38-40,42,79-81,84-86,263,265-266,291
+  s_c5697ccf70d79a::t_f3bdedeb50b44d 292-295
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a7768757987337e7e635d1241fb098a83be977ad",
+  "prompts": {},
+  "sessions": {
+    "s_c5697ccf70d79a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18577-8260-74b0-a7b9-07f2bdf1c904",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
