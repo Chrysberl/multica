@@ -1,0 +1,219 @@
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  s_6e5b1bb2cb9102::t_cc96bce57c1ae1 8,69-86
+  s_6e5b1bb2cb9102::t_bcb981b5ba5234 87
+server/migrations/ant_20261102_006_personal_run_id_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/internal/publicaccount/proof_test.go
+  s_6e5b1bb2cb9102::t_fce199aede8b5c 2-24
+  s_6e5b1bb2cb9102::t_66f2141b37d554 1,25
+packages/views/locales/zh-Hans/personal.json
+  s_6e5b1bb2cb9102::t_7d191f607b8ad6 37-52
+  s_6e5b1bb2cb9102::t_1961338276374c 1-36,53
+apps/desktop/src/renderer/src/platform/navigation.tsx
+  s_6e5b1bb2cb9102::t_cfac5909cdb133 59-62
+apps/desktop/src/renderer/src/platform/diagnostic-route-reporter.tsx
+  s_6e5b1bb2cb9102::t_496c7a8ebc79c9 106-107
+apps/desktop/src/renderer/src/components/window-overlay.tsx
+  s_6e5b1bb2cb9102::t_cfac5909cdb133 1,90
+server/migrations/ant_20261102_001_personal_resources.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1-58
+server/migrations/ant_20261102_012_personal_message_source_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/internal/personal/worker.go
+  s_6e5b1bb2cb9102::t_5aed7ae9f4a7ee 1-86,111-130,137-146
+  s_6e5b1bb2cb9102::t_141480d53ccdb6 87-110,131-136
+apps/web/app/(auth)/assistant/page.tsx
+  s_6e5b1bb2cb9102::t_cfac5909cdb133 1-3
+server/internal/handler/public_account_test.go
+  s_6e5b1bb2cb9102::t_e43b332bf41f67 1-50
+server/migrations/ant_20261102_002_personal_runtime_id_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/internal/handler/public_account_integration_test.go
+  s_6e5b1bb2cb9102::t_e0c653dfb1d83f 94-95,97
+  s_6e5b1bb2cb9102::t_27d137de8aeceb 1-93,99,101,103-157
+  s_6e5b1bb2cb9102::t_697626510f95db 96,98,100,102
+server/migrations/ant_20261102_002_personal_runtime_id_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_011_personal_session_owner_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_012_personal_message_source_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_003_personal_agent_id_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_004_personal_session_id_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_016_personal_run_message_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_017_ant_public_account_user_identity_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+packages/core/package.json
+  s_6e5b1bb2cb9102::t_c27222ead59d31 181
+  s_6e5b1bb2cb9102::t_1961338276374c 182
+server/internal/personal/service.go
+  s_6e5b1bb2cb9102::t_141480d53ccdb6 48,55,58,102,199-201,269-274
+  s_6e5b1bb2cb9102::t_bf94494cb6018b 43-44,49,59,62-63,69-71,79-80,82-83,91-92,95,104-105,107-108,111-112,115,117-118,122-123,126-127,129-130,132-133,148-149,154-155,159,161-162,165,173,175-176,180-181,184-185,188-189,204,206,219-220,223-226,229-230,249-250,253,256,259,262-263,267-268,275-276,281-282,287-288,300,308-314
+  s_6e5b1bb2cb9102::t_496c7a8ebc79c9 37,73,85,135,143,208,213,232,235,243,277,289,304-307,315
+  s_6e5b1bb2cb9102::t_e43b332bf41f67 98
+  s_6e5b1bb2cb9102::t_deea229bdf1b72 42,61,78,90,110,121,125,153,160,174,179,183,187,191-197,218,248,261,266
+  s_6e5b1bb2cb9102::t_76f14cf8d88f6c 190
+  s_6e5b1bb2cb9102::t_25a78400739553 198,202
+  s_6e5b1bb2cb9102::t_14098c2a04206d 1-36,38-41,45-47,50-54,56-57,60,64-68,72,74-77,81,84,86-89,93-94,96-97,99-101,103,106,109,113-114,116,119-120,124,128,131,134,136-142,144-147,150-152,156-158,163-164,166-172,177-178,182,186,203,205,207,209-212,214-217,221-222,227-228,231,233-234,236-242,244-247,251-252,254-255,257-258,260,264-265,278-280,283-286,290-299,301-303
+packages/views/i18n/resources-types.ts
+  s_6e5b1bb2cb9102::t_1961338276374c 1,52
+server/internal/publicaccount/proof.go
+  s_6e5b1bb2cb9102::t_66f2141b37d554 1-4,12-14,20-21,24,41,59
+  s_6e5b1bb2cb9102::t_fce199aede8b5c 5-11,15-19,22-23,25-40,42-58
+packages/views/personal/public-account-settings.tsx
+  s_6e5b1bb2cb9102::t_073c1a8c526c8f 20-21,27
+  s_6e5b1bb2cb9102::t_7d191f607b8ad6 1-19,22-26,28-37
+packages/views/locales/en/personal.json
+  s_6e5b1bb2cb9102::t_1961338276374c 1-36,53
+  s_6e5b1bb2cb9102::t_7d191f607b8ad6 37-52
+server/pkg/db/generated/personal.sql.go
+  s_6e5b1bb2cb9102::t_a3314384392259 1-629
+server/migrations/ant_20261102_014_personal_run_queue_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/pkg/db/queries/personal.sql
+  s_6e5b1bb2cb9102::t_76f14cf8d88f6c 50-57
+  s_6e5b1bb2cb9102::t_d85162f274f733 1-49
+  s_6e5b1bb2cb9102::t_66f2141b37d554 58-71
+server/migrations/ant_20261102_004_personal_session_id_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/cmd/server/router.go
+  s_6e5b1bb2cb9102::t_8b1dd2c7e211ad 1780
+  s_6e5b1bb2cb9102::t_fce199aede8b5c 1781
+  s_6e5b1bb2cb9102::t_37790ae68275a9 1737
+  s_6e5b1bb2cb9102::t_6cb526fe33aa26 1738
+server/internal/personal/service_test.go
+  s_6e5b1bb2cb9102::t_e43b332bf41f67 175-208
+  s_6e5b1bb2cb9102::t_deea229bdf1b72 1-174
+server/internal/handler/reserved_slugs.json
+  s_6e5b1bb2cb9102::t_cfac5909cdb133 64-65
+server/migrations/ant_20261102_001_personal_resources.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1-7
+apps/docs/content/docs/meta.zh.json
+  s_6e5b1bb2cb9102::t_073c1a8c526c8f 32
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_6e5b1bb2cb9102::t_073c1a8c526c8f 1-53
+server/migrations/ant_20261102_009_personal_agent_owner_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_009_personal_agent_owner_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+packages/views/layout/app-sidebar.tsx
+  s_6e5b1bb2cb9102::t_cfac5909cdb133 77,445-446,735
+apps/docs/content/docs/cli.zh.mdx
+  s_6e5b1bb2cb9102::t_073c1a8c526c8f 416-419
+server/migrations/ant_20261102_008_ant_public_account_group_binding_id_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+packages/views/personal/personal-assistant-page.tsx
+  s_6e5b1bb2cb9102::t_073c1a8c526c8f 44,47,74-75,81-83,86,88,102,108,114,116,121
+  s_6e5b1bb2cb9102::t_cfac5909cdb133 1,3-43,45-46,48-73,76-80,84-85,87,89-101,103-107,109-113,115,117-120,122,124
+  s_6e5b1bb2cb9102::t_7d191f607b8ad6 2,123
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_6e5b1bb2cb9102::t_cc96bce57c1ae1 28
+packages/core/personal/index.ts
+  s_6e5b1bb2cb9102::t_073c1a8c526c8f 9-10,12-13,16,37,39,44,62
+  s_6e5b1bb2cb9102::t_7d191f607b8ad6 43,45-61,63-64
+  s_6e5b1bb2cb9102::t_1961338276374c 1-8,11,14-15,17-36,38,40-42
+server/migrations/ant_20261102_008_ant_public_account_group_binding_id_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/internal/service/public_account.go
+  s_6e5b1bb2cb9102::t_66f2141b37d554 1-3,6,10-13,40
+  s_6e5b1bb2cb9102::t_fce199aede8b5c 4-5,7-9,14-28,30-39
+  s_6e5b1bb2cb9102::t_37790ae68275a9 29
+packages/core/personal/personal.test.ts
+  s_6e5b1bb2cb9102::t_1961338276374c 1-12
+packages/views/personal/index.ts
+  s_6e5b1bb2cb9102::t_cfac5909cdb133 1
+server/migrations/ant_20261102_007_ant_public_account_user_binding_id_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_017_ant_public_account_user_identity_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/internal/handler/config.go
+  s_6e5b1bb2cb9102::t_141480d53ccdb6 119-121,124-125,127
+  s_6e5b1bb2cb9102::t_7d191f607b8ad6 123,126
+  s_6e5b1bb2cb9102::t_25a78400739553 118,122
+packages/core/paths/reserved-slugs.ts
+  s_6e5b1bb2cb9102::t_cfac5909cdb133 74
+server/migrations/ant_20261102_018_ant_public_account_group_identity_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_013_personal_message_history_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+apps/docs/content/docs/personal-assistant.mdx
+  s_6e5b1bb2cb9102::t_073c1a8c526c8f 1-53
+packages/views/ant-dingtalk/group-configuration.tsx
+  s_6e5b1bb2cb9102::t_496c7a8ebc79c9 192,194,203-205
+  s_6e5b1bb2cb9102::t_ce444f9d41c0c7 206
+packages/views/locales/index.ts
+  s_6e5b1bb2cb9102::t_1961338276374c 1-2,68,100
+server/migrations/ant_20261102_015_personal_run_session_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_014_personal_run_queue_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_003_personal_agent_id_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_007_ant_public_account_user_binding_id_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_010_personal_runtime_registration_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+apps/desktop/src/renderer/src/stores/window-overlay-store.ts
+  s_6e5b1bb2cb9102::t_cfac5909cdb133 19-20
+server/migrations/ant_20261102_016_personal_run_message_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_010_personal_runtime_registration_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_005_personal_message_id_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_013_personal_message_history_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_018_ant_public_account_group_identity_index.down.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/internal/personal/worker_test.go
+  s_6e5b1bb2cb9102::t_141480d53ccdb6 1-109
+apps/docs/content/docs/meta.json
+  s_6e5b1bb2cb9102::t_073c1a8c526c8f 31
+server/internal/handler/public_account.go
+  s_6e5b1bb2cb9102::t_37790ae68275a9 275,295,315
+  s_6e5b1bb2cb9102::t_e43b332bf41f67 241
+  s_6e5b1bb2cb9102::t_fce199aede8b5c 1-11,13-66,69-240,242-274,276-294,296-314,316-409,414-444,553
+  s_6e5b1bb2cb9102::t_bf94494cb6018b 12,67-68,410-413,445-514,519-552
+  s_6e5b1bb2cb9102::t_073c1a8c526c8f 515-518
+server/cmd/multica/cmd_personal.go
+  s_6e5b1bb2cb9102::t_5aed7ae9f4a7ee 1-117
+packages/views/package.json
+  s_6e5b1bb2cb9102::t_1961338276374c 58-59
+server/migrations/ant_20261102_006_personal_run_id_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_011_personal_session_owner_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/internal/handler/personal_test.go
+  s_6e5b1bb2cb9102::t_deea229bdf1b72 1-44
+apps/docs/content/docs/cli.mdx
+  s_6e5b1bb2cb9102::t_073c1a8c526c8f 428-431
+server/migrations/ant_20261102_005_personal_message_id_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/migrations/ant_20261102_015_personal_run_session_index.up.sql
+  s_6e5b1bb2cb9102::t_d85162f274f733 1
+server/pkg/db/generated/models.go
+  s_6e5b1bb2cb9102::t_a3314384392259 528-555,1685-1755
+  s_6e5b1bb2cb9102::t_28b6c1cf3d0635 1756
+server/internal/handler/personal.go
+  s_6e5b1bb2cb9102::t_8b1dd2c7e211ad 1-127,132-234
+  s_6e5b1bb2cb9102::t_bf94494cb6018b 128-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eed7036c143c00f18b2310168df9f7e30113a83e",
+  "prompts": {},
+  "sessions": {
+    "s_6e5b1bb2cb9102": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18acf-e57b-78d1-8f67-cfcbf564de8a",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

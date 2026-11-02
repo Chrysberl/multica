@@ -1,0 +1,19 @@
+packages/views/autopilots/components/autopilot-dialog.validation.test.tsx
+  s_20dbe81cfb171b::t_a0cffa4059f3b3 193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d899d56d2b3f151207baf45eb39456942186bd96",
+  "prompts": {},
+  "sessions": {
+    "s_20dbe81cfb171b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c23-4b1d-7e51-8cd6-f68ddbf7c12d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
