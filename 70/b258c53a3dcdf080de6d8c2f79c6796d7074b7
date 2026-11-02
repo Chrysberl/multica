@@ -1,0 +1,39 @@
+packages/views/autopilots/components/autopilot-token-usage.test.tsx
+  s_c705677de3556b::t_dc286f5db0d85f 10,29,32,37,50,66,145
+  s_c705677de3556b::t_7f2c4f5ca8dade 67,75,83,92-93,95,115,124,130,139,158-168
+  s_c705677de3556b::t_2035006b4c2da4 149,156
+apps/docs/content/docs/autopilots.zh.mdx
+  s_c705677de3556b::t_2035006b4c2da4 20,22,26
+packages/views/autopilots/components/autopilot-token-usage.tsx
+  s_c705677de3556b::t_47e05088b8f332 28,35-38,40-46,51,58-60,80-81,83,86
+specs/ad-440/PRODUCT.md
+  s_c705677de3556b::t_2035006b4c2da4 12
+packages/views/locales/zh-Hans/autopilots.json
+  s_c705677de3556b::t_47e05088b8f332 4,8-9
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_c705677de3556b::t_47e05088b8f332 18,1117,1197,1206,1208
+packages/views/locales/en/autopilots.json
+  s_c705677de3556b::t_47e05088b8f332 4,8-9
+apps/docs/content/docs/autopilots.mdx
+  s_c705677de3556b::t_2035006b4c2da4 20,22,26
+specs/ad-440/TECH.md
+  s_c705677de3556b::t_2035006b4c2da4 12
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_c705677de3556b::t_2035006b4c2da4 19-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "70b258c53a3dcdf080de6d8c2f79c6796d7074b7",
+  "prompts": {},
+  "sessions": {
+    "s_c705677de3556b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a181c9-724a-7880-a334-5dcd8998f592",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
