@@ -1,0 +1,20 @@
+server/cmd/multica/cmd_personal_test.go
+  s_6e5b1bb2cb9102::t_eede2de2e277f2 25
+  s_6e5b1bb2cb9102::t_de7ccee00e7aae 1-24,26-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "52e08c70af401cf833e8b9fb09f348855f3015c2",
+  "prompts": {},
+  "sessions": {
+    "s_6e5b1bb2cb9102": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18acf-e57b-78d1-8f67-cfcbf564de8a",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
