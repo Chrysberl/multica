@@ -1,0 +1,57 @@
+packages/views/runtimes/components/runtimes-page.pools.test.tsx
+  s_c5697ccf70d79a::t_6c96ec5bcdc253 8,11,15,36,68-69,120-121,123-131,133-135
+  s_c5697ccf70d79a::t_6f8461fb6500dd 3,122,132
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_c5697ccf70d79a::t_8064b94301662d 417
+  s_c5697ccf70d79a::t_766dc0c1fe4a2b 416,418-419
+docs/ui-design-contract.md
+  s_c5697ccf70d79a::t_766dc0c1fe4a2b 156-158
+  s_c5697ccf70d79a::t_257d19755eff9f 159
+packages/views/agents/create/choose-runtime-page.tsx
+  s_c5697ccf70d79a::t_766dc0c1fe4a2b 69-70,72,95-96
+  s_c5697ccf70d79a::t_d1ab0ee4ee6121 20,71,80
+packages/views/runtimes/components/runtimes-page.tsx
+  s_c5697ccf70d79a::t_766dc0c1fe4a2b 130-131,133,262,301,465-488
+  s_c5697ccf70d79a::t_6c96ec5bcdc253 209,211
+  s_c5697ccf70d79a::t_17ee0abf9cf985 36,132,195,207,461-464,489-509
+packages/views/runtimes/components/managed-cloud-visibility.ts
+  s_c5697ccf70d79a::t_766dc0c1fe4a2b 1-3
+  s_c5697ccf70d79a::t_1afca685ca6473 4-7
+packages/views/agents/create/runtime-choice-list.test.tsx
+  s_c5697ccf70d79a::t_03a00ad8bd4136 160-165,167-174
+  s_c5697ccf70d79a::t_e4a2cbb7dc6890 177-181
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_c5697ccf70d79a::t_766dc0c1fe4a2b 423,425-426
+  s_c5697ccf70d79a::t_73b5662cb5f6a9 424
+packages/views/agents/components/inspector/runtime-picker.test.tsx
+  s_c5697ccf70d79a::t_d271c25f364c17 248-254,257-258
+  s_c5697ccf70d79a::t_acf409921b5775 255-256
+packages/views/agents/create/runtime-choice-list.tsx
+  s_c5697ccf70d79a::t_766dc0c1fe4a2b 3-4,567,569
+packages/views/agents/components/inspector/runtime-picker.tsx
+  s_c5697ccf70d79a::t_ff88025ab8857d 19,84,89,91-95,180,212,215
+packages/views/agents/components/runtime-picker.test.tsx
+  s_c5697ccf70d79a::t_887fcd770532c3 212-230
+packages/views/agents/components/runtime-picker.tsx
+  s_c5697ccf70d79a::t_dfe346cdee883f 5,79-80,86-87,100,105,131
+packages/views/runtimes/components/default-runtime-settings.test.tsx
+  s_c5697ccf70d79a::t_3c3154e697da36 265-275
+packages/views/runtimes/components/default-runtime-settings.tsx
+  s_c5697ccf70d79a::t_e8013d0bba9245 30,55,146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4da40e08dd12d127b5d5eacfbfb04f7fc0df3a81",
+  "prompts": {},
+  "sessions": {
+    "s_c5697ccf70d79a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18577-8260-74b0-a7b9-07f2bdf1c904",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
