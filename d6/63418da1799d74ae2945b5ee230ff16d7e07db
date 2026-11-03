@@ -1,0 +1,19 @@
+scripts/update-squad-market-system-example.sql
+  s_be806f1519e3cf::t_25f5c7adf594ea 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d663418da1799d74ae2945b5ee230ff16d7e07db",
+  "prompts": {},
+  "sessions": {
+    "s_be806f1519e3cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1884c-1916-7d41-a864-13507773cc70",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

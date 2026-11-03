@@ -1,0 +1,21 @@
+server/pkg/agent/claude_alignment_test.go
+  s_f5990153f650b8::t_5b440763bfd0b0 132-160
+server/pkg/agent/claude.go
+  s_f5990153f650b8::t_5b440763bfd0b0 1234-1236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "90d748aec4191e92193979a40dbd995dde45ad6c",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

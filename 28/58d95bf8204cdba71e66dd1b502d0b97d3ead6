@@ -1,0 +1,39 @@
+packages/ui/styles/tokens.css
+  s_f5990153f650b8::t_196516cc862d56 308,404,468,523
+packages/views/market/market-squad-detail-header.test.tsx
+  s_f5990153f650b8::t_196516cc862d56 36,47-50
+packages/views/market/market-detail-page.tsx
+  s_f5990153f650b8::t_196516cc862d56 509,1635
+packages/views/market/market-official-icon.tsx
+  s_f5990153f650b8::t_196516cc862d56 7,18-20,24-26
+apps/docs/content/docs/squads.zh.mdx
+  s_f5990153f650b8::t_196516cc862d56 84,184
+apps/docs/content/docs/agents.mdx
+  s_f5990153f650b8::t_196516cc862d56 221
+packages/views/market/market-detail-page.render.test.tsx
+  s_f5990153f650b8::t_196516cc862d56 126,133-136
+apps/docs/content/docs/agents.zh.mdx
+  s_f5990153f650b8::t_196516cc862d56 226
+apps/docs/content/docs/squads.mdx
+  s_f5990153f650b8::t_196516cc862d56 84,182
+scripts/update-squad-market-system-example.sql
+  s_f5990153f650b8::t_196516cc862d56 1-31
+packages/views/market/market-squad-detail-header.tsx
+  s_f5990153f650b8::t_196516cc862d56 13,41,52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2858d95bf8204cdba71e66dd1b502d0b97d3ead6",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
