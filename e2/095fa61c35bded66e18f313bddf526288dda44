@@ -1,0 +1,25 @@
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_97444412cefe1d::t_44eac3ad950dd9 33
+server/migrations/ant_20261102_001_issue_repo_checkout.up.sql
+  s_97444412cefe1d::t_44eac3ad950dd9 9
+server/pkg/db/generated/models.go
+  s_97444412cefe1d::t_e1a8f2a36716e1 1508
+docs/references/issues-source-map.md
+  s_97444412cefe1d::t_44eac3ad950dd9 73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e2095fa61c35bded66e18f313bddf526288dda44",
+  "prompts": {},
+  "sessions": {
+    "s_97444412cefe1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b3a-22dc-7070-9ba8-9b82a02c1da2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}
