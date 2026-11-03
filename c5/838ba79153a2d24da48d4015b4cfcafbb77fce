@@ -1,0 +1,24 @@
+server/pkg/db/queries/dingtalk_notification_channel.sql
+  s_6dce600b06b831::t_3df84d91e4be3c 29-30,39-40,67-68,77-78,149-150,154-155
+server/pkg/db/generated/dingtalk_notification_channel.sql.go
+  s_6dce600b06b831::t_b2291d35e8bb00 73-74,83-84,252-253,257-258,409-410,419-420
+server/internal/handler/dingtalk_notification_channel_test.go
+  s_6dce600b06b831::t_d59c6052b3b719 256-280,282,284-330
+  s_6dce600b06b831::t_b2291d35e8bb00 281,283
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c5838ba79153a2d24da48d4015b4cfcafbb77fce",
+  "prompts": {},
+  "sessions": {
+    "s_6dce600b06b831": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a072-e652-7e92-ac2e-47961a1bcfec",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
