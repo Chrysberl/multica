@@ -1,0 +1,42 @@
+packages/core/api/client.ts
+  s_a02546b71abb37::t_f4069942c2a353 455,1296-1300
+packages/core/api/me-response.test.ts
+  s_a02546b71abb37::t_79c6a4d5e139c9 1-37
+server/internal/auth/cookie.go
+  s_a02546b71abb37::t_4c151cb0d6d1d7 8,392-425
+  s_a02546b71abb37::t_566973b6d07838 426-427
+server/internal/handler/auth.go
+  s_a02546b71abb37::t_4c151cb0d6d1d7 493,512-521
+packages/core/api/schemas.ts
+  s_a02546b71abb37::t_f4069942c2a353 3789-3791
+server/internal/handler/auth_me_csrf_test.go
+  s_a02546b71abb37::t_8861256524a6da 42
+  s_a02546b71abb37::t_6aa570436a0653 4,58-150
+  s_a02546b71abb37::t_a40d425b86a82c 1-3,5-41,43-57,151-161
+server/internal/auth/cookie_test.go
+  s_a02546b71abb37::t_79c6a4d5e139c9 464-474
+apps/docs/content/docs/auth-tokens.mdx
+  s_a02546b71abb37::t_5347b36c122029 29-57
+apps/docs/content/docs/auth-tokens.zh.mdx
+  s_a02546b71abb37::t_e19bf0b190b153 29-57
+apps/docs/content/docs/environment-variables.mdx
+  s_a02546b71abb37::t_3a6520782b6110 73,79
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_a02546b71abb37::t_ef5317fe65925d 73,79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "913545ba728125846e80d59daa482ae4a4f72df6",
+  "prompts": {},
+  "sessions": {
+    "s_a02546b71abb37": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a2a-e3e5-79f1-81dd-5159d12d6570",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
