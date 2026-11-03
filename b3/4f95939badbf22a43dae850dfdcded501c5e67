@@ -1,0 +1,23 @@
+conf/docker/scripts/admin/config/cors.sh
+  s_a02546b71abb37::t_9e18a9406e226c 2
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_a02546b71abb37::t_9e18a9406e226c 85
+apps/docs/content/docs/environment-variables.mdx
+  s_a02546b71abb37::t_9e18a9406e226c 85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b34f95939badbf22a43dae850dfdcded501c5e67",
+  "prompts": {},
+  "sessions": {
+    "s_a02546b71abb37": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a2a-e3e5-79f1-81dd-5159d12d6570",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
