@@ -1,0 +1,103 @@
+packages/views/locales/en/squads.json
+  s_f5990153f650b8::t_9f28670cdb5223 72-73
+packages/views/market/market-install-dialog.render.test.tsx
+  s_f5990153f650b8::t_1a8223a4f1281b 130
+  s_f5990153f650b8::t_00c9635a63d31d 83-129,131-134
+packages/views/locales/en/agents.json
+  s_f5990153f650b8::t_66704cf3e1c7cd 987
+packages/core/market/use-squad-reference-defaults.test.tsx
+  s_f5990153f650b8::t_1a8223a4f1281b 3-72
+  s_f5990153f650b8::t_22c32535b588f5 1-2
+apps/docs/content/docs/agents.mdx
+  s_f5990153f650b8::t_66704cf3e1c7cd 38
+  s_f5990153f650b8::t_7c405ba819fade 39,266-267
+packages/views/squads/components/clone-squad-dialog.tsx
+  s_f5990153f650b8::t_9f28670cdb5223 3,34,136-141,153
+apps/docs/content/docs/squads.zh.mdx
+  s_f5990153f650b8::t_9f28670cdb5223 43-44
+  s_f5990153f650b8::t_63e710df8c40de 80-81,117
+packages/views/locales/zh-Hans/agents.json
+  s_f5990153f650b8::t_66704cf3e1c7cd 970
+packages/views/locales/en/market.json
+  s_f5990153f650b8::t_bff473f78202e4 58
+  s_f5990153f650b8::t_ec468e9da1fa65 56-57,59,488
+packages/core/api/client.ts
+  s_f5990153f650b8::t_bff473f78202e4 7127
+  s_f5990153f650b8::t_4ed6d7f3aa1a63 620,7120-7126,7128-7130
+packages/views/market/personal-market-squad-dialog.test.tsx
+  s_f5990153f650b8::t_bff473f78202e4 75,78-79,82,85,87-88,96-111,117-118,123,131
+  s_f5990153f650b8::t_9aeebcb301b00c 76
+  s_f5990153f650b8::t_72b893ec97afd5 8,10-11,20,39,55,77,80-81,83-84,86,89-95,112-116,119-122,124-130,132
+apps/docs/content/docs/agents.zh.mdx
+  s_f5990153f650b8::t_66704cf3e1c7cd 44
+  s_f5990153f650b8::t_01472cb9581ded 45,273-274
+packages/views/agents/components/skill-add-dialog.test.tsx
+  s_f5990153f650b8::t_fe5115eaef3322 4,6-7,11-21,40,81-98,105-109,165-248
+packages/views/locales/zh-Hans/market.json
+  s_f5990153f650b8::t_bff473f78202e4 58
+  s_f5990153f650b8::t_f4cf0b8d74e3e2 56-57,59,487
+server/internal/handler/market_personal_squad_test.go
+  s_f5990153f650b8::t_3b9bbc83a950f5 19-49
+packages/views/locales/zh-Hans/squads.json
+  s_f5990153f650b8::t_9f28670cdb5223 72-73
+packages/views/agents/components/skill-add-dialog.tsx
+  s_f5990153f650b8::t_66704cf3e1c7cd 8,10,24-25,50,55,68-75,78-81,95-96,99-106,138-143,145,163-167
+packages/views/market/personal-market-squad-dialog.tsx
+  s_f5990153f650b8::t_bff473f78202e4 260-264
+  s_f5990153f650b8::t_36f5ed5a7b7d6b 10,46,97,167,186-187,259,265-266,270
+packages/views/market/personal-market-agent-metadata-dialog.test.tsx
+  s_f5990153f650b8::t_012aea710313d3 2,4-5,11,15-18,88-93,103-108,116-118,127-161
+  s_f5990153f650b8::t_51e872eed8d956 162
+apps/docs/content/docs/squads.mdx
+  s_f5990153f650b8::t_9f28670cdb5223 43-44
+  s_f5990153f650b8::t_83885d2ae809a0 73-74,115
+packages/core/market/install.ts
+  s_f5990153f650b8::t_e3cba9e3eded15 2-7,16-71
+  s_f5990153f650b8::t_0d95f1355560e9 72
+packages/core/api/market-squad-validation.test.ts
+  s_f5990153f650b8::t_6adb364ca7f292 1-21
+packages/core/api/schemas.ts
+  s_f5990153f650b8::t_787f30d6a3ae8c 209-212
+packages/core/market/index.ts
+  s_f5990153f650b8::t_40bfe2648662ac 7
+packages/core/market/queries.ts
+  s_f5990153f650b8::t_a77bbdb6a74190 59-69
+packages/core/market/reference-defaults.test.ts
+  s_f5990153f650b8::t_f402bae66f74d7 1-74
+packages/core/market/use-squad-reference-defaults.ts
+  s_f5990153f650b8::t_2be160d71791b7 1-52
+packages/views/agents/components/tabs/skills-tab.test.tsx
+  s_f5990153f650b8::t_db42739428ca1b 44-53
+packages/views/market/market-detail-page.tsx
+  s_f5990153f650b8::t_3c87fc9d5efef3 12,1226,2077-2080
+packages/views/market/market-install-dialog.tsx
+  s_f5990153f650b8::t_de2852928ca186 3-4,97-99,131-133,149-172,331-334,632
+packages/views/market/market-page.tsx
+  s_f5990153f650b8::t_cd58fd38d93d93 45,224,529-532
+packages/views/market/personal-market-agent-metadata-dialog.tsx
+  s_f5990153f650b8::t_d2c4dc073e6d1e 133,165,185,187,277
+packages/views/squads/components/clone-squad-dialog.test.tsx
+  s_f5990153f650b8::t_54931f5218006d 62-72,163
+server/cmd/server/router.go
+  s_f5990153f650b8::t_c8f27020349e6f 1991
+server/internal/handler/market_personal_squad.go
+  s_f5990153f650b8::t_e295992e78e197 39-82
+server/internal/handler/market_personal_squad_atc_test.go
+  s_f5990153f650b8::t_66efe3ab7753d2 108-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "3f19df802dfc59e27908f26c43100f1c2c77d4c1",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
