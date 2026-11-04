@@ -1,0 +1,48 @@
+docs/ui-design-contract.md
+  s_de4af68daf04fb::t_0accbb40c31669 263
+  s_de4af68daf04fb::t_96cb1db5f30fa4 193,262
+packages/views/locales/zh-Hans/workflows.json
+  s_de4af68daf04fb::t_4fa49914859fd7 205-206
+packages/views/workflows/components/workflow-failure-details.tsx
+  s_de4af68daf04fb::t_4fa49914859fd7 2,4,6,14-28
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  s_de4af68daf04fb::t_0accbb40c31669 11,415-435
+  s_de4af68daf04fb::t_4fa49914859fd7 214
+packages/views/workflows/components/workflow-step-retry.tsx
+  s_de4af68daf04fb::t_4fa49914859fd7 78
+packages/views/workflows/components/workflow-step-error-tooltip.test.tsx
+  s_de4af68daf04fb::t_a9c14963eb9881 12,22,24-25,36,39
+packages/views/workflows/components/workflow-step-retry.test.tsx
+  s_de4af68daf04fb::t_a9c14963eb9881 41,43-46
+packages/views/workflows/components/workflow-step-error-tooltip.tsx
+  s_de4af68daf04fb::t_4fa49914859fd7 11,13,27
+apps/docs/content/docs/squads.mdx
+  s_de4af68daf04fb::t_0accbb40c31669 767-769
+  s_de4af68daf04fb::t_96cb1db5f30fa4 765
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  s_de4af68daf04fb::t_a9c14963eb9881 793-795,797,802-803,829-830,832,839-840,842
+  s_de4af68daf04fb::t_96cb1db5f30fa4 796
+  s_de4af68daf04fb::t_aab6bd39c6b3ee 804-828
+  s_de4af68daf04fb::t_47fa4f957d4994 792,798-801,831,838,848,928,930-935
+packages/views/locales/en/workflows.json
+  s_de4af68daf04fb::t_4fa49914859fd7 206
+apps/docs/content/docs/squads.zh.mdx
+  s_de4af68daf04fb::t_96cb1db5f30fa4 716
+  s_de4af68daf04fb::t_0accbb40c31669 718-720
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7b8bb585b5cd0410fc93693168a7ae468f1c4656",
+  "prompts": {},
+  "sessions": {
+    "s_de4af68daf04fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a13-392c-7123-9a7e-3a939a6c234b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

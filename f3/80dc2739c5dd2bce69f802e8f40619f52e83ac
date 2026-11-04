@@ -1,0 +1,61 @@
+packages/views/locales/en/settings.json
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 960-962
+packages/views/ant-dingtalk/installation-panel.test.tsx
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 933,939
+server/internal/handler/daemon_group_history_test.go
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 26,130-131,136,160,165
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_1ad7a1e8d11e84::t_451e56dfea529f 134
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 117
+  s_1ad7a1e8d11e84::t_d74984a1baf738 111
+server/internal/handler/dingtalk_notification_channel.go
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 538-541,607-610
+packages/views/settings/components/dingtalk-tab.test.tsx
+  s_1ad7a1e8d11e84::t_d74984a1baf738 1134
+server/internal/handler/workspace_labs.go
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 17,72-74,158
+server/internal/handler/dws_group_context_test.go
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 94-95,97,140,443,445-446,449,453,469,516
+packages/views/ant-dingtalk/group-configuration.tsx
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 24,33,67
+  s_1ad7a1e8d11e84::t_db2e9259c093f3 68
+packages/views/settings/components/labs-tab.test.tsx
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 104,106-115
+server/internal/service/task_dingtalk_history_test.go
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 19,111
+packages/views/ant-dingtalk/installation-panel.tsx
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 59,251,691,884,892,932
+packages/views/locales/zh-Hans/settings.json
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 955-957
+packages/views/settings/components/dingtalk-tab.tsx
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 24,549,996,1186,1194,1234
+packages/views/settings/components/labs-tab.tsx
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 52-61,100-110
+  s_1ad7a1e8d11e84::t_0e4d3a6c1711dc 111-113
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_1ad7a1e8d11e84::t_451e56dfea529f 333
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 18
+  s_1ad7a1e8d11e84::t_d74984a1baf738 12
+server/pkg/db/generated/channel_context.sql.go
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 29,304,345
+server/pkg/db/queries/channel_context.sql
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 20,34,165
+server/internal/handler/dingtalk_notification_channel_test.go
+  s_1ad7a1e8d11e84::t_451e56dfea529f 297,311,316,323
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f380dc2739c5dd2bce69f802e8f40619f52e83ac",
+  "prompts": {},
+  "sessions": {
+    "s_1ad7a1e8d11e84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18052-95d8-74e3-9d66-30090e6a4cfa",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

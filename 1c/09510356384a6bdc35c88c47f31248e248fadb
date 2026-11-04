@@ -1,0 +1,23 @@
+specs/cli-unified-auth/REVIEW.md
+  s_5dddad604a096f::t_36bb940c2fb59c 1-34
+specs/cli-unified-auth/ONBOARDING.md
+  s_5dddad604a096f::t_36bb940c2fb59c 93
+specs/cli-unified-auth/validation.txt
+  s_5dddad604a096f::t_e1aaae00ae3eda 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1c09510356384a6bdc35c88c47f31248e248fadb",
+  "prompts": {},
+  "sessions": {
+    "s_5dddad604a096f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f40-3f31-7981-abda-5cb00b60a8eb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

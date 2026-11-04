@@ -1,0 +1,23 @@
+packages/views/personal/personal-assistant-page.test.tsx
+  s_6bf544f7fd21a2::t_c2ea501846c08e 19,50,53
+packages/views/personal/personal-assistant-page.tsx
+  s_6bf544f7fd21a2::t_c2ea501846c08e 56
+packages/views/layout/app-sidebar.tsx
+  s_6bf544f7fd21a2::t_c2ea501846c08e 448,486,827,833,1083,1095,1097
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f08c89ee9e7e48d257ddbcaf66b2fd6147872894",
+  "prompts": {},
+  "sessions": {
+    "s_6bf544f7fd21a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a217-f31f-7021-b4ea-9caf3417bfd1",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+server/internal/handler/market_publication_showcase.go
+  s_f5990153f650b8::t_300db1c4499f60 29
+  s_f5990153f650b8::t_a9f397f1dbe6e9 1-28,30-81,83-123
+  s_f5990153f650b8::t_cbcceca0123301 82
+server/internal/handler/market.go
+  s_f5990153f650b8::t_a9f397f1dbe6e9 31,959-961,975-978,981,985,988,999,1342-1346,1440-1441,1443,1448-1451,1454-1475,1503-1504,1506-1510,1519
+  s_f5990153f650b8::t_300db1c4499f60 1422-1424
+  s_f5990153f650b8::t_90e68bef365824 1500-1502,1505
+packages/core/market/preview.test.ts
+  s_f5990153f650b8::t_2f8d367e649204 16-26
+  s_f5990153f650b8::t_c3e70465da1d82 12,27-29
+packages/core/market/preview.ts
+  s_f5990153f650b8::t_2f8d367e649204 16
+  s_f5990153f650b8::t_6189d030d838f8 5,7-12,18
+apps/docs/content/docs/developers/contributing.mdx
+  s_f5990153f650b8::t_fec0406196db7e 158-175
+apps/docs/content/docs/developers/contributing.zh.mdx
+  s_f5990153f650b8::t_78c7483c7a04b8 144-161
+apps/docs/content/docs/squads.mdx
+  s_f5990153f650b8::t_fe3a877ff19b22 125-126
+apps/docs/content/docs/squads.zh.mdx
+  s_f5990153f650b8::t_ee9b65d1b29d2d 127-128
+docs/market/official-agent-delivery-spec.md
+  s_f5990153f650b8::t_9f9edac33bbff4 292-293
+server/internal/handler/market_publication_showcase_test.go
+  s_f5990153f650b8::t_4af997f634f53b 1-298
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_f5990153f650b8::t_ffd322af3de026 25
+server/internal/service/builtin_skills/multica-platform/references/squads-source-map.md
+  s_f5990153f650b8::t_48572cf8e63226 7
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  s_f5990153f650b8::t_6320140d978ec7 161-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "61dcb6d127fe170c5ef5b68ea12196ccee515fdc",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
