@@ -1,0 +1,46 @@
+server/migrations/ant_20260909_020_dingtalk_history_attachment_expiry_idx.down.sql
+  s_1ad7a1e8d11e84::t_4c2fc3c16efda1 1
+server/migrations/ant_20260909_021_dingtalk_history_attachment_uidx.down.sql
+  s_1ad7a1e8d11e84::t_4c2fc3c16efda1 1
+server/migrations/ant_20260909_021_dingtalk_history_attachment_uidx.up.sql
+  s_1ad7a1e8d11e84::t_4c2fc3c16efda1 1
+server/internal/handler/history_attachment_cleanup_test.go
+  s_1ad7a1e8d11e84::t_1bdc2146e75505 23-24,59-65,118,168-169
+  s_1ad7a1e8d11e84::t_6214dcd98c0708 222-226,228-282
+  s_1ad7a1e8d11e84::t_ceade82b9c5636 227
+  s_1ad7a1e8d11e84::t_1cd27546713b12 22,183,192
+server/migrations/ant_20260909_002_dingtalk_group_history.down.sql
+  s_1ad7a1e8d11e84::t_4c2fc3c16efda1 1
+server/pkg/db/queries/channel_context.sql
+  s_1ad7a1e8d11e84::t_4c2fc3c16efda1 62-78,81,83,87-88,90-105,107-108,111-124,127,129,133-134,137,140-148
+server/migrations/ant_20260909_020_dingtalk_history_attachment_expiry_idx.up.sql
+  s_1ad7a1e8d11e84::t_4c2fc3c16efda1 1
+server/cmd/migrate/main.go
+  s_1ad7a1e8d11e84::t_00b12d5a621b5d 466-467
+server/migrations/ant_20260909_002_dingtalk_group_history.up.sql
+  s_1ad7a1e8d11e84::t_4c2fc3c16efda1 15-23
+server/internal/antdingtalk/history.go
+  s_1ad7a1e8d11e84::t_aa58dc78155daf 60,440,487
+server/internal/antdingtalk/history_test.go
+  s_1ad7a1e8d11e84::t_fbc73bae1dd2f2 24-39,55,57,102,104,106-107,114,119,315,365,373,468,477
+server/internal/handler/file.go
+  s_1ad7a1e8d11e84::t_4b6d72d362a5d3 1581-1586
+server/internal/migrations/dingtalk_notification_channel_migration_test.go
+  s_1ad7a1e8d11e84::t_46a21013277cc5 823-824,850-851,882-886,904,910,918,941
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2baa219104ea32a7cb9a84090c6915bc71b9abcf",
+  "prompts": {},
+  "sessions": {
+    "s_1ad7a1e8d11e84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18052-95d8-74e3-9d66-30090e6a4cfa",
+        "model": "auto/gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
