@@ -1,0 +1,21 @@
+packages/core/paths/hooks.tsx
+  s_6bf544f7fd21a2::t_4409f11d4005c3 58,63-64,67
+packages/views/settings/components/settings-page.tsx
+  s_6bf544f7fd21a2::t_4409f11d4005c3 125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "21461a6f12f1d5be2caa126279307f7045fec840",
+  "prompts": {},
+  "sessions": {
+    "s_6bf544f7fd21a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a217-f31f-7021-b4ea-9caf3417bfd1",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
