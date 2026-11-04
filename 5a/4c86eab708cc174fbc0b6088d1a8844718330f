@@ -1,0 +1,31 @@
+apps/docs/content/docs/squads.zh.mdx
+  s_f5990153f650b8::t_a6627a49d4283d 105
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  s_f5990153f650b8::t_4be6d81b41f932 332-333
+  s_f5990153f650b8::t_a6627a49d4283d 165
+docs/market/official-agent-delivery-spec.md
+  s_f5990153f650b8::t_a6627a49d4283d 403
+server/internal/service/builtin_skills/multica-platform/references/squads-source-map.md
+  s_f5990153f650b8::t_a6627a49d4283d 42
+apps/docs/content/docs/squads.mdx
+  s_f5990153f650b8::t_89947706c439a4 200
+  s_f5990153f650b8::t_a6627a49d4283d 103
+server/internal/handler/market_squad_settings_test.go
+  s_f5990153f650b8::t_bd3e3a595e3217 114-115,121-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5a4c86eab708cc174fbc0b6088d1a8844718330f",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
