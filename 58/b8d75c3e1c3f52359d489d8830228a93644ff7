@@ -1,0 +1,27 @@
+packages/views/market/market-page.render.test.tsx
+  s_f7e72b7be69bed::t_4f869c124225ee 413,418-423
+packages/views/market/market-page.tsx
+  s_f7e72b7be69bed::t_4f869c124225ee 483-501
+apps/docs/content/docs/squads.mdx
+  s_f7e72b7be69bed::t_92b6680d6d972c 206
+  s_f7e72b7be69bed::t_4f869c124225ee 51
+apps/docs/content/docs/squads.zh.mdx
+  s_f7e72b7be69bed::t_4f869c124225ee 55
+  s_f7e72b7be69bed::t_b7144dd0326d3e 208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "58b8d75c3e1c3f52359d489d8830228a93644ff7",
+  "prompts": {},
+  "sessions": {
+    "s_f7e72b7be69bed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a59d-e7c9-7c53-a270-b17489e872dd",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}
