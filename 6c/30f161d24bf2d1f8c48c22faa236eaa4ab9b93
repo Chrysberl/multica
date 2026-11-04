@@ -1,0 +1,33 @@
+apps/docs/content/docs/squads.mdx
+  s_0328e71b2d606c::t_cce7685dce5a0d 820-823
+apps/docs/content/docs/squads.zh.mdx
+  s_0328e71b2d606c::t_2153ea80209048 781-784
+docs/ui-design-contract.md
+  s_0328e71b2d606c::t_a8032ea6896f3c 249-252
+packages/ui/components/common/file-upload-button.tsx
+  s_0328e71b2d606c::t_974d27ac125406 6,17,26,44-50,60
+packages/views/locales/en/workflows.json
+  s_0328e71b2d606c::t_28f9c80c8fad30 232-237
+packages/views/locales/zh-Hans/workflows.json
+  s_0328e71b2d606c::t_fdaf5afc9c1b03 232-237
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  s_0328e71b2d606c::t_8e428482f63d75 546-566,1120-1131
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  s_0328e71b2d606c::t_fb6e47f97af6e6 31,301-302,458,520,528,534,537,566,568-573,586-600,602-603,606,663,672-673
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6c30f161d24bf2d1f8c48c22faa236eaa4ab9b93",
+  "prompts": {},
+  "sessions": {
+    "s_0328e71b2d606c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17867-1614-7552-a1c5-28c4b93b0584",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    }
+  }
+}
