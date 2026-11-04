@@ -1,0 +1,27 @@
+packages/views/ant-dingtalk/installation-panel.test.tsx
+  s_5ca1aad44ad5be::t_f4b32772f230be 611,614-617,624-627,763,766-768,793-797,805,827,847,898-899,907
+packages/core/ant-dingtalk/types.ts
+  s_5ca1aad44ad5be::t_cbbb8c51ad4f80 155,166
+packages/views/ant-dingtalk/installation-panel.tsx
+  s_5ca1aad44ad5be::t_d99cf7cc8d5491 62,345,632,636-639,662,775-776,828-830,842-847,943-945,955,960-964
+packages/views/locales/en/ant-dingtalk.json
+  s_5ca1aad44ad5be::t_0e322628e6c31b 27-31,41
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  s_5ca1aad44ad5be::t_ecc03976f06c23 27-31,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "01a3ddb195c241a614f3d8d258c6f6ac3fd0a67c",
+  "prompts": {},
+  "sessions": {
+    "s_5ca1aad44ad5be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f89-0aa5-72a3-809b-4a97f7976e04",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
