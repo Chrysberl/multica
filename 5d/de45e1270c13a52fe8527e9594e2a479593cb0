@@ -1,0 +1,25 @@
+conf/docker/scripts/admin/bin/start.sh
+  s_1ad7a1e8d11e84::t_54a230156f10f2 222,225-231
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_1ad7a1e8d11e84::t_54a230156f10f2 134
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_1ad7a1e8d11e84::t_54a230156f10f2 333
+scripts/dws-group-history-deploy-config.test.sh
+  s_1ad7a1e8d11e84::t_56bcf44dc31df5 16,84-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5dde45e1270c13a52fe8527e9594e2a479593cb0",
+  "prompts": {},
+  "sessions": {
+    "s_1ad7a1e8d11e84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18052-95d8-74e3-9d66-30090e6a4cfa",
+        "model": "auto/gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
