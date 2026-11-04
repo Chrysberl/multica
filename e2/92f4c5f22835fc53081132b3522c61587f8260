@@ -1,0 +1,55 @@
+apps/docs/content/docs/squads.mdx
+  s_f5990153f650b8::t_f84d3d9f17ec60 98-99,102-105
+apps/docs/content/docs/squads.zh.mdx
+  s_f5990153f650b8::t_23bf562b66ae1e 100-101,104-107
+docs/market/official-agent-delivery-spec.md
+  s_f5990153f650b8::t_04c77271a66c08 391-396,402-403
+packages/core/market/preview.test.ts
+  s_f5990153f650b8::t_fdfa86d396b93b 30-40
+packages/core/market/preview.ts
+  s_f5990153f650b8::t_e342af0631213c 4-5,19-21,27
+packages/views/market/market-squad-card.test.tsx
+  s_f5990153f650b8::t_c137462cf4b153 27-31
+server/internal/handler/market.go
+  s_f5990153f650b8::t_111483b74c098d 178,193,725-733,748,1362-1364,1433,1538
+server/internal/handler/market_dependency_scope.go
+  s_f5990153f650b8::t_aa598e1ec61461 11,15-39,165-177,192,201-204,208,217,226-229
+server/internal/handler/market_dependency_workspace_test.go
+  s_f5990153f650b8::t_e9c7c62d5ced0e 1-112
+server/internal/handler/market_personal.go
+  s_f5990153f650b8::t_529a60b5b6eb87 787,902,1101
+server/internal/handler/market_personal_squad.go
+  s_f5990153f650b8::t_409cdc0f82a2e7 286,313,431,453
+server/internal/handler/market_personal_squad_atc_test.go
+  s_f5990153f650b8::t_2a8bfec9f69725 38-41,57-92
+server/internal/handler/market_showcase_download.go
+  s_f5990153f650b8::t_ecd434197b5950 1-54
+server/internal/handler/market_showcase_download_test.go
+  s_f5990153f650b8::t_858813534f9d54 1-117
+server/internal/handler/market_squad.go
+  s_f5990153f650b8::t_7deb1f0bdc35f5 34-49
+server/internal/handler/market_squad_settings_test.go
+  s_f5990153f650b8::t_4a330515d1eb4a 114-131
+server/internal/service/builtin_skills/multica-platform/references/squads-source-map.md
+  s_f5990153f650b8::t_d651a5809c5f26 41-42
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  s_f5990153f650b8::t_3508105428879e 163-166
+server/pkg/db/queries/market.sql
+  s_f5990153f650b8::t_2f7e407eb16672 309,932-933,940-941
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e292f4c5f22835fc53081132b3522c61587f8260",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
