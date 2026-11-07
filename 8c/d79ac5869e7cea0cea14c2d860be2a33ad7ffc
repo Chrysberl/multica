@@ -1,0 +1,43 @@
+packages/views/market/personal-market-squad-dialog.test.tsx
+  s_f5990153f650b8::t_85722c768948c2 7,17-19
+packages/core/market/departments.ts
+  s_f5990153f650b8::t_85722c768948c2 1-30
+packages/core/workspace/alignment.ts
+  s_f5990153f650b8::t_85722c768948c2 35,38,40
+packages/core/market/department-tree.ts
+  s_f5990153f650b8::t_85722c768948c2 1-48
+packages/core/market/index.ts
+  s_f5990153f650b8::t_85722c768948c2 8-9
+packages/views/market/personal-market-agent-dialog.tsx
+  s_f5990153f650b8::t_85722c768948c2 11
+packages/views/market/department-search-tree.tsx
+  s_f5990153f650b8::t_85722c768948c2 5
+packages/views/market/personal-market-agent-metadata-dialog.test.tsx
+  s_f5990153f650b8::t_85722c768948c2 5
+packages/views/market/personal-market-squad-dialog.tsx
+  s_f5990153f650b8::t_85722c768948c2 9
+packages/views/market/personal-market-agent-metadata-dialog.tsx
+  s_f5990153f650b8::t_85722c768948c2 10-11
+packages/views/market/personal-market-agent-dialog.render.test.tsx
+  s_f5990153f650b8::t_42cbf8c2c5c954 31-32
+packages/views/market/department-search-tree.test.tsx
+  s_f5990153f650b8::t_85722c768948c2 4
+packages/core/market/departments.test.ts
+  s_f5990153f650b8::t_5bb1f9ce6c3db5 1-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "8cd79ac5869e7cea0cea14c2d860be2a33ad7ffc",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

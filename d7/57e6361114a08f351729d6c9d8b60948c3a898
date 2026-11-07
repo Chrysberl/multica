@@ -1,0 +1,27 @@
+packages/views/layout/app-sidebar.tsx
+  s_5f1c6db2022220::t_d4da9bbc0fc93c 442-443,450,829-830,835,837
+packages/views/locales/en/personal.json
+  s_5f1c6db2022220::t_8c145f7884a862 81,84,92
+packages/views/locales/zh-Hans/personal.json
+  s_5f1c6db2022220::t_d166aa5f8930e4 81,84,92
+packages/views/personal/personal-assistant-page.tsx
+  s_5f1c6db2022220::t_d1ad8b38d7040b 51
+packages/views/personal/personal-assistant-settings.tsx
+  s_5f1c6db2022220::t_4bdb766cda8fdc 54,62,77,108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d757e6361114a08f351729d6c9d8b60948c3a898",
+  "prompts": {},
+  "sessions": {
+    "s_5f1c6db2022220": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b627-6597-7890-8d80-1ccdf28dbae3",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

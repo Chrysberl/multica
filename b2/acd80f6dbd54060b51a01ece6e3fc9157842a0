@@ -1,0 +1,72 @@
+server/internal/handler/workspace_join_request_test.go
+  s_e69756f3c1cbfe::t_2e34156bd49e80 353-356
+  s_e69756f3c1cbfe::t_59c85fa25c74a2 357,360,368-372,375-378,391-396
+  s_e69756f3c1cbfe::t_d43231ba5be643 359,361-362,365,476-478
+  s_e69756f3c1cbfe::t_ee28b7866fc09d 23,482-545
+  s_e69756f3c1cbfe::t_f70ce461a9c51e 474-475
+server/internal/service/builtin_skills/multica-platform/references/workspace-join.md
+  s_e69756f3c1cbfe::t_ee28b7866fc09d 39-42
+conf/docker/Dockerfile.base-go
+  s_e69756f3c1cbfe::t_9af5b726bde3df 9
+server/internal/handler/auth_buc.go
+  s_e69756f3c1cbfe::t_ab5ec70b619bb5 338-340
+  s_e69756f3c1cbfe::t_9e443a05c5bb6f 301-307,312-314,316-318,327-329,333,337,341,350,354,360,363
+  s_e69756f3c1cbfe::t_594c94465ba60f 308-311,315
+docs/workspace-join-requests.md
+  s_e69756f3c1cbfe::t_592163e128ef72 91-114
+  s_e69756f3c1cbfe::t_ee28b7866fc09d 73-76,80-82,87-89
+  s_e69756f3c1cbfe::t_9af5b726bde3df 77-79
+Dockerfile
+  s_e69756f3c1cbfe::t_9af5b726bde3df 5
+server/internal/antdingtalk/callback.go
+  s_e69756f3c1cbfe::t_d8eca511652ae9 3-9,36-53
+  s_e69756f3c1cbfe::t_6b375aa626c059 54
+server/internal/handler/workspace_join_request.go
+  s_e69756f3c1cbfe::t_d906d96fa28ae3 498-508,510,512-514,528,531-538,540,546,551,557,578,582-583,589,599,605-606,610-619,621,623,629,634,638-640,643,649,655-664,668
+  s_e69756f3c1cbfe::t_59c85fa25c74a2 627-628,630-633,635-636,641-642
+  s_e69756f3c1cbfe::t_d43231ba5be643 562,567
+  s_e69756f3c1cbfe::t_d8eca511652ae9 593-597,602-603
+server/internal/handler/workspace_join_callback_log.go
+  s_e69756f3c1cbfe::t_f70ce461a9c51e 22,27,43-47
+  s_e69756f3c1cbfe::t_d43231ba5be643 5,18
+  s_e69756f3c1cbfe::t_99bec54569c372 1-4,6-17,19-21,23-26,28-42,48-62
+scripts/dingtalk-deploy-config.test.sh
+  s_e69756f3c1cbfe::t_c3438ec0121fd6 193-195,209-211
+server/internal/antdingtalk/callback_test.go
+  s_e69756f3c1cbfe::t_d8eca511652ae9 5,7-9,41-59
+  s_e69756f3c1cbfe::t_2a1d03d8ed1315 60
+conf/docker/Dockerfile
+  s_e69756f3c1cbfe::t_9af5b726bde3df 8
+conf/docker/Dockerfile.cli-release-runner
+  s_e69756f3c1cbfe::t_9af5b726bde3df 20
+server/internal/handler/workspace_join_callback_log_test.go
+  s_e69756f3c1cbfe::t_ab5ec70b619bb5 50-51
+  s_e69756f3c1cbfe::t_594c94465ba60f 1-49,52-88
+conf/docker/scripts/admin/bin/mirror-dingtalk-log.sh
+  s_e69756f3c1cbfe::t_f70ce461a9c51e 12
+  s_e69756f3c1cbfe::t_592163e128ef72 14
+server/internal/service/builtin_skills/multica-platform/references/workspace-join-source-map.md
+  s_e69756f3c1cbfe::t_ee28b7866fc09d 3-4
+server/go.mod
+  s_e69756f3c1cbfe::t_b9e23cfd03eab8 34
+  s_e69756f3c1cbfe::t_183603ca7a2bb5 77
+  s_e69756f3c1cbfe::t_e531ff8a5491d6 87-88
+server/go.sum
+  s_e69756f3c1cbfe::t_e646c20e9a33bd 1-2,197-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b2acd80f6dbd54060b51a01ece6e3fc9157842a0",
+  "prompts": {},
+  "sessions": {
+    "s_e69756f3c1cbfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1b4-94a2-7343-9b83-cd06cd8ec422",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

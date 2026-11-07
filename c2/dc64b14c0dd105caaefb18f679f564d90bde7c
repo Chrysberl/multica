@@ -1,0 +1,26 @@
+packages/views/workspace/join-request-form.test.tsx
+  s_e69756f3c1cbfe::t_b14d9ca52710ee 5,83-100
+  s_e69756f3c1cbfe::t_ba03ea362bd655 101-102
+apps/docs/content/docs/members-roles.mdx
+  s_e69756f3c1cbfe::t_f96f90ba810b8f 70-71
+apps/docs/content/docs/members-roles.zh.mdx
+  s_e69756f3c1cbfe::t_f96f90ba810b8f 71-72
+packages/views/workspace/join-request-form.tsx
+  s_e69756f3c1cbfe::t_f96f90ba810b8f 22,91-94,170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c2dc64b14c0dd105caaefb18f679f564d90bde7c",
+  "prompts": {},
+  "sessions": {
+    "s_e69756f3c1cbfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1b4-94a2-7343-9b83-cd06cd8ec422",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}
