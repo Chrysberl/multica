@@ -1,0 +1,23 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_8ebb69de74a6a8::t_6d1f2ea6301010 425-429
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_8ebb69de74a6a8::t_6d1f2ea6301010 347-349
+server/internal/service/runtime_pool_git_binding_test.go
+  s_8ebb69de74a6a8::t_8d79f5ad334d55 6,9-10,206-250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "877adbe4bb6f62f56530d6a00034be8c79c76957",
+  "prompts": {},
+  "sessions": {
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
