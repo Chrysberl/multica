@@ -1,0 +1,36 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_8ebb69de74a6a8::t_7e097ee6e45476 108-109
+server/internal/service/runtime_pool_dispatcher.go
+  s_8ebb69de74a6a8::t_350e3e442558ab 847-848,851-853
+server/internal/service/workflow_v2_task_failure.go
+  s_8ebb69de74a6a8::t_9c06cd0d1649ac 90,145-152,154-170,213-235,340,356,360
+  s_8ebb69de74a6a8::t_8922ea54aeb60f 153
+server/internal/service/runtime_pool_task_settlement_test.go
+  s_8ebb69de74a6a8::t_343bf5be554a95 1-6,9,11-12,14,16-19,21-25,27,31,38-39,43,47-51,55-56,74-80,88,93,105,107-108,119,123-124,139-140,142,149-150,154,167,175,185,208-210
+  s_8ebb69de74a6a8::t_02161c9f8e7e58 26
+  s_8ebb69de74a6a8::t_270db1e0b93f48 7-8,10,20,81-82,85-87,94-96,98-102,125-127,129-133,141,155,194-203
+  s_8ebb69de74a6a8::t_c4bc71cd2ac59b 13,15,28-30,32-37,40-42,44-46,52-54,57-73,89-92,97,103-104,106,109-118,120-122,128,134-138,143-148,151-153,156-166,168-174,176-184,186-193,204-207
+  s_8ebb69de74a6a8::t_276ff4ac4ba6da 83-84
+server/pkg/db/queries/runtime_pool_run.sql
+  s_8ebb69de74a6a8::t_9c06cd0d1649ac 8-16
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_8ebb69de74a6a8::t_b6213c5ed0d5ac 86-87
+server/pkg/db/generated/runtime_pool_run.sql.go
+  s_8ebb69de74a6a8::t_7b3b0c20c79b09 155-183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "896954e833af1527a4e9d6649542e66c139a683c",
+  "prompts": {},
+  "sessions": {
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
