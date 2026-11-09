@@ -1,0 +1,19 @@
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_8ebb69de74a6a8::t_1476316d9274bc 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6b64e134d5d2bcac2dcc80d6fe97b4c463da2421",
+  "prompts": {},
+  "sessions": {
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
