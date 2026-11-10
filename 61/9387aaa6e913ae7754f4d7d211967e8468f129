@@ -1,0 +1,50 @@
+server/internal/personal/recycle.go
+  s_a309811e803e9c::t_23beca0f75ddf7 1-17,19-54,58-71
+  s_a309811e803e9c::t_ce4dec054f3d20 18,55-57
+server/internal/personal/recycle_test.go
+  s_a309811e803e9c::t_c77c40146f966e 31-32
+  s_a309811e803e9c::t_672dec87f7fd30 1-30,34-177
+  s_a309811e803e9c::t_c144742c2e8738 33
+server/internal/personal/recycle_history_test.go
+  s_a309811e803e9c::t_c77c40146f966e 1-75
+server/pkg/db/generated/personal.sql.go
+  s_a309811e803e9c::t_826b380ce171b7 640,644-645,647-649
+apps/docs/content/docs/personal-assistant.mdx
+  s_a309811e803e9c::t_e76e7ebc97a3ab 34-41
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_a309811e803e9c::t_e76e7ebc97a3ab 34-41
+server/internal/personal/service_test.go
+  s_a309811e803e9c::t_826b380ce171b7 234
+docs/specs/personal-agent-canonical-session.md
+  s_a309811e803e9c::t_826b380ce171b7 5-7,9-16
+  s_a309811e803e9c::t_bc7e99135001e1 8
+server/pkg/agent/session_context.go
+  s_a309811e803e9c::t_f4862f2e69230c 90,115
+  s_a309811e803e9c::t_23beca0f75ddf7 1-89,91-114,116-141
+server/pkg/db/queries/personal.sql
+  s_a309811e803e9c::t_826b380ce171b7 73,77-82
+server/pkg/agent/session_context_test.go
+  s_a309811e803e9c::t_672dec87f7fd30 1-47,52-90
+  s_a309811e803e9c::t_f4862f2e69230c 48-51
+server/internal/personal/service.go
+  s_a309811e803e9c::t_23beca0f75ddf7 159,331-334,337-341,343,346,351-352
+  s_a309811e803e9c::t_662be1014a4a89 353-354
+server/internal/personal/worker.go
+  s_a309811e803e9c::t_23beca0f75ddf7 108-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "619387aaa6e913ae7754f4d7d211967e8468f129",
+  "prompts": {},
+  "sessions": {
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
