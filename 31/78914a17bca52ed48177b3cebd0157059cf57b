@@ -1,0 +1,163 @@
+server/internal/service/runtime_pool_storage.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-274
+packages/views/agents/components/agent-storage-details.tsx
+  s_a309811e803e9c::t_f87b4aec253ed4 1-310
+server/cmd/server/runtime_pool_storage.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-140
+server/internal/handler/handler.go
+  s_a309811e803e9c::t_f87b4aec253ed4 22,527-528
+server/internal/handler/runtime_pool_storage_cleanup.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-143
+server/pkg/db/generated/models.go
+  s_a309811e803e9c::t_f87b4aec253ed4 2322-2354
+server/migrations/ant_20261109_001_pool_storage.down.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 1-2
+server/cmd/server/main.go
+  s_a309811e803e9c::t_f87b4aec253ed4 25,837-840,868
+server/migrations/ant_20261109_004_pool_storage_cleanup_id.up.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 1
+server/internal/service/runtime_pool_dispatcher.go
+  s_a309811e803e9c::t_f87b4aec253ed4 413-419
+server/internal/aaf/measurements.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-149
+packages/views/locales/en/agents.json
+  s_a309811e803e9c::t_f87b4aec253ed4 333
+server/cmd/server/runtime_pool_config.go
+  s_a309811e803e9c::t_f87b4aec253ed4 20
+server/internal/daemon/types.go
+  s_a309811e803e9c::t_f87b4aec253ed4 5,92
+scripts/pool-worker-bootstrap.sh
+  s_a309811e803e9c::t_f87b4aec253ed4 3,8,10-11,20-36
+server/migrations/ant_20261109_003_pool_storage_directory_path.up.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 1
+server/migrations/ant_20261109_004_pool_storage_cleanup_id.down.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 1
+scripts/pool-entrypoint.sh
+  s_a309811e803e9c::t_f87b4aec253ed4 52
+server/pkg/db/generated/runtime_pool_storage.sql.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-646
+packages/views/agents/components/agent-storage-usage.test.tsx
+  s_a309811e803e9c::t_f87b4aec253ed4 1-53
+packages/views/locales/zh-Hans/runtimes.json
+  s_a309811e803e9c::t_f87b4aec253ed4 792-800,823-894
+server/pkg/db/queries/runtime_pool_launch.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 24
+server/pkg/db/queries/runtime_pool_storage.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 1-142
+server/internal/service/runtime_pool_storage_cleanup.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-484
+server/internal/poolstorage/registration.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-49
+packages/core/api/client.ts
+  s_a309811e803e9c::t_f87b4aec253ed4 6-7,2529-2549
+  s_a309811e803e9c::t_b0050f5c679e96 2550
+docs/design-docs/active/2026-11-05-agent-storage-cleanup.md
+  s_a309811e803e9c::t_f87b4aec253ed4 1-62
+scripts/pool-worker-bootstrap.test.sh
+  s_a309811e803e9c::t_f87b4aec253ed4 34-37,159-180
+server/cmd/server/runtime_pool_storage_test.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-80
+server/internal/poolstorage/identity_unix.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-52
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  s_a309811e803e9c::t_f87b4aec253ed4 203
+server/cmd/server/router.go
+  s_a309811e803e9c::t_f87b4aec253ed4 2770-2773
+server/internal/aaf/tasks.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-72
+server/internal/daemon/client.go
+  s_a309811e803e9c::t_f87b4aec253ed4 517,521-525
+server/internal/poolstorage/identity_windows.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-3
+server/internal/poolab/storage.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-49
+packages/views/locales/zh-Hans/agents.json
+  s_a309811e803e9c::t_f87b4aec253ed4 323
+packages/core/api/pool-storage-schema.test.ts
+  s_a309811e803e9c::t_f87b4aec253ed4 1-25
+server/migrations/ant_20261109_001_pool_storage.up.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 1-32
+packages/views/locales/en/runtimes.json
+  s_a309811e803e9c::t_f87b4aec253ed4 813-821,844-916
+server/internal/handler/runtime_pool_storage_lifecycle_test.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-268
+packages/core/api/pool-storage-details-schema.ts
+  s_a309811e803e9c::t_f87b4aec253ed4 1-45
+server/migrations/ant_20261109_002_pool_storage_directory_id.up.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 1
+docs/engineering/agent-storage-cleanup-validation.md
+  s_a309811e803e9c::t_f87b4aec253ed4 1-202
+docs/design-docs/active/2026-11-08-agent-storage-cleanup-ux.md
+  s_a309811e803e9c::t_f87b4aec253ed4 1-95
+apps/docs/content/docs/runtime-pools.mdx
+  s_a309811e803e9c::t_f87b4aec253ed4 88,144-169,195,642-643,672,675
+  s_a309811e803e9c::t_99ffb2c0e79893 676
+packages/core/runtime-pools/index.ts
+  s_a309811e803e9c::t_f87b4aec253ed4 93-104,130-160
+server/migrations/ant_20261109_005_pool_storage_cleanup_active.up.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 1
+server/migrations/ant_20261109_003_pool_storage_directory_path.down.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 1
+packages/views/agents/components/agent-overview-pane.test.tsx
+  s_a309811e803e9c::t_f87b4aec253ed4 7,34,147,154,183,213,506-531
+server/internal/handler/runtime_pool_storage.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-56
+server/migrations/ant_20261109_002_pool_storage_directory_id.down.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 1
+packages/views/agents/create/use-create-agent-submit.test.tsx
+  s_a309811e803e9c::t_f87b4aec253ed4 229-231
+server/internal/aaf/client.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-129
+server/internal/service/runtime_pool_storage_test.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-449
+server/internal/handler/daemon.go
+  s_a309811e803e9c::t_f87b4aec253ed4 34,4905-4908,4993-5000
+packages/core/api/pool-storage-details-schema.test.ts
+  s_a309811e803e9c::t_f87b4aec253ed4 1-52
+server/internal/service/runtime_pool_workspace.go
+  s_a309811e803e9c::t_f87b4aec253ed4 123-139
+server/internal/handler/runtime_pool_storage_test.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-128
+server/internal/aaf/tasks_test.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-82
+server/migrations/ant_20261109_005_pool_storage_cleanup_active.down.sql
+  s_a309811e803e9c::t_f87b4aec253ed4 1
+packages/views/agents/components/agent-storage-details.test.tsx
+  s_a309811e803e9c::t_f87b4aec253ed4 1-451
+packages/views/agents/components/agent-storage-usage.tsx
+  s_a309811e803e9c::t_f87b4aec253ed4 1-46
+server/internal/aaf/client_test.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-85
+packages/core/api/pool-storage-schema.ts
+  s_a309811e803e9c::t_f87b4aec253ed4 1-16
+server/internal/daemon/daemon.go
+  s_a309811e803e9c::t_f87b4aec253ed4 33,8768-8778
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_a309811e803e9c::t_f87b4aec253ed4 61,128-153,182,538-539,564,567
+  s_a309811e803e9c::t_2aa32a8c965073 568
+packages/views/agents/components/agent-overview-pane.tsx
+  s_a309811e803e9c::t_f87b4aec253ed4 6-7,40,45,50,102,110,122,162-164,248,252,283,348,413-419
+  s_a309811e803e9c::t_ea51dbb60405f9 420
+server/internal/poolstorage/registration_test.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-78
+server/internal/poolab/storage_test.go
+  s_a309811e803e9c::t_f87b4aec253ed4 1-38
+docs/ui-design-contract.md
+  s_a309811e803e9c::t_b2c37d2065b789 42-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3178914a17bca52ed48177b3cebd0157059cf57b",
+  "prompts": {},
+  "sessions": {
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
