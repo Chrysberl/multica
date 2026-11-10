@@ -1,0 +1,105 @@
+packages/core/issues/comment-target.ts
+  s_03e7f3fe0c14cc::t_e083fde0b690e9 31-33
+packages/views/issues/components/inline-comment-run.tsx
+  s_03e7f3fe0c14cc::t_aaec5e62f2831a 114-115,119-120,122-125,128-131
+packages/views/issues/components/comment-card.tsx
+  s_03e7f3fe0c14cc::t_53249f3e18e5cc 1546-1556
+  s_03e7f3fe0c14cc::t_87b0af53dff3f8 1391,1779
+  s_03e7f3fe0c14cc::t_f20bc8de87e542 722-723,1334-1335,1425-1426,1433
+  s_03e7f3fe0c14cc::t_ec74779b858a57 1150,1375-1378,1387,1396,1412-1422
+  s_03e7f3fe0c14cc::t_74288e7ee0a876 1172
+  s_03e7f3fe0c14cc::t_398be6ebf04ab1 1282,1296,1309,1446
+  s_03e7f3fe0c14cc::t_2903dd9aa72e2c 1283,1286-1295,1297-1298,1316-1319,1326-1328,1331-1332,1338,1340,1342-1343,1351-1357,1424,1434-1436,1501-1511,1513-1517,1557,1586-1590,1656
+  s_03e7f3fe0c14cc::t_80fe9106630e0b 1512
+  s_03e7f3fe0c14cc::t_eca137faa59912 1285,1373
+  s_03e7f3fe0c14cc::t_c6470180b7ff17 1544
+  s_03e7f3fe0c14cc::t_98a8889f72ce5c 1151,1158-1161,1398
+  s_03e7f3fe0c14cc::t_8022766951216e 1152-1157,1162,1394-1395,1397,1399-1411
+  s_03e7f3fe0c14cc::t_f6fe6a233172bf 1381,1423,1427-1432
+  s_03e7f3fe0c14cc::t_a222e504d473c8 5-6,165,1135,1304-1308,1310-1315,1321-1325,1329-1330,1344
+  s_03e7f3fe0c14cc::t_afc82fa31afc61 166-167,698-721,724-732,815-818,1134,1136,1149,1233,1273,1284,1320,1333,1336-1337,1339,1341,1345-1350,1358,1374,1379-1380,1382-1386,1388-1390,1392-1393,1443,1454-1462,1525-1528,1777
+packages/core/issues/mutations.ts
+  s_03e7f3fe0c14cc::t_ec74779b858a57 906,915-920
+apps/docs/content/docs/comments.zh.mdx
+  s_03e7f3fe0c14cc::t_46ec0fc598edbf 27
+  s_03e7f3fe0c14cc::t_53249f3e18e5cc 26
+  s_03e7f3fe0c14cc::t_4c17b4342251c4 23-25,28
+packages/views/issues/components/comment-card-deleted.test.tsx
+  s_03e7f3fe0c14cc::t_46ec0fc598edbf 182-183
+  s_03e7f3fe0c14cc::t_87b0af53dff3f8 163,178-180
+  s_03e7f3fe0c14cc::t_0ab2edf9aafb80 141,150-151,156-157,159-160
+  s_03e7f3fe0c14cc::t_c2dac6c47cc780 64,161-162,164-166,168-170,175-176,181,193
+  s_03e7f3fe0c14cc::t_53249f3e18e5cc 91,101,167,171-174,189
+  s_03e7f3fe0c14cc::t_2f360461c3fc7b 3,93-95,106-107,109-112,140,142-143,148-149,152,155
+  s_03e7f3fe0c14cc::t_eca137faa59912 144-147,190-191
+  s_03e7f3fe0c14cc::t_61bc556a7185bf 177
+  s_03e7f3fe0c14cc::t_16533f0e63307c 2,153-154,158,184-188,192,194
+server/internal/handler/comment.go
+  s_03e7f3fe0c14cc::t_e083fde0b690e9 206,276-294,600
+server/internal/handler/activity_test.go
+  s_03e7f3fe0c14cc::t_31cacadbabe4b9 129-149
+  s_03e7f3fe0c14cc::t_a8c8a84833090f 117-128,150-154
+packages/core/issues/queries.ts
+  s_03e7f3fe0c14cc::t_e083fde0b690e9 636,638-641
+apps/docs/content/docs/comments.mdx
+  s_03e7f3fe0c14cc::t_53249f3e18e5cc 23-24
+  s_03e7f3fe0c14cc::t_46ec0fc598edbf 25
+  s_03e7f3fe0c14cc::t_7f2952fb8498f5 21-22,26
+packages/core/types/activity.ts
+  s_03e7f3fe0c14cc::t_e083fde0b690e9 11
+  s_03e7f3fe0c14cc::t_9af63e6f83b166 12
+server/internal/handler/activity.go
+  s_03e7f3fe0c14cc::t_a222e504d473c8 6,14,172-192,371
+  s_03e7f3fe0c14cc::t_e083fde0b690e9 41,258-259,295,297,318,322-324,326-338,351,367-368
+  s_03e7f3fe0c14cc::t_353aa9476b75f9 40,42-46,193,369-370
+packages/views/locales/zh-Hans/issues.json
+  s_03e7f3fe0c14cc::t_2903dd9aa72e2c 710-711
+  s_03e7f3fe0c14cc::t_e5c910d8e615fc 699-700,746-747
+packages/core/issues/mutations.test.tsx
+  s_03e7f3fe0c14cc::t_98a8889f72ce5c 916-917,934,958
+packages/core/api/schemas.ts
+  s_03e7f3fe0c14cc::t_e083fde0b690e9 1516
+  s_03e7f3fe0c14cc::t_a90b5faae56639 1517
+packages/core/api/client.ts
+  s_03e7f3fe0c14cc::t_a222e504d473c8 2142-2151
+  s_03e7f3fe0c14cc::t_e083fde0b690e9 2133,2135
+packages/views/issues/hooks/use-issue-timeline.ts
+  s_03e7f3fe0c14cc::t_91fd0212c127a6 10,94,97,126,160,167,177,179,195-196,198,208-209,211,224,227,229,241,247,258,283,294,324
+  s_03e7f3fe0c14cc::t_cf2110d723d1f5 121,127-128
+packages/views/issues/components/resolved-thread-bar.tsx
+  s_03e7f3fe0c14cc::t_9eb7890d72c74a 108-109
+  s_03e7f3fe0c14cc::t_5047cfda397ced 19,58,70-71,77-79,92,100,115-117
+packages/views/locales/en/issues.json
+  s_03e7f3fe0c14cc::t_2903dd9aa72e2c 734-735
+  s_03e7f3fe0c14cc::t_53249f3e18e5cc 771
+  s_03e7f3fe0c14cc::t_519d29fe3ccb0b 720-721,772
+packages/views/issues/components/issue-detail.tsx
+  s_03e7f3fe0c14cc::t_91fd0212c127a6 2195,2208
+  s_03e7f3fe0c14cc::t_20b652b77d700d 25,56,1886-1887,1891-1893,1911,2134-2142,2161,2164-2171,2173,2175,2183-2184,2186-2189,2193-2194,2196-2197,2199-2207,2209,3172,3187,3190,3192-3197,3199-3201,4270,4302
+  s_03e7f3fe0c14cc::t_9eb7890d72c74a 2891,2923
+  s_03e7f3fe0c14cc::t_4e7d68bc622987 3264-3265,4632
+  s_03e7f3fe0c14cc::t_a222e504d473c8 4303
+  s_03e7f3fe0c14cc::t_0c632abeaf899c 2133,2162-2163,2172,2174,2176-2182,2185,2190-2192,2198,2876,2883,3111,3334,4242,4255,4304
+packages/core/api/schema.test.ts
+  s_03e7f3fe0c14cc::t_d696526709ff67 380-388,428-433
+packages/core/issues/comment-target.test.ts
+  s_03e7f3fe0c14cc::t_c3899ff7a342ce 23-29
+packages/views/issues/components/reply-input.tsx
+  s_03e7f3fe0c14cc::t_dfd6cc0d5bc6bb 40,68,136-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e09720bd3f0f3e03807492c9234b46dadee42737",
+  "prompts": {},
+  "sessions": {
+    "s_03e7f3fe0c14cc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bf3a-3701-7b10-8c04-c740a7687c25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    }
+  }
+}
