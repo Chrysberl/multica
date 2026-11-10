@@ -1,0 +1,25 @@
+packages/views/common/task-transcript/transcript-button.tsx
+  s_7ab068bdaadf33::t_a3c76f75b4c796 19,78-83,97-103,160,165,170-172
+packages/views/common/task-transcript/transcript-button.test.tsx
+  s_7ab068bdaadf33::t_a3c76f75b4c796 107-153
+apps/docs/content/docs/issues.mdx
+  s_7ab068bdaadf33::t_a3c76f75b4c796 252
+apps/docs/content/docs/issues.zh.mdx
+  s_7ab068bdaadf33::t_a3c76f75b4c796 207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bb9218fe2f8a329e34e4764946fac26030e8bdfb",
+  "prompts": {},
+  "sessions": {
+    "s_7ab068bdaadf33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c45b-7aa0-7fa1-b764-6e70e636b9f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}
