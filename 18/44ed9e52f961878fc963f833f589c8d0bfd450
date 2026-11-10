@@ -1,0 +1,33 @@
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_f76f4b5f3f3532 139,146
+docs/design-docs/active/2026-11-08-agent-storage-cleanup-ux.md
+  s_2328bb477f0aa2::t_f76f4b5f3f3532 9,19-20
+packages/views/agents/components/agent-storage-details.tsx
+  s_2328bb477f0aa2::t_280e6412ad93df 190-196,218-219
+  s_2328bb477f0aa2::t_f76f4b5f3f3532 197-217
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_f76f4b5f3f3532 155,162
+docs/engineering/agent-storage-cleanup-validation.md
+  s_2328bb477f0aa2::t_f76f4b5f3f3532 136
+  s_2328bb477f0aa2::t_cccfbcd747e889 138
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_f76f4b5f3f3532 44
+packages/views/agents/components/agent-storage-details.test.tsx
+  s_2328bb477f0aa2::t_7741acb26ee2d1 53,56-60,68-70,99,103-105,203,213-214,225,227-228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1844ed9e52f961878fc963f833f589c8d0bfd450",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
