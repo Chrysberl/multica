@@ -1,0 +1,38 @@
+packages/views/personal/personal-runtime-picker.tsx
+  s_a309811e803e9c::t_c202db7e30fbae 61
+  s_a309811e803e9c::t_271d1e4204677a 4-5,12,18,22,42,57,59-60,62-63
+apps/docs/content/docs/personal-assistant.mdx
+  s_a309811e803e9c::t_e2a2a6b7888cd4 14-17
+packages/views/personal/personal-assistant-page.test.tsx
+  s_a309811e803e9c::t_e2a2a6b7888cd4 25,97
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_a309811e803e9c::t_e2a2a6b7888cd4 14-17
+packages/views/locales/en/personal.json
+  s_a309811e803e9c::t_dd4b62760c3b34 61,63-70
+packages/views/locales/zh-Hans/personal.json
+  s_a309811e803e9c::t_abe40ebd5ef95a 61,63-70
+packages/views/personal/personal-assistant-page.tsx
+  s_a309811e803e9c::t_ba92b19b037dca 8,60
+packages/views/personal/personal-assistant-settings.test.tsx
+  s_a309811e803e9c::t_b2ddfe8f87bc0e 1,7-14,57,65-104
+packages/views/personal/personal-assistant-settings.tsx
+  s_a309811e803e9c::t_598f47b5da22c0 24,41,46,52,114
+packages/views/personal/personal-chat.tsx
+  s_a309811e803e9c::t_48857ca513a917 32,98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e2c433141dcb3bea31102b18149b9777a89f4992",
+  "prompts": {},
+  "sessions": {
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

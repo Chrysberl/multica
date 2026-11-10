@@ -1,0 +1,53 @@
+docs/design-docs/active/2026-11-05-agent-storage-cleanup.md
+  s_2328bb477f0aa2::t_4f99695cea3831 54
+packages/views/agents/components/agent-storage-details.test.tsx
+  s_2328bb477f0aa2::t_726ebc18de4fc2 15,63,65-66,95,104-106,214-215,234-239,241-262
+  s_2328bb477f0aa2::t_1bcc51a640aa2c 213,240
+packages/views/locales/en/runtimes.json
+  s_2328bb477f0aa2::t_b7d124800cd7af 901-905
+packages/views/agents/components/agent-storage-details.tsx
+  s_2328bb477f0aa2::t_b7d124800cd7af 199,201,206-209,211-213,215-221,223,225-227
+  s_2328bb477f0aa2::t_bfc3b14b5a4ba5 210,214,222,224
+server/internal/service/runtime_pool_storage_test.go
+  s_2328bb477f0aa2::t_5c6d2bcae3ad53 104-108,133-146
+packages/core/api/pool-storage-details-schema.ts
+  s_2328bb477f0aa2::t_5c6d2bcae3ad53 17-21,25
+server/pkg/db/queries/runtime_pool_storage.sql
+  s_2328bb477f0aa2::t_125d359a43acbc 28-43
+packages/core/api/pool-storage-details-schema.test.ts
+  s_2328bb477f0aa2::t_5c6d2bcae3ad53 33-41
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_4f99695cea3831 139,146
+packages/views/locales/zh-Hans/runtimes.json
+  s_2328bb477f0aa2::t_b7d124800cd7af 880-883
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_4f99695cea3831 155,162
+docs/design-docs/active/2026-11-08-agent-storage-cleanup-ux.md
+  s_2328bb477f0aa2::t_4f99695cea3831 9,20,25
+  s_2328bb477f0aa2::t_19dadeca741c66 74-80
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_4f99695cea3831 44
+docs/engineering/agent-storage-cleanup-validation.md
+  s_2328bb477f0aa2::t_c294588071b475 144-150
+server/internal/service/runtime_pool_storage_cleanup.go
+  s_2328bb477f0aa2::t_125d359a43acbc 30-36,315-326
+  s_2328bb477f0aa2::t_1ffcb4a9fe5a55 25-29
+server/pkg/db/generated/runtime_pool_storage.sql.go
+  s_2328bb477f0aa2::t_6877df77da55aa 251-304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "120e4244bfab692c0a95c886c3db5b1b8d7ded7c",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
