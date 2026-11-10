@@ -1,0 +1,22 @@
+scripts/pool-entrypoint.sh
+  s_2328bb477f0aa2::t_e40aa8d2a8fc57 52
+docs/engineering/agent-storage-cleanup-validation.md
+  s_2328bb477f0aa2::t_0c104cd70eee4c 86,104,119-131
+  s_2328bb477f0aa2::t_2af01c8cb518b8 49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "765c9f351184ac0d48f116f63d9e4ece4ded4552",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
