@@ -1,0 +1,19 @@
+.aci/prod-release.yml
+  s_9fe9c924ae0424::t_4af57783180582 5,140-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a2f160cbed69fa2f15a3b7aeaf4f9529d27d6258",
+  "prompts": {},
+  "sessions": {
+    "s_9fe9c924ae0424": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c860-d9dc-72b3-ae27-9026e14ba54c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
