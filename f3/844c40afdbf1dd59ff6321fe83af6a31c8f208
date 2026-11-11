@@ -1,0 +1,73 @@
+server/internal/service/workflow_node_condition_test.go
+  s_3ee500b7a9d762::t_141ebb3cc5c4a6 69
+server/internal/handler/market.go
+  s_3ee500b7a9d762::t_f68a082b4ae461 23
+  s_3ee500b7a9d762::t_bebd1ee82c68b5 2445-2447
+  s_3ee500b7a9d762::t_62356806158898 2448
+specs/multica-ad-597/PRODUCT.md
+  s_3ee500b7a9d762::t_ce5b6c8bc2282b 1-21
+specs/multica-ad-597/TECH.md
+  s_3ee500b7a9d762::t_ce5b6c8bc2282b 1-4,6-8,10-20,23-34,37
+  s_3ee500b7a9d762::t_f68a082b4ae461 5,9,21-22,35-36,38
+server/internal/service/workflow_v3_authoring.go
+  s_3ee500b7a9d762::t_c893a7f69be78c 61-62
+  s_3ee500b7a9d762::t_de35dc8e4bfc9d 24-25,30-60,63-72,74,169-170,172-185
+  s_3ee500b7a9d762::t_67fd2985157bef 1-23,26-29,73,75-168,171,186-306
+specs/multica-ad-597/VALIDATION.md
+  s_3ee500b7a9d762::t_44528a68f364a5 29-30
+  s_3ee500b7a9d762::t_f68a082b4ae461 1-28,31-127
+server/internal/service/workflow_source_convert.go
+  s_3ee500b7a9d762::t_141ebb3cc5c4a6 23-28,36,43-44,101-103
+server/internal/service/workflow_v2_legacy_activation.go
+  s_3ee500b7a9d762::t_de35dc8e4bfc9d 18,211,252
+server/internal/workflowtemplate/template.go
+  s_3ee500b7a9d762::t_820a24784c7b70 238-258,262,266-268,271
+  s_3ee500b7a9d762::t_141ebb3cc5c4a6 1-38,42-121,133-149,151-201,203-237,259-261,263-265,269-270,272-274,276-291,294-317,342-352,354-694,698-1156,1162-1230
+  s_3ee500b7a9d762::t_7523114a81a641 39-41,150,275,292-293,353
+  s_3ee500b7a9d762::t_1a1cbad7279a2b 202,318-323,331,338-341
+  s_3ee500b7a9d762::t_67fd2985157bef 122-132,324-330,332-337,695-697,1157-1161
+  s_3ee500b7a9d762::t_9fc3e4b6b42644 1231-1233
+server/internal/service/workflow_v3_context.go
+  s_3ee500b7a9d762::t_434e1c511f8ad6 26,31-36,38,43,84-86,229,242-255,257-295,299-302,304-305,309-311,408,452-454,456,478-487,502
+  s_3ee500b7a9d762::t_b4b2afb40b7331 1-7,9-18,21-25,27-30,37,39-42,54-59,61-63,65-68,70-77,79-83,87-154,156-158,160-171,173-177,179-190,192-228,230-241,256,303,306-308,312,314-407,409-451,455,457-477,488-501,503-552
+  s_3ee500b7a9d762::t_5fdf57555ce5f1 44-53,296,298
+  s_3ee500b7a9d762::t_37af4645ece955 8,19-20,60,64,69,78,155,159,172,178,191,297,313
+server/internal/service/workflow_node_input.go
+  s_3ee500b7a9d762::t_434e1c511f8ad6 5,46-47,71-73,78-86,106-114,123-129,154-161,176,179-180,222,308-320,365,380,387-401
+packages/core/api/workflow-schemas.ts
+  s_3ee500b7a9d762::t_0b755e42fb19ba 85,135-140
+packages/views/workflows/components/workflow-template-preview.test.tsx
+  s_3ee500b7a9d762::t_eae5e544b7a166 1-44
+server/internal/service/workflow_v2_activation.go
+  s_3ee500b7a9d762::t_5fdf57555ce5f1 51,103-104,139,303,339-345,348-352,416-422,433,440-446
+  s_3ee500b7a9d762::t_37af4645ece955 424
+server/internal/service/workflow_v3_template.go
+  s_3ee500b7a9d762::t_67fd2985157bef 165,180,224-226,242,252,265,283-285
+  s_3ee500b7a9d762::t_b4b2afb40b7331 5
+  s_3ee500b7a9d762::t_f7c032c3434f2a 1-4,6-164,166-179,181-223,227-241,243-251,253-264,266-282,286-334
+server/internal/handler/workflow_v2.go
+  s_3ee500b7a9d762::t_9ce92ceac2c0e7 247-248,275-281,351-353
+server/internal/handler/workflow.go
+  s_3ee500b7a9d762::t_67fd2985157bef 19-27,41,45-62,81
+  s_3ee500b7a9d762::t_0b755e42fb19ba 63-64
+  s_3ee500b7a9d762::t_be23382f942b7d 82-83
+server/internal/service/workflow_v3_integration_test.go
+  s_3ee500b7a9d762::t_bebd1ee82c68b5 1-371
+  s_3ee500b7a9d762::t_3273f4520f4470 372-374
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f3844c40afdbf1dd59ff6321fe83af6a31c8f208",
+  "prompts": {},
+  "sessions": {
+    "s_3ee500b7a9d762": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c34d-16b5-7bf2-a633-e0c56127ccb5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}
