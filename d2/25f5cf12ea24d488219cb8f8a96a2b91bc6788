@@ -1,0 +1,41 @@
+apps/docs/content/docs/workflows.zh.mdx
+  s_9fe9c924ae0424::t_0df62184ca7103 23,99
+server/internal/featureflags/keys.go
+  s_9fe9c924ae0424::t_0df62184ca7103 84-85,147
+scripts/release-pipelines.test.sh
+  s_9fe9c924ae0424::t_0df62184ca7103 45-47
+apps/docs/content/docs/workflows.mdx
+  s_9fe9c924ae0424::t_0df62184ca7103 23,99
+server/internal/service/builtin_skills/multica-platform/references/projects.md
+  s_9fe9c924ae0424::t_0df62184ca7103 166-171
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_9fe9c924ae0424::t_0df62184ca7103 40
+server/internal/handler/config_test.go
+  s_9fe9c924ae0424::t_0df62184ca7103 570-571
+apps/docs/content/docs/environment-variables.mdx
+  s_9fe9c924ae0424::t_0df62184ca7103 234,236
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_9fe9c924ae0424::t_0df62184ca7103 234,236
+docs/workflow-skill-source-map.md
+  s_9fe9c924ae0424::t_0df62184ca7103 12
+server/internal/featureflags/project_workflows_test.go
+  s_9fe9c924ae0424::t_d95461d1d14648 10,22,24
+.aci/stable-deploy.yml
+  s_9fe9c924ae0424::t_0df62184ca7103 5-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d225f5cf12ea24d488219cb8f8a96a2b91bc6788",
+  "prompts": {},
+  "sessions": {
+    "s_9fe9c924ae0424": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c860-d9dc-72b3-ae27-9026e14ba54c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

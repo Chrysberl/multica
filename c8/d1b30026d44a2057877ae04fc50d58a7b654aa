@@ -1,0 +1,37 @@
+packages/views/agents/components/agent-storage-details.tsx
+  s_2328bb477f0aa2::t_f87b176b9dbc7f 174-176,182,185-186
+  s_2328bb477f0aa2::t_d5916aad8779b1 10-11,22-28,33,71-73,75-80,177
+  s_2328bb477f0aa2::t_ca3629dce48ebc 74
+packages/views/agents/components/agent-storage-details.test.tsx
+  s_2328bb477f0aa2::t_f87b176b9dbc7f 328-339,341-346
+  s_2328bb477f0aa2::t_d5916aad8779b1 13,310-311,326
+  s_2328bb477f0aa2::t_693a56fc688e16 327,340,347
+server/internal/service/runtime_pool_storage.go
+  s_2328bb477f0aa2::t_f87b176b9dbc7f 108-118,140,146
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_36efb0154cc10c 133,142
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_36efb0154cc10c 149
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_36efb0154cc10c 44
+docs/design-docs/active/2026-11-05-agent-storage-cleanup.md
+  s_2328bb477f0aa2::t_8a512c33980b67 26
+server/internal/service/runtime_pool_storage_test.go
+  s_2328bb477f0aa2::t_923884b099c490 417-450
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c8d1b30026d44a2057877ae04fc50d58a7b654aa",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

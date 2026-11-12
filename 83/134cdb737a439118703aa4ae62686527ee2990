@@ -1,0 +1,19 @@
+conf/docker/nginx.conf
+  s_8e52b30e1c0381::t_3d5c5182fcbc3f 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "83134cdb737a439118703aa4ae62686527ee2990",
+  "prompts": {},
+  "sessions": {
+    "s_8e52b30e1c0381": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c471-373e-7ee3-9840-523004b107c6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}
