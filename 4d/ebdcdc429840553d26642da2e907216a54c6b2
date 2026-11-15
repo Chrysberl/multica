@@ -1,0 +1,29 @@
+server/internal/handler/runtime_pool_execution_test.go
+  s_3db063e8a4feec::t_c4cf72e8a06980 62-68,197-208,242,287-297
+server/internal/service/runtime_capabilities.go
+  s_4fd2b1157368f2::t_fee5a0982056c2 127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4debdcdc429840553d26642da2e907216a54c6b2",
+  "prompts": {},
+  "sessions": {
+    "s_3db063e8a4feec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f2297-5dcc-79a1-9240-c826e58d595d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_4fd2b1157368f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c893-7467-74c0-bef3-d1d9cd85ae7d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
