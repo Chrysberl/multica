@@ -1,0 +1,25 @@
+server/internal/service/antcode_task_result.go
+  s_f0887fb3b9942c::t_333d90f73aa01d 48
+  s_f0887fb3b9942c::t_a1dc028e576c17 39-47,79-90
+server/internal/service/antcode_task_result_test.go
+  s_f0887fb3b9942c::t_c78af61965ba64 14-33,35-62
+  s_f0887fb3b9942c::t_ad5366df236b47 69-76
+  s_f0887fb3b9942c::t_333d90f73aa01d 5,66-68,77-78,81-83
+  s_f0887fb3b9942c::t_0392d54f37bbe9 63-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4aceb9f689933da8a46eeb96cc9c878a1696090d",
+  "prompts": {},
+  "sessions": {
+    "s_f0887fb3b9942c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5e-e47d-74f2-aff5-e936521eb479",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

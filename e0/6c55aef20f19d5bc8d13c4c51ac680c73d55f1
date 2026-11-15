@@ -1,0 +1,48 @@
+specs/multica-ad-611/TECH.md
+  s_18632f806397d2::t_839a04df0e472d 18-19
+server/cmd/multica/cmd_issue_session_upload.go
+  s_18632f806397d2::t_5141e2eebff127 30-31
+  s_18632f806397d2::t_2580e106fb8a9b 1-29,32-139
+server/internal/handler/comment_squad_new_session_test.go
+  s_18632f806397d2::t_3436c3c406dbac 86-87
+  s_18632f806397d2::t_5bd2b6d0d76cfd 51,54-56,69-70,72-78,81-85,88-125
+  s_18632f806397d2::t_a5eab2b33ca369 71,79-80
+  s_18632f806397d2::t_a394c5e2fed1c7 126-127
+apps/docs/content/docs/squads.zh.mdx
+  s_18632f806397d2::t_839a04df0e472d 934-935
+server/internal/service/squad_new_session.go
+  s_18632f806397d2::t_3436c3c406dbac 383-397
+server/cmd/multica/cmd_issue_new_session_test.go
+  s_18632f806397d2::t_03f8c6c07de298 8-10,14,121-194
+  s_18632f806397d2::t_a5eab2b33ca369 4,68-120
+server/cmd/multica/cmd_issue.go
+  s_18632f806397d2::t_b692e6ae0ca9a7 2793,2801-2806,2808
+  s_18632f806397d2::t_2580e106fb8a9b 2807,2809-2817
+  s_18632f806397d2::t_ef4bddbfedd924 2818
+apps/docs/content/docs/squads.mdx
+  s_18632f806397d2::t_839a04df0e472d 980-981
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  s_18632f806397d2::t_839a04df0e472d 291-294
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  s_18632f806397d2::t_672f64c2d4e290 158-161
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_18632f806397d2::t_b692e6ae0ca9a7 49
+docs/workflow-skill-source-map.md
+  s_18632f806397d2::t_b692e6ae0ca9a7 125-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e06c55aef20f19d5bc8d13c4c51ac680c73d55f1",
+  "prompts": {},
+  "sessions": {
+    "s_18632f806397d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13e3a-b720-77d3-9ba4-7eba32eea1ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}
