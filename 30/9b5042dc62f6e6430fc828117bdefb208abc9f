@@ -1,0 +1,29 @@
+server/migrations/ant_20261110_001_pool_latest_worker.down.sql
+  s_2328bb477f0aa2::t_bb40b730821683 1-3
+server/migrations/ant_20261110_001_pool_latest_worker.up.sql
+  s_2328bb477f0aa2::t_dfd1d9d6538416 153,224
+  s_2328bb477f0aa2::t_bb40b730821683 1-152,154-223
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_1d2592d2595a11 642
+  s_2328bb477f0aa2::t_5bc8188be29355 675
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_1d2592d2595a11 538,567
+server/internal/migrations/pool_latest_worker_test.go
+  s_2328bb477f0aa2::t_d1bee1049b852e 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "309b5042dc62f6e6430fc828117bdefb208abc9f",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_298eeaead16da4::t_f1690b86d212d5 22,370
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_298eeaead16da4::t_f1690b86d212d5 106,316
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_298eeaead16da4::t_be8e6df4b5cbe6 5,17,29,34,40,51-54,72,91,94,99-100,115,146
+  s_298eeaead16da4::t_f1690b86d212d5 55-58,95-98
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  s_298eeaead16da4::t_7e9b330c2fa6e4 80-83
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_298eeaead16da4::t_7e9b330c2fa6e4 472-478
+packages/views/locales/en/agents.json
+  s_298eeaead16da4::t_f1690b86d212d5 639
+packages/core/agents/model-credentials.ts
+  s_298eeaead16da4::t_be8e6df4b5cbe6 1-10,24-27
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_298eeaead16da4::t_be8e6df4b5cbe6 5,16-17,26-27,67,74
+packages/core/api/schemas.test.ts
+  s_298eeaead16da4::t_be8e6df4b5cbe6 3364-3374
+packages/core/agents/model-credentials.test.ts
+  s_298eeaead16da4::t_be8e6df4b5cbe6 1,3,15-31
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_298eeaead16da4::t_f3dbea1d23b735 216-223,225-242
+  s_298eeaead16da4::t_be8e6df4b5cbe6 11,15,72,174-215,224
+packages/core/api/schemas.ts
+  s_298eeaead16da4::t_be8e6df4b5cbe6 4,2984-2987
+server/internal/handler/agent.go
+  s_298eeaead16da4::t_7e9b330c2fa6e4 95-96
+  s_298eeaead16da4::t_be8e6df4b5cbe6 234,1995,2324-2325,2853-2855,2858-2862
+  s_298eeaead16da4::t_e7e97cac25cb50 2863
+packages/views/locales/zh-Hans/agents.json
+  s_298eeaead16da4::t_f1690b86d212d5 625
+server/internal/handler/runtime_pool_agent_credentials.go
+  s_298eeaead16da4::t_be8e6df4b5cbe6 11,16-31,37-91,127
+packages/core/types/agent.ts
+  s_298eeaead16da4::t_be8e6df4b5cbe6 555-556,823-824
+server/internal/handler/runtime_pool_agent_credentials_test.go
+  s_298eeaead16da4::t_5fd74cbd283551 1-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e1985efd884a7e90244573f1aea6bc74cbe0d8d8",
+  "prompts": {},
+  "sessions": {
+    "s_298eeaead16da4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bf72-d7a1-7571-9c82-239d8dc0ee4c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

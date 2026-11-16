@@ -1,0 +1,132 @@
+server/pkg/db/generated/models.go
+  s_1fa33c8ad3ffff::t_c2dc16d2d2c3ac 1841-1847
+  s_1fa33c8ad3ffff::t_bc8773ee712854 1848-1849
+packages/views/locales/en/runtimes.json
+  s_1fa33c8ad3ffff::t_252de07f66c589 504-521,523
+  s_1fa33c8ad3ffff::t_5a18d9898a508d 522
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_1fa33c8ad3ffff::t_fff9c4977fd2ea 83-87,95-96
+  s_1fa33c8ad3ffff::t_af294011193533 97-98
+packages/views/locales/zh-Hans/runtimes.json
+  s_1fa33c8ad3ffff::t_252de07f66c589 488-505,507
+  s_1fa33c8ad3ffff::t_5a18d9898a508d 506
+packages/core/api/schemas.ts
+  s_1fa33c8ad3ffff::t_0ae1ee171779f3 106,1789
+  s_1fa33c8ad3ffff::t_7f912b3ed5bbcf 105,1777-1781,1788,1791
+  s_1fa33c8ad3ffff::t_01b3814fbcfaa7 1765-1776,1782-1787,1790
+  s_1fa33c8ad3ffff::t_c120d55f2b7ab7 1792
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  s_1fa33c8ad3ffff::t_5a18d9898a508d 90,297-301,721
+  s_1fa33c8ad3ffff::t_fbca338fe7941c 684-686,692-694
+  s_1fa33c8ad3ffff::t_b5ca2ff894c8f5 4,9,12-13,17,25,52,75,77,80-84,100,108,121-124,126-139,181,188-195,213-216,218-219,221,295,302,367-370,372-373,375-378,380-381,383-424,437-443,449,452,459,462,486-490,492-501,503-507,509-527,586,593,595,602,699-701,707-712,724,726-734
+  s_1fa33c8ad3ffff::t_3926ea4710b85a 11,76,101,125,140-164,217,220,296,371,374,379,382,425-436,450,460,491,502,508
+  s_1fa33c8ad3ffff::t_40f99adb4d3504 165
+docs/design-docs/active/2026-08-18-poolab-runtime-reconnect.md
+  s_1fa33c8ad3ffff::t_fff9c4977fd2ea 19,84-105,136-137
+  s_1fa33c8ad3ffff::t_c071e6a0be594a 106-107,110
+  s_1fa33c8ad3ffff::t_e39fb309b15bf3 108-109,117-119
+server/internal/handler/poolab_antcode.go
+  s_1fa33c8ad3ffff::t_c071e6a0be594a 26-33,37-39,64-66,153-155
+  s_1fa33c8ad3ffff::t_1abe15d6623534 47,149-152,160-162,165-171,174,176,179-181
+  s_1fa33c8ad3ffff::t_1fa25794f7ca6c 1-16,20-25,34-36,40-46,48-54,58-63,67-128,132-140,143-148,156-159,163-164,172-173,175,177-178,182
+  s_1fa33c8ad3ffff::t_5a18d9898a508d 141-142
+  s_1fa33c8ad3ffff::t_76715cf9ec4e13 17-19,55-57,129-131
+server/migrations/ant_20260911_002_user_antcode_credential_uidx.down.sql
+  s_1fa33c8ad3ffff::t_3689bded6157e7 1
+server/pkg/db/generated/user_antcode_credential.sql.go
+  s_1fa33c8ad3ffff::t_c2dc16d2d2c3ac 1-72
+packages/core/types/api.ts
+  s_1fa33c8ad3ffff::t_0ae1ee171779f3 596
+  s_1fa33c8ad3ffff::t_7f912b3ed5bbcf 590-592,594-595,598-599
+  s_1fa33c8ad3ffff::t_01b3814fbcfaa7 593,597
+packages/core/runtimes/poolab.ts
+  s_1fa33c8ad3ffff::t_0ad8df325b27d2 49-55,170-174,188-201,248-249,253-271,273-276,282
+  s_1fa33c8ad3ffff::t_2c767a3e0b1709 32-35,250-252
+  s_1fa33c8ad3ffff::t_240f69c3276c67 113-119,121-123,125-132,134-138,141,143-145,278
+  s_1fa33c8ad3ffff::t_5dafb89292ae6d 16,76,283-290,297-305
+  s_1fa33c8ad3ffff::t_5a18d9898a508d 77-82,146-154,156,158-169,310,314-315,318-320,359,362-363
+  s_1fa33c8ad3ffff::t_a9946f3ec962d2 272
+  s_1fa33c8ad3ffff::t_ffb495bb0a334d 92-98,155,157,351-353
+  s_1fa33c8ad3ffff::t_693de664830b28 120,124,133,139-140,142
+  s_1fa33c8ad3ffff::t_0ae1ee171779f3 291-292,294-295
+  s_1fa33c8ad3ffff::t_01b3814fbcfaa7 293,296
+  s_1fa33c8ad3ffff::t_17ddf6a7a562e7 277
+  s_1fa33c8ad3ffff::t_9473d6713651f7 279-281
+  s_1fa33c8ad3ffff::t_8a827f9746824a 306
+server/internal/handler/poolab_antcode_test.go
+  s_1fa33c8ad3ffff::t_3d320f5acd07ab 13,122-138,140,146-167,174-181
+  s_1fa33c8ad3ffff::t_5a18d9898a508d 139,141-145
+  s_1fa33c8ad3ffff::t_ab1538c7128e42 9,185-188
+  s_1fa33c8ad3ffff::t_ffb495bb0a334d 168-173
+  s_1fa33c8ad3ffff::t_851f4e2cad0b9c 1-8,10-12,14-36,39-59,61-108,182-184,189
+  s_1fa33c8ad3ffff::t_c071e6a0be594a 37-38,60,109-121
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_1fa33c8ad3ffff::t_fff9c4977fd2ea 83-87,95-96
+  s_1fa33c8ad3ffff::t_a3c45304da6964 97-98
+packages/core/api/schema.test.ts
+  s_1fa33c8ad3ffff::t_01b3814fbcfaa7 176-197
+packages/core/api/client.ts
+  s_1fa33c8ad3ffff::t_1b6c7ff154d53c 3624,3629-3632,3637
+  s_1fa33c8ad3ffff::t_7f912b3ed5bbcf 73,514-515,3593-3617,3636,3638
+  s_1fa33c8ad3ffff::t_0ae1ee171779f3 74,516-517,3618-3621,3633-3635
+  s_1fa33c8ad3ffff::t_01b3814fbcfaa7 3622-3623,3625-3628
+  s_1fa33c8ad3ffff::t_e1c505a863e255 3639
+server/migrations/ant_20260911_002_user_antcode_credential_uidx.up.sql
+  s_1fa33c8ad3ffff::t_3689bded6157e7 1-2
+server/internal/integrations/antcode/client.go
+  s_1fa33c8ad3ffff::t_1fa25794f7ca6c 113
+  s_1fa33c8ad3ffff::t_bbacfb12f0f1c5 107-108,114-139
+  s_1fa33c8ad3ffff::t_76715cf9ec4e13 109-112
+server/migrations/ant_20260911_001_user_antcode_credential.up.sql
+  s_1fa33c8ad3ffff::t_3689bded6157e7 1-11
+server/pkg/db/queries/user_antcode_credential.sql
+  s_1fa33c8ad3ffff::t_3689bded6157e7 1-17
+server/internal/integrations/antcode/client_test.go
+  s_1fa33c8ad3ffff::t_bbacfb12f0f1c5 57-85
+server/cmd/server/router.go
+  s_1fa33c8ad3ffff::t_1fa25794f7ca6c 1737-1738
+  s_1fa33c8ad3ffff::t_1abe15d6623534 1739
+  s_1fa33c8ad3ffff::t_c071e6a0be594a 517
+packages/views/runtimes/components/poolab-runtime-step.test.tsx
+  s_1fa33c8ad3ffff::t_3d320f5acd07ab 182-200
+  s_1fa33c8ad3ffff::t_4a0150ad283b5e 13-22,36-39,79-95,142-154,156-179
+  s_1fa33c8ad3ffff::t_1c386176238963 180,201-219
+  s_1fa33c8ad3ffff::t_c0a7e938b1918b 155
+  s_0b7396102c7d43::t_c4932a23efb099 181
+server/migrations/ant_20260911_001_user_antcode_credential.down.sql
+  s_1fa33c8ad3ffff::t_3689bded6157e7 1
+server/internal/handler/handler.go
+  s_1fa33c8ad3ffff::t_c071e6a0be594a 87-90
+packages/core/runtimes/poolab.test.ts
+  s_1fa33c8ad3ffff::t_5a18d9898a508d 13,169-202
+  s_1fa33c8ad3ffff::t_240f69c3276c67 147-168,203-204
+  s_1fa33c8ad3ffff::t_8d920df239a656 1,7,14,17-20,102-126,128-146,205-210,227,229
+  s_1fa33c8ad3ffff::t_a9946f3ec962d2 127
+  s_1fa33c8ad3ffff::t_01b3814fbcfaa7 211-226,228
+server/cmd/migrate/main.go
+  s_1fa33c8ad3ffff::t_d018360cb7478b 425
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "415ef71b5b2f5658db5e8c973f3cd7f43bf2be4c",
+  "prompts": {},
+  "sessions": {
+    "s_0b7396102c7d43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08f1a-2a6f-7c63-a5e9-d6db6d362725",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    },
+    "s_1fa33c8ad3ffff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08f39-edce-7b91-ae57-deabca999346",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

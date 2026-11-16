@@ -1,0 +1,20 @@
+apps/docs/content/docs/developers/contributing.mdx
+  h_33a1bf155b9880 166-168
+apps/docs/content/docs/developers/contributing.zh.mdx
+  h_33a1bf155b9880 152-154
+conf/docker/scripts/admin/bin/start.sh
+  h_33a1bf155b9880 80-85
+scripts/v060-validation-start.test.mjs
+  h_33a1bf155b9880 92,95-96,101,104-105,108-109,127,130-131,145,148-149,157,172,181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "0167c5a36cc0a45d89c81aef0c1b725c2bb084b0",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

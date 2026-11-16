@@ -1,0 +1,38 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 49-51,144
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 50-52,60,133
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 728,732
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 2057-2058
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 709,713
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 11-12
+packages/views/runtime-pools/pool-credentials.test.tsx
+  h_33a1bf155b9880 18,30-32,34-35
+packages/views/runtime-pools/pool-credentials.tsx
+  h_33a1bf155b9880 12,70,72
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  h_33a1bf155b9880 35,63,69,78-79,82,90
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 3,15-16,40,48,53,99,130-136,143-170,178,250
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_33a1bf155b9880 8,17,41-42,80,92-107,148-151
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  h_33a1bf155b9880 2,64-65,68-69,72-75,83-84
+packages/views/runtimes/components/runtimes-page.pools.test.tsx
+  h_33a1bf155b9880 64-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.3",
+  "base_commit_sha": "f893c7d7ccfe97ed52d66f826bd7eb3e215d8998",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

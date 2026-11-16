@@ -1,0 +1,14 @@
+.aci/stable-deploy.yml
+  h_33a1bf155b9880 24,36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c71dd348d2edd1f62bf40506a5384775df75804c",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

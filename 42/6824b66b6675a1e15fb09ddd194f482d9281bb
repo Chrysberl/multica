@@ -1,0 +1,23 @@
+docs/upstream-sync/records/AD-472/code-ledger.json
+  s_6fe5931d2b149a::t_9a13a22ffc2441 9
+docs/upstream-sync/records/AD-472/manifest.json
+  s_6fe5931d2b149a::t_1bdd62699d4752 5,7,11
+docs/upstream-sync/records/AD-472/stage-result.json
+  s_6fe5931d2b149a::t_b2260586b4ec16 5,7,9-10,14,26,64-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "426824b66b6675a1e15fb09ddd194f482d9281bb",
+  "prompts": {},
+  "sessions": {
+    "s_6fe5931d2b149a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a187f0-0ff9-74b1-8344-028af3ef1a75",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+packages/views/autopilots/components/autopilot-token-usage.tsx
+  s_c705677de3556b::t_49054db5c554c3 58
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_c705677de3556b::t_49054db5c554c3 1117,1197,1208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bb5f0ed0f186752c52b8f33361d4fed02ca19494",
+  "prompts": {},
+  "sessions": {
+    "s_c705677de3556b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a181c9-724a-7880-a334-5dcd8998f592",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

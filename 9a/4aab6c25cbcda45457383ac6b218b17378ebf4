@@ -1,0 +1,20 @@
+apps/docs/content/docs/issues.mdx
+  h_47ba07107010da 190-191
+apps/docs/content/docs/issues.zh.mdx
+  h_47ba07107010da 193-194
+packages/core/issue-views/mutations.test.tsx
+  h_47ba07107010da 1-175
+packages/core/issue-views/mutations.ts
+  h_47ba07107010da 6-10,57-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "9a4aab6c25cbcda45457383ac6b218b17378ebf4",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

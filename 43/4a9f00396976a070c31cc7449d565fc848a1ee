@@ -1,0 +1,26 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 229-276
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 165-207
+scripts/poolab-git-setup.sh
+  h_33a1bf155b9880 1-95
+server/internal/daemon/daemon_script_test.go
+  h_33a1bf155b9880 65,68-70
+server/internal/daemon/execenv/antcc_home.go
+  h_33a1bf155b9880 45-48
+server/internal/daemon/execenv/task_home.go
+  h_33a1bf155b9880 108-111,136-157
+server/internal/daemon/execenv/task_home_test.go
+  h_33a1bf155b9880 4,15,72-108,124-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "434a9f00396976a070c31cc7449d565fc848a1ee",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

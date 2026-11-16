@@ -1,0 +1,21 @@
+server/internal/handler/history_attachment_cleanup_test.go
+  s_1ad7a1e8d11e84::t_54a230156f10f2 199-202
+server/internal/handler/workspace_delete_manifest_test.go
+  s_1ad7a1e8d11e84::t_54a230156f10f2 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cc263747a97fca2e28eb8c9b8f009daeaeb432f7",
+  "prompts": {},
+  "sessions": {
+    "s_1ad7a1e8d11e84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18052-95d8-74e3-9d66-30090e6a4cfa",
+        "model": "auto/gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

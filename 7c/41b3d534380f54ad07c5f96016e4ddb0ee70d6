@@ -1,0 +1,28 @@
+server/internal/integrations/antcode/automation_summary_test.go
+  s_f0a09142a38728::t_94d124516a0e4b 11-12,29,36,98,104,109,115-123,125,144,150,153
+  s_f0a09142a38728::t_3ed3925e92a645 110
+server/internal/handler/antcode_summary_replay_test.go
+  s_f0a09142a38728::t_94d124516a0e4b 35,43-48,52,58,77,95
+server/internal/integrations/antcode/testdata/automation-summary-synthetic.json
+  s_f0a09142a38728::t_491040fa03d5f2 3-4,6-15,18-30,32-37,40-41,44-46,49-50,52-55,59,61-71,73-74,76-78,80-85,91-100,103,105,107-125,127-139,141-146,148-152,159-166,169-171,173-192,195-198,202,204-210,214,216-220,226-235,238-239,241-249,251-257,261,263-273,275-278,280-285,287,289-295,299,301-310,313-316,318-337,339-345,349,351-360,362-387,389,393,395-404,406-419
+server/internal/daemon/autopilot_summary_test.go
+  s_f0a09142a38728::t_94d124516a0e4b 14,35
+server/internal/service/autopilot_summary_test.go
+  s_f0a09142a38728::t_94d124516a0e4b 15,34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7c41b3d534380f54ad07c5f96016e4ddb0ee70d6",
+  "prompts": {},
+  "sessions": {
+    "s_f0a09142a38728": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be58-b091-7ba2-8bf6-9a38ce3f423a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

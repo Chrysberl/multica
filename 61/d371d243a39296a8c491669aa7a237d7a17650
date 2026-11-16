@@ -1,0 +1,86 @@
+apps/docs/content/docs/issues.mdx
+  s_6b0cf4c917d365::t_9fde2586fd60d9 28
+  s_6b0cf4c917d365::t_0cdc6016c3188d 27
+packages/views/layout/app-sidebar.test.tsx
+  s_6b0cf4c917d365::t_fe7a8f5dc4e92d 107-111,238,241
+  s_6b0cf4c917d365::t_45e1cf211dd8cf 242-243,245-246
+packages/views/locales/zh-Hans/issues.json
+  s_6b0cf4c917d365::t_9fde2586fd60d9 246
+packages/views/layout/help-launcher.test.tsx
+  s_5cc55a0cd59c9e::t_9d66972eb46c89 113-115
+  s_6b0cf4c917d365::t_d732eab0e00392 1,41-48,88
+  s_5cc55a0cd59c9e::t_9278dbeced7c00 99,103-112,116-127,133
+apps/docs/content/docs/issues.zh.mdx
+  s_6b0cf4c917d365::t_0cdc6016c3188d 27
+  s_6b0cf4c917d365::t_9fde2586fd60d9 28
+packages/views/locales/zh-Hans/layout.json
+  s_5cc55a0cd59c9e::t_9278dbeced7c00 34
+  s_6b0cf4c917d365::t_589f722547cfed 54-55
+packages/views/layout/app-sidebar.tsx
+  s_8d90465a3948d8::t_709593a59ff1a2 922
+  s_6b0cf4c917d365::t_589f722547cfed 21,29,35,129,144,871,905-907,909-910,912,917-921,923-941
+  s_6b0cf4c917d365::t_f888a9c39978a7 911
+apps/docs/content/docs/workspaces.zh.mdx
+  s_5cc55a0cd59c9e::t_9278dbeced7c00 35
+  s_6b0cf4c917d365::t_589f722547cfed 33-34
+  s_6b0cf4c917d365::t_d732eab0e00392 36
+packages/views/locales/en/layout.json
+  s_5cc55a0cd59c9e::t_9278dbeced7c00 34
+  s_6b0cf4c917d365::t_589f722547cfed 54
+packages/views/layout/help-launcher.tsx
+  s_5cc55a0cd59c9e::t_9d66972eb46c89 64-66,68-71
+  s_6b0cf4c917d365::t_d732eab0e00392 13-16,29-30,47-50,53,56-57,61,63,72-109,123-127
+  s_5cc55a0cd59c9e::t_9278dbeced7c00 110-122
+apps/docs/content/docs/language-preferences.zh.mdx
+  s_6b0cf4c917d365::t_589f722547cfed 10
+packages/views/issues/components/issue-detail.test.tsx
+  s_6b0cf4c917d365::t_0cdc6016c3188d 2223-2224,2227,2230
+  s_8d90465a3948d8::t_357a2dcfa6fa02 2225-2226
+  s_6b0cf4c917d365::t_a64bad59968e6e 2213-2222,2233-2234
+  s_6b0cf4c917d365::t_e2a80d32befd3f 2228,2231
+  s_6b0cf4c917d365::t_408079ceb18b9b 2229,2232
+packages/views/issues/components/issue-detail.tsx
+  s_6b0cf4c917d365::t_0cdc6016c3188d 3725-3753
+  s_6b0cf4c917d365::t_9fde2586fd60d9 3718-3720,3722-3724,3760-3761,3778
+  s_8d90465a3948d8::t_c115fbac9f3b88 3721,3762
+packages/views/locales/en/issues.json
+  s_6b0cf4c917d365::t_9fde2586fd60d9 248
+apps/docs/content/docs/workspaces.mdx
+  s_6b0cf4c917d365::t_589f722547cfed 33-34
+  s_5cc55a0cd59c9e::t_9278dbeced7c00 35
+  s_6b0cf4c917d365::t_d732eab0e00392 36
+apps/docs/content/docs/language-preferences.mdx
+  s_6b0cf4c917d365::t_1443615d5508a1 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.25",
+  "base_commit_sha": "61d371d243a39296a8c491669aa7a237d7a17650",
+  "prompts": {},
+  "sessions": {
+    "s_5cc55a0cd59c9e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07faf-700d-7d10-ae67-b635cd686a40",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_6b0cf4c917d365": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07f22-307f-7083-a7d1-f53b720740c3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_8d90465a3948d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a07f3f-dd97-7911-ad38-0de390737c76",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

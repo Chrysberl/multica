@@ -1,0 +1,56 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 107,111-120
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 99,103-112
+packages/core/api/client.ts
+  h_33a1bf155b9880 2,2456-2471
+packages/core/api/pool-spec-schema.test.ts
+  h_33a1bf155b9880 1-25
+packages/core/api/pool-spec-schema.ts
+  h_33a1bf155b9880 1-25
+packages/core/runtime-pools/index.ts
+  h_33a1bf155b9880 7-8,111-133
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 2009-2020
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 2027-2038
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 10,29,356-416
+packages/views/runtime-pools/pool-settings.tsx
+  h_33a1bf155b9880 9,21,114-117,124,139,141,143,166-175,189-198,204,213-221,227-233,273-276,301
+packages/views/runtime-pools/pool-spec-fields.tsx
+  h_33a1bf155b9880 1-53
+server/cmd/server/main.go
+  h_33a1bf155b9880 798-799
+server/cmd/server/router.go
+  h_33a1bf155b9880 1899-1900
+server/cmd/server/runtime_pool_spec.go
+  h_33a1bf155b9880 1-29
+server/internal/handler/handler.go
+  h_33a1bf155b9880 493-494
+server/internal/handler/runtime_pool_quota.go
+  h_33a1bf155b9880 61
+server/internal/handler/runtime_pool_spec.go
+  h_33a1bf155b9880 1-181
+server/internal/handler/runtime_pool_spec_test.go
+  h_33a1bf155b9880 1-285
+server/internal/poolab/spec.go
+  h_33a1bf155b9880 1-212
+server/internal/poolab/spec_test.go
+  h_33a1bf155b9880 1-180
+server/internal/service/builtin_skills/multica-platform/references/runtime-pools-source-map.md
+  h_33a1bf155b9880 48-54
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 396-413
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "60bea9a6ffdc50e544470b7fc80bcd71abd7ec35",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+apps/docs/content/docs/autopilots.mdx
+  s_f0887fb3b9942c::t_486446c0df58fc 87,89,96
+server/pkg/db/generated/comment.sql.go
+  s_f0887fb3b9942c::t_5394d4b45d7f6a 239-240
+packages/core/api/schemas.ts
+  s_f0887fb3b9942c::t_26eccfea7b7004 2639
+server/pkg/db/queries/comment.sql
+  s_f0887fb3b9942c::t_26eccfea7b7004 491-492
+packages/views/issues/components/comment-runs.ts
+  s_f0887fb3b9942c::t_26eccfea7b7004 343,351
+apps/docs/content/docs/autopilots.zh.mdx
+  s_f0887fb3b9942c::t_486446c0df58fc 126,128,135
+server/pkg/db/queries/autopilot_antcode.sql
+  s_f0887fb3b9942c::t_049144e79e0bf2 39,43,51-52
+  s_f0887fb3b9942c::t_26eccfea7b7004 36-38,44,46-47,49-50
+  s_f0887fb3b9942c::t_346bd70acc3ce7 40-42,45,48
+packages/views/issues/components/comment-runs.test.ts
+  s_f0887fb3b9942c::t_26eccfea7b7004 610,613,621
+  s_f0887fb3b9942c::t_486446c0df58fc 614-615,618
+server/pkg/db/generated/autopilot_antcode.sql.go
+  s_f0887fb3b9942c::t_5394d4b45d7f6a 533-536,538-547,550,555-556,559-562,567-568
+packages/core/types/agent.ts
+  s_f0887fb3b9942c::t_26eccfea7b7004 306
+server/internal/handler/agent.go
+  s_f0887fb3b9942c::t_486446c0df58fc 412,983
+server/internal/handler/autopilot_antcode_pr_test.go
+  s_f0887fb3b9942c::t_486446c0df58fc 141-142
+  s_f0887fb3b9942c::t_2fd9f08d901383 19,144-165,167-170,188,191
+server/internal/service/autopilot_antcode_pr.go
+  s_f0887fb3b9942c::t_b24cde9b4cca64 459-461,463,466,469
+  s_f0887fb3b9942c::t_486446c0df58fc 448-452
+  s_f0887fb3b9942c::t_26eccfea7b7004 261,278,411,457-458
+packages/core/autopilots/antcode-config.test.ts
+  s_f0887fb3b9942c::t_26eccfea7b7004 17-19
+server/internal/service/antcode_task_result.go
+  s_f0887fb3b9942c::t_26eccfea7b7004 69,93,95,97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0e0683d2a88654e3f48c5c355ec61a4784f3921a",
+  "prompts": {},
+  "sessions": {
+    "s_f0887fb3b9942c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5e-e47d-74f2-aff5-e936521eb479",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

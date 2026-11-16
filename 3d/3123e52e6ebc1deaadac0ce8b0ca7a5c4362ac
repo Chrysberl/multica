@@ -1,0 +1,20 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 87-88
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 81-82
+server/internal/integrations/channel/engine/router.go
+  h_dd9f7e963c6b73 375-393
+server/internal/integrations/channel/engine/router_public_chat_test.go
+  h_dd9f7e963c6b73 1-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "3d3123e52e6ebc1deaadac0ce8b0ca7a5c4362ac",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+server/internal/handler/agent.go
+  h_33a1bf155b9880 2184-2186,2218-2230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d2247442263fca00596f47af0167b64d1b29ba8a",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

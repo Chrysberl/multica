@@ -1,0 +1,60 @@
+server/internal/integrations/dima/client.go
+  s_832c6ee712a16a::t_a5436048a8b9f4 409,463-467
+  s_832c6ee712a16a::t_1d6395617512c1 468-469
+apps/docs/content/docs/issues.mdx
+  s_832c6ee712a16a::t_d3a2092be175e6 31,33
+  s_832c6ee712a16a::t_832a222c2be2e6 35
+server/internal/handler/issue_external_link_test.go
+  s_832c6ee712a16a::t_ea5eeaec9d0e17 95,102,108,122,137-138,142-147,176,181-182,196,202,741-742,746,751-755
+  s_b8c44a3d7019af::t_742e561367674b 756
+server/internal/handler/issue_external_link.go
+  s_832c6ee712a16a::t_a5436048a8b9f4 24,37,63
+  s_832c6ee712a16a::t_832a222c2be2e6 277-279
+packages/views/locales/en/issues.json
+  s_832c6ee712a16a::t_832a222c2be2e6 396-398,400,414
+  s_832c6ee712a16a::t_7351cf2cf8e71a 385,391,413
+packages/views/issues/components/dima-work-item-picker-dialog.tsx
+  s_832c6ee712a16a::t_ea5eb0dec26183 41,43-44,65,81,86,95,123,154-174,253,284
+packages/views/locales/zh-Hans/issues.json
+  s_832c6ee712a16a::t_832a222c2be2e6 390-392,394,408
+  s_832c6ee712a16a::t_7351cf2cf8e71a 407
+server/internal/integrations/dima/client_test.go
+  s_832c6ee712a16a::t_ea5eeaec9d0e17 213,244
+packages/views/issues/components/dima-work-item-picker-dialog.test.tsx
+  s_832c6ee712a16a::t_deceeda5630201 66,76-96
+packages/core/api/client.ts
+  s_832c6ee712a16a::t_a5436048a8b9f4 3032,3040
+packages/core/autopilots/dima-queries.ts
+  s_832c6ee712a16a::t_a5436048a8b9f4 19,21,82,87,92
+apps/docs/content/docs/issues.zh.mdx
+  s_832c6ee712a16a::t_832a222c2be2e6 36
+  s_832c6ee712a16a::t_d3a2092be175e6 34
+server/internal/integrations/dima/types.go
+  s_832c6ee712a16a::t_a5436048a8b9f4 252
+packages/views/issues/components/issue-detail.test.tsx
+  s_832c6ee712a16a::t_7351cf2cf8e71a 2278,2288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a31917ffc11b4290e577cc87415cd8df5d27a241",
+  "prompts": {},
+  "sessions": {
+    "s_832c6ee712a16a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a40d-eb2e-7f81-b67d-dc5f447729ad",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    },
+    "s_b8c44a3d7019af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08974-8223-7673-a312-1edb6f222a28",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

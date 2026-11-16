@@ -1,0 +1,69 @@
+apps/docs/content/docs/autopilots.mdx
+  s_6525e486bab1aa::t_42f0d08f1f2358 167-168
+apps/docs/content/docs/autopilots.zh.mdx
+  s_6525e486bab1aa::t_f254fa53f0cdd8 186-187
+apps/docs/content/docs/cli.mdx
+  s_6525e486bab1aa::t_cdf0b3fd953db5 115-119
+apps/docs/content/docs/cli.zh.mdx
+  s_6525e486bab1aa::t_a821828531e10b 115-119
+apps/docs/content/docs/issues.mdx
+  s_6525e486bab1aa::t_df1ce48725f8de 47-53
+apps/docs/content/docs/issues.zh.mdx
+  s_6525e486bab1aa::t_21e67b94247a10 48-54
+server/cmd/multica/cmd_issue.go
+  s_6525e486bab1aa::t_de989e15f4869a 1340-1343,1393-1394,1405,1418-1494,1507-1509
+server/cmd/multica/cmd_issue_dima_test.go
+  s_6525e486bab1aa::t_4b0f04d5fb4abf 7,9,11,139-140,173-341,380-381,695-851
+server/internal/handler/autopilot_webhook.go
+  s_6525e486bab1aa::t_b2ebc3f14593b4 90-95
+server/internal/handler/autopilot_webhook_test.go
+  s_6525e486bab1aa::t_5457ebc4cd5236 703-717
+server/internal/handler/dima_msgbroker_test.go
+  s_6525e486bab1aa::t_669ca7cccf0c15 846-852,877-883
+server/internal/handler/issue_dima_binding_boundary_test.go
+  s_6525e486bab1aa::t_8b1705cceef4c4 1-222
+server/internal/handler/issue_dima_explicit_target_test.go
+  s_6525e486bab1aa::t_693502c3854a9c 1-158
+server/internal/handler/issue_dima_inheritance_test.go
+  s_6525e486bab1aa::t_d58f9810031a5b 1-217
+server/internal/handler/issue_external_link.go
+  s_6525e486bab1aa::t_72391ce96534d0 189,193-194,199-202,213-226,300-317
+server/internal/handler/webhook_delivery_worker.go
+  s_6525e486bab1aa::t_5126fec0f83e5c 165-169
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_6525e486bab1aa::t_5ad5d85928e38c 73-75
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_6525e486bab1aa::t_cf8d416774073d 14,19-29
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  s_6525e486bab1aa::t_5860339dc53f75 105-130
+server/internal/service/issue.go
+  s_6525e486bab1aa::t_a021dde527f8bd 408-411
+server/internal/service/issue_dima.go
+  s_6525e486bab1aa::t_565687565ce91e 1-98
+server/migrations/ant_20260921_001_issue_external_link_sync_policy.down.sql
+  s_6525e486bab1aa::t_7870bceb928938 1-3
+server/migrations/ant_20260921_001_issue_external_link_sync_policy.up.sql
+  s_6525e486bab1aa::t_7bed620e9ee6ef 1-4
+server/pkg/db/generated/issue_external_link.sql.go
+  s_6525e486bab1aa::t_6aa66e37437493 14-29,34,39-40,42,58,75,94,120,158
+server/pkg/db/generated/models.go
+  s_6525e486bab1aa::t_19ae4364a3a519 1260
+server/pkg/db/queries/issue_external_link.sql
+  s_6525e486bab1aa::t_bc12256b66c6d2 5,10-11,36-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "833568d6d3680c61af5e8cfecea9b08ee9daab25",
+  "prompts": {},
+  "sessions": {
+    "s_6525e486bab1aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c865-eefb-7d50-a7be-384e9035f1e6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    }
+  }
+}

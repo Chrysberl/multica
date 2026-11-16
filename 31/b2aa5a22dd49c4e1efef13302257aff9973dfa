@@ -1,0 +1,53 @@
+specs/multica-ad-611/TECH.md
+  s_18632f806397d2::t_66a661d43ce144 39-46
+  s_18632f806397d2::t_3e94cb5b7b9a2e 1-38
+server/internal/service/squad_new_session.go
+  s_18632f806397d2::t_58ee3669b627dd 138,305-307,336-338,400-403,412
+  s_18632f806397d2::t_943b2edc14c853 136-137,139-178,205-208,404-406,416
+  s_18632f806397d2::t_83d24765d98750 1-135,179-204,209-304,308-335,339-399,407-411,413-415,417-444
+server/cmd/migrate/main.go
+  s_18632f806397d2::t_2f150201d53fea 175-179
+server/internal/handler/comment_squad_new_session_test.go
+  s_18632f806397d2::t_266d077106805b 1-156,158-165,169-210,212-251,254-261,267-269,282-358
+  s_18632f806397d2::t_78f45aadbc567f 157,252-253,262-266
+  s_18632f806397d2::t_3e94cb5b7b9a2e 270-281
+  s_18632f806397d2::t_58ee3669b627dd 166-168,211
+server/internal/service/squad_new_session_test.go
+  s_18632f806397d2::t_266d077106805b 1-26
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  s_18632f806397d2::t_75232ae89d78a2 282-298
+server/internal/handler/workspace_labs_squad_session_test.go
+  s_18632f806397d2::t_24831d5446dcf9 37
+  s_18632f806397d2::t_d204d8997aa733 1-36,38-45
+apps/docs/content/docs/squads.zh.mdx
+  s_18632f806397d2::t_3e94cb5b7b9a2e 927-938
+server/internal/daemon/daemon.go
+  s_18632f806397d2::t_83d24765d98750 7889-7891,8417-8419,8484-8486
+server/internal/handler/comment.go
+  s_18632f806397d2::t_24831d5446dcf9 1968,1976-1977
+  s_18632f806397d2::t_52b5ed84291964 1978-1979
+apps/docs/content/docs/squads.mdx
+  s_18632f806397d2::t_3e94cb5b7b9a2e 973-984
+server/pkg/db/queries/agent.sql
+  s_18632f806397d2::t_3e94cb5b7b9a2e 918,1637-1638,1641-1644,3514-3515
+specs/multica-ad-611/PRODUCT.md
+  s_18632f806397d2::t_75232ae89d78a2 1-12
+server/pkg/protocol/messages.go
+  s_18632f806397d2::t_2f150201d53fea 53-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "31b2aa5a22dd49c4e1efef13302257aff9973dfa",
+  "prompts": {},
+  "sessions": {
+    "s_18632f806397d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13e3a-b720-77d3-9ba4-7eba32eea1ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

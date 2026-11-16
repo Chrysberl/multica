@@ -1,0 +1,51 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_08d456b7db4f24::t_73126dadd95af6 14,291
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_08d456b7db4f24::t_36b4411ef6134b 111,113,137
+conf/docker/scripts/admin/bin/resolve-dws-group-history-token.sh
+  s_08d456b7db4f24::t_42b17b86b6c36e 4-6,10
+conf/docker/scripts/admin/bin/start.sh
+  s_08d456b7db4f24::t_2e5d70d8ccc856 96,186-187
+packages/views/ant-dingtalk/group-configuration.tsx
+  s_08d456b7db4f24::t_5acec95a24463f 8,88,93-127,147,153-159,163-183,187-202
+packages/views/ant-dingtalk/installation-panel.test.tsx
+  s_08d456b7db4f24::t_6a2eb404fa9d48 740,769,776,788,791,838,981-985,991-1022,1073-1074,1080-1102,1104
+packages/views/locales/en/ant-dingtalk.json
+  s_08d456b7db4f24::t_067469bdfd3d67 75,101-104
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  s_08d456b7db4f24::t_b0065d8ac48853 74-75,101-104
+scripts/dws-group-history-deploy-config.test.sh
+  s_08d456b7db4f24::t_ffe33a6bca954b 8-9,13,25-37,48-71,76,81,85-92
+server/internal/antdingtalk/group_discovery.go
+  s_08d456b7db4f24::t_78e320608ff643 40
+server/internal/antdingtalk/issue_notification.go
+  s_08d456b7db4f24::t_fc630f7d095094 1-25
+server/internal/antdingtalk/issue_notification_test.go
+  s_08d456b7db4f24::t_e3eb07facfa0eb 1-44
+server/internal/integrations/channel/engine/issue_create_adapter_test.go
+  s_08d456b7db4f24::t_38c6474ad565b5 1-70
+server/internal/integrations/channel/engine/resolvers.go
+  s_08d456b7db4f24::t_9d5b025bc08315 433-436
+server/internal/integrations/channel/engine/router.go
+  s_08d456b7db4f24::t_a1d6e19494d4f4 591,1086,1100,1103-1104
+tools/mist-db-url/main.go
+  s_08d456b7db4f24::t_9ef94802a07f81 30
+tools/mist-db-url/main_test.go
+  s_08d456b7db4f24::t_f33a9bc4000c3d 25,50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "aaa7aa74b12b6693f492d670a1944b1e17eacbb3",
+  "prompts": {},
+  "sessions": {
+    "s_08d456b7db4f24": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c371-3e65-7ac1-987e-61864bd38ac5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

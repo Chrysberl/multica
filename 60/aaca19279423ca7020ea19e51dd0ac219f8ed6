@@ -1,0 +1,64 @@
+apps/docs/content/docs/issues.mdx
+  h_33a1bf155b9880 134-141,178-179
+apps/docs/content/docs/issues.zh.mdx
+  h_33a1bf155b9880 137-144,182-183
+apps/docs/content/docs/squads.mdx
+  h_33a1bf155b9880 278-279
+apps/docs/content/docs/squads.zh.mdx
+  h_33a1bf155b9880 285-286
+docs/workflow-skill-source-map.md
+  h_33a1bf155b9880 11,28
+docs/workflow-wakeup-compatibility-audit.md
+  h_33a1bf155b9880 1-61
+server/internal/handler/agent.go
+  h_33a1bf155b9880 908
+server/internal/handler/daemon.go
+  h_33a1bf155b9880 3909
+server/internal/handler/daemon_workflow_wakeup_test.go
+  h_33a1bf155b9880 1-25
+server/internal/handler/issue_system_wakeup.go
+  h_33a1bf155b9880 127
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 22
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_33a1bf155b9880 19-23
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_33a1bf155b9880 388-394,517,525,529-541
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_33a1bf155b9880 24-26,86-93
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_33a1bf155b9880 13-22,175-189
+server/internal/service/issue_wakeup.go
+  h_33a1bf155b9880 1009
+server/internal/service/issue_wakeup_collaboration_test.go
+  h_33a1bf155b9880 10-11,21-43,65
+server/internal/service/issue_wakeup_join.go
+  h_33a1bf155b9880 127,131,230,350-365,370-374,389-391,403-407,460,462,495-504
+server/internal/service/issue_wakeup_join_test.go
+  h_33a1bf155b9880 186-224
+server/internal/service/issue_wakeup_system.go
+  h_33a1bf155b9880 77-91,379-383,388,418-433,436,443-446,456-477,499,506-516,531,652-735,784
+server/internal/service/issue_wakeup_system_test.go
+  h_33a1bf155b9880 7,92-107
+server/internal/service/issue_wakeup_workflow_compatibility_test.go
+  h_33a1bf155b9880 1-249
+server/internal/service/issue_wakeup_workflow_test.go
+  h_33a1bf155b9880 1-241
+server/internal/service/workflow_v2_leader.go
+  h_33a1bf155b9880 23,49,51,67-116,122,128,134,141,146,153,160-167,169-172
+server/pkg/db/generated/wakeup.sql.go
+  h_33a1bf155b9880 706-710,717,722-723,725-730
+server/pkg/db/queries/wakeup.sql
+  h_33a1bf155b9880 243-244,246-250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "60aaca19279423ca7020ea19e51dd0ac219f8ed6",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

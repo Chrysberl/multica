@@ -1,0 +1,194 @@
+apps/docs/content/docs/aci-pipeline-integration.mdx
+  h_33a1bf155b9880 42-43
+apps/docs/content/docs/aci-pipeline-integration.zh.mdx
+  h_33a1bf155b9880 42-43
+apps/docs/content/docs/antcode-integration.mdx
+  h_33a1bf155b9880 60-61
+apps/docs/content/docs/antcode-integration.zh.mdx
+  h_33a1bf155b9880 60-61
+apps/docs/content/docs/autopilots.mdx
+  h_33a1bf155b9880 474-476,487-489
+apps/docs/content/docs/autopilots.zh.mdx
+  h_33a1bf155b9880 477,479-481,492-494
+apps/docs/content/docs/providers.mdx
+  h_33a1bf155b9880 93,110,119-126
+apps/docs/content/docs/providers.zh.mdx
+  h_33a1bf155b9880 94,111,119-126
+apps/docs/content/docs/squads.mdx
+  h_33a1bf155b9880 310,318-331,370-372
+apps/docs/content/docs/squads.zh.mdx
+  h_33a1bf155b9880 313,321-334,373-375
+docs/design-docs/active/2026-08-26-aci-issue-pipeline-integration.md
+  h_33a1bf155b9880 484
+docs/workflow-design-philosophy.md
+  h_33a1bf155b9880 269-272
+docs/workflow-skill-source-map.md
+  h_33a1bf155b9880 11,39
+packages/core/api/issue-event-config-schema.test.ts
+  h_33a1bf155b9880 1-19
+packages/core/api/schemas.ts
+  h_33a1bf155b9880 3442
+packages/core/api/workflow-schemas.test.ts
+  h_33a1bf155b9880 218-253
+packages/core/api/workflow-schemas.ts
+  h_33a1bf155b9880 265
+packages/core/types/autopilot.ts
+  h_33a1bf155b9880 291
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_33a1bf155b9880 618,820
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_33a1bf155b9880 441,889,952,1181,1271,1273-1276,1411
+packages/views/autopilots/components/dima-trigger-section.tsx
+  h_33a1bf155b9880 707
+packages/views/autopilots/components/issue-event-add-trigger.test.tsx
+  h_33a1bf155b9880 68,70-72,82-83
+packages/views/autopilots/components/issue-event-trigger-section.test.tsx
+  h_33a1bf155b9880 3,6,50,54,58,74,77,79-80,82-83,87,92,95,99-100,102-103,106,117,119-120,129,148,156,174,178,182,190,192-196,200-355
+packages/views/autopilots/components/issue-event-trigger-section.tsx
+  h_33a1bf155b9880 15-23,34-35,45-51,66,86,92,98,105,135,143,149,152,168,181,183,189-192,197,210,216,245,251,282,284-304,311-330,340,343-503,505,508,512,516-519,521-540,542-546,548-564,577-588,590-605,607-613,615-698,704-709,713-726,728,734,736,771-777,791,846,870,875-876
+packages/views/autopilots/components/trigger-condition-controls.tsx
+  h_33a1bf155b9880 72-98,171,180,203
+packages/views/locales/en/autopilots.json
+  h_33a1bf155b9880 286,460-461,752-757,778,835,844-845
+packages/views/locales/zh-Hans/autopilots.json
+  h_33a1bf155b9880 147,178,286,458-459,748-754,774,831,840-841
+server/cmd/multica/cmd_workflow_test.go
+  h_33a1bf155b9880 230-272
+server/internal/daemon/antcodex_home.go
+  h_33a1bf155b9880 1-49
+server/internal/daemon/antcodex_home_test.go
+  h_33a1bf155b9880 1-100
+server/internal/daemon/daemon.go
+  h_33a1bf155b9880 8088-8095,8335-8351,8387-8402,8770-8772
+server/internal/daemon/execenv/antcodex_home_test.go
+  h_33a1bf155b9880 1-115
+server/internal/daemon/execenv/codex_home.go
+  h_33a1bf155b9880 103-104,333-335
+server/internal/daemon/execenv/execenv.go
+  h_33a1bf155b9880 64-68,313,658-661,663-670,679,817-821,990-992,994-1003,1008-1009,1171-1172
+server/internal/daemon/execenv/task_home.go
+  h_33a1bf155b9880 12,124-125,140
+server/internal/handler/autopilot_issue_event.go
+  h_33a1bf155b9880 18-19
+server/internal/handler/autopilot_issue_event_test.go
+  h_33a1bf155b9880 27,45-51,58,61-63,135,139-146,164,173-176
+server/internal/handler/comment.go
+  h_33a1bf155b9880 1723-1739,1742,2000-2001
+server/internal/handler/comment_workflow_new_session.go
+  h_33a1bf155b9880 1-42
+server/internal/handler/daemon.go
+  h_33a1bf155b9880 3173-3174,3183,3206
+server/internal/handler/workflow_new_session_test.go
+  h_33a1bf155b9880 1-314
+server/internal/handler/workflow_v2.go
+  h_33a1bf155b9880 258,275-289,311-327,371-386,426,428,430,521-526,724-727
+server/internal/handler/workflow_v2_legacy_test.go
+  h_33a1bf155b9880 1-171
+server/internal/service/autopilot.go
+  h_33a1bf155b9880 2096,2109,2133-2137,2139,2183-2184,2191
+server/internal/service/autopilot_issue_event.go
+  h_33a1bf155b9880 9,34-36,141-178,184-205,288-292,296,351,356,360-369,379,382-384,391-393,446,495-497,525-529,540-566
+server/internal/service/autopilot_issue_event_recovery_test.go
+  h_33a1bf155b9880 1-106
+server/internal/service/autopilot_issue_event_test.go
+  h_33a1bf155b9880 6,693-852
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_33a1bf155b9880 25,28
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_33a1bf155b9880 70,74-75
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_33a1bf155b9880 68,70
+server/internal/service/builtin_skills/multica-antinternal/references/issues-source-map.md
+  h_33a1bf155b9880 5,7,21,24
+server/internal/service/builtin_skills/multica-antinternal/references/issues.md
+  h_33a1bf155b9880 24-29,37-38
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 30,32
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_33a1bf155b9880 69-75
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  h_33a1bf155b9880 30,34-35
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  h_33a1bf155b9880 181,183
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 33-42
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_33a1bf155b9880 13,16
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  h_33a1bf155b9880 133-142
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_33a1bf155b9880 37-43,131-141
+server/internal/service/issue_wakeup_aci_poll.go
+  h_33a1bf155b9880 121-129
+server/internal/service/issue_wakeup_aci_poll_test.go
+  h_33a1bf155b9880 15-156
+server/internal/service/issue_wakeup_condition.go
+  h_33a1bf155b9880 225,295-297,299,306,432,468,470
+server/internal/service/issue_wakeup_condition_test.go
+  h_33a1bf155b9880 215,217-218,277-313
+server/internal/service/issue_wakeup_system.go
+  h_33a1bf155b9880 562
+server/internal/service/task_workflow_v2.go
+  h_33a1bf155b9880 38-39,58-62,279-282,284-288,294,331-335
+server/internal/service/workflow_v2_api.go
+  h_33a1bf155b9880 64,369-373
+server/internal/service/workflow_v2_completed_retry.go
+  h_33a1bf155b9880 11-15
+server/internal/service/workflow_v2_control.go
+  h_33a1bf155b9880 143,146-150
+server/internal/service/workflow_v2_eject.go
+  h_33a1bf155b9880 136,139-145
+server/internal/service/workflow_v2_execute_test.go
+  h_33a1bf155b9880 1348-1349,1413-1414,1571-1588,1590-1616
+server/internal/service/workflow_v2_legacy.go
+  h_33a1bf155b9880 1-50
+server/internal/service/workflow_v2_legacy_test.go
+  h_33a1bf155b9880 1-161
+server/internal/service/workflow_v2_new_session.go
+  h_33a1bf155b9880 1-297
+server/migrations/ant_20261026_001_autopilot_issue_event_pause_async.down.sql
+  h_33a1bf155b9880 1-27
+server/migrations/ant_20261026_001_autopilot_issue_event_pause_async.up.sql
+  h_33a1bf155b9880 1-13
+server/migrations/ant_20261026_002_autopilot_issue_event_create_issue.down.sql
+  h_33a1bf155b9880 1-50
+server/migrations/ant_20261026_002_autopilot_issue_event_create_issue.up.sql
+  h_33a1bf155b9880 1-46
+server/pkg/agent/antcodex_integration_test.go
+  h_33a1bf155b9880 1-119
+server/pkg/agent/antcodex_version_test.go
+  h_33a1bf155b9880 1-21
+server/pkg/agent/version.go
+  h_33a1bf155b9880 368-376
+server/pkg/db/generated/agent.sql.go
+  h_33a1bf155b9880 4964-4982,5750-5787,10803-10884
+server/pkg/db/generated/autopilot.sql.go
+  h_33a1bf155b9880 615-630,632-634
+server/pkg/db/generated/wakeup.sql.go
+  h_33a1bf155b9880 787,799-800,1088
+server/pkg/db/queries/agent.sql
+  h_33a1bf155b9880 1588-1606,3462-3489
+server/pkg/db/queries/autopilot.sql
+  h_33a1bf155b9880 899-918
+server/pkg/db/queries/wakeup.sql
+  h_33a1bf155b9880 79,283-284,292
+specs/multica-ad-442/PRODUCT.md
+  h_33a1bf155b9880 1-12
+specs/multica-ad-442/TECH.md
+  h_33a1bf155b9880 1-26
+specs/multica-cfo-133/CHANGE_GUIDE.zh.md
+  h_33a1bf155b9880 1-113
+specs/multica-cfo-133/TECH.md
+  h_33a1bf155b9880 1-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ffe036ed2cfeca9c9d279bb2f908d65f903c4e99",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

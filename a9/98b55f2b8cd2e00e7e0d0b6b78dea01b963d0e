@@ -1,0 +1,55 @@
+server/internal/service/workflow_execution_source.go
+  s_16ae1592ce8356::t_9d84d753daaff6 101-107,119-120
+apps/docs/content/docs/squads.mdx
+  s_16ae1592ce8356::t_a0362d04a33131 325-326
+apps/docs/content/docs/workflows.zh.mdx
+  s_16ae1592ce8356::t_a0362d04a33131 109
+server/internal/handler/squad.go
+  s_16ae1592ce8356::t_9d5b011601ab9b 111-121,123,240,624,697
+docs/workflow-snapshot-optimization.md
+  s_16ae1592ce8356::t_a0362d04a33131 61-63
+server/internal/service/workflow_source_convert.go
+  s_16ae1592ce8356::t_6bbe318e7bc9cc 109-113,117,125-128,137,143
+server/internal/service/workflow_v2_execute.go
+  s_16ae1592ce8356::t_b450bb6a4d79a5 63-67,114-115,164-171,332
+  s_16ae1592ce8356::t_e175869da8ca8c 60-62
+docs/workflow-skill-source-map.md
+  s_16ae1592ce8356::t_9524c988731908 25
+server/internal/handler/workflow_authoring_test.go
+  s_16ae1592ce8356::t_7e332ea750c578 11-29,31-49
+  s_16ae1592ce8356::t_3b628a4f1acd90 30
+server/internal/service/workflow_def.go
+  s_16ae1592ce8356::t_d98fde7c3fa45b 355-358,362,366-389,402
+  s_16ae1592ce8356::t_d32dc53aa3c9c9 354
+apps/docs/content/docs/squads.zh.mdx
+  s_16ae1592ce8356::t_a0362d04a33131 329-330
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  s_16ae1592ce8356::t_a0362d04a33131 40-42
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_16ae1592ce8356::t_a0362d04a33131 17
+server/internal/handler/workflow.go
+  s_16ae1592ce8356::t_9181767b768269 34-46,64-65
+  s_16ae1592ce8356::t_4d5178bfd89674 9
+  s_16ae1592ce8356::t_0d45cbe5f53c77 24-25
+server/internal/service/workflow_def_test.go
+  s_16ae1592ce8356::t_6fa1ff5fa5a778 297-306,350-357
+  s_16ae1592ce8356::t_2b534af7814006 358-359
+apps/docs/content/docs/workflows.mdx
+  s_16ae1592ce8356::t_a0362d04a33131 109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a998b55f2b8cd2e00e7e0d0b6b78dea01b963d0e",
+  "prompts": {},
+  "sessions": {
+    "s_16ae1592ce8356": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2cc-3c69-77b1-8b6c-24867aa9a148",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

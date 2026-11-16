@@ -1,0 +1,42 @@
+docs/references/issues-source-map.md
+  s_97444412cefe1d::t_0e0dd261959c3e 67
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_97444412cefe1d::t_0e0dd261959c3e 40
+server/internal/daemon/repo_checkout_history_test.go
+  s_97444412cefe1d::t_1c693c5806cb13 9,11,37-38,49-50,73-74,78-84,87,92,98-104,106-112,114-120,122-134,140-145
+  s_97444412cefe1d::t_4b735f4a5cc6b8 105,113,121,135-139
+  s_97444412cefe1d::t_efed893c35ee44 146
+server/internal/daemon/health.go
+  s_97444412cefe1d::t_5e72147ab8d92d 557,560-568,570
+apps/docs/content/docs/cli.zh.mdx
+  s_97444412cefe1d::t_e8362de98693e7 400
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_97444412cefe1d::t_7da5e80c4e6460 687-691
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  s_97444412cefe1d::t_7da5e80c4e6460 126-127,129-130,134-135
+  s_97444412cefe1d::t_0e0dd261959c3e 132-133
+server/internal/daemon/repocache/cache.go
+  s_97444412cefe1d::t_5e72147ab8d92d 830,833-834,1030
+apps/docs/content/docs/cli.mdx
+  s_97444412cefe1d::t_0e0dd261959c3e 421
+server/internal/daemon/repocache/checkout_base_test.go
+  s_97444412cefe1d::t_4b735f4a5cc6b8 54-67
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_97444412cefe1d::t_0e0dd261959c3e 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eea009cf02e1c38b3f6e0603e7d3903ee356a73c",
+  "prompts": {},
+  "sessions": {
+    "s_97444412cefe1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b3a-22dc-7070-9ba8-9b82a02c1da2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

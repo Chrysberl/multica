@@ -1,0 +1,18 @@
+server/internal/daemon/daemon_script_test.go
+  h_33a1bf155b9880 68
+server/internal/daemon/execenv/task_home.go
+  h_33a1bf155b9880 307-313,315-320
+server/internal/daemon/execenv/task_home_test.go
+  h_33a1bf155b9880 5,126,131-136,207-265
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f2434615c65905e2bb152e954342c067dbde1d4a",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
