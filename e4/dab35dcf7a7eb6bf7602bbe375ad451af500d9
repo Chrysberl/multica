@@ -1,0 +1,23 @@
+packages/views/agents/components/agent-storage-details.tsx
+  s_0bdbb27d9ddf0b::t_7f17ef47d7341e 176,181,207
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_7f17ef47d7341e 175-176
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_7f17ef47d7341e 168-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e4dab35dcf7a7eb6bf7602bbe375ad451af500d9",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
