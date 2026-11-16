@@ -1,0 +1,21 @@
+apps/docs/content/docs/personal-assistant.mdx
+  s_e60fac5fe3a650::t_149636be1ecf51 96
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_e60fac5fe3a650::t_149636be1ecf51 96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9ce4151e8227c3cecbc861fcbd7eb58df915091a",
+  "prompts": {},
+  "sessions": {
+    "s_e60fac5fe3a650": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c59e-6dcd-7723-810b-444c05434c8e",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
