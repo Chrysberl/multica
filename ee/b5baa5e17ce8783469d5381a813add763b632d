@@ -1,0 +1,23 @@
+docs/workflow-skill-source-map.md
+  s_4fd2b1157368f2::t_f68315776a3c45 136
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  s_4fd2b1157368f2::t_2db83de87357e3 297-299,301-302
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  s_4fd2b1157368f2::t_8d7d87f5de0a69 162-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eeb5baa5e17ce8783469d5381a813add763b632d",
+  "prompts": {},
+  "sessions": {
+    "s_4fd2b1157368f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c893-7467-74c0-bef3-d1d9cd85ae7d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
