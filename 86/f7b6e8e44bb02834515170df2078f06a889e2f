@@ -1,0 +1,35 @@
+packages/views/personal/public-account-settings.tsx
+  s_e60fac5fe3a650::t_29a92adc725459 43
+packages/core/personal/personal.test.ts
+  s_e60fac5fe3a650::t_29a92adc725459 102,104-108
+server/internal/handler/public_account_entry.go
+  s_e60fac5fe3a650::t_29a92adc725459 7,11-14,19-21,35-39
+packages/views/personal/public-account-settings.test.tsx
+  s_e60fac5fe3a650::t_29a92adc725459 60-66
+server/internal/handler/public_account_entry_test.go
+  s_e60fac5fe3a650::t_29a92adc725459 7,24-31,67-98
+apps/desktop/src/main/external-url.test.ts
+  s_e60fac5fe3a650::t_29a92adc725459 9,75-89
+  s_e60fac5fe3a650::t_02bdc2930336e8 90
+apps/desktop/src/main/external-url.ts
+  s_e60fac5fe3a650::t_149636be1ecf51 14
+  s_e60fac5fe3a650::t_29a92adc725459 3-4,25
+packages/core/personal/index.ts
+  s_e60fac5fe3a650::t_8a8fd84768c763 124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "86f7b6e8e44bb02834515170df2078f06a889e2f",
+  "prompts": {},
+  "sessions": {
+    "s_e60fac5fe3a650": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c59e-6dcd-7723-810b-444c05434c8e",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
