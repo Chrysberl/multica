@@ -1,0 +1,29 @@
+docs/workflow-skill-source-map.md
+  s_18632f806397d2::t_4bcc0f41d56c45 123-128
+packages/views/locales/zh-Hans/settings.json
+  s_18632f806397d2::t_4bcc0f41d56c45 959-961
+packages/views/locales/en/settings.json
+  s_18632f806397d2::t_4bcc0f41d56c45 964-966
+server/internal/handler/workspace_labs.go
+  s_18632f806397d2::t_4bcc0f41d56c45 15,72-74,165
+packages/views/settings/components/labs-tab.tsx
+  s_18632f806397d2::t_4bcc0f41d56c45 79-84
+server/internal/handler/workspace_labs_squad_session_test.go
+  s_18632f806397d2::t_25f786cce4b0f3 19,26-28,36-47,53,55-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c07e12e974582ef397a0f70a05afbcf064bfc402",
+  "prompts": {},
+  "sessions": {
+    "s_18632f806397d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13e3a-b720-77d3-9ba4-7eba32eea1ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

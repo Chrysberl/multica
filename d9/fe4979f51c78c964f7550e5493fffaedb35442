@@ -1,0 +1,21 @@
+.aci/harness/stable-deploy.yml
+  s_d2e125c5fb7a92::t_5f9043ec478ecf 5-6
+.aci/harness/pipeline.md
+  s_d2e125c5fb7a92::t_5f9043ec478ecf 21-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d9fe4979f51c78c964f7550e5493fffaedb35442",
+  "prompts": {},
+  "sessions": {
+    "s_d2e125c5fb7a92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a9-7123-7472-a915-918b4a5c04e5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

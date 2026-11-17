@@ -1,0 +1,43 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_83f59ec2785c9e 162,175
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_d9440112178d89 168,178
+docs/ui-design-contract.md
+  s_0bdbb27d9ddf0b::t_cf3997d75ab0a4 48
+packages/views/agents/components/agent-storage-details.test.tsx
+  s_0bdbb27d9ddf0b::t_8020f78e8b9db0 482-485
+packages/views/agents/components/agent-storage-details.tsx
+  s_0bdbb27d9ddf0b::t_9b1e74c3b396f4 136,142-158
+packages/views/agents/components/agent-storage-usage.test.tsx
+  s_3db063e8a4feec::t_da336707f53cf2 25-27,30
+packages/views/agents/components/agent-storage-usage.tsx
+  s_0bdbb27d9ddf0b::t_d5e3d4fb9d0d7c 19,23-25,42
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_0bdbb27d9ddf0b::t_6412df3ee5ce84 72,101
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_0bdbb27d9ddf0b::t_6007351c8d7c06 71-72,75,141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "792cad5546d9fecdfa332feadd7dc7df945a0c12",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_3db063e8a4feec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f2297-5dcc-79a1-9240-c826e58d595d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
