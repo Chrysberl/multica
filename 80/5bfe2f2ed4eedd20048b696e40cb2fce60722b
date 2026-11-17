@@ -1,0 +1,21 @@
+server/internal/daemon/prompt_test.go
+  s_0b838203a40c52::t_b3ce96e0d74aa2 506-516
+server/internal/daemon/prompt.go
+  s_0b838203a40c52::t_b3ce96e0d74aa2 910-912
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "805bfe2f2ed4eedd20048b696e40cb2fce60722b",
+  "prompts": {},
+  "sessions": {
+    "s_0b838203a40c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3b3-b7a2-7f00-b738-bbed87909ece",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
