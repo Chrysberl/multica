@@ -1,0 +1,39 @@
+apps/docs/content/docs/skills.mdx
+  s_8ac7eb2ac01ed0::t_53d0158fd232f0 29-31
+apps/docs/content/docs/skills.zh.mdx
+  s_8ac7eb2ac01ed0::t_1447745ba71e56 35-37
+docs/skill-atc-local-validation.md
+  s_8ac7eb2ac01ed0::t_5e7ddde2c56825 7-11,17-18,32,35-42,49,53-54
+packages/views/skills/components/skill-atc-dialog.test.tsx
+  s_66c9d815a55e4c::t_21d53f9b59e1cd 163-184
+packages/views/skills/components/skill-atc-dialog.tsx
+  s_8ac7eb2ac01ed0::t_7d98c9587e9652 136,176,180,182
+server/internal/handler/skill_atc.go
+  s_8ac7eb2ac01ed0::t_2cd12ddba01afe 542-543,547-550,647,655,661-665
+server/internal/handler/skill_atc_test.go
+  s_8ac7eb2ac01ed0::t_7f189ebed55f82 549-598
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ca5c020c0b643a3b73ebdd558147374ccd527e94",
+  "prompts": {},
+  "sessions": {
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_8ac7eb2ac01ed0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa7-c698-7472-9319-b01ce5479ecb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
