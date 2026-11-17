@@ -1,0 +1,171 @@
+.env.example
+  s_8ac7eb2ac01ed0::t_476b908ee1d28a 734-737
+apps/docs/content/docs/developers/contributing.mdx
+  s_66c9d815a55e4c::t_2c8bb5bf4eca1b 49-74
+apps/docs/content/docs/developers/contributing.zh.mdx
+  s_66c9d815a55e4c::t_9780cde4413e37 49-74
+apps/docs/content/docs/skills.mdx
+  s_9e59b10816bebf::t_c3a310d74ae227 19-48
+apps/docs/content/docs/skills.zh.mdx
+  s_9e59b10816bebf::t_ac75f65cd575df 13-42
+docs/skill-atc-api-auth.md
+  s_8ac7eb2ac01ed0::t_8351a2d785ac9b 1-101
+docs/skill-atc-api-inventory.md
+  s_9e59b10816bebf::t_de09a9056c140a 1-55
+docs/skill-atc-local-validation.md
+  s_9e59b10816bebf::t_4a2ec3097ab02f 1-67
+docs/skill-atc-publishing.md
+  s_66c9d815a55e4c::t_29cceb88b900e2 1-54
+packages/core/api/client.ts
+  s_8ac7eb2ac01ed0::t_0ea8592e5af078 1,4480-4520
+packages/core/api/skill-atc.test.ts
+  s_1334c14eba5838::t_16b782fa4f4c27 1-117
+packages/core/skills/atc.ts
+  s_9e59b10816bebf::t_caafb6dda343e9 1-83
+packages/core/skills/index.ts
+  s_8ac7eb2ac01ed0::t_7d7efc509ce9fe 4
+packages/core/types/skill-atc.ts
+  s_66c9d815a55e4c::t_e86e43b4808d70 1-73
+packages/views/locales/en/skills.json
+  s_8ac7eb2ac01ed0::t_493a90aa0aa8ae 2-93
+packages/views/locales/zh-Hans/skills.json
+  s_8ac7eb2ac01ed0::t_ea9dbd9fce5aaf 2-93
+packages/views/skills/components/skill-atc-dialog.test.tsx
+  s_8ac7eb2ac01ed0::t_73bfd9b0c79852 1-806
+packages/views/skills/components/skill-atc-dialog.tsx
+  s_8ac7eb2ac01ed0::t_840b2c8d612678 1-335
+packages/views/skills/components/skill-detail-page.test.tsx
+  s_8ac7eb2ac01ed0::t_f0c7421a021b89 211-228
+packages/views/skills/components/skill-detail-page.tsx
+  s_8ac7eb2ac01ed0::t_53b9c6c496525c 95,1291
+packages/views/skills/components/skill-list-actions.test.tsx
+  s_8ac7eb2ac01ed0::t_a22685b094f6c9 262-275
+packages/views/skills/components/skill-list-actions.tsx
+  s_8ac7eb2ac01ed0::t_1b67adea09816b 14,60,739,791-796,817
+packages/views/skills/components/skills-page.test.tsx
+  s_9e59b10816bebf::t_04e5662adaa6dc 186-195
+packages/views/skills/components/skills-page.tsx
+  s_9e59b10816bebf::t_4eb4d24757c119 15,200
+server/cmd/server/router.go
+  s_8ac7eb2ac01ed0::t_fb4acff4092742 2054-2055,2855-2860
+server/internal/handler/market.go
+  s_66c9d815a55e4c::t_62d601b462d32c 988
+server/internal/handler/market_personal.go
+  s_8ac7eb2ac01ed0::t_c98e0fefa08045 507,1225
+server/internal/handler/market_skill_refresh_worker.go
+  s_8ac7eb2ac01ed0::t_fee102aa0b1b96 175
+server/internal/handler/market_unit_test.go
+  s_66c9d815a55e4c::t_ed6e0c638542a8 63-64
+server/internal/handler/skill.go
+  s_8ac7eb2ac01ed0::t_e4478110d5408d 719-727,729,843-851,880-883,2517,2700-2715,2726-2729,2758-2773,2777-2780
+server/internal/handler/skill_atc.go
+  s_8ac7eb2ac01ed0::t_7710ad884ce2e1 1-941
+server/internal/handler/skill_atc_test.go
+  s_9e59b10816bebf::t_267962f0337745 1-832
+server/internal/handler/skill_create.go
+  s_8ac7eb2ac01ed0::t_3eac53a4a83b97 158
+server/internal/handler/skill_import_antskill.go
+  s_8ac7eb2ac01ed0::t_6354c9ec4150eb 12,20,24-29,48-52,92-96,175-210,218-224,247,317,355,379,567
+server/internal/handler/skill_import_antskill_test.go
+  s_8ac7eb2ac01ed0::t_8af5d22ebdf664 100-102,106,112,121,127,170-193,424,461
+server/internal/handler/skill_local_iam_test.go
+  s_8ac7eb2ac01ed0::t_27cc0f94083c20 1-88
+server/internal/handler/skill_market.go
+  s_8ac7eb2ac01ed0::t_a9a247f585c3b1 201,256-258,261-272,282,284,287,291,294-295,297,305,365,408,555,560
+server/internal/handler/skill_refresh.go
+  s_8ac7eb2ac01ed0::t_cce59dfb61bbc6 174,232
+server/internal/handler/workspace_delete_manifest_test.go
+  s_66c9d815a55e4c::t_3fbbb4f6b7539f 140-141
+server/internal/skillatc/client.go
+  s_8ac7eb2ac01ed0::t_a8d12706095d64 1-233
+server/internal/skillatc/client_test.go
+  s_8ac7eb2ac01ed0::t_6b79fc7cdb9cf9 1-301
+server/internal/skillatc/failure.go
+  s_8ac7eb2ac01ed0::t_772fd393b5a016 1-55
+server/internal/skillatc/failure_test.go
+  s_8ac7eb2ac01ed0::t_65a0441d15a73c 1-53
+server/internal/skillatc/monitor.go
+  s_8ac7eb2ac01ed0::t_e429e0b9078d93 1-177
+server/internal/skillatc/monitor_test.go
+  s_8ac7eb2ac01ed0::t_697f1fd523fea6 1-179
+server/internal/skillatc/snapshot.go
+  s_9e59b10816bebf::t_c8dcc60b4401f4 1-134
+server/internal/skillatc/snapshot_test.go
+  s_9e59b10816bebf::t_bc9c5cf712cd80 1-93
+server/internal/storage/s3_test.go
+  s_8ac7eb2ac01ed0::t_54e5d9cfe3e0c7 339-370
+server/migrations/ant_20261110_001_skill_atc.down.sql
+  s_66c9d815a55e4c::t_ab9a0b102602c1 1-2
+server/migrations/ant_20261110_001_skill_atc.up.sql
+  s_8ac7eb2ac01ed0::t_c70e8c837d7f97 1-29
+server/migrations/ant_20261110_002_skill_atc_binding_id.down.sql
+  s_66c9d815a55e4c::t_a15192ca1dc8a9 1
+server/migrations/ant_20261110_002_skill_atc_binding_id.up.sql
+  s_8ac7eb2ac01ed0::t_9cef1d21d93db8 1
+server/migrations/ant_20261110_003_skill_atc_publish_id.down.sql
+  s_66c9d815a55e4c::t_07c39c42cdcf9d 1
+server/migrations/ant_20261110_003_skill_atc_publish_id.up.sql
+  s_8ac7eb2ac01ed0::t_44559aed15e15d 1
+server/migrations/ant_20261110_004_skill_atc_publish_skill.down.sql
+  s_66c9d815a55e4c::t_e79bffc173bfa8 1
+server/migrations/ant_20261110_004_skill_atc_publish_skill.up.sql
+  s_8ac7eb2ac01ed0::t_7681b1a8dd7d03 1
+server/migrations/ant_20261110_005_skill_atc_binding_target.down.sql
+  s_66c9d815a55e4c::t_e41e206a92c926 1
+server/migrations/ant_20261110_005_skill_atc_binding_target.up.sql
+  s_8ac7eb2ac01ed0::t_52c7539ff1cc36 1
+server/migrations/ant_20261115_001_skill_atc_success_confirmation.down.sql
+  s_8ac7eb2ac01ed0::t_bcb3ded837cc7a 1-2
+server/migrations/ant_20261115_001_skill_atc_success_confirmation.up.sql
+  s_8ac7eb2ac01ed0::t_1e0bb9e402ac22 1-2
+server/pkg/db/generated/models.go
+  s_8ac7eb2ac01ed0::t_3dcd8b1d8782f9 2255-2285
+server/pkg/db/generated/skill_atc.sql.go
+  s_8ac7eb2ac01ed0::t_1a53e0ed597b8a 1-441
+server/pkg/db/generated/workspace.sql.go
+  s_8ac7eb2ac01ed0::t_ee2d0ebe74bb96 89-94
+server/pkg/db/queries/skill_atc.sql
+  s_8ac7eb2ac01ed0::t_81850d3250af67 1-60
+server/pkg/db/queries/workspace.sql
+  s_66c9d815a55e4c::t_19fc44300f6c2b 210-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "81a55c1fb3c6e89e8e71d6f4e7db459a47ab2cdf",
+  "prompts": {},
+  "sessions": {
+    "s_1334c14eba5838": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "701627fc-2cee-4238-b49b-fee1aa24a3e7",
+        "model": "unknown"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_8ac7eb2ac01ed0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa7-c698-7472-9319-b01ce5479ecb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_9e59b10816bebf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11f34-c5ba-7981-a118-9120b34aa2dd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
