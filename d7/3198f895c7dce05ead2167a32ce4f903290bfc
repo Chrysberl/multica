@@ -1,0 +1,45 @@
+server/internal/handler/public_account_options.go
+  s_e60fac5fe3a650::t_0b40c970e88ceb 4-41
+  s_e60fac5fe3a650::t_093b50586a21cd 1-3,42
+packages/core/personal/index.ts
+  s_e60fac5fe3a650::t_0b40c970e88ceb 132-143
+  s_e60fac5fe3a650::t_88ad1861791be3 146,151
+packages/views/personal/public-account-settings.tsx
+  s_e60fac5fe3a650::t_0b40c970e88ceb 5,61-64,67,76-77,89,92-93,97-98,103,110,113
+server/internal/handler/public_account_options_test.go
+  s_e60fac5fe3a650::t_72c983196019a7 26,31,36,40,45,50-52,56-58,60,71-72,80,91-93,98,103,105,110,113,118,121,124-125,128,131,137,140,145,148,151,154-161,171,176,189
+  s_e60fac5fe3a650::t_76c205840e5260 1-25,27-30,32-35,37-39,41-44,46-49,53-55,59,61-70,73-79,81-90,94-97,99-102,104,106-109,111-112,114-117,119-120,122-123,126-127,129-130,132-136,138-139,141-144,146-147,149-150,152-153,162-170,172-175,177-188,190
+server/internal/handler/public_account.go
+  s_e60fac5fe3a650::t_0b40c970e88ceb 314-315
+  s_e60fac5fe3a650::t_dbd4ffb2c759dd 89,116,199,309-311,318
+apps/docs/content/docs/personal-assistant.mdx
+  s_e60fac5fe3a650::t_901459b7dc4c55 104-106
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_e60fac5fe3a650::t_f8d84727f296f1 104,106
+packages/core/personal/personal.test.ts
+  s_e60fac5fe3a650::t_48c5302ab12669 6,115-122
+packages/views/locales/en/personal.json
+  s_e60fac5fe3a650::t_4e2b8d252f46a0 264,270,276-277
+packages/views/locales/zh-Hans/personal.json
+  s_e60fac5fe3a650::t_d72ab862f20929 264,270,276-277
+packages/views/personal/public-account-settings.test.tsx
+  s_e60fac5fe3a650::t_68090b40acfd98 3,7,9-11,13-16,24,69-102
+server/pkg/db/queries/personal.sql
+  s_e60fac5fe3a650::t_f6ba2fe0c7a751 131-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d73198f895c7dce05ead2167a32ce4f903290bfc",
+  "prompts": {},
+  "sessions": {
+    "s_e60fac5fe3a650": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c59e-6dcd-7723-810b-444c05434c8e",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
