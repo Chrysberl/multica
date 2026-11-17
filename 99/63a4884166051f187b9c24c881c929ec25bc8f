@@ -1,0 +1,28 @@
+server/internal/antdingtalk/dingtalk/outbound_media.go
+  s_58ec3e02b7245b::t_1cd29b4ab063a2 32,34,38,44,47,52-53,55,57,59,62,71,73,77,81,85,90,95,100-104,106
+server/internal/antdingtalk/dingtalk/outbound_test.go
+  s_58ec3e02b7245b::t_cde6c7f4a820de 112-115,117-123,125-148,153-167,171-172,174,176-205,207-212,214-215,217
+  s_58ec3e02b7245b::t_ac21a0fcb54a83 116,124,149-152,168-170,173,175
+server/internal/antdingtalk/dingtalk/outbound.go
+  s_58ec3e02b7245b::t_1cd29b4ab063a2 144-159,170,179-181,184
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_58ec3e02b7245b::t_11b30355bb4662 106
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_58ec3e02b7245b::t_96be9042a372b1 142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9963a4884166051f187b9c24c881c929ec25bc8f",
+  "prompts": {},
+  "sessions": {
+    "s_58ec3e02b7245b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce9a-f49a-7fd3-9eb0-b0f489c536a0",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
