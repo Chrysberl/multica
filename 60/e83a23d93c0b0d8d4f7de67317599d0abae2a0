@@ -1,0 +1,33 @@
+apps/docs/content/docs/troubleshooting.zh.mdx
+  s_590911a4c4dd90::t_8f85fe6c9d11a4 37
+  s_590911a4c4dd90::t_3f94b9db150768 38
+packages/views/common/single-row-fit.ts
+  s_590911a4c4dd90::t_a915c4ffcd27fb 61-63,65-77,114-122
+  s_590911a4c4dd90::t_3f94b9db150768 64
+apps/docs/content/docs/troubleshooting.mdx
+  s_590911a4c4dd90::t_9695dd1f41062b 37-38
+e2e/mobile-responsive.spec.ts
+  s_590911a4c4dd90::t_59691043dce933 114-119,121-124,126-127,152
+  s_590911a4c4dd90::t_3f94b9db150768 141,149
+  s_590911a4c4dd90::t_019f7474901e3b 120,125
+  s_590911a4c4dd90::t_9608778c5bd1a1 138-140,142-148,150
+  s_590911a4c4dd90::t_6c25c3a75da1f0 128-137,151,153
+e2e/mobile-responsive.tsx
+  s_590911a4c4dd90::t_03cb58da0719d2 13,24,51-52,84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "60e83a23d93c0b0d8d4f7de67317599d0abae2a0",
+  "prompts": {},
+  "sessions": {
+    "s_590911a4c4dd90": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cb31-f754-70f2-bc71-0380ce12d1b5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
