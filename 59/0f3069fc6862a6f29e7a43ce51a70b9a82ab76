@@ -1,0 +1,63 @@
+server/pkg/db/generated/models.go
+  s_e3ef01bef198b8::t_ce8508da8ae411 510-520
+server/pkg/db/generated/ant_dingtalk_official.sql.go
+  s_e3ef01bef198b8::t_ce8508da8ae411 1-2,4-63,65-79,82-87,92
+  s_e3ef01bef198b8::t_32a3db3abf6052 3
+  s_e3ef01bef198b8::t_4567c6e0f01220 64,80-81,88-91
+packages/core/ant-dingtalk/client.test.ts
+  s_e3ef01bef198b8::t_c7b4c538fcdc55 10-19
+packages/core/ant-dingtalk/client.ts
+  s_e3ef01bef198b8::t_9f31e27988196a 3,63-80
+packages/core/ant-dingtalk/schemas.ts
+  s_e3ef01bef198b8::t_aef2979cb2d285 2-11
+packages/core/workspace/queries.ts
+  s_e3ef01bef198b8::t_978df0ee9621b0 65,73
+packages/views/ant-dingtalk/official-direct.tsx
+  s_e3ef01bef198b8::t_483c04bfaa33d2 1-64
+packages/views/ant-dingtalk/settings-tab.test.tsx
+  s_e3ef01bef198b8::t_abae8e7965b7ee 4,10-12,30-31
+packages/views/ant-dingtalk/settings-tab.tsx
+  s_e3ef01bef198b8::t_af058860396470 4-5,7,15-16,20-29
+packages/views/locales/en/ant-dingtalk.json
+  s_e3ef01bef198b8::t_daf4cb5afae6e1 3-7
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  s_e3ef01bef198b8::t_44f8113da90f51 3-7
+packages/views/settings/components/settings-page.test.tsx
+  s_e3ef01bef198b8::t_723d9f21a6f2ea 309,320
+packages/views/settings/components/settings-page.tsx
+  s_e3ef01bef198b8::t_389f43f5c903a9 187
+server/cmd/server/router.go
+  s_e3ef01bef198b8::t_ab716259507aaa 2268,2316-2317
+server/internal/handler/ant_dingtalk_official.go
+  s_e3ef01bef198b8::t_6087a8de7bc3d5 1-114
+server/internal/integrations/dingtalk/inbox_notifier.go
+  s_e3ef01bef198b8::t_494ac83a558a5a 331-338
+server/internal/migrations/ant_dingtalk_official_binding_test.go
+  s_e3ef01bef198b8::t_323e9a0a17886d 1-74
+server/migrations/ant_20261118_001_official_dingtalk_binding.down.sql
+  s_e3ef01bef198b8::t_75d3885992a0ba 1
+server/migrations/ant_20261118_001_official_dingtalk_binding.up.sql
+  s_e3ef01bef198b8::t_3722c0848b0805 1-12
+server/migrations/ant_20261118_002_official_dingtalk_binding_uidx.down.sql
+  s_e3ef01bef198b8::t_4eed8a7a3beeb8 1
+server/migrations/ant_20261118_002_official_dingtalk_binding_uidx.up.sql
+  s_e3ef01bef198b8::t_3f4497de5d1b16 1-2
+server/pkg/db/queries/ant_dingtalk_official.sql
+  s_e3ef01bef198b8::t_51c807822bb3e8 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "590f3069fc6862a6f29e7a43ce51a70b9a82ab76",
+  "prompts": {},
+  "sessions": {
+    "s_e3ef01bef198b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e826-f92b-7a92-8621-49605110d7c1",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
