@@ -1,0 +1,34 @@
+apps/docs/content/docs/workflows.mdx
+  s_a6b7ae0aaf389b::t_1ff8459bfbc277 123
+docs/ui-design-contract.md
+  s_a6b7ae0aaf389b::t_1ff8459bfbc277 295
+packages/views/locales/en/workflows.json
+  s_a6b7ae0aaf389b::t_1ff8459bfbc277 549-550
+packages/views/workflows/components/workflow-step-retry.tsx
+  s_a6b7ae0aaf389b::t_1ff8459bfbc277 96,98-103,285
+packages/views/workflows/components/workflow-step-retry.test.tsx
+  s_a6b7ae0aaf389b::t_b3c3addf4a4a53 73-76,88-95,500-512
+  s_a6b7ae0aaf389b::t_b7ccec871a8208 22,85-87,96,127
+packages/core/workflows/mutations.test.tsx
+  s_a6b7ae0aaf389b::t_f51447fadcce5b 11,16,18
+apps/docs/content/docs/workflows.zh.mdx
+  s_a6b7ae0aaf389b::t_1ff8459bfbc277 123
+packages/views/locales/zh-Hans/workflows.json
+  s_a6b7ae0aaf389b::t_1ff8459bfbc277 549-550
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "360449ef968080f2fb3e1681b1147f9c0e761a22",
+  "prompts": {},
+  "sessions": {
+    "s_a6b7ae0aaf389b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e397-29c8-7c72-b360-30befd5a13f3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}
