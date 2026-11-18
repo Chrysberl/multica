@@ -1,0 +1,19 @@
+packages/ui/styles/tokens.css
+  s_5261ecf0aaee65::t_5df33fba7d11bc 154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "97af8b87ec35d56feee53be5e228b9131ba39318",
+  "prompts": {},
+  "sessions": {
+    "s_5261ecf0aaee65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1873a-ddf8-7fc2-820b-5635407fd192",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

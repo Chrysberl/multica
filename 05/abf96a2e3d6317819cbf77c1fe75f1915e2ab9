@@ -1,0 +1,51 @@
+apps/docs/content/docs/members-roles.mdx
+  s_49bd4120e6f567::t_61e7435285d5d0 30-33
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_49bd4120e6f567::t_547849f135aa63 36
+  s_49bd4120e6f567::t_37149bc768016f 23,54
+packages/views/agents/components/agent-detail-inspector.tsx
+  s_49bd4120e6f567::t_dbd87754d9ad52 139
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_49bd4120e6f567::t_61e7435285d5d0 16,22,59,100,116,160,276
+  s_49bd4120e6f567::t_37149bc768016f 303
+server/internal/handler/runtime_pool_agent_test.go
+  s_49bd4120e6f567::t_92616439cd1267 354,361-363,433,440,504,529,532-534,537,541
+apps/docs/content/docs/members-roles.zh.mdx
+  s_49bd4120e6f567::t_61e7435285d5d0 31-34
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  s_49bd4120e6f567::t_d92b3c79c1d1d1 101,111,230,236,242,254,435,438
+server/internal/handler/agent_scheduling_admin_test.go
+  s_49bd4120e6f567::t_92616439cd1267 62,75,99
+  s_49bd4120e6f567::t_b1a1d3e24e4198 1-61,63-66,68-74,76-98,100-118
+  s_49bd4120e6f567::t_4cb0eb1f88e529 67
+server/internal/handler/agent.go
+  s_49bd4120e6f567::t_dbd87754d9ad52 2296-2297,2316,2352-2353
+apps/docs/content/docs/runtime-pools.mdx
+  s_49bd4120e6f567::t_37149bc768016f 20,22,353
+  s_49bd4120e6f567::t_61e7435285d5d0 76,126
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_49bd4120e6f567::t_547849f135aa63 36
+  s_49bd4120e6f567::t_37149bc768016f 21,54
+docs/references/default-runtime-source-map.md
+  s_49bd4120e6f567::t_61e7435285d5d0 25-26
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_49bd4120e6f567::t_547849f135aa63 25-27
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_49bd4120e6f567::t_61e7435285d5d0 130,135,140-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "05abf96a2e3d6317819cbf77c1fe75f1915e2ab9",
+  "prompts": {},
+  "sessions": {
+    "s_49bd4120e6f567": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a4b5-b92d-7b32-9a21-e33a25d831af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+apps/docs/content/docs/cli.mdx
+  h_33a1bf155b9880 141
+apps/docs/content/docs/cli.zh.mdx
+  h_33a1bf155b9880 138
+docs/references/issues-source-map.md
+  h_33a1bf155b9880 31
+server/internal/handler/task_context.go
+  h_33a1bf155b9880 19-28,32,37,41,47,52,55,59,66,70
+server/internal/handler/task_session_response_test.go
+  h_33a1bf155b9880 28-37
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_33a1bf155b9880 294-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "65d721610f6878efdce39343a77689883cfa1577",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+server/cmd/migrate/main.go
+  h_33a1bf155b9880 240-242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5b80cc8d989ebd5204a9657c4dbf65dbd6614e8e",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+server/cmd/multica/cmd_autopilot_test.go
+  s_1d6a1bc14283a0::t_b6aa7360bcce71 51-64
+  s_5dddad604a096f::t_632e26eaaf0874 65-66
+apps/docs/content/docs/cli.mdx
+  s_1d6a1bc14283a0::t_b6aa7360bcce71 531
+apps/docs/content/docs/cli.zh.mdx
+  s_1d6a1bc14283a0::t_b6aa7360bcce71 502
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2eec3890d9e7d64abed67a407dae2f104f21a39a",
+  "prompts": {},
+  "sessions": {
+    "s_1d6a1bc14283a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a493-993e-7592-9f24-ded14f7f7e89",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_5dddad604a096f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f40-3f31-7981-abda-5cb00b60a8eb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

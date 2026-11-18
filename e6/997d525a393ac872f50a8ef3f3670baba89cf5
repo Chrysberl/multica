@@ -1,0 +1,41 @@
+packages/views/editor/attachment-preview-modal.test.tsx
+  s_b718f33bf7b8fc::t_6a67c81f6bb7f9 363-364
+  s_b718f33bf7b8fc::t_3337419b375ce1 1,366,385,410
+packages/views/editor/code-block-iframe.tsx
+  s_b718f33bf7b8fc::t_8c26a34713a23d 25,27-28,52-72,75,80
+  s_b718f33bf7b8fc::t_22e20046d17fbf 16-17
+packages/views/editor/code-block-iframe.test.tsx
+  s_b718f33bf7b8fc::t_ace939e53c731b 43-46,54-55
+  s_b718f33bf7b8fc::t_50ba72c14792e2 1-42,47-53,56-80
+packages/views/editor/utils/iframe-external-link-bridge.ts
+  s_b718f33bf7b8fc::t_ba20acae0141cb 1-11,14-38
+  s_b718f33bf7b8fc::t_250d36b7b34d9b 12-13
+e2e/iframe-external-link-bridge.spec.ts
+  s_b718f33bf7b8fc::t_cc6b5c827ed113 1-8,10-57,68-69
+  s_b718f33bf7b8fc::t_ace939e53c731b 58-67
+  s_b718f33bf7b8fc::t_8d0ac163e1a77a 9
+packages/views/attachments/attachment-preview-page.tsx
+  s_b718f33bf7b8fc::t_ba20acae0141cb 42,142,146,148-149
+apps/docs/content/docs/issues.mdx
+  s_b718f33bf7b8fc::t_1290564fb4aec4 188-189
+apps/docs/content/docs/issues.zh.mdx
+  s_b718f33bf7b8fc::t_45ac07666a397a 191-192
+packages/views/attachments/attachment-preview-page.test.tsx
+  s_b718f33bf7b8fc::t_7c2404c0e6e57a 1,132,140,159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e6997d525a393ac872f50a8ef3f3670baba89cf5",
+  "prompts": {},
+  "sessions": {
+    "s_b718f33bf7b8fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a185b9-34cf-7071-aeca-e5f2a83a02d3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

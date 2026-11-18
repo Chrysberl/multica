@@ -1,0 +1,44 @@
+apps/docs/content/docs/agents.zh.mdx
+  s_2696488a689b4f::t_15e6d7adba292e 151-152
+  s_2696488a689b4f::t_a453402cc6ee1e 153
+  s_2696488a689b4f::t_419f82bf586162 149-150
+  s_2696488a689b4f::t_4c5717937f5d10 181
+packages/views/locales/zh-Hans/market.json
+  s_2696488a689b4f::t_5a0c3704abb907 31-32
+packages/views/market/market-page.tsx
+  s_2696488a689b4f::t_5a0c3704abb907 34,683-687
+  s_2696488a689b4f::t_bbf683ae748509 17,57,278,285,309-317,564-571,573-580,711-723
+  s_2696488a689b4f::t_372a9ef9da4148 244-247
+  s_2696488a689b4f::t_37d87988657df3 572
+  s_2696488a689b4f::t_9fe45ab8ff455a 6,35,550-554
+  s_2696488a689b4f::t_d3b0784be87d8f 724
+packages/views/agents/components/agents-page.tsx
+  s_2696488a689b4f::t_37d87988657df3 399
+packages/views/market/market-page.test.ts
+  s_2696488a689b4f::t_372a9ef9da4148 19
+packages/views/locales/en/market.json
+  s_2696488a689b4f::t_5a0c3704abb907 31-32
+apps/docs/content/docs/agents.mdx
+  s_2696488a689b4f::t_4c5717937f5d10 177
+  s_2696488a689b4f::t_15e6d7adba292e 147-148
+  s_2696488a689b4f::t_a453402cc6ee1e 149
+  s_2696488a689b4f::t_419f82bf586162 145-146
+packages/views/market/personal-market-agent-dialog.tsx
+  s_2696488a689b4f::t_2a613aab57932d 514,529,533
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "110c110d5a928f18c05e5a8303ef0a5b9b654f9c",
+  "prompts": {},
+  "sessions": {
+    "s_2696488a689b4f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c96b-3f8b-7660-8798-dfb52744633c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_33a1bf155b9880 177-178
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_33a1bf155b9880 172-173
+apps/web/app/[workspaceSlug]/(dashboard)/layout.tsx
+  h_33a1bf155b9880 23
+apps/web/app/[workspaceSlug]/(dashboard)/layout.test.tsx
+  h_33a1bf155b9880 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "86a229a04a4d81fe9395e643ab2255308d44821c",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

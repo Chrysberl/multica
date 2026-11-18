@@ -1,0 +1,40 @@
+server/pkg/db/queries/market.sql
+  s_16ae1592ce8356::t_610902a9c015d6 155-195
+packages/views/market/department-search-tree.tsx
+  s_16ae1592ce8356::t_6177787d57159b 5,21
+packages/views/market/personal-market-squad-dialog.tsx
+  s_16ae1592ce8356::t_03ab4583a808de 245
+  s_16ae1592ce8356::t_cb6bd6e4066614 9
+packages/views/market/department-search-tree.test.tsx
+  s_16ae1592ce8356::t_cb6bd6e4066614 4,37
+server/internal/handler/market.go
+  s_16ae1592ce8356::t_610902a9c015d6 471-482,490,492,502-503,531-542
+packages/core/market/constants.ts
+  s_16ae1592ce8356::t_6177787d57159b 1-2
+packages/views/market/personal-market-agent-metadata-dialog.tsx
+  s_16ae1592ce8356::t_cb6bd6e4066614 11,311
+packages/core/api/schemas.ts
+  s_16ae1592ce8356::t_610902a9c015d6 265
+packages/core/market/index.ts
+  s_16ae1592ce8356::t_6177787d57159b 10
+packages/core/api/client.ts
+  s_16ae1592ce8356::t_610902a9c015d6 7134,7138
+packages/views/market/personal-market-agent-dialog.tsx
+  s_16ae1592ce8356::t_cb6bd6e4066614 11,1086
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1a99b69011ac68dd50ad70774badd907a85910a2",
+  "prompts": {},
+  "sessions": {
+    "s_16ae1592ce8356": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2cc-3c69-77b1-8b6c-24867aa9a148",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

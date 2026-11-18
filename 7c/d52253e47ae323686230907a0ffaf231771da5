@@ -1,0 +1,38 @@
+server/internal/migrations/pool_antcode_user_home_test.go
+  s_8ebb69de74a6a8::t_bfc17ada12ae5f 1-84
+scripts/poolab-git-setup.sh
+  s_8ebb69de74a6a8::t_69285f0e517412 12-13,18
+server/migrations/ant_20261109_001_pool_antcode_user_home.down.sql
+  s_8ebb69de74a6a8::t_bfc17ada12ae5f 1-3
+apps/docs/content/docs/runtime-pools.mdx
+  s_8ebb69de74a6a8::t_bfc17ada12ae5f 420-422,427
+  s_8ebb69de74a6a8::t_69285f0e517412 450-455
+server/internal/poolab/git_setup_test.go
+  s_8ebb69de74a6a8::t_b44844a87be06b 1-10,12-34,36-40,42-65,74-80,83-84,86-89,94-97,100
+  s_8ebb69de74a6a8::t_4549337ca25e84 66-73
+  s_8ebb69de74a6a8::t_672e7598b872bf 35
+  s_8ebb69de74a6a8::t_ff8caf098f3ac0 41,90-91,93,99
+  s_8ebb69de74a6a8::t_69285f0e517412 11,81-82,85,92,98
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_8ebb69de74a6a8::t_bfc17ada12ae5f 343-345,349,373
+  s_8ebb69de74a6a8::t_69285f0e517412 371-372
+server/migrations/ant_20261109_001_pool_antcode_user_home.up.sql
+  s_8ebb69de74a6a8::t_bfc17ada12ae5f 1-15,18-21,23-57,60-72,76-103
+  s_8ebb69de74a6a8::t_69285f0e517412 16-17,22,58-59,73-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7cd52253e47ae323686230907a0ffaf231771da5",
+  "prompts": {},
+  "sessions": {
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

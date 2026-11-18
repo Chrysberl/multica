@@ -1,0 +1,36 @@
+packages/views/market/market-detail-page.render.test.tsx
+  s_be806f1519e3cf::t_b6d470a285f3b8 126,133-136
+apps/docs/content/docs/agents.zh.mdx
+  s_be806f1519e3cf::t_6001419a6431f5 212
+apps/docs/content/docs/squads.zh.mdx
+  s_be806f1519e3cf::t_6001419a6431f5 81,181
+packages/views/market/market-official-icon.tsx
+  s_be806f1519e3cf::t_6001419a6431f5 25
+  s_be806f1519e3cf::t_b6d470a285f3b8 7,18-20,24,26
+packages/views/market/market-squad-detail-header.tsx
+  s_be806f1519e3cf::t_b6d470a285f3b8 13,41,52
+packages/views/market/market-detail-page.tsx
+  s_be806f1519e3cf::t_b6d470a285f3b8 508,1724
+apps/docs/content/docs/agents.mdx
+  s_be806f1519e3cf::t_6001419a6431f5 209
+packages/views/market/market-squad-detail-header.test.tsx
+  s_be806f1519e3cf::t_b6d470a285f3b8 36,47-50
+apps/docs/content/docs/squads.mdx
+  s_be806f1519e3cf::t_6001419a6431f5 81,179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e98167e84df97060626d73debddb5219a9583866",
+  "prompts": {},
+  "sessions": {
+    "s_be806f1519e3cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1884c-1916-7d41-a864-13507773cc70",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

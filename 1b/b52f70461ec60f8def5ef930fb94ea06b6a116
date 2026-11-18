@@ -1,0 +1,26 @@
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_fdb0b4587dd1f8::t_d114018d528d16 222-233
+packages/views/editor/extensions/slash-command-suggestion.test.tsx
+  s_fdb0b4587dd1f8::t_d114018d528d16 1,555,563-566,585-637,730-742
+  s_fdb0b4587dd1f8::t_21a905f3ee0ec0 743
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_fdb0b4587dd1f8::t_f7bd9cd91e932c 52,304-310
+server/internal/service/workflow_v2_new_session.go
+  s_fdb0b4587dd1f8::t_06bffa3cb5989d 29-32,34-37,51,55,64,75,80,87-101,110,121,126,136,144,148,159,165,168,175,251,271,274,302
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1bb52f70461ec60f8def5ef930fb94ea06b6a116",
+  "prompts": {},
+  "sessions": {
+    "s_fdb0b4587dd1f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1862f-aada-7931-9171-adac92c60ce5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

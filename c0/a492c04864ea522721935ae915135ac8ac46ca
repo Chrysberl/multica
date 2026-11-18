@@ -1,0 +1,128 @@
+.env.example
+  h_736e25de75185c 714
+apps/docs/content/docs/aci-pipeline-integration.mdx
+  h_736e25de75185c 33,35,37-42
+apps/docs/content/docs/aci-pipeline-integration.zh.mdx
+  h_736e25de75185c 33,35,37-42
+apps/docs/content/docs/antcode-integration.mdx
+  h_736e25de75185c 20
+apps/docs/content/docs/antcode-integration.zh.mdx
+  h_736e25de75185c 20
+apps/docs/content/docs/issues.mdx
+  h_736e25de75185c 174
+apps/docs/content/docs/issues.zh.mdx
+  h_736e25de75185c 177
+apps/docs/content/docs/mentioning-agents.mdx
+  h_736e25de75185c 71,102
+apps/docs/content/docs/mentioning-agents.zh.mdx
+  h_736e25de75185c 71,102
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 319
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 322
+docs/design-docs/active/2026-08-26-aci-issue-pipeline-integration.md
+  h_736e25de75185c 455-484
+packages/core/api/schemas.test.ts
+  h_736e25de75185c 1125-1129
+packages/core/api/schemas.ts
+  h_736e25de75185c 2485
+packages/core/issues/run-steering.test.ts
+  h_736e25de75185c 4,15-25
+packages/core/issues/run-steering.ts
+  h_736e25de75185c 49-54
+packages/core/types/agent.ts
+  h_736e25de75185c 389-390
+packages/views/common/task-steering-upgrade-notice.tsx
+  h_736e25de75185c 1-9
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  h_736e25de75185c 463,528-545
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  h_736e25de75185c 22,86,1784-1788
+packages/views/issues/components/comment-composers.test.tsx
+  h_736e25de75185c 487-522
+packages/views/issues/components/comment-trigger-chips.test.tsx
+  h_736e25de75185c 98-112
+packages/views/issues/components/comment-trigger-chips.tsx
+  h_736e25de75185c 28,263-270
+packages/views/issues/components/wakeup-create.test.tsx
+  h_736e25de75185c 193,200
+packages/views/issues/hooks/use-recipient-actions.ts
+  h_736e25de75185c 9,28,102
+packages/views/locales/en/agents.json
+  h_736e25de75185c 1066
+packages/views/locales/en/issues.json
+  h_736e25de75185c 1475
+packages/views/locales/zh-Hans/agents.json
+  h_736e25de75185c 1045
+packages/views/locales/zh-Hans/issues.json
+  h_736e25de75185c 1427
+packages/views/settings/components/antcode-repositories-tab.tsx
+  h_736e25de75185c 223,384-398,465,547-551,650-655,668,967-986
+packages/views/settings/components/repositories-tab.test.tsx
+  h_736e25de75185c 1171-1271
+packages/views/settings/components/use-auto-save.test.tsx
+  h_736e25de75185c 2,20,25,27,33,36,106-127
+packages/views/settings/components/use-auto-save.ts
+  h_736e25de75185c 13-14,37,68,75,91,118,120-122,138
+server/cmd/server/main.go
+  h_736e25de75185c 986-988
+server/internal/handler/aci_pipeline_poll.go
+  h_736e25de75185c 1-28
+server/internal/handler/aci_pipeline_poll_test.go
+  h_736e25de75185c 1-104
+server/internal/handler/aci_pipeline_wakeup_test.go
+  h_736e25de75185c 9,14,38-41,43-46,48,58-62,89-97
+server/internal/handler/agent.go
+  h_736e25de75185c 483-494
+server/internal/handler/handler.go
+  h_736e25de75185c 33,486
+server/internal/handler/task_supplement.go
+  h_736e25de75185c 15,63,66-68,70,82-113,115-116
+server/internal/handler/task_supplement_test.go
+  h_736e25de75185c 665-719
+server/internal/integrations/aci/client.go
+  h_736e25de75185c 1-159
+server/internal/integrations/aci/client_test.go
+  h_736e25de75185c 1-139
+server/internal/scheduler/jobs_aci_pipeline.go
+  h_736e25de75185c 1-21
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_736e25de75185c 25
+server/internal/service/builtin_skills/multica-antinternal/references/issues-source-map.md
+  h_736e25de75185c 12-13,20-23
+server/internal/service/builtin_skills/multica-antinternal/references/issues.md
+  h_736e25de75185c 32
+server/internal/service/issue_wakeup.go
+  h_736e25de75185c 454
+server/internal/service/issue_wakeup_aci_pipeline_test.go
+  h_736e25de75185c 85,102,107
+server/internal/service/issue_wakeup_aci_poll.go
+  h_736e25de75185c 1-164
+server/internal/service/issue_wakeup_aci_poll_test.go
+  h_736e25de75185c 1-351
+server/internal/service/issue_wakeup_condition.go
+  h_736e25de75185c 28-29,48,364-365
+server/pkg/agent/version.go
+  h_736e25de75185c 312-343
+server/pkg/agent/version_test.go
+  h_736e25de75185c 345-365
+server/pkg/db/generated/issue_pipeline_run.sql.go
+  h_736e25de75185c 122-142,270-289,292,294-297,313-314
+server/pkg/db/generated/wakeup.sql.go
+  h_736e25de75185c 779-855
+server/pkg/db/queries/issue_pipeline_run.sql
+  h_736e25de75185c 108-114,117-118,124-143,146,148-151
+server/pkg/db/queries/wakeup.sql
+  h_736e25de75185c 279-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "c0a492c04864ea522721935ae915135ac8ac46ca",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+packages/views/ant-dingtalk/official-direct.test.tsx
+  s_e3ef01bef198b8::t_af2dac2dd0e013 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "791f5b99dcb465c123ac8cbdfcabf1182b1ea2be",
+  "prompts": {},
+  "sessions": {
+    "s_e3ef01bef198b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e826-f92b-7a92-8621-49605110d7c1",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

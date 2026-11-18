@@ -1,0 +1,20 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 189
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 209
+server/internal/service/autopilot.go
+  h_dd9f7e963c6b73 929-936
+server/internal/service/autopilot_project_notification_test.go
+  h_dd9f7e963c6b73 1-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5c8a6d9975bc2fc3361691c80ff537df4d5a6218",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

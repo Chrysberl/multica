@@ -1,0 +1,19 @@
+server/internal/handler/autopilot_antcode_filters.go
+  s_4b0e82c6224101::t_fa58a71091af52 117-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a02f2885272793763d5f07d0f3c0cadbde774d44",
+  "prompts": {},
+  "sessions": {
+    "s_4b0e82c6224101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e78d-dbf8-7ca1-8225-610c2318e6e4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

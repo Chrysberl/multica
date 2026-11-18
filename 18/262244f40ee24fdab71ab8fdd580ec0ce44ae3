@@ -1,0 +1,53 @@
+server/internal/service/autopilot_issue_event.go
+  s_c78240255c0b8d::t_58030f2ce9923b 9,34-36,141-142,148-205,288-292,296
+packages/views/autopilots/components/issue-event-trigger-section.tsx
+  s_c78240255c0b8d::t_3531fefc07d9a2 34-35,438-439,442-443,468-483
+  s_c78240255c0b8d::t_86d406eb97c702 449-457
+server/internal/service/autopilot_issue_event_test.go
+  s_c78240255c0b8d::t_7ec0ed9ac5d8e1 764
+  s_c78240255c0b8d::t_58030f2ce9923b 6,693-762
+  s_c78240255c0b8d::t_86d406eb97c702 763
+packages/core/api/issue-event-config-schema.test.ts
+  s_c78240255c0b8d::t_7ec0ed9ac5d8e1 1-19
+packages/views/autopilots/components/issue-event-trigger-section.test.tsx
+  s_c78240255c0b8d::t_7ec0ed9ac5d8e1 337-346,348-354
+  s_c78240255c0b8d::t_65aaa13ee4fcd7 347
+apps/docs/content/docs/autopilots.mdx
+  s_c78240255c0b8d::t_63c992ec9a4ff4 485,487
+apps/docs/content/docs/autopilots.zh.mdx
+  s_c78240255c0b8d::t_e87acaae6497b2 490,492
+packages/core/api/schemas.ts
+  s_c78240255c0b8d::t_b9f61a19659b13 3441
+packages/core/types/autopilot.ts
+  s_c78240255c0b8d::t_d38f0c1cd16d04 291
+server/internal/handler/autopilot_issue_event_test.go
+  s_c78240255c0b8d::t_e175683d76011e 27,45-51
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_c78240255c0b8d::t_23bcd57f797e6f 28
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_c78240255c0b8d::t_ac91779a04c99e 73-74
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_c78240255c0b8d::t_e60a5077c10c4a 68
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_c78240255c0b8d::t_debab87a55e8c6 30
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  s_c78240255c0b8d::t_ca1ed3d3c0bed9 33-34
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_c78240255c0b8d::t_bc17519509d505 181
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "18262244f40ee24fdab71ab8fdd580ec0ce44ae3",
+  "prompts": {},
+  "sessions": {
+    "s_c78240255c0b8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1774c-58fd-7bf0-9e10-e6c40a359491",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

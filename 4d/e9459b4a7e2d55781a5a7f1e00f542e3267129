@@ -1,0 +1,54 @@
+server/internal/middleware/auth.go
+  s_1fa33c8ad3ffff::t_bbcfb700f49ec4 128,188,205,240,279
+packages/views/onboarding/steps/step-platform-fork.tsx
+  s_1fa33c8ad3ffff::t_8b36e9e513158b 210-212,404,450
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_1fa33c8ad3ffff::t_f8307994d85a13 76
+  s_1fa33c8ad3ffff::t_0de395ac864ccc 80
+packages/views/runtimes/components/connect-remote-dialog.tsx
+  s_1fa33c8ad3ffff::t_8dd819d392d39b 110,113,140,150,156,188,231
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_1fa33c8ad3ffff::t_0de395ac864ccc 80
+  s_1fa33c8ad3ffff::t_f8307994d85a13 76
+packages/views/runtimes/components/runtimes-page.tsx
+  s_1fa33c8ad3ffff::t_8dd819d392d39b 82-83,101,288
+packages/views/onboarding/steps/step-platform-fork.test.tsx
+  s_1fa33c8ad3ffff::t_531d0ccc2f8a43 139,146,170,195
+server/internal/middleware/auth_method.go
+  s_1fa33c8ad3ffff::t_bbcfb700f49ec4 1-34
+server/cmd/server/router.go
+  s_1fa33c8ad3ffff::t_2ce914337a3ec2 1738
+apps/web/app/[workspaceSlug]/(dashboard)/runtimes/page.tsx
+  s_1fa33c8ad3ffff::t_8dd819d392d39b 10
+server/internal/middleware/auth_method_test.go
+  s_1fa33c8ad3ffff::t_0de395ac864ccc 1-40
+packages/views/runtimes/components/connect-remote-dialog.test.tsx
+  s_1fa33c8ad3ffff::t_03b4917b2c5513 94
+  s_1fa33c8ad3ffff::t_eb96a80213e09c 187
+  s_1fa33c8ad3ffff::t_8dd819d392d39b 72,81,101-102,108,125
+packages/views/settings/components/settings-page.tsx
+  s_1fa33c8ad3ffff::t_531d0ccc2f8a43 163
+packages/views/settings/components/tokens-tab.tsx
+  s_1fa33c8ad3ffff::t_531d0ccc2f8a43 46,135
+apps/web/app/[workspaceSlug]/(dashboard)/settings/page.tsx
+  s_1fa33c8ad3ffff::t_59c817cdf4fb1f 4
+server/cmd/server/poolab_antcode_route_test.go
+  s_1fa33c8ad3ffff::t_d352099cb0dbff 52-68
+  s_1fa33c8ad3ffff::t_bbcfb700f49ec4 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "4de9459b4a7e2d55781a5a7f1e00f542e3267129",
+  "prompts": {},
+  "sessions": {
+    "s_1fa33c8ad3ffff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08f39-edce-7b91-ae57-deabca999346",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

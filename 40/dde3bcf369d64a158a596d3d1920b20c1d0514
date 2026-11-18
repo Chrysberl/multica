@@ -1,0 +1,42 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 11-16,121-122,131-134,141-173,212-214,219-232
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 9-12,101,109-111,119-147,181-182,186-194
+scripts/pool-worker-bootstrap.sh
+  h_33a1bf155b9880 12-13,27-42,44-48,50-52,58-59,61,64-73,77-79
+scripts/pool-worker-bootstrap.test.sh
+  h_33a1bf155b9880 23-30,46,55-56,58-60,86-95,101,106-125
+server/internal/daemon/pool_worker.go
+  h_33a1bf155b9880 139-164
+server/internal/daemon/pool_worker_test.go
+  h_33a1bf155b9880 6,9,145-200
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_33a1bf155b9880 31,36,126-131
+server/internal/middleware/runtime_pool_worker.go
+  h_33a1bf155b9880 86-89,91
+server/internal/middleware/runtime_pool_worker_test.go
+  h_33a1bf155b9880 21-29
+server/internal/poolab/client.go
+  h_33a1bf155b9880 116
+server/internal/poolab/client_test.go
+  h_33a1bf155b9880 32,52-54
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 28
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_33a1bf155b9880 49-54
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 182-186,222-228,238-246
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 166-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "40dde3bcf369d64a158a596d3d1920b20c1d0514",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

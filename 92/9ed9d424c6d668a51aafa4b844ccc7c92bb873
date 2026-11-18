@@ -1,0 +1,507 @@
+packages/views/locales/en/chat.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 225
+server/pkg/protocol/group_history.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-20
+apps/desktop/scripts/package.test.mjs
+  s_2328bb477f0aa2::t_0d4a15957541dc 615-640,652,661
+server/internal/daemon/prompt.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 319-323,897-898
+packages/core/chat/preparation-progress.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-29
+packages/views/issues/components/pipeline-run-list.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 52-64,69-72,77
+packages/core/types/comment.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 107-108
+server/internal/handler/dingtalk_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 858-865
+server/internal/service/task.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 2311-2314,4167,4170,4187,4195,4275-4279,4322-4326,4333-4339,4346-4347,4953-4957
+server/pkg/db/generated/autopilot_usage.sql.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-89
+server/pkg/db/queries/channel.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 1079
+apps/docs/content/docs/desktop-app.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 78-79
+packages/views/settings/components/dingtalk-tab.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 24,58,61,549,610,710-723,875,879,993,996,1186,1194,1234,1287,1291,1298,1302,1311-1324,1346-1350,1372-1384,1601
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 12-13
+server/pkg/db/queries/attachment.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 40,50,123-124,131,135,151,153,199-200,226,241,255,261-262,283,303,310-311,326-327
+server/pkg/protocol/messages.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 6-11
+packages/views/editor/content-editor.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 633-634,927-934
+  s_2328bb477f0aa2::t_0d3831026d480b 935
+apps/desktop/src/renderer/src/components/update-notification.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 2,9-10,17,20,26,28-67,76,84-89,92-93,95-98,100-140
+packages/views/locales/en/workflows.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 71
+server/cmd/migrate/main.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 466
+apps/docs/content/docs/desktop-app.zh.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 78-79
+server/internal/integrations/dima/types.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 309,463,537,668-669
+apps/docs/content/docs/aci-pipeline-integration.zh.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 10,29-61
+  s_2328bb477f0aa2::t_8c05e285f5e112 62
+server/internal/handler/auth.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 493,512-523
+packages/views/settings/components/labs-tab.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 52-61,100-110
+  s_2328bb477f0aa2::t_c69dc3edbbac01 111-113
+server/migrations/ant_20260909_002_dingtalk_group_history.down.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-5
+packages/views/locales/zh-Hans/runtimes.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 404
+apps/desktop/scripts/notarize-partner.mjs
+  s_2328bb477f0aa2::t_0d4a15957541dc 12-21,73-77
+packages/core/ant-dingtalk/schemas.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 25,42,113,132,147
+specs/new-session-disabled-reason/TECH.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-20
+packages/core/autopilots/queries.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 12-13,57-63
+  s_2328bb477f0aa2::t_e4b51b64e44d5d 64-66
+packages/core/dingtalk/index.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 12
+packages/views/autopilots/components/autopilot-token-usage.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-88
+server/internal/handler/file.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1581-1594
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 27-31,41,82-101
+server/internal/auth/cookie.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 8,392-425
+  s_2328bb477f0aa2::t_17aed331893745 426-427
+server/internal/integrations/dima/client.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 39-40
+server/internal/handler/history_attachment_cleanup_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-213
+server/migrations/ant_20260909_020_attachment_expiry_idx.up.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 1
+apps/desktop/src/renderer/src/components/update-notification.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 2,9-10,20,25-26,30,37-41,48-126
+  s_2328bb477f0aa2::t_d7d37b2d0f8225 127
+packages/core/autopilots/dima-queries.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 96-106
+packages/views/settings/components/dingtalk-tab.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 11,154-159,228,1133-1148
+  s_2328bb477f0aa2::t_c4ce37a4c364f0 1149-1150
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 3,25,27
+packages/core/types/dingtalk.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 21,122,137,184-186,207
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 6-26
+server/internal/handler/dingtalk_notification_channel_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 83,111,256-330,539,577
+packages/views/ant-dingtalk/installation-panel.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 59,61,63,251,347,634,638-641,664,691,778-779,831-833,845-850,884,892,932,949-951,961,966-970
+server/pkg/db/generated/channel.sql.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1216
+server/internal/handler/auth_me_csrf_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-161
+server/internal/handler/workspace_labs.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 17-18,72-74,85-86,95-102,158
+server/internal/handler/dingtalk_notification_channel.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 26-42,57-61,63-73,104-105,138,292,326-338,373,474,533-572,597-641
+  s_2328bb477f0aa2::t_4a8de65664bbca 642-643
+server/internal/handler/dws_group_context.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-256
+server/internal/integrations/dima/tags_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-126
+server/internal/integrations/channel/history.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 3-4,58-68,74-77,89-91,97-101,117-124
+server/internal/handler/agent.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 408,548-551
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 225-226
+server/pkg/db/generated/dingtalk_issue_notification.sql.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 334,380,427,480,592-667,672
+  s_2328bb477f0aa2::t_f3081ed16f5667 668-671
+packages/views/workflows/components/workflow-output-references.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 65-66,90
+server/internal/handler/dingtalk_issue_notification.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 75-78,85
+server/internal/handler/runtime_fixed_conversion_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 87
+server/pkg/db/generated/channel_context.sql.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-518
+server/pkg/db/queries/autopilot_usage.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-30
+server/internal/daemon/daemon_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1093,1103,1108-1109
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 101,109-135,195
+  s_2328bb477f0aa2::t_786cb291917159 196
+server/internal/service/workflow_v2_new_session.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 29-32,34-37,51,55,64,75,80,87-101,110,121,126,136,144,148,159,165,168,175,251,271,274,302
+tools/mist-db-url/main.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 23-30
+server/migrations/ant_20260909_002_dingtalk_group_history.up.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-20
+packages/core/ant-dingtalk/client.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 173-185
+server/internal/daemon/group_history.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-108
+apps/docs/content/docs/mentioning-agents.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 69-70
+packages/views/editor/extensions/suggestion-popup.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 76-80,101,103,423-438
+  s_2328bb477f0aa2::t_405bd52413951c 439
+server/cmd/multica/cmd_autopilot_dima.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 29,72,226-232
+  s_2328bb477f0aa2::t_aec241758c8e01 233
+server/internal/handler/dima_tags_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-141
+docs/review/pr348-split/verification.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-2,16
+server/internal/antdingtalk/history_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-562
+server/cmd/multica/cmd_autopilot_dima_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 135-139,167,185,197-198
+  s_2328bb477f0aa2::t_c0aa0970a1b3df 199
+packages/core/autopilots/index.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 31
+apps/docs/content/docs/auth-tokens.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 29-59
+server/cmd/server/router.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 564,1107-1123,1850-1851,2252,2409,2641
+server/internal/handler/dingtalk_project_notification.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 160-164,168
+packages/views/locales/zh-Hans/workflows.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 71
+server/internal/handler/handler.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 263-266,436-442
+apps/docs/content/docs/squads.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 203,335
+packages/core/types/autopilot.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-2,165,359-360
+  s_2328bb477f0aa2::t_092b7b6b1365ba 361-362
+packages/core/ant-dingtalk/mutations.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 9-10,13-15,26-43
+packages/core/dingtalk/mutations.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-33
+packages/views/locales/en/editor.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 124-146
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-8
+server/internal/handler/dws_group_context_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-566
+server/internal/integrations/dima/tags.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-67
+packages/views/runtimes/components/runtime-alert-entry.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 122-133
+server/internal/service/builtin_skills/multica-antinternal/references/issues.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 1,6-33,63-119
+  s_2328bb477f0aa2::t_7557f2658c9633 120
+server/pkg/db/queries/workspace.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 48-57
+packages/views/locales/zh-Hans/editor.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 120-142
+packages/views/ant-dingtalk/group-configuration.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 7-20,24-142
+  s_2328bb477f0aa2::t_c6f077ec092a5f 143
+server/internal/service/task_finalize_failure_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 46,63-65,67,145-173
+  s_2328bb477f0aa2::t_64d53729c9dd7f 174
+server/internal/service/workflow_node_concurrency_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 107
+packages/core/api/schema.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 136-143,203-208,951-956
+packages/views/settings/components/dingtalk-group-configuration.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 79-80
+server/internal/handler/runtime_pool_selection_entrypoints_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 128
+packages/views/autopilots/components/autopilot-token-usage.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-169
+apps/docs/content/docs/aci-pipeline-integration.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 10,29-61
+  s_2328bb477f0aa2::t_78d088a463b150 62
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 38
+server/internal/service/task_dingtalk_history_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-143
+server/pkg/db/generated/workspace.sql.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 719-724,733
+server/internal/auth/cookie_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 464-474
+conf/docker/scripts/admin/bin/start.sh
+  s_2328bb477f0aa2::t_0d4a15957541dc 117,214-228
+  s_2328bb477f0aa2::t_dd5de3b372567e 229
+server/pkg/db/queries/dingtalk_notification_channel.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 29-30,39-40,67-68,77-78,149-150,154-155
+packages/core/api/schemas.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 1723,1739,1742,3355,3664-3676,3791-3793,3866,4584,4601,4672,4691,4706
+apps/desktop/scripts/package.mjs
+  s_2328bb477f0aa2::t_0d4a15957541dc 401-403,557-560,565
+server/internal/antdingtalk/history_window_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-80
+packages/core/dingtalk/mutations.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 4-5,8-26
+  s_2328bb477f0aa2::t_411919c7576b35 27
+packages/views/locales/zh-Hans/chat.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 221
+server/internal/handler/dima_msgbroker_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 33-36,101-108
+  s_2328bb477f0aa2::t_c0fbc181c44dac 109
+server/internal/handler/autopilot_usage_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-195
+packages/views/issues/components/pipeline-run-list.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 53-54,71-74
+server/pkg/db/queries/dingtalk_issue_notification.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 179-196
+packages/views/issues/components/reply-input.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 101-102
+server/pkg/db/generated/ant_dingtalk_runtime.sql.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 65,67,87,111,936-966,1716,1738
+packages/views/chat/components/task-status-pill.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-3,92-96,98-108
+  s_2328bb477f0aa2::t_4895f6378b7fd1 97
+server/internal/service/runtime_conversion_lock_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 158
+server/pkg/db/generated/dingtalk_notification_channel.sql.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 73-74,83-84,96,143,253-254,258-259,261,312,411-412,421-422,436,481,487,528,706,758,817,855,900,947,989,1034,1053,1112,1129,1180
+apps/desktop/src/main/updater.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 2-8,71-72,132-151,253-254,273-277,294-302,305,307-320,330-335,338-350
+packages/core/ant-dingtalk/client.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 52-67
+packages/views/issues/components/comment-composers.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 15-16,1409-1422
+  s_2328bb477f0aa2::t_08404fe11563a7 1423-1424
+apps/desktop/src/preload/index.d.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 163
+packages/core/types/chat.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 295-297
+server/internal/daemon/daemon.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 5798-5810
+server/internal/service/builtin_skills/multica-antinternal/references/issues-source-map.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-6,15-20
+  s_2328bb477f0aa2::t_0df5132c90a156 21
+apps/desktop/scripts/updater-flow.test.mjs
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-227
+apps/desktop/scripts/notarize-partner.test.mjs
+  s_2328bb477f0aa2::t_0d4a15957541dc 67-85,176-185,187
+  s_2328bb477f0aa2::t_aaa641f330570d 186
+apps/desktop/src/main/updater.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 7-9,50,143-144,146-147,158,163-164,170-305,413-417,433,439-440,448,458,471,481,512-591,611
+server/internal/handler/daemon.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 2109,2251-2258,2264-2267,2284,2286-2289,2291-2293,2337-2338,2572,4080,4505,4579-4581
+packages/core/api/client.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 188,424,455,1296-1300,3796-3804,5890-5896,6662-6672
+  s_2328bb477f0aa2::t_5b7efd5799eebe 6673-6674
+packages/views/autopilots/components/dima-trigger-section.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 88
+packages/views/chat/components/task-status-pill.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 31,67,103,128-132,148,151-152,212
+server/internal/daemon/types.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 186-189
+server/internal/handler/comment_new_session_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 341-342,352-353,475-495
+  s_2328bb477f0aa2::t_a1f131d5c65666 496-497
+server/internal/handler/autopilot_usage.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-40
+packages/core/types/index.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 369
+apps/docs/content/docs/environment-variables.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 73,79
+server/internal/antdingtalk/history_context_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-112
+packages/views/locales/zh-Hans/autopilots.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 2-16,414-415
+scripts/dws-group-history-deploy-config.test.sh
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-84
+apps/docs/content/docs/squads.zh.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 207,329
+packages/core/api/me-response.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-37
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 43-54
+server/internal/handler/workflow_new_session_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 162,171,173-174,202-211,327-353
+  s_2328bb477f0aa2::t_e01c2ae0f82741 354-356
+server/internal/handler/dingtalk.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 29-42,98-110,747-750,809-811
+  s_2328bb477f0aa2::t_3315dbe97a6309 812
+apps/docs/content/docs/autopilots.zh.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 19-30,302-304
+  s_2328bb477f0aa2::t_87cedf97a37401 305
+server/internal/handler/runtime_review_roundtrip_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 93
+packages/views/issues/hooks/use-comment-trigger-preview.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 148,167-173
+.env.example
+  s_2328bb477f0aa2::t_0d4a15957541dc 87-90
+server/pkg/db/generated/native_channel.sql.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 508,538-541
+docs/design-docs/active/2026-08-11-antcode-repositories-and-pull-requests.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 25-26
+packages/core/api/autopilot-token-usage.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-38
+packages/core/ant-dingtalk/types.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 21,122,137,158,165-167,170,188
+packages/views/editor/extensions/slash-command-suggestion.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 1,555,563-566,585-637,730-742
+  s_2328bb477f0aa2::t_bb32801be075b7 743
+server/internal/antdingtalk/history.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-780
+apps/docs/content/docs/mentioning-agents.zh.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 69-70
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 52,304-310
+packages/views/runtimes/components/runtime-alert-entry.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 97,102-153
+  s_2328bb477f0aa2::t_89015d961de999 154
+docs/desktop-update-validation.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-172
+packages/core/types/workspace.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 156
+packages/views/runtimes/components/runtime-alert.updates.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 252,255,258-284,303-307
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 19,1197,1206
+packages/views/issues/components/wakeup-create.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 574
+packages/views/assets.d.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 27-31
+server/internal/migrations/dingtalk_notification_channel_migration_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 769-943
+apps/docs/content/docs/autopilots.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 19-30,288-290
+  s_2328bb477f0aa2::t_5e26230d03cfd3 291
+server/pkg/db/generated/models.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 345,474,576-596
+specs/new-session-disabled-reason/PRODUCT.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-20
+apps/docs/content/docs/issues.zh.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 173
+packages/views/locales/en/settings.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 960-962,1143-1158,1338-1340
+server/internal/handler/dima_msgbroker.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 215-218,301-305,353-368,445-447,548-550
+server/pkg/db/queries/ant_dingtalk_runtime.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 839-842
+packages/views/editor/extensions/slash-command-suggestion.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 47-49,75,79,89,103-112,152-175,183-185,193-194,196,201,325-326,356,366-373,387,420,423,494-499
+server/internal/handler/chat_history_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 19,35-37,50-52,114-149,167-200,206,243,266
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 73,79
+server/internal/daemon/client.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 207
+packages/views/issues/components/wakeup-create.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 182-184
+packages/views/autopilots/components/dima-trigger-activity.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 23,63,84-117,194
+server/internal/handler/daemon_comment_delivery_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1003,1056
+server/migrations/ant_20260909_020_attachment_expiry_idx.down.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 1
+server/internal/handler/dima_directory.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 140-167,294-299
+packages/views/issues/hooks/use-comment-trigger-preview.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 301,308-335
+apps/docs/content/docs/issues.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 218
+apps/docs/content/docs/auth-tokens.zh.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 29-59
+packages/views/settings/components/labs-tab.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 104-116
+packages/core/api/client.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 260-273
+packages/views/locales/en/runtimes.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 420
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 10-33,72-73,325-333
+  s_2328bb477f0aa2::t_fb5e19467404d0 334
+packages/core/realtime/use-realtime-sync.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 4,1548-1552,1910
+packages/views/locales/en/autopilots.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 2-16,414-415
+server/internal/antdingtalk/history_window.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-79
+packages/views/locales/zh-Hans/settings.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 955-957,1181-1196,1375-1377
+server/internal/handler/chat_history.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 16,65-71,76-89,221-234,238,253-255,271-273,313-316,321-331,386
+tools/mist-db-url/main_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 23-24,48
+docs/desktop-oss-distribution.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 193,196-210
+  s_2328bb477f0aa2::t_a5b9c61c9bc9c7 211
+server/internal/handler/daemon_group_history.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-168
+packages/views/autopilots/components/dima-trigger-section.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 13,23,60,331-332,421-429,440-447
+server/internal/daemon/group_history_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-155
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 222-233
+apps/desktop/src/preload/index.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 323-327
+server/pkg/db/queries/channel_context.sql
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-175
+conf/docker/scripts/admin/bin/resolve-dws-group-history-token.sh
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-10
+server/cmd/server/main.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 938-940
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 95,104
+packages/views/issues/components/comment-input.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 69-70
+server/internal/handler/comment.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1446-1448,1537-1542,1548-1552,1555-1561,1671,1678-1685,1689,1691-1697,1701,1704-1707
+packages/core/chat/preparation-progress.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-24
+server/pkg/db/generated/attachment.sql.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 16-17,24,67-70,85-86,127-128,133,180-183,231,243,267-289,327-330,347,392-395,404,445,479-482,564,598-601,615-616,644-647,654-655,684-687,695,697,751-752,772-773,868,904-907,921,957-960,974,1010-1013,1027,1063-1066,1080-1081,1116-1119,1133,1169-1172,1186,1223-1226,1267,1309-1312,1326,1368-1371,1444-1445,1478-1481,1489,1532,1573,1577
+server/internal/handler/workspace.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1654-1672
+packages/core/ant-dingtalk/mutations.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 4,45-51,146-159
+  s_2328bb477f0aa2::t_d45f084f6f8411 160-161
+server/internal/service/task_group_history.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-38
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_2328bb477f0aa2::t_0d4a15957541dc 224-225
+packages/views/ant-dingtalk/installation-panel.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 611,614-617,624-627,763,766-768,793-797,805,827,847,898-899,907,922-1015,1113-1162
+packages/views/autopilots/components/autopilot-dialog.validation.test.tsx
+  s_2328bb477f0aa2::t_0d4a15957541dc 193
+packages/core/api/dima-activity.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 31
+server/internal/service/runtime_claim_boundaries_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 195,261
+packages/core/api/schemas.test.ts
+  s_2328bb477f0aa2::t_0d4a15957541dc 2554-2560
+docs/review/pr348-split/C/README.md
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-17
+server/internal/daemon/prompt_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 503-510,2358-2390
+server/internal/handler/daemon_group_history_test.go
+  s_2328bb477f0aa2::t_0d4a15957541dc 1-188
+packages/views/locales/en/ant-dingtalk.json
+  s_2328bb477f0aa2::t_0d4a15957541dc 27-31,41,82-101
+conf/docker/scripts/admin/bin/mirror-dingtalk-log.sh
+  s_2328bb477f0aa2::t_9845f6dfba918c 14
+packages/views/chat/components/task-status-pill.render.test.tsx
+  s_2328bb477f0aa2::t_0c5c430032e3e5 1-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "929ed9d424c6d668a51aafa4b844ccc7c92bb873",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

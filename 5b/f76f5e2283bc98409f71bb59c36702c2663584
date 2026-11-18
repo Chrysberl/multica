@@ -1,0 +1,21 @@
+.aci/cli-release-test.yml
+  s_2328bb477f0aa2::t_7c297bdd7b390e 39
+CLI_RELEASE.md
+  s_2328bb477f0aa2::t_e7ea8fc1f59e9a 409-410
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5bf76f5e2283bc98409f71bb59c36702c2663584",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

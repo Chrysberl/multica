@@ -1,0 +1,35 @@
+.aci/harness/pre-release.yml
+  s_6f8319d0c5f635::t_c65b7f5fae2565 1-144
+.aci/harness/prod-release.yml
+  s_6f8319d0c5f635::t_c65b7f5fae2565 1-138
+apps/docs/content/docs/auth-setup.mdx
+  s_6f8319d0c5f635::t_5aa474b298d530 93-96
+.aci/harness/dev-deploy.yml
+  s_6f8319d0c5f635::t_c65b7f5fae2565 1-28,30-39,45-62
+  s_6f8319d0c5f635::t_aad3fb94a4ff81 29,40-44
+.aci/harness/stable-deploy.yml
+  s_6f8319d0c5f635::t_c65b7f5fae2565 1-60
+apps/docs/content/docs/auth-setup.zh.mdx
+  s_6f8319d0c5f635::t_5aa474b298d530 93-96
+conf/docker/Dockerfile
+  s_6f8319d0c5f635::t_aad3fb94a4ff81 118,121
+.aci/harness/pipeline.md
+  s_6f8319d0c5f635::t_c65b7f5fae2565 1-20,27-37
+  s_6f8319d0c5f635::t_5aa474b298d530 21-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3abd5fefe2e13aea803dc438daef26ba9994dd23",
+  "prompts": {},
+  "sessions": {
+    "s_6f8319d0c5f635": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c413-2a0f-75a0-9d32-7d74e980238d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}
