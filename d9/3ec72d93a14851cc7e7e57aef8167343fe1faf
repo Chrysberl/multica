@@ -1,0 +1,45 @@
+packages/core/autopilots/antcode-config.ts
+  s_4b0e82c6224101::t_129a0b6f21578b 30
+  s_4b0e82c6224101::t_0e45068057d047 22-27,36-42,63
+packages/core/autopilots/index.ts
+  s_4b0e82c6224101::t_0e45068057d047 41
+packages/views/autopilots/components/trigger-condition-controls.tsx
+  s_4b0e82c6224101::t_0e45068057d047 54,65,75,86,95
+packages/core/autopilots/antcode-config.test.ts
+  s_4b0e82c6224101::t_0da57f9773867c 4,36,44-49,55
+packages/views/autopilots/components/antcode-event-filters.tsx
+  s_4b0e82c6224101::t_4bd18eda982c95 17,20
+  s_4b0e82c6224101::t_0e45068057d047 5,18,32,38,62,65,89,92,97,134,139
+  s_4b0e82c6224101::t_e4222093531935 90
+packages/views/locales/en/autopilots.json
+  s_4b0e82c6224101::t_0e45068057d047 913-914,937-939,942-943
+packages/views/locales/zh-Hans/autopilots.json
+  s_4b0e82c6224101::t_0e45068057d047 909-910,933-935,938-939
+packages/views/autopilots/components/antcode-event-filters.test.tsx
+  s_4b0e82c6224101::t_4bd18eda982c95 29-30,34-35,43-44
+  s_4b0e82c6224101::t_dbe053175c9d4f 1-28,31-33,36-42,45-46
+apps/docs/content/docs/autopilots.zh.mdx
+  s_4b0e82c6224101::t_0da57f9773867c 111,151,154-155,160
+  s_4b0e82c6224101::t_669cd3869eb543 127
+apps/docs/content/docs/autopilots.mdx
+  s_4b0e82c6224101::t_173dff247fe1ba 88
+  s_4b0e82c6224101::t_dbe053175c9d4f 115,121
+  s_4b0e82c6224101::t_0da57f9773867c 72,113
+  s_4b0e82c6224101::t_7cdc61a34efb35 114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d93ec72d93a14851cc7e7e57aef8167343fe1faf",
+  "prompts": {},
+  "sessions": {
+    "s_4b0e82c6224101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e78d-dbf8-7ca1-8225-610c2318e6e4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
