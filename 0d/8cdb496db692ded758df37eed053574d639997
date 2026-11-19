@@ -1,0 +1,42 @@
+docs/workflow-skill-source-map.md
+  s_79313fc9a54b97::t_4ef1fcad2e9128 39
+apps/docs/content/docs/workflows.zh.mdx
+  s_79313fc9a54b97::t_7e481950cea0a6 113-116
+server/internal/service/workflow_v2_reconcile_test.go
+  s_79313fc9a54b97::t_ac375f3ca5117e 552-599,602-603
+  s_79313fc9a54b97::t_f0c4a82a335bbb 600-601
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_79313fc9a54b97::t_353478383db9a9 45-48
+docs/workflow-design-philosophy.md
+  s_79313fc9a54b97::t_4ffc1970fa2c2e 362-364
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_79313fc9a54b97::t_01c154439ec247 157,160-168,173-174
+server/internal/service/workflow_v2_reconcile.go
+  s_79313fc9a54b97::t_0882ca5e49b3b1 39,200-202,205,217
+server/internal/service/workflow_v2_submission_missing_test.go
+  s_79313fc9a54b97::t_41173ea648a342 158-169
+  s_79313fc9a54b97::t_68a7326fe249ee 17,138,144,151
+  s_79313fc9a54b97::t_41e1ce428af875 170
+server/internal/service/workflow_v2_api.go
+  s_79313fc9a54b97::t_86af6784015211 392-395
+apps/docs/content/docs/workflows.mdx
+  s_79313fc9a54b97::t_7e481950cea0a6 113-116
+.env.example
+  s_79313fc9a54b97::t_3756aaf3d14c90 35-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0d8cdb496db692ded758df37eed053574d639997",
+  "prompts": {},
+  "sessions": {
+    "s_79313fc9a54b97": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1f197-2431-77de-b6ef-7a5a284b963e",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}
