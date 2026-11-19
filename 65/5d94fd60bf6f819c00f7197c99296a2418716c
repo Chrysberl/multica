@@ -1,0 +1,29 @@
+packages/views/runtimes/components/runtimes-page.pools.test.tsx
+  s_3c58846764e3f6::t_4b633da14a9350 30,34,46-67,143
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_3c58846764e3f6::t_c73da9ad043817 8-9
+packages/views/runtimes/components/default-runtime-settings.tsx
+  s_3c58846764e3f6::t_4b633da14a9350 37,42,68-69,79
+packages/views/runtimes/components/runtimes-page.tsx
+  s_3c58846764e3f6::t_4b633da14a9350 4,29,32-33,333,346,566-567,571,574-578,582,585-591,894-895,897,900,904,994-1001,1010-1015,1021-1028
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_3c58846764e3f6::t_c73da9ad043817 8-9
+docs/ui-design-contract.md
+  s_3c58846764e3f6::t_76a7d1097d2649 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "655d94fd60bf6f819c00f7197c99296a2418716c",
+  "prompts": {},
+  "sessions": {
+    "s_3c58846764e3f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c32f-ab8d-71f3-8d52-42acfca912d5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

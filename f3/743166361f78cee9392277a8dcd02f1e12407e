@@ -1,0 +1,30 @@
+server/internal/handler/issue_workflow_history_test.go
+  s_44dc1e89831ac9::t_f36a2a11d7a54f 1-100
+apps/docs/content/docs/squads.zh.mdx
+  s_44dc1e89831ac9::t_f36a2a11d7a54f 541-542
+apps/docs/content/docs/squads.mdx
+  s_44dc1e89831ac9::t_f36a2a11d7a54f 551-552
+server/internal/handler/issue.go
+  s_44dc1e89831ac9::t_f36a2a11d7a54f 110-111,2603,2605,2667-2688
+  s_44dc1e89831ac9::t_666a28c55de688 2689-2690
+packages/views/workflows/components/workflow-run-banner.tsx
+  s_44dc1e89831ac9::t_f36a2a11d7a54f 28
+packages/core/types/issue.ts
+  s_44dc1e89831ac9::t_f36a2a11d7a54f 223-225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f3743166361f78cee9392277a8dcd02f1e12407e",
+  "prompts": {},
+  "sessions": {
+    "s_44dc1e89831ac9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e77a-fa50-76d1-a7f4-8f10f488d03a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
