@@ -1,0 +1,26 @@
+packages/views/issues/components/table-view.tsx
+  s_e247d24adc2048::t_522849c8ebf81e 173-177,1352
+.agents/memory/project-issue-table-render-loop.md
+  s_e247d24adc2048::t_d653344bf8a7bf 1-12
+packages/views/issues/components/table-view-virtualized-hierarchy.test.tsx
+  s_e247d24adc2048::t_8c978619d898a4 364,369-379,383
+  s_e247d24adc2048::t_093879d4857eea 257
+  s_e247d24adc2048::t_10ce62e1cc5fb5 29,282,287,295-299,365-368,380-382,384-386
+  s_e247d24adc2048::t_266217b0b767eb 387-388
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f09dbb65f281d6ae91e9ba4c2192fb860dbf8197",
+  "prompts": {},
+  "sessions": {
+    "s_e247d24adc2048": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f27d-0ce7-7240-b447-7dd709682971",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
