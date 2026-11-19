@@ -1,0 +1,93 @@
+apps/mobile/locales/en/auth.json
+  s_d68b2c97880c2f::t_bc1cb9a4de7536 2-9
+apps/mobile/react-native.config.js
+  s_d68b2c97880c2f::t_44184e26969bf5 1-12
+apps/mobile/package.json
+  s_d68b2c97880c2f::t_2e31b23eff50e6 48
+  s_d68b2c97880c2f::t_528eb79e0cc0cb 23
+apps/mobile/data/native-session.test.ts
+  s_d68b2c97880c2f::t_f75021ede7424a 1-93
+apps/mobile/app/(auth)/login.tsx
+  s_d68b2c97880c2f::t_bc1cb9a4de7536 12-13,18-19,26,31-37,40-42,61,63,68,80,88,91-93
+apps/mobile/locales/zh-Hans/auth.json
+  s_d68b2c97880c2f::t_bc1cb9a4de7536 2-9
+apps/mobile/data/api.test.ts
+  s_d68b2c97880c2f::t_c605af4af999b3 1,14-58
+  s_d68b2c97880c2f::t_7514b0bb678bc2 59
+apps/mobile/README.md
+  s_d68b2c97880c2f::t_da6b6dbc4ec631 39,62-79,83-85
+  s_bd5a5dfb6b88c3::t_fbed51c6d55402 40-61,80-82,86-92
+apps/mobile/app/_layout.tsx
+  s_d68b2c97880c2f::t_79e2f5e0ed3bf9 16,44-47,69-73
+  s_d68b2c97880c2f::t_4d517d88ea7bbb 10,60
+apps/mobile/lib/parse-response.ts
+  s_d68b2c97880c2f::t_bc94c6f0c32e37 16-17,29-30
+apps/mobile/data/native-session.ts
+  s_d68b2c97880c2f::t_2e31b23eff50e6 1-114
+apps/mobile/data/auth-store.test.ts
+  s_d68b2c97880c2f::t_5bd4c8532b9f6e 7,18-19,87-88
+  s_d68b2c97880c2f::t_2626840f86895d 1-6,8-17,20-36,43-86,89-113,124
+  s_d68b2c97880c2f::t_01aac53b5ad146 114-123
+  s_d68b2c97880c2f::t_ab6d664148eb08 37-42
+apps/mobile/data/auth-store.ts
+  s_d68b2c97880c2f::t_79e2f5e0ed3bf9 29,36-38,103-139
+  s_d68b2c97880c2f::t_efd33dc92be116 45-50,52-57,59,61-66,69
+  s_d68b2c97880c2f::t_4d517d88ea7bbb 19,60,80-81,165-166,173
+  s_d68b2c97880c2f::t_0a52b901d0a4c7 7,16-17,58,142,147
+  s_d68b2c97880c2f::t_a5e2a0bca49925 20,28,43,51,67-68,71,73,87-102,167-172,174
+  s_d68b2c97880c2f::t_d15cadae18c614 140
+apps/mobile/app.config.test.ts
+  s_d68b2c97880c2f::t_9485cd5482213f 11,24-65
+  s_d68b2c97880c2f::t_0a3f274969414d 12-23
+apps/mobile/data/session-renewal.ts
+  s_d68b2c97880c2f::t_f581904cf5e40b 93-95
+apps/mobile/app.config.ts
+  s_d68b2c97880c2f::t_1aea8c311acb95 16-18,22-23,27-28,38,44,138
+  s_d68b2c97880c2f::t_1c2362f46f3229 19-21,24-26,29-37,39-43,95-106
+apps/docs/content/docs/mobile-app.mdx
+  s_d68b2c97880c2f::t_da6b6dbc4ec631 17-18,57-71
+  s_bd5a5dfb6b88c3::t_fbed51c6d55402 15-16,19-20
+  s_d68b2c97880c2f::t_635bd77eb6ed79 72
+apps/mobile/lib/auth-error.ts
+  s_d68b2c97880c2f::t_bb5ecba121d9f4 9-16
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_d68b2c97880c2f::t_da6b6dbc4ec631 16,55-61
+  s_bd5a5dfb6b88c3::t_fbed51c6d55402 15,17-18
+  s_d68b2c97880c2f::t_69ec07fb0d36ec 62
+apps/mobile/data/api.ts
+  s_d68b2c97880c2f::t_bc94c6f0c32e37 136,156-160,224,238,244,309,328,395-412
+apps/mobile/data/session-renewal.test.ts
+  s_d68b2c97880c2f::t_3bfc0d870ab3d1 58,69,109-113
+  s_d68b2c97880c2f::t_c5cd2e2f3df61d 114-115
+apps/mobile/data/secure-storage.ts
+  s_d68b2c97880c2f::t_a5e2a0bca49925 48-54,56
+  s_d68b2c97880c2f::t_64d99427979516 55
+apps/mobile/lib/native-auth-error.test.ts
+  s_d68b2c97880c2f::t_c769d1e57c9b92 1-15
+pnpm-lock.yaml
+  s_d68b2c97880c2f::t_3ae24700b123ae 356-358,431-433,1372-1381,7641-7645,12448-12452,19324-19327
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b89bbc39ed5e0aa9c4bca21455522bd0da713997",
+  "prompts": {},
+  "sessions": {
+    "s_bd5a5dfb6b88c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8e7-424f-77b2-a8e5-e0a709c8c7dc",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_d68b2c97880c2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8b7-fcb3-7893-a8cc-8e470f9c0dd6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
