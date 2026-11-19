@@ -1,0 +1,29 @@
+server/migrations/ant_20261112_002_squad_session_request_primary_key.down.sql
+  s_18632f806397d2::t_2e2794bd1e6012 1-4
+server/cmd/migrate/squad_session_request_metadata_test.go
+  s_18632f806397d2::t_321bfd98e82421 1-125
+server/migrations/ant_20261112_001_squad_session_request_created_at.up.sql
+  s_18632f806397d2::t_181c562e9e6c14 1-24
+specs/multica-ad-611/TECH.md
+  s_18632f806397d2::t_fa58869ba8e482 23-34
+server/migrations/ant_20261112_002_squad_session_request_primary_key.up.sql
+  s_18632f806397d2::t_181c562e9e6c14 1-32
+server/migrations/ant_20261112_001_squad_session_request_created_at.down.sql
+  s_18632f806397d2::t_181c562e9e6c14 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c3ee6704895bec3cd987bfab5f17a88ecc6b3f7a",
+  "prompts": {},
+  "sessions": {
+    "s_18632f806397d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13e3a-b720-77d3-9ba4-7eba32eea1ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

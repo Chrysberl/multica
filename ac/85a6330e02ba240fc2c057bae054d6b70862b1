@@ -1,0 +1,48 @@
+server/internal/service/autopilot.go
+  s_f0887fb3b9942c::t_4350146bff22e0 1504,1696,1791,1795-1800
+  s_f0887fb3b9942c::t_e05bce7b15970e 1801
+server/internal/daemon/types.go
+  s_f0887fb3b9942c::t_4350146bff22e0 92
+server/internal/daemon/prompt_test.go
+  s_f0887fb3b9942c::t_85f36bb8647b62 2403-2425
+server/internal/handler/autopilot_antcode_pr_test.go
+  s_f0887fb3b9942c::t_00a0d7ea179ff4 193-207,215-218
+server/internal/service/antcode_task_result.go
+  s_f0887fb3b9942c::t_98aff847534cb5 73-75,80-82
+apps/docs/content/docs/autopilots.zh.mdx
+  s_f0887fb3b9942c::t_995dd76ac52d0e 128,141
+  s_f0887fb3b9942c::t_98aff847534cb5 121-122
+apps/docs/content/docs/autopilots.mdx
+  s_f0887fb3b9942c::t_b9e482210003fe 82-83
+  s_f0887fb3b9942c::t_995dd76ac52d0e 89,102
+server/internal/daemon/prompt.go
+  s_f0887fb3b9942c::t_4350146bff22e0 627-631,797-799
+server/internal/service/autopilot_antcode_pr.go
+  s_f0887fb3b9942c::t_98aff847534cb5 451
+  s_f0887fb3b9942c::t_4350146bff22e0 486
+server/internal/service/antcode_task_result_test.go
+  s_f0887fb3b9942c::t_32e2483f006157 8,13-14,17,19-29
+  s_f0887fb3b9942c::t_98aff847534cb5 15-16,18
+  s_f0887fb3b9942c::t_736c64af896ce9 30
+server/pkg/db/queries/autopilot_antcode.sql
+  s_f0887fb3b9942c::t_4350146bff22e0 65-67,70-78
+  s_f0887fb3b9942c::t_ead66b31129612 68-69
+server/pkg/db/generated/autopilot_antcode.sql.go
+  s_f0887fb3b9942c::t_289b8d1034b61a 320-424
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ac85a6330e02ba240fc2c057bae054d6b70862b1",
+  "prompts": {},
+  "sessions": {
+    "s_f0887fb3b9942c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5e-e47d-74f2-aff5-e936521eb479",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

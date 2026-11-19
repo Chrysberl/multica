@@ -1,0 +1,29 @@
+apps/docs/content/docs/agents.mdx
+  s_66c9d815a55e4c::t_901581e1629ccc 189
+apps/docs/content/docs/agents.zh.mdx
+  s_66c9d815a55e4c::t_df7391e1422d22 196
+packages/views/agents/components/tabs/env-tab.test.tsx
+  s_66c9d815a55e4c::t_a6b124a6f9d02a 4,105,108,114,116-119,126-135,137,145
+packages/views/agents/components/tabs/env-tab.tsx
+  s_66c9d815a55e4c::t_c8df8556ce22fb 381-383,386-396,470-486,488,490-562
+packages/views/locales/en/agents.json
+  s_66c9d815a55e4c::t_e241648259e704 726-727
+packages/views/locales/zh-Hans/agents.json
+  s_66c9d815a55e4c::t_2ada0631da0260 709-710
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "d848b58b9884bba2f189a198c7f86d92139664be",
+  "prompts": {},
+  "sessions": {
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

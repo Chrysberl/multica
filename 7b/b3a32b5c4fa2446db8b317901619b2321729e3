@@ -1,0 +1,148 @@
+server/cmd/server/notification_listeners_test.go
+  s_3590c57316e0cd::t_d8fa6a1f9265db 1099,1102
+server/cmd/multica/cmd_issue_comment_submission_test.go
+  s_3590c57316e0cd::t_90352a60cb4f8f 1-21,25-33,39-40,46,51-53,73,76-86,102,109-117,122,131-134,143-149,158-159,161,167
+  s_3590c57316e0cd::t_f12f50d1b96af9 22-24,34-38,41-45,47-50,54-72,74-75,87-101,103-108,118-121,123-130,135-142,150-157,160,162-166
+server/pkg/db/queries/inbox_notification_delivery.sql
+  s_3590c57316e0cd::t_6775b87c8c6582 5-7,24-25,29-32
+server/cmd/multica/cmd_issue.go
+  s_3590c57316e0cd::t_391be2db828c54 739,2794-2799,2808,2810,2836-2839,2842
+  s_3590c57316e0cd::t_f4ecc4ffe4e0d1 2832-2835,2843-2846
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_3590c57316e0cd::t_e9d8d0ebc092ed 391-407
+server/cmd/server/comment_submission_integration_test.go
+  s_3590c57316e0cd::t_67c03338f3d7eb 1-37
+server/migrations/ant_20261117_003_comment_submission_workspace.down.sql
+  s_3590c57316e0cd::t_5953892952dece 1
+server/pkg/db/generated/inbox.sql.go
+  s_3590c57316e0cd::t_58ecf7084b8486 260,273-295,299-329,334-335,349,351
+conf/docker/scripts/admin/bin/start.sh
+  s_3590c57316e0cd::t_9731afd133dc44 292
+server/internal/inbox/create.go
+  s_3590c57316e0cd::t_8a44479ba5a6f1 46-47
+  s_3590c57316e0cd::t_d8fa6a1f9265db 6-9,15-45,48-49,54
+server/internal/handler/comment_submission.go
+  s_3590c57316e0cd::t_642340bb639816 72-74,157-159
+  s_3590c57316e0cd::t_a2bb81787e73d8 53
+  s_3590c57316e0cd::t_11dc1bc7f2968f 1-21,28,30-33,37-46,50-52,67-71,75-83,87-89,93-94,98-104,109-111,115-119,123-146,150,154-156,160-162,166-176
+  s_3590c57316e0cd::t_ce5a1beb5a9f92 54-66
+  s_3590c57316e0cd::t_f049b82ead67b4 22-27,29,34-36,47-49,84-86,90-92,95-97,105-108,112-114,120-122,147-149,151-153,163-165
+server/internal/handler/runtime.go
+  s_3590c57316e0cd::t_d8fa6a1f9265db 18,1083
+server/pkg/db/queries/workspace_delete.sql
+  s_3590c57316e0cd::t_d7310370b7487e 401-403
+  s_3590c57316e0cd::t_5953892952dece 389-391
+specs/codefuse-one/TECH.md
+  s_3590c57316e0cd::t_713cef75a6437f 20-21,71-110
+  s_3590c57316e0cd::t_87afedac06baab 1-19,22-70
+apps/docs/content/docs/cli.mdx
+  s_3590c57316e0cd::t_c1245750ce9f91 541
+  s_3590c57316e0cd::t_e9d8d0ebc092ed 186-216
+server/migrations/ant_20261117_002_comment_submission_id.up.sql
+  s_3590c57316e0cd::t_5953892952dece 1
+server/migrations/ant_20261117_002_comment_submission_id.down.sql
+  s_3590c57316e0cd::t_5953892952dece 1
+server/internal/handler/comment_upload.go
+  s_3590c57316e0cd::t_642340bb639816 22-24
+  s_3590c57316e0cd::t_f049b82ead67b4 26-28,41-43
+  s_3590c57316e0cd::t_324b7e41485464 1-21,25,29-40,44-54
+server/migrations/ant_20261117_004_inbox_notification_delivery_pending.down.sql
+  s_3590c57316e0cd::t_d7310370b7487e 1
+server/internal/handler/comment_upload_test.go
+  s_3590c57316e0cd::t_a1a6df4333995d 1-19,32-49,53-73,85-89
+  s_3590c57316e0cd::t_f12f50d1b96af9 20-31,50-52,74-84
+server/cmd/server/inbox_msgbroker_test.go
+  s_3590c57316e0cd::t_8a44479ba5a6f1 1-29,31-40,44-48,52-65,69-77,85-86,93-97,118-120,151-153,192-193,195,201,234-237,245-246
+  s_3590c57316e0cd::t_2cf775606ec860 30,41-43,49-51,66-68,78-84,87-92,98-117,121-150,154-191,194,196-200,202-233,238-244
+server/migrations/ant_20261117_001_comment_submission.up.sql
+  s_3590c57316e0cd::t_5953892952dece 1-12
+server/cmd/server/main.go
+  s_3590c57316e0cd::t_4428c3fece10a9 784
+server/pkg/db/queries/comment_submission.sql
+  s_3590c57316e0cd::t_5953892952dece 1-7
+server/cmd/server/inbox_msgbroker.go
+  s_3590c57316e0cd::t_4428c3fece10a9 22
+server/migrations/ant_20261117_004_inbox_notification_delivery_pending.up.sql
+  s_3590c57316e0cd::t_d7310370b7487e 1-3
+server/internal/handler/comment_submission_test.go
+  s_3590c57316e0cd::t_c33fc1848449a3 8,71
+  s_3590c57316e0cd::t_f12f50d1b96af9 121-123
+  s_3590c57316e0cd::t_a1a6df4333995d 94-120,124-138
+  s_3590c57316e0cd::t_4a847d52fa9538 1-7,9-70,72-93
+  s_3590c57316e0cd::t_a2bb81787e73d8 139-153
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_3590c57316e0cd::t_e9d8d0ebc092ed 19
+server/cmd/multica/cmd_issue_comment_receipt.go
+  s_3590c57316e0cd::t_6099fbee7890db 1-15,20-47,51,55-57,61,65-76
+  s_3590c57316e0cd::t_f4ecc4ffe4e0d1 16-19,48-50,52-54,58-60,62-64
+server/internal/inboxmsgbroker/worker_test.go
+  s_3590c57316e0cd::t_1d4fe1b5ffb9cd 1-117,132-133,135-138,140-163,165-184,186-217,219-243,245-266,269-278,284-289,291-306,317-318
+  s_3590c57316e0cd::t_6369cf88fb60bd 279-283,307-316
+  s_3590c57316e0cd::t_9a653acb8ebc52 118-131,134,139,164,185,218,244,267-268,290
+  s_3590c57316e0cd::t_0bed740a472211 319-320,324-342,346,355-358,367-368,372-373,377-385,396-397,404
+  s_3590c57316e0cd::t_4548c28abe96b8 321-323,343-345,359-366,369-371,374-376,391-395,398-403
+  s_3590c57316e0cd::t_a2bb81787e73d8 347-354,386-390
+  s_3590c57316e0cd::t_7e8cb6876005dc 405-428
+server/internal/inboxmsgbroker/worker.go
+  s_3590c57316e0cd::t_1d4fe1b5ffb9cd 85-86,134,136-137
+  s_3590c57316e0cd::t_67c03338f3d7eb 8,55,64-73,81
+  s_3590c57316e0cd::t_6775b87c8c6582 84,118-120,135
+server/internal/inboxmsgbroker/config.go
+  s_3590c57316e0cd::t_d8fa6a1f9265db 9,26-28,30-31
+server/migrations/ant_20261117_001_comment_submission.down.sql
+  s_3590c57316e0cd::t_5953892952dece 1
+server/internal/handler/file.go
+  s_3590c57316e0cd::t_324b7e41485464 451-456,697,701-702,728-732,736,740-742
+  s_3590c57316e0cd::t_f049b82ead67b4 698-700,737-739
+server/internal/handler/comment.go
+  s_3590c57316e0cd::t_a2bb81787e73d8 1853,1857-1876
+  s_3590c57316e0cd::t_f049b82ead67b4 30-45,2161-2162
+  s_3590c57316e0cd::t_e831d5dc6f87ef 2112,2148,2155-2157,2163,2169-2174,2197-2199
+server/internal/cli/client.go
+  s_3590c57316e0cd::t_324b7e41485464 488-497,519,547
+server/cmd/multica/cmd_issue_comment_steer.go
+  s_3590c57316e0cd::t_f4ecc4ffe4e0d1 30-31,45-46
+  s_3590c57316e0cd::t_279eb337ae7810 47
+server/pkg/db/queries/inbox.sql
+  s_3590c57316e0cd::t_d8fa6a1f9265db 95-96,108-131
+server/cmd/multica/cmd_issue_comment_steer_test.go
+  s_3590c57316e0cd::t_c33fc1848449a3 19
+server/internal/handler/workspace_test.go
+  s_3590c57316e0cd::t_a2bb81787e73d8 1492-1493,1516-1519,1564-1565
+server/cmd/migrate/main.go
+  s_3590c57316e0cd::t_4548c28abe96b8 175
+  s_3590c57316e0cd::t_f049b82ead67b4 176-177
+server/cmd/multica/cmd_issue_session_upload.go
+  s_3590c57316e0cd::t_391be2db828c54 14,27-30,36,40,67,70-77,94,116
+  s_3590c57316e0cd::t_f4ecc4ffe4e0d1 37-39
+apps/docs/content/docs/cli.zh.mdx
+  s_3590c57316e0cd::t_45706402ded5d5 182-206
+  s_3590c57316e0cd::t_c1245750ce9f91 506
+server/pkg/db/generated/inbox_notification_delivery.sql.go
+  s_3590c57316e0cd::t_821dcdf0757938 18-20,22,36-38,42,76,79-85,91-94,98-101,105-110
+server/internal/service/workflow_v2_notifications.go
+  s_3590c57316e0cd::t_d8fa6a1f9265db 12,117,244
+scripts/inbox-msgbroker-deploy-config.test.sh
+  s_3590c57316e0cd::t_34c6198865d9d7 1-59
+server/migrations/ant_20261117_003_comment_submission_workspace.up.sql
+  s_3590c57316e0cd::t_5953892952dece 1
+server/cmd/server/router.go
+  s_3590c57316e0cd::t_e831d5dc6f87ef 2487-2488
+  s_3590c57316e0cd::t_324b7e41485464 1988
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7bb3a32b5c4fa2446db8b317901619b2321729e3",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

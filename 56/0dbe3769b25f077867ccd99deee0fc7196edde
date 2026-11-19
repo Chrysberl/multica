@@ -1,0 +1,31 @@
+apps/docs/content/docs/squads.mdx
+  s_4b724be02241d8::t_8d1ec29c6ac3f9 353-354
+packages/views/workflows/components/workflow-editor.tsx
+  s_4b724be02241d8::t_0431bbbf6339b4 351
+packages/views/issues/components/pickers/property-picker.tsx
+  s_4b724be02241d8::t_a6ed2cc12b6747 228,280
+  s_4b724be02241d8::t_3d63e1780b3747 284
+  s_4b724be02241d8::t_0431bbbf6339b4 47,66,208,244,261,279,281-283,286,290,315
+apps/docs/content/docs/squads.zh.mdx
+  s_4b724be02241d8::t_8d1ec29c6ac3f9 357-358
+packages/views/workflows/components/workflow-assignee-picker.tsx
+  s_4b724be02241d8::t_0431bbbf6339b4 28,76-78,87,198-200,204
+  s_4b724be02241d8::t_8d1ec29c6ac3f9 209,216,223,231,234
+  s_4b724be02241d8::t_a6ed2cc12b6747 22-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "560dbe3769b25f077867ccd99deee0fc7196edde",
+  "prompts": {},
+  "sessions": {
+    "s_4b724be02241d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c533-dd1b-7111-ad7b-45d828a29c79",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

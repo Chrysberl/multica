@@ -1,0 +1,21 @@
+server/internal/service/workflow_snapshot_codec.go
+  s_cbcef95d33e635::t_e129d7913e3c57 285-287
+server/internal/service/workflow_v2_snapshot_compression_test.go
+  s_cbcef95d33e635::t_e129d7913e3c57 53-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a6ae69f02f78a083e1339f656df97fc06649da0d",
+  "prompts": {},
+  "sessions": {
+    "s_cbcef95d33e635": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a045-5331-7a61-b069-38947aa0daab",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}
