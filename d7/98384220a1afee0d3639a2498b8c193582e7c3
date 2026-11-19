@@ -1,0 +1,21 @@
+server/internal/service/workflow_v2_notifications.go
+  s_b00b641ca4de70::t_8a84ce3c34620b 92-97,99-100
+server/internal/service/workflow_v2_execute_test.go
+  s_b00b641ca4de70::t_8f2203e1bba4a4 2437-2451
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d798384220a1afee0d3639a2498b8c193582e7c3",
+  "prompts": {},
+  "sessions": {
+    "s_b00b641ca4de70": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1ed5d-9a1f-76c2-808d-05be432c097d",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

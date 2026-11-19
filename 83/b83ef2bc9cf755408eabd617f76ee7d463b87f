@@ -1,0 +1,35 @@
+e2e/mobile-responsive.tsx
+  s_590911a4c4dd90::t_9e0e73fd02ae3f 23,79,86
+apps/docs/content/docs/troubleshooting.mdx
+  s_590911a4c4dd90::t_c9bc8647514bce 37
+docs/ui-design-contract.md
+  s_590911a4c4dd90::t_c9bc8647514bce 302
+e2e/mobile-responsive.spec.ts
+  s_590911a4c4dd90::t_9e0e73fd02ae3f 36-40,47-50,52-55,80,83,92-93,100-103
+  s_590911a4c4dd90::t_addfdec9cac34b 41-46,94
+  s_590911a4c4dd90::t_c9bc8647514bce 51
+apps/docs/content/docs/troubleshooting.zh.mdx
+  s_590911a4c4dd90::t_c9bc8647514bce 35
+packages/views/agents/components/agent-list-toolbar.tsx
+  s_590911a4c4dd90::t_a259154d01d83f 204-205
+packages/views/agents/components/agents-page.tsx
+  s_590911a4c4dd90::t_fea5d6666289d8 1456
+packages/views/agents/components/runtime-policy-picker.tsx
+  s_590911a4c4dd90::t_4884ac343fff3e 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "83b83ef2bc9cf755408eabd617f76ee7d463b87f",
+  "prompts": {},
+  "sessions": {
+    "s_590911a4c4dd90": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cb31-f754-70f2-bc71-0380ce12d1b5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
