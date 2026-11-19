@@ -1,0 +1,41 @@
+server/internal/poolstorage/registration_test.go
+  s_4fd2b1157368f2::t_fd6051e263428c 45
+server/internal/poolab/client.go
+  s_4fd2b1157368f2::t_64dcd6211fab92 294-296,323-338,340
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_4fd2b1157368f2::t_fd6051e263428c 121-123
+apps/docs/content/docs/runtime-pools.mdx
+  s_4fd2b1157368f2::t_fd6051e263428c 133-135
+server/internal/daemon/pool_workdir_resume_test.go
+  s_4fd2b1157368f2::t_fd6051e263428c 26
+server/internal/poolab/worker_command_test.go
+  s_4fd2b1157368f2::t_fd6051e263428c 25,43,50,71,76-79,89,104,108,129,219,224-227,251-337,401,420
+  s_4fd2b1157368f2::t_1b77abdabbb74b 75
+server/internal/poolab/worker_command.go
+  s_4fd2b1157368f2::t_fd6051e263428c 46,109
+  s_4fd2b1157368f2::t_64dcd6211fab92 45,47-55,60,64,66-68,84-85,89-91,93-108,110-127,129-130,143
+  s_4fd2b1157368f2::t_383652bb04f4cd 69-74
+server/internal/service/runtime_pool_dispatcher.go
+  s_4fd2b1157368f2::t_64dcd6211fab92 724-726,752-753
+  s_4fd2b1157368f2::t_cd4dc9ad78abbc 754
+server/internal/service/runtime_pool_workflow_test.go
+  s_4fd2b1157368f2::t_fd6051e263428c 218-220
+server/internal/poolab/client_test.go
+  s_4fd2b1157368f2::t_ee67501bbd6584 485-505
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d85ac624fe8d4cb50ce6fd5d768acce536ae31a2",
+  "prompts": {},
+  "sessions": {
+    "s_4fd2b1157368f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c893-7467-74c0-bef3-d1d9cd85ae7d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
