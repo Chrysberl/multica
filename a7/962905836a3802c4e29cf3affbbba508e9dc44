@@ -1,0 +1,14 @@
+docs/desktop-cookie-auth-validation.md
+  h_1c1b5bd8cd69f3 3-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a7962905836a3802c4e29cf3affbbba508e9dc44",
+  "prompts": {},
+  "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
