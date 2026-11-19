@@ -1,0 +1,174 @@
+packages/views/locales/en/market.json
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 98,187,318,357,382-383,432
+packages/views/market/market-detail-page.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 2125-2131
+packages/views/locales/zh-Hans/agents.json
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 711-714
+apps/docs/content/docs/developers/contributing.zh.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 127,129
+packages/core/market/index.ts
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 9
+packages/views/market/market-page.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 7,31,106-109,163-164,217,362,364-365,368,474-476,479,493
+packages/core/market/browse-store.ts
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 15-16,26-27,32
+server/internal/handler/market_agent_environment_test.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 1-231
+server/internal/qoderruntime/prompt_antcode_test.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 34,82-100,104-127
+packages/core/market/departments.test.ts
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 5,51-52,56,58-59,61-119,126-128,132,134-135
+packages/views/market/market-squad-card.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 123-130,136,138-141
+packages/views/market/department-picker.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 5,9,46-48,108,111,113,117-121
+packages/views/runtimes/components/runtimes-page.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 4,26,329-330,343,388,414-427,429,474-477,531-533,536,539,542,549-551,553-555,559,865-866,868,871,875,968,970,980-985
+packages/views/market/personal-market-agent-metadata-dialog.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 178-182
+  s_0bdbb27d9ddf0b::t_f4bf34451cb4ff 183-184
+apps/docs/content/docs/agents.zh.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 198-202,218,248,254,262,289,293-294,376
+packages/views/market/market-squad-card.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 98,101
+packages/views/market/personal-market-agent-metadata-dialog.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 182,259,265-266
+server/internal/handler/market_unit_test.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 1344-1375
+server/internal/handler/market_personal_squad.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 29,141,283-289
+server/internal/handler/market_personal_publication_test.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 202-241
+packages/views/agents/components/tabs/env-tab.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 17,107-108,143,381-396,470-490,492-562
+apps/docs/content/docs/agents.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 191-195,211,243,249,259,282,286-287,375
+packages/views/agents/components/tabs/env-tab.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 4,103-147
+  s_0bdbb27d9ddf0b::t_01dae67589612a 148
+packages/views/locales/zh-Hans/market.json
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 98,187,318,357,382-383,432
+apps/docs/content/docs/antcode-integration.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 82-87
+packages/views/runtimes/components/connect-remote-dialog.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 64,68,233,235,246,257,288,371,440-444
+packages/views/market/personal-market-squad-dialog.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 20,70,126,177,195-206,229
+packages/views/market/personal-market-agent-dialog.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 85,233,383,436,524,612,631,680,918-929,979-985
+packages/views/market/market-visibility-badge.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 4,33,39-45,50-70
+.agents/skills/antcode-pr/SKILL.md
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 25
+server/internal/integrations/antcode/comment_marker.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 14
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 30
+docs/ui-design-contract.md
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 3-6
+server/internal/qoderruntime/prompt.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 54,126
+packages/views/runtimes/components/default-runtime-settings.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 37,42,68-69,79
+packages/views/market/market-page.render.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 105,141-157,188-211,214,532,560-562,602
+server/internal/handler/agent_env.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 5,11,45-53,156-167,192-194,198,226-239,241-253
+packages/core/market/department-path.ts
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 1-71
+apps/docs/content/docs/developers/contributing.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 141
+packages/views/market/department-search-list.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 1-59
+server/internal/daemon/prompt.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 330,336
+server/internal/handler/market_personal_squad_test.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 6,12,531-572
+  s_0bdbb27d9ddf0b::t_4bdee1903348c0 573
+packages/core/api/client.ts
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 2475
+packages/views/runtimes/components/runtimes-page.pools.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 30,34-37,49-68,93-94,144,154-160,164,166-174
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 8-11
+packages/core/types/agent.ts
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 917-921,929-930
+server/internal/handler/autopilot_antcode_pr_test.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 87-89,118-120,133-135,209-211
+packages/views/market/market-detail-page.render.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 721,724-726
+server/internal/handler/market.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 410,412,856-860
+packages/views/locales/en/agents.json
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 728-731
+packages/views/market/department-search-list.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 1-40
+packages/views/market/personal-market-agent-version-dialog.render.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 52,60,77-102
+packages/views/locales/zh-Hans/runtimes.json
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 17
+apps/docs/content/docs/squads.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 47,51,67,73,79,147,151
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 51
+packages/views/market/personal-market-squad-dialog.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 16-20,36,352-370
+server/internal/handler/market_upgrade_worker.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 21-24,44-46,54-55,75-80,231-246
+packages/views/market/personal-market-agent-dialog.test.ts
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 163
+packages/views/market/personal-market-runtime-capabilities-editor.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 50
+server/internal/handler/market_admin_browse_test.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 160-269
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 8-11
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 82-87
+packages/views/market/market-squad-detail-header.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 36,46-47
+packages/views/market/department-picker.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 79,89-91,93-94,97,106,109-112,115,119,124-125,127,130,132-139,141-144
+packages/views/market/market-visibility-badge.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 1-2,15,17-18,20-50,97,99,101-102,106,110-113,117,123-124
+server/pkg/db/generated/market.sql.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 1061-1096,3109-3160,3263-3335
+  s_0bdbb27d9ddf0b::t_a9778c7746c4a9 3336
+server/internal/handler/market_agent_restore.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 88-92
+packages/views/locales/en/runtimes.json
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 17
+packages/views/runtimes/components/connect-remote-dialog.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 139,151,161-170
+packages/core/types/market.ts
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 130,153
+packages/views/market/personal-market-agent-dialog.render.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 36-40,101-102,110-142,151-153,158-178
+server/internal/service/antcode_task_result_test.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 31-48
+server/pkg/db/queries/market.sql
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 876-920
+apps/docs/content/docs/squads.zh.mdx
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 51,55,69,73,77,149,153
+server/internal/daemon/prompt_test.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 2392-2416,2435-2459
+server/internal/handler/market_personal.go
+  s_0bdbb27d9ddf0b::t_9bfd4f98cbb408 43,92,698-703
+  s_0bdbb27d9ddf0b::t_6ee1dd7169c95d 704
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e2597066e4028b9b2e7c564dfc34a184cbe51e92",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
