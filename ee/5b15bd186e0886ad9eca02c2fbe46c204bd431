@@ -1,0 +1,247 @@
+packages/views/runtimes/components/runtimes-page.tsx
+  s_e3c76d62b98ead::t_8f13c87974decb 965-988,991-996
+docs/ui-design-contract.md
+  s_e3c76d62b98ead::t_8f13c87974decb 5,89,299-308
+.aci/harness/pipeline.md
+  s_e3c76d62b98ead::t_859c4a2ddc6b6c 4-6,17-19,31-32,34,44-50,52,54-65
+.aci/harness/pre-release.yml
+  s_e3c76d62b98ead::t_a72698eca90ec4 4,14,21-23,25,27,52-55,57-114,122-123,137,141,143,154-157,199
+.aci/harness/prod-release.yml
+  s_e3c76d62b98ead::t_f9dd7ef1eef74c 4,76,80-81,98,100,103-104,111-114,121-127
+.aci/harness/release-build.yml
+  s_e3c76d62b98ead::t_06267a2f3dffb5 1-131
+AGENTS.md
+  s_e3c76d62b98ead::t_2139014914dbb7 54
+apps/docs/content/docs/antcode-integration.mdx
+  s_e3c76d62b98ead::t_232a28dc78d5af 80
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_e3c76d62b98ead::t_8182327dc30744 80
+apps/docs/content/docs/autopilots.mdx
+  s_e3c76d62b98ead::t_847d97ee17ba4e 72,82,88,113-117,121,123
+apps/docs/content/docs/autopilots.zh.mdx
+  s_e3c76d62b98ead::t_8b548d99549134 111,121,127,151,153-156,160
+apps/docs/content/docs/issues.mdx
+  s_e3c76d62b98ead::t_18ebf3ee7117ac 296-299
+apps/docs/content/docs/issues.zh.mdx
+  s_e3c76d62b98ead::t_a09700913fcd20 252-255
+apps/docs/content/docs/runtime-pools.mdx
+  s_e3c76d62b98ead::t_b80710e094db09 195-196,417-427,596-597,601-604,688
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_e3c76d62b98ead::t_dffd1e252adbea 195-196,362-371,504-505,509-511,584
+apps/docs/content/docs/troubleshooting.mdx
+  s_e3c76d62b98ead::t_77078562d9612b 35-42
+apps/docs/content/docs/troubleshooting.zh.mdx
+  s_e3c76d62b98ead::t_6ca7dc99879169 33-40
+apps/web/app/custom.css
+  s_e3c76d62b98ead::t_d787213b71d472 115
+apps/web/app/legacy-color-fallback.test.ts
+  s_e3c76d62b98ead::t_4488acdf903881 22,33,49,56-58,60,62-63,87-88,168
+docs/release-policy.md
+  s_e3c76d62b98ead::t_cc5e37455b28ac 205-212
+docs/release-sop.md
+  s_e3c76d62b98ead::t_d8c1fd681cd296 5-6
+e2e/mobile-responsive.html
+  s_e3c76d62b98ead::t_9f27e3b5e2db8a 1-5
+e2e/mobile-responsive.spec.ts
+  s_e3c76d62b98ead::t_eb508084e2844e 1-207
+e2e/mobile-responsive.tsconfig.json
+  s_e3c76d62b98ead::t_9640fb36f88d8f 1-4
+e2e/mobile-responsive.tsx
+  s_e3c76d62b98ead::t_f1277c29138ee5 1-102
+packages/core/autopilots/antcode-config.test.ts
+  s_e3c76d62b98ead::t_0252cd0a3e84a2 4,7-14,44-66
+packages/core/autopilots/antcode-config.ts
+  s_e3c76d62b98ead::t_46375b2082f4f2 22-68
+packages/core/autopilots/antcode-schema.test.ts
+  s_e3c76d62b98ead::t_fe72bb55b72a51 26
+packages/core/autopilots/index.ts
+  s_e3c76d62b98ead::t_52518a1fc546c2 41
+packages/ui/styles/base.css
+  s_e3c76d62b98ead::t_a0ea254dd9f5ee 69-76,96-103,122-163,201-202,206-207
+packages/ui/styles/tokens.css
+  s_e3c76d62b98ead::t_ae7292dba9612a 11,167,339,450,506-507
+packages/views/agents/components/agent-list-toolbar.tsx
+  s_e3c76d62b98ead::t_66dbbc675a7bbf 204-205
+packages/views/agents/components/agents-page.tsx
+  s_e3c76d62b98ead::t_2a3d1dcf986c74 1456
+packages/views/agents/components/runtime-policy-picker.tsx
+  s_e3c76d62b98ead::t_7c834bf213954f 50
+packages/views/autopilots/components/antcode-event-filters.test.tsx
+  s_e3c76d62b98ead::t_4f6041266436da 1-46
+packages/views/autopilots/components/antcode-event-filters.tsx
+  s_e3c76d62b98ead::t_02ddf227a463c5 3,5-6,10,15-16,18,20-21,23-28,31-36,38-50,52-58,60-62,65,67-71,73-74,76-143
+packages/views/autopilots/components/antcode-pr-actions.test.tsx
+  s_e3c76d62b98ead::t_a7e26de6316920 31-34,39-40
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  s_e3c76d62b98ead::t_615486725f17f8 4,22-23,66-69
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_e3c76d62b98ead::t_d1d85190efc036 29,623,659,664,693,695
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_e3c76d62b98ead::t_137cf41abe727b 59,241,442-448,493,567
+packages/views/autopilots/components/trigger-condition-controls.tsx
+  s_e3c76d62b98ead::t_6652a1cb4ec896 54,65,75,86,95
+packages/views/common/single-row-fit.ts
+  s_e3c76d62b98ead::t_493318362ad9d2 61-77,114-122
+packages/views/issues/components/issues-header.tsx
+  s_e3c76d62b98ead::t_1edc94ab796a75 1306
+packages/views/locales/en/autopilots.json
+  s_e3c76d62b98ead::t_1a3ff67ef1dee4 892-895,904,912-913,926,932,937-938,940-942
+packages/views/locales/zh-Hans/autopilots.json
+  s_e3c76d62b98ead::t_f1c56f73dd6f4f 888-891,900,908-909,922,928,933-934,936-938
+packages/views/my-issues/components/my-issues-header.tsx
+  s_e3c76d62b98ead::t_ce300f84d08e9f 89
+packages/views/settings/components/members-tab.tsx
+  s_e3c76d62b98ead::t_ed0ecb06b68fb9 196,199,214,218
+packages/views/squads/components/squad-detail-page.tsx
+  s_e3c76d62b98ead::t_92f82377a43209 1514,1522,1574,1584-1586,1596,1639
+packages/views/squads/components/squads-page.tsx
+  s_e3c76d62b98ead::t_8f04675cc8fc3a 95-96,178-179,205,554
+scripts/harness-release-pipelines.test.py
+  s_e3c76d62b98ead::t_7bb75b5dac99e3 1-149
+scripts/pool-worker-bootstrap.sh
+  s_e3c76d62b98ead::t_320bfed58c52fa 46-52,65,121,146
+scripts/pool-worker-bootstrap.test.sh
+  s_e3c76d62b98ead::t_59f2c2ce34ac78 57,181-196
+server/cmd/migrate/issue_external_link_migration_test.go
+  s_e3c76d62b98ead::t_650cf6a5007bb2 117-168
+server/cmd/multica/cmd_worker.go
+  s_e3c76d62b98ead::t_28d1a20b034db8 29,52
+server/internal/daemon/coauthor_enabled_test.go
+  s_e3c76d62b98ead::t_1d31c6466b3a6e 148-151
+server/internal/daemon/config.go
+  s_e3c76d62b98ead::t_475299f96d8cc6 116
+server/internal/daemon/daemon.go
+  s_e3c76d62b98ead::t_34d8e689bcdbb9 439,731,775-783,792,3314,3362-3363,3365-3367,3369-3387,3417-3419,3933,3946,7960
+server/internal/daemon/daemon_test.go
+  s_e3c76d62b98ead::t_e43b8d7c91bf55 5114,5161,5188,5192,5270-5273
+server/internal/daemon/gc.go
+  s_e3c76d62b98ead::t_806e69ea6a70c7 136-140
+server/internal/daemon/gc_test.go
+  s_e3c76d62b98ead::t_72e41fd1383008 2156-2159
+server/internal/daemon/git_ca_test.go
+  s_e3c76d62b98ead::t_9e7deb024d5300 24-29
+server/internal/daemon/health_test.go
+  s_e3c76d62b98ead::t_9b17c78c85ba58 414,451,678,878-881,908-911
+server/internal/daemon/pool_worker.go
+  s_e3c76d62b98ead::t_f3928c2009946a 19,27-29,55-57,74,101-107,157-164,171-174,205,216-217
+server/internal/daemon/repo_cache_shared_test.go
+  s_e3c76d62b98ead::t_b1efb62fede272 1-38
+server/internal/daemon/repo_checkout_history_test.go
+  s_e3c76d62b98ead::t_57989737f5670a 4,56
+server/internal/daemon/repo_initialization_test.go
+  s_e3c76d62b98ead::t_ff2504d647d686 1-310
+server/internal/daemon/repocache/cache.go
+  s_e3c76d62b98ead::t_284c781bb19108 182,192-212,341-346,398-404,408-411,427-428,432-440,453,530-531,534,549-565,879,887
+server/internal/daemon/repocache/ensure_test.go
+  s_e3c76d62b98ead::t_66b3f4cc4c095f 1-87
+server/internal/daemon/repocache/legacy.go
+  s_e3c76d62b98ead::t_9bc6a0f5934863 1-95
+server/internal/daemon/repocache/legacy_test.go
+  s_e3c76d62b98ead::t_ad055f458f2550 1-110
+server/internal/daemon/repocache/process_lock.go
+  s_e3c76d62b98ead::t_cfb32defeacc61 1-76
+server/internal/daemon/repocache/process_lock_test.go
+  s_e3c76d62b98ead::t_d02e2642367a98 1-126
+server/internal/daemon/repocache/process_lock_unix.go
+  s_e3c76d62b98ead::t_416d6dec28901c 1-18
+server/internal/daemon/repocache/process_lock_windows.go
+  s_e3c76d62b98ead::t_66401948868dbe 1-18
+server/internal/handler/antcode_summary_replay_test.go
+  s_e3c76d62b98ead::t_f50ff8f9f40279 7,13,17,59-77
+server/internal/handler/autopilot.go
+  s_e3c76d62b98ead::t_f00bcf255bfd71 2539,2546-2549
+server/internal/handler/autopilot_antcode.go
+  s_e3c76d62b98ead::t_19e0c07dd0afed 51-53
+server/internal/handler/autopilot_antcode_filters.go
+  s_e3c76d62b98ead::t_33c9c4ae709e7a 7,60-73,81-83,100-103,108-111,118-120,129,132-147,150
+server/internal/handler/autopilot_antcode_hooks.go
+  s_e3c76d62b98ead::t_c85919e62fcaaf 248-249
+server/internal/handler/autopilot_antcode_webhook.go
+  s_e3c76d62b98ead::t_9cfbdf9f0df6bf 102
+server/internal/handler/autopilot_antcode_webhook_test.go
+  s_e3c76d62b98ead::t_de52e8704abd5e 5,7,12,15,56-59,235-318
+server/internal/handler/issue.go
+  s_e3c76d62b98ead::t_1c05c6bffc9596 3743-3746
+server/internal/handler/issue_dima_parent_concurrency_test.go
+  s_e3c76d62b98ead::t_2e802732a33e63 1-154
+server/internal/handler/issue_dima_parent_test.go
+  s_e3c76d62b98ead::t_903eb3e0ac87f2 1-396
+server/internal/handler/issue_external_link.go
+  s_e3c76d62b98ead::t_8c94ad879e615a 346,348-358,361-362,365-367
+server/internal/handler/source_context.go
+  s_e3c76d62b98ead::t_88a098e3f5d8e0 901-903
+server/internal/handler/source_context_integration_test.go
+  s_e3c76d62b98ead::t_1f3f0418e9907f 20,201-204,462-466
+server/internal/integrations/antcode/automation_facts.go
+  s_e3c76d62b98ead::t_4e1d07fdd1f6a3 63-64,73,89,91,108-115
+server/internal/migrations/pool_latest_worker_test.go
+  s_e3c76d62b98ead::t_c095e44659cdb5 39
+server/internal/migrations/pool_worker_contract_test.go
+  s_e3c76d62b98ead::t_a3b4069bb952f4 1-66
+server/internal/poolab/capacity.go
+  s_e3c76d62b98ead::t_29e4be4fc86049 5,9,57-90
+server/internal/poolab/capacity_test.go
+  s_e3c76d62b98ead::t_19bb696529c6b2 20,46-88
+server/internal/poolab/worker_command.go
+  s_e3c76d62b98ead::t_5914a103c68f9c 47-48,75
+server/internal/poolab/worker_command_test.go
+  s_e3c76d62b98ead::t_96b30abb6679b1 47
+server/internal/poolab/worker_contract.go
+  s_e3c76d62b98ead::t_e41805a64664bc 1-17
+server/internal/poolab/worker_contract_test.go
+  s_e3c76d62b98ead::t_e30f4f7e96b0fc 1-38
+server/internal/service/autopilot_antcode_comment_filters_test.go
+  s_e3c76d62b98ead::t_0a13c41f499ac0 1-149
+server/internal/service/autopilot_antcode_filters.go
+  s_e3c76d62b98ead::t_0adc41599840a7 6,24,35-37,49-51,65,72,85,97-161,168,171-172,179,199,226-228,252-345
+server/internal/service/autopilot_antcode_scope.go
+  s_e3c76d62b98ead::t_ebedf3fde0c66b 25
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_e3c76d62b98ead::t_97cc2c9a820263 95,97
+server/internal/service/issue.go
+  s_e3c76d62b98ead::t_6c92b6939b60aa 383,387,390-392
+server/internal/service/issue_dima.go
+  s_e3c76d62b98ead::t_594f7ec944f1c1 17-18,20-62
+server/internal/service/runtime_pool_binding.go
+  s_e3c76d62b98ead::t_cfb0b25ffa5cb1 169-173
+server/internal/service/workflow_v2_source_rebind_test.go
+  s_e3c76d62b98ead::t_01042f5b9628b7 6,11,15-126,182,222-234,243-244,262
+server/migrations/ant_20261118_001_pool_worker_contract.down.sql
+  s_e3c76d62b98ead::t_be387e16e84299 1-2
+server/migrations/ant_20261118_001_pool_worker_contract.up.sql
+  s_e3c76d62b98ead::t_4549c47d4655aa 1-160
+server/migrations/ant_20261118_002_issue_external_link_parent.down.sql
+  s_e3c76d62b98ead::t_b62fda97320bf5 1-6
+server/migrations/ant_20261118_002_issue_external_link_parent.up.sql
+  s_e3c76d62b98ead::t_dc9a7b21aec6ec 1-5
+server/pkg/db/generated/autopilot_antcode.sql.go
+  s_e3c76d62b98ead::t_5fd10f9a6773f3 527-529,785-807
+server/pkg/db/generated/issue.sql.go
+  s_e3c76d62b98ead::t_f9b9a42e27799c 1138-1186
+server/pkg/db/generated/workflow_run.sql.go
+  s_e3c76d62b98ead::t_344293f8b3c82b 1561-1564
+server/pkg/db/queries/autopilot_antcode.sql
+  s_e3c76d62b98ead::t_74781f346ae5a1 15-17,22-29
+server/pkg/db/queries/issue.sql
+  s_e3c76d62b98ead::t_ae73673cecad90 126-130
+server/pkg/db/queries/workflow_run.sql
+  s_e3c76d62b98ead::t_2aa1634a0b4ab8 131-134
+specs/mcashier-523/TECH.md
+  s_e3c76d62b98ead::t_5a3e4fa3d0524d 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ee5b15bd186e0886ad9eca02c2fbe46c204bd431",
+  "prompts": {},
+  "sessions": {
+    "s_e3c76d62b98ead": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ac-e03c-7e02-8f2b-aac34702b1f7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
