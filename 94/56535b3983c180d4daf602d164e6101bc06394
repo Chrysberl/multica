@@ -1,0 +1,66 @@
+apps/mobile/data/chat-schema.test.ts
+  s_fd07d99b2a3ea0::t_e12ee703083384 2,45-52
+  s_fd07d99b2a3ea0::t_200961d3e2facf 53-54
+apps/mobile/locales/en/chat.json
+  s_fd07d99b2a3ea0::t_e12ee703083384 11
+  s_fd07d99b2a3ea0::t_31e1ca507bc684 2-6
+apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
+  s_fd07d99b2a3ea0::t_e12ee703083384 90,152-156,254,258,296,412,426,438,468,486,525,541-543,547,560-575
+packages/views/chat/components/chat-session-display-title.ts
+  s_fd07d99b2a3ea0::t_e12ee703083384 1,9-13
+packages/core/package.json
+  s_fd07d99b2a3ea0::t_e12ee703083384 89
+apps/mobile/lib/chat-session-title.ts
+  s_fd07d99b2a3ea0::t_e12ee703083384 1-3,5-13
+apps/mobile/locales/zh-Hans/chat.json
+  s_fd07d99b2a3ea0::t_e12ee703083384 11
+  s_fd07d99b2a3ea0::t_7285d50cbeb016 2-6
+apps/mobile/lib/chat-session-title.test.ts
+  s_fd07d99b2a3ea0::t_e12ee703083384 1,3,6-9,11-13,16-22
+apps/mobile/components/chat/chat-title-button.tsx
+  s_fd07d99b2a3ea0::t_e12ee703083384 11,27
+apps/mobile/data/schemas.ts
+  s_fd07d99b2a3ea0::t_e12ee703083384 260-266
+packages/core/chat/session-title.ts
+  s_fd07d99b2a3ea0::t_e12ee703083384 1-14
+apps/mobile/app/(app)/[workspace]/chat-sessions.tsx
+  s_fd07d99b2a3ea0::t_e12ee703083384 18,24,30,37,40,85,111
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_fd07d99b2a3ea0::t_f43bab888b91a9 97
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_fd07d99b2a3ea0::t_ac7249fa4696b7 77
+packages/views/chat/components/chat-session-display-title.test.ts
+  s_fd07d99b2a3ea0::t_1802a3df26ada1 31-32
+packages/views/locales/en/chat.json
+  s_fd07d99b2a3ea0::t_3aeb45cac2a05e 3-5
+packages/views/locales/zh-Hans/chat.json
+  s_fd07d99b2a3ea0::t_56142bd2319ed9 3-5
+server/internal/handler/chat.go
+  s_fd07d99b2a3ea0::t_43caba44d35d63 295-296,317
+server/internal/handler/chat_dingtalk_owner_test.go
+  s_fd07d99b2a3ea0::t_2c421c0919b9cb 41-44,79-84,86-88,91-94,97-99,107,124,133,136,139,142,145,148,152,156,161,164,167,170-171,173-174
+server/pkg/db/generated/ant_dingtalk_runtime.sql.go
+  s_fd07d99b2a3ea0::t_183015e5ce9bed 119,124,130,136-137,1454-1455
+server/pkg/db/generated/chat.sql.go
+  s_fd07d99b2a3ea0::t_1ba5bb917df014 1756,2357,2402
+server/pkg/db/queries/ant_dingtalk_runtime.sql
+  s_fd07d99b2a3ea0::t_533f8329fba340 958,963,973-974
+server/pkg/db/queries/chat.sql
+  s_fd07d99b2a3ea0::t_9896ee8dc01b40 42,70,116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9456535b3983c180d4daf602d164e6101bc06394",
+  "prompts": {},
+  "sessions": {
+    "s_fd07d99b2a3ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e835-9961-71b3-bcd0-e1a0a35adb83",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
