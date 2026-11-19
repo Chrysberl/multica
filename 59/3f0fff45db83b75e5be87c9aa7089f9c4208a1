@@ -1,0 +1,20 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 16,133,135,162,201
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 20,47,79,131
+packages/views/settings/components/settings-page.test.tsx
+  h_dd9f7e963c6b73 227
+packages/views/settings/components/settings-page.tsx
+  h_dd9f7e963c6b73 261
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "593f0fff45db83b75e5be87c9aa7089f9c4208a1",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

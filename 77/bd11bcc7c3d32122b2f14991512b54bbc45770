@@ -1,0 +1,28 @@
+specs/mcashier-523/TECH.md
+  s_7ddb5abbc392ed::t_33c5000320ade0 1-35
+server/pkg/db/generated/workflow_run.sql.go
+  s_7ddb5abbc392ed::t_9afcb4579a74a2 1561-1564
+server/internal/service/workflow_v2_source_rebind_test.go
+  s_7ddb5abbc392ed::t_33c5000320ade0 6,182,222-234,243-244,262
+  s_7ddb5abbc392ed::t_75d1778426f696 15-17,19-20,23-34,40-126
+  s_7ddb5abbc392ed::t_ee5a408be9d7db 11,18,22,35-39
+  s_7ddb5abbc392ed::t_3fff896efd5b6a 21
+server/pkg/db/queries/workflow_run.sql
+  s_7ddb5abbc392ed::t_09075578bfd2cf 131-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "77bd11bcc7c3d32122b2f14991512b54bbc45770",
+  "prompts": {},
+  "sessions": {
+    "s_7ddb5abbc392ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed34-8be7-71b1-8802-1d0a05b70f7d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

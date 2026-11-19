@@ -1,0 +1,255 @@
+server/internal/service/autopilot_antcode_scope.go
+  s_f0887fb3b9942c::t_98a0e42437d013 25
+  s_f0887fb3b9942c::t_d61b4d5662b162 17
+  s_f0887fb3b9942c::t_b58ff8124d97e8 26-27
+packages/views/locales/en/autopilots.json
+  s_f0887fb3b9942c::t_bb6489582f6454 909-911,944
+  s_f0887fb3b9942c::t_cb5ae9178caa6d 943
+server/pkg/db/generated/autopilot_antcode.sql.go
+  s_f0887fb3b9942c::t_484f5b52d97089 22,30,66,74,79,119,125-126,129-140,209,215,220,246,250,255,281,300-325,329-330,338-341,349,357,389,396,400-488,650,658,737
+  s_f0887fb3b9942c::t_1402b403ec3268 293-295
+  s_f0887fb3b9942c::t_3c02dcd2a98eaf 292
+  s_f0887fb3b9942c::t_b910bb0f61000a 84,326-328,331-337
+  s_f0887fb3b9942c::t_654051c19577c5 14-21,23-29,31-65,67-73,75-78,80-83,85-118,120-124,127-128,141-208,210-214,216-219,221-245,247-249,251-254,256-280,282-291,296-299,342-348,350-356,358-388,390-395,397-399,489,642-649,651-657,659-736
+packages/views/issues/components/comment-runs.test.ts
+  s_f0887fb3b9942c::t_c1e9ab110d894d 4,608-616,618-621
+  s_f0887fb3b9942c::t_e2b5063b589073 617
+  s_f0887fb3b9942c::t_ea6d4994759175 622-623
+apps/docs/content/docs/autopilots.zh.mdx
+  s_f0887fb3b9942c::t_35ef7195a8c516 113-139,157
+server/internal/integrations/antcode/comment_marker.go
+  s_f0887fb3b9942c::t_c46a90827476d5 1-3,6-12,28-30,40
+  s_f0887fb3b9942c::t_d61b4d5662b162 4-5,13-27,31-39
+packages/core/autopilots/antcode-config.ts
+  s_f0887fb3b9942c::t_bb6489582f6454 2-18,31
+  s_f0887fb3b9942c::t_49024f52dffa14 1,19-30
+packages/views/issues/components/issue-detail.tsx
+  s_f0887fb3b9942c::t_5328a4a6eaf4aa 2614,2621,4229
+  s_f0887fb3b9942c::t_49024f52dffa14 98,2308-2309,2345,2491,4228
+packages/views/issues/components/comment-runs.ts
+  s_f0887fb3b9942c::t_49024f52dffa14 342-348,350-358,363,365
+  s_f0887fb3b9942c::t_5328a4a6eaf4aa 349,359-362,364
+server/pkg/db/generated/agent.sql.go
+  s_f0887fb3b9942c::t_484f5b52d97089 9223,10437,10625
+  s_f0887fb3b9942c::t_c486de71d8d0c3 1710-1726,5752,5768,5805,5843,5881,8827,8946
+specs/antcode-event-grouping/TECH.md
+  s_f0887fb3b9942c::t_9df3cef45c6bc9 1-46,48-63
+  s_f0887fb3b9942c::t_5157d6d74e0054 47
+server/internal/handler/autopilot_antcode_webhook.go
+  s_f0887fb3b9942c::t_98a0e42437d013 122-124,140-144
+  s_f0887fb3b9942c::t_d61b4d5662b162 6,121,125-132,135-136,146
+  s_f0887fb3b9942c::t_c46a90827476d5 120
+  s_f0887fb3b9942c::t_77e667c14c93f7 4,145
+server/internal/service/autopilot_antcode_pr.go
+  s_f0887fb3b9942c::t_4dfea42a2ed51b 342-350
+  s_f0887fb3b9942c::t_bb6489582f6454 265-268
+  s_f0887fb3b9942c::t_364ec6b772dcf7 26-35
+  s_f0887fb3b9942c::t_3f5bd8ec07b730 1-3,10,22-25,66,70-74,107-109,116-118,328-330,450,524
+  s_f0887fb3b9942c::t_d9b6d0953a83e6 141-144
+  s_f0887fb3b9942c::t_0c20f2bc9bdf12 149-154,158-166,168-171,261,378-385,392,396-398,441-448
+  s_f0887fb3b9942c::t_ead49d369b2507 36-65
+  s_f0887fb3b9942c::t_d61b4d5662b162 4-9,11-21,67-69,75-92,110-115,119-140,146-148,155-157,167,172-187,189-249,251-254,256-260,262-264,269-272,275-276,282,286-318,320-323,325-327,331-334,336,338-341,351-366,368-370,439,523
+  s_f0887fb3b9942c::t_7a455e3c6163b1 274,417,452-455
+  s_f0887fb3b9942c::t_c6f4a59eac09d2 93-106
+  s_f0887fb3b9942c::t_2f3fdaa4c98d95 188,273,277,324,367,371,375-376,388,399,406,413,422-423,430-432,440
+  s_f0887fb3b9942c::t_0fb7fdd09530c4 279-281,285,372-374,377,386-387,389-391,393-395,400-405,407-412,414-416,419-421,424-429,433-438,456-522
+  s_f0887fb3b9942c::t_8920cc707b21b2 145
+  s_f0887fb3b9942c::t_b80f209fa45bdc 250
+  s_f0887fb3b9942c::t_e55bf4500f2219 255
+  s_f0887fb3b9942c::t_2b41202ba524a4 278
+  s_f0887fb3b9942c::t_b36e453cea2dd3 283-284
+  s_f0887fb3b9942c::t_2ebefefe6c9ac0 319
+  s_f0887fb3b9942c::t_f071ea31c3441e 335
+  s_f0887fb3b9942c::t_754a64c23ca378 337
+  s_f0887fb3b9942c::t_904aafdf96fd16 418
+  s_f0887fb3b9942c::t_df1df934244aa5 449
+  s_f0887fb3b9942c::t_9f3eb0acaac97d 451
+server/internal/service/workflow_v2_leader.go
+  s_f0887fb3b9942c::t_d61b4d5662b162 285-306,308-319
+server/internal/handler/agent.go
+  s_f0887fb3b9942c::t_bb6489582f6454 412,983
+  s_f0887fb3b9942c::t_ecc5c0d1246f9f 413,984
+server/internal/handler/autopilot_antcode_filters.go
+  s_f0887fb3b9942c::t_ecc5c0d1246f9f 73-84,86-91,137,141,146
+  s_f0887fb3b9942c::t_c06aebd9b88a8a 10,85,107
+  s_f0887fb3b9942c::t_9fc68d468fe8bd 118,139-140
+  s_f0887fb3b9942c::t_d61b4d5662b162 66-72,122,136
+  s_f0887fb3b9942c::t_0392d54f37bbe9 7,119-121,123-135,138,142
+  s_f0887fb3b9942c::t_e6b3085c320f38 11,143-145
+packages/core/types/agent.ts
+  s_f0887fb3b9942c::t_bb6489582f6454 306
+server/internal/handler/webhook_delivery_worker.go
+  s_f0887fb3b9942c::t_ead49d369b2507 313-318
+  s_f0887fb3b9942c::t_364ec6b772dcf7 312,319-320
+server/internal/handler/issue_metadata.go
+  s_f0887fb3b9942c::t_d61b4d5662b162 16,51-53
+packages/views/issues/components/comment-card.tsx
+  s_f0887fb3b9942c::t_49024f52dffa14 126,1123,1610,1612-1622
+  s_f0887fb3b9942c::t_5328a4a6eaf4aa 127,1124,1611
+packages/core/api/schemas.ts
+  s_f0887fb3b9942c::t_bb6489582f6454 2639,3586
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_f0887fb3b9942c::t_2f3fdaa4c98d95 826
+packages/views/issues/components/comment-card-copy-link.test.tsx
+  s_f0887fb3b9942c::t_e2b5063b589073 91,127
+  s_f0887fb3b9942c::t_73f787a7706e15 106,114-126,128-130
+  s_f0887fb3b9942c::t_2890207050e24a 131
+server/internal/handler/pr_auto_complete.go
+  s_f0887fb3b9942c::t_d61b4d5662b162 181-185
+server/internal/service/antcode_task_result.go
+  s_f0887fb3b9942c::t_ecc5c0d1246f9f 1-4,6-44,46-91
+  s_f0887fb3b9942c::t_c06aebd9b88a8a 5,45
+  s_f0887fb3b9942c::t_bb6489582f6454 92-98
+server/internal/daemon/prompt.go
+  s_f0887fb3b9942c::t_c06aebd9b88a8a 331
+  s_f0887fb3b9942c::t_ecc5c0d1246f9f 330,332-333,335
+  s_f0887fb3b9942c::t_2b6dd4cf23ec5e 334
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  s_f0887fb3b9942c::t_bb6489582f6454 4,14-15,22,34,66
+packages/views/autopilots/components/antcode-event-filters.tsx
+  s_f0887fb3b9942c::t_bb6489582f6454 22-23,68,70
+packages/views/locales/zh-Hans/autopilots.json
+  s_f0887fb3b9942c::t_cb5ae9178caa6d 939
+  s_f0887fb3b9942c::t_bb6489582f6454 905-907,940
+packages/core/autopilots/index.ts
+  s_f0887fb3b9942c::t_2f3fdaa4c98d95 41
+  s_f0887fb3b9942c::t_bb6489582f6454 40
+server/internal/service/antcode_task_result_test.go
+  s_f0887fb3b9942c::t_0392d54f37bbe9 1-4,7-59
+  s_f0887fb3b9942c::t_c6f4a59eac09d2 5-6
+server/internal/handler/autopilot_antcode_webhook_test.go
+  s_f0887fb3b9942c::t_c06aebd9b88a8a 56-57,65-66,69
+  s_f0887fb3b9942c::t_9fc68d468fe8bd 13,161
+  s_f0887fb3b9942c::t_729bb5092b29b0 11,119,162-163,212
+server/internal/service/task.go
+  s_f0887fb3b9942c::t_c06aebd9b88a8a 8289
+  s_f0887fb3b9942c::t_ecc5c0d1246f9f 1447-1449,1628-1630,4998-5002,8293-8295
+  s_f0887fb3b9942c::t_d61b4d5662b162 59,366-375,379,384-385,387,1429,1608
+packages/views/locales/en/issues.json
+  s_f0887fb3b9942c::t_49024f52dffa14 2-8
+server/internal/handler/antcode_summary_replay_test.go
+  s_f0887fb3b9942c::t_9df3cef45c6bc9 14,66-70,115,118,120
+  s_f0887fb3b9942c::t_9fc68d468fe8bd 64-65
+  s_f0887fb3b9942c::t_01d0f9588adbc2 16,119
+server/internal/service/autopilot.go
+  s_f0887fb3b9942c::t_303a9a9002aa18 1725
+  s_f0887fb3b9942c::t_0fb7fdd09530c4 1805-1807
+  s_f0887fb3b9942c::t_d61b4d5662b162 346-353,831-835,1463-1465,1620-1622,1633-1635,1681,1684-1689
+  s_f0887fb3b9942c::t_3f5bd8ec07b730 836
+  s_f0887fb3b9942c::t_c06aebd9b88a8a 1623-1632,1646
+  s_f0887fb3b9942c::t_c805e61b9dd073 1713-1720,1740
+  s_f0887fb3b9942c::t_364ec6b772dcf7 304-311
+  s_f0887fb3b9942c::t_5026bc2d303047 1706,1710
+server/pkg/db/queries/agent.sql
+  s_f0887fb3b9942c::t_9c7d958cf3d71e 1166-1171
+  s_f0887fb3b9942c::t_c06aebd9b88a8a 2408,2423,2437,2454,2469,2551,2607,2638
+  s_a8b393840f66b8::t_e956adeb2b546a 695,715,1157-1165,1172-1173
+packages/views/issues/components/inline-comment-run.test.tsx
+  s_f0887fb3b9942c::t_c1e9ab110d894d 524-528
+server/pkg/db/queries/autopilot_antcode.sql
+  s_f0887fb3b9942c::t_7a3cb0823572d7 19
+  s_f0887fb3b9942c::t_2f3fdaa4c98d95 40-41,44,99-102,104,106-118
+  s_f0887fb3b9942c::t_c5eb1252fcca18 89
+  s_f0887fb3b9942c::t_3f5bd8ec07b730 76-78
+  s_f0887fb3b9942c::t_17e5983ab7dea6 90-92
+  s_f0887fb3b9942c::t_ecc5c0d1246f9f 73-74,79-88,93-96,98
+  s_f0887fb3b9942c::t_9c7d958cf3d71e 42-43
+  s_f0887fb3b9942c::t_22cddb2cd9a3a2 20-39,45-72,75,97,103,105
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_f0887fb3b9942c::t_bb6489582f6454 241,956
+server/internal/integrations/antcode/pr_actions_test.go
+  s_f0887fb3b9942c::t_0392d54f37bbe9 1-35
+specs/antcode-event-grouping/SIMPLE-REVIEW.md
+  s_f0887fb3b9942c::t_9df3cef45c6bc9 1-6,8-90
+  s_f0887fb3b9942c::t_5157d6d74e0054 7
+server/internal/daemon/prompt_test.go
+  s_f0887fb3b9942c::t_c1e9ab110d894d 2391-2392,2402
+  s_f0887fb3b9942c::t_0c91b18a93bf96 2393-2401
+apps/docs/content/docs/autopilots.mdx
+  s_f0887fb3b9942c::t_cb5ae9178caa6d 74-100,118
+server/internal/integrations/antcode/automation_event.go
+  s_f0887fb3b9942c::t_d61b4d5662b162 14-23,51-53,56-59,138-140,169-191,195
+  s_f0887fb3b9942c::t_fb726d58784c23 54-55,97-99,137,165-168,192-194,196
+packages/core/autopilots/antcode-config.test.ts
+  s_f0887fb3b9942c::t_c1e9ab110d894d 1-23
+server/pkg/db/queries/comment.sql
+  s_f0887fb3b9942c::t_364ec6b772dcf7 483
+  s_f0887fb3b9942c::t_9c7d958cf3d71e 492-495
+server/internal/handler/autopilot_antcode_pr_test.go
+  s_f0887fb3b9942c::t_5e6b6a64bfc1c0 1-4,6-11,13-102,116-124,141-144,149-163,175,180-271,307-312
+  s_f0887fb3b9942c::t_d789c99c5d27b2 133
+  s_f0887fb3b9942c::t_0c91b18a93bf96 313-323,342,344-349,380-389,391-401,438,464
+  s_f0887fb3b9942c::t_11baa20583801b 5,114-115,125-132,134-136,171,176-179,439-463
+  s_f0887fb3b9942c::t_edc2681684882d 368
+  s_f0887fb3b9942c::t_73f787a7706e15 145-148,165-167
+  s_f0887fb3b9942c::t_d5da6ce763068f 103-113
+  s_f0887fb3b9942c::t_e2b5063b589073 365-367,369-378
+  s_f0887fb3b9942c::t_2e94650bac7217 408-427
+  s_f0887fb3b9942c::t_1b15e18c231fe9 324-341
+  s_f0887fb3b9942c::t_130d893113e69a 174,343,350-364,379,390,402-407,428-437
+  s_f0887fb3b9942c::t_074f508396d27f 12,272-306
+  s_f0887fb3b9942c::t_17e5983ab7dea6 137-140
+  s_f0887fb3b9942c::t_4da2024aab8e54 164
+  s_f0887fb3b9942c::t_e04b1e0f6fca2c 168-170
+  s_f0887fb3b9942c::t_4ab24a55460efd 172-173
+server/internal/daemon/types.go
+  s_f0887fb3b9942c::t_ecc5c0d1246f9f 92
+server/internal/service/autopilot_antcode_filters.go
+  s_f0887fb3b9942c::t_d61b4d5662b162 153-174
+  s_f0887fb3b9942c::t_fb726d58784c23 78,149-152
+  s_f0887fb3b9942c::t_02f042ad0236ae 175
+server/internal/handler/antcode_webhook_test.go
+  s_f0887fb3b9942c::t_0c91b18a93bf96 24,911-918
+packages/views/locales/zh-Hans/issues.json
+  s_f0887fb3b9942c::t_49024f52dffa14 2-8
+packages/core/types/autopilot.ts
+  s_f0887fb3b9942c::t_bb6489582f6454 310
+packages/views/issues/components/inline-comment-run.tsx
+  s_f0887fb3b9942c::t_49024f52dffa14 3-4,95-102
+server/cmd/server/autopilot_quota_reconciler.go
+  s_f0887fb3b9942c::t_58b352baf68308 25-27
+server/migrations/ant_20261111_001_antcode_comment_scope.down.sql
+  s_f0887fb3b9942c::t_5f3f9649a4e0a0 1-7
+server/migrations/ant_20261111_001_antcode_comment_scope.up.sql
+  s_f0887fb3b9942c::t_1c009d178b5078 1-12
+server/pkg/db/generated/comment.sql.go
+  s_f0887fb3b9942c::t_d99f90b6117ae9 239-242,264,309,324
+specs/antcode-event-grouping/EVIDENCE.md
+  s_f0887fb3b9942c::t_446ffe395b36ea 1-206
+specs/antcode-event-grouping/evidence/api-probe-20261028.json
+  s_f0887fb3b9942c::t_faba7dd204a526 1-784
+specs/antcode-event-grouping/evidence/comment-edit-webhook-20261028.json
+  s_f0887fb3b9942c::t_7cc3f8bc51c7da 1-1845
+specs/antcode-event-grouping/evidence/multi-pr-push-20261028.json
+  s_f0887fb3b9942c::t_670c31d1ed12b3 1-432
+specs/antcode-event-grouping/evidence/pr-event-matrix-20261110.json
+  s_f0887fb3b9942c::t_b0e765b3404181 1-242
+specs/antcode-event-grouping/evidence/pr-update-kinds-20261028.json
+  s_f0887fb3b9942c::t_d3ffa81ed393a8 1-406
+specs/antcode-event-grouping/evidence/single-pr-push-20261028.json
+  s_f0887fb3b9942c::t_b72658f4f45093 1-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "93b2dc9baaa3e2c595bed04ae824ae74d5400bc8",
+  "prompts": {},
+  "sessions": {
+    "s_a8b393840f66b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c9f1-8bb8-78f2-9f97-74642a29ebb8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_f0887fb3b9942c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5e-e47d-74f2-aff5-e936521eb479",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

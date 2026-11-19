@@ -1,0 +1,38 @@
+server/cmd/multica/cmd_autopilot_dima_test.go
+  s_1d6a1bc14283a0::t_13e373d298f330 86
+server/internal/handler/autopilot_json_filters_test.go
+  s_1d6a1bc14283a0::t_03f3ad1aa9380b 1-24,27-73
+  s_1d6a1bc14283a0::t_0ae5b1ab2db942 25-26
+apps/docs/content/docs/cli.zh.mdx
+  s_1d6a1bc14283a0::t_4628dc346cbf81 540-547
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  s_1d6a1bc14283a0::t_4628dc346cbf81 3-5
+apps/docs/content/docs/cli.mdx
+  s_1d6a1bc14283a0::t_4628dc346cbf81 569-576
+server/cmd/multica/cmd_autopilot_json_filters_test.go
+  s_1d6a1bc14283a0::t_0ae5b1ab2db942 22,24
+  s_1d6a1bc14283a0::t_13e373d298f330 1-21,23,25-94
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_1d6a1bc14283a0::t_4628dc346cbf81 90,95-103
+  s_1d6a1bc14283a0::t_91101e2e870d2e 104
+server/cmd/multica/cmd_autopilot.go
+  s_1d6a1bc14283a0::t_b44550f8bcc251 201,1067-1070,1072-1073,1108-1110,1112,1140
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_1d6a1bc14283a0::t_4628dc346cbf81 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d6e28bce8d1ed6b56ebedc8f74b56e23308dbdac",
+  "prompts": {},
+  "sessions": {
+    "s_1d6a1bc14283a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a493-993e-7592-9f24-ded14f7f7e89",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

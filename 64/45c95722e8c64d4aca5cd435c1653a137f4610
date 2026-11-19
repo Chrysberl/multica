@@ -1,0 +1,16 @@
+server/internal/antdingtalk/dingtalk/group_card.go
+  h_dd9f7e963c6b73 136,164-165,167-174
+server/internal/antdingtalk/dingtalk/message_observation_test.go
+  h_dd9f7e963c6b73 39-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6445c95722e8c64d4aca5cd435c1653a137f4610",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

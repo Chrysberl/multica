@@ -1,0 +1,70 @@
+scripts/pool-worker-bootstrap.sh
+  s_0bdbb27d9ddf0b::t_d6dbaccbacddb1 140-141
+server/cmd/multica/cmd_worker.go
+  s_0bdbb27d9ddf0b::t_edad824095f253 29,52
+scripts/pool-worker-bootstrap.test.sh
+  s_0bdbb27d9ddf0b::t_d6dbaccbacddb1 57
+server/internal/daemon/repocache/legacy_test.go
+  s_0bdbb27d9ddf0b::t_2fee7087e201f6 1-28
+server/internal/daemon/config.go
+  s_0bdbb27d9ddf0b::t_cb6c560553eee5 116
+server/internal/daemon/repocache/process_lock_unix.go
+  s_0bdbb27d9ddf0b::t_b4d2f9f23cfeb5 1-18
+server/internal/poolab/worker_command.go
+  s_0bdbb27d9ddf0b::t_b50ac39c75f230 47-48
+  s_0bdbb27d9ddf0b::t_edad824095f253 75
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_8611471d74ac91 407-413
+  s_0bdbb27d9ddf0b::t_25641f190ecf23 674
+  s_0bdbb27d9ddf0b::t_1d023449e66c86 582-583,587-590
+server/internal/poolab/worker_command_test.go
+  s_0bdbb27d9ddf0b::t_2fee7087e201f6 47
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_1d023449e66c86 489-490,494-496
+  s_0bdbb27d9ddf0b::t_8611471d74ac91 352-356
+  s_0bdbb27d9ddf0b::t_25641f190ecf23 569
+server/internal/daemon/pool_worker.go
+  s_0bdbb27d9ddf0b::t_039d0be9c6df2e 27,29,74,101-107,157-162
+  s_0bdbb27d9ddf0b::t_edad824095f253 28
+  s_0bdbb27d9ddf0b::t_f8d072cffefab1 55-57
+  s_0bdbb27d9ddf0b::t_82e0e9c3589478 19
+  s_0bdbb27d9ddf0b::t_568d6613ab2591 163-164
+server/internal/daemon/repocache/cache.go
+  s_0bdbb27d9ddf0b::t_3df28529938a02 191-210,408-409,432,509-510,513,528-535,858,866
+  s_0bdbb27d9ddf0b::t_747877000c337c 527,536-544
+server/internal/daemon/repocache/cache_test.go
+  s_0bdbb27d9ddf0b::t_039d0be9c6df2e 188,230,265
+server/internal/daemon/daemon.go
+  s_0bdbb27d9ddf0b::t_edad824095f253 778-782
+server/internal/daemon/repocache/legacy.go
+  s_0bdbb27d9ddf0b::t_4ba4fc8104960c 6,30,32-40
+  s_0bdbb27d9ddf0b::t_827c841db1c063 56-60
+  s_0bdbb27d9ddf0b::t_039d0be9c6df2e 1-5,7-28,42-55,62-65,67-72
+  s_0bdbb27d9ddf0b::t_9c2db641ffb8aa 61
+  s_0bdbb27d9ddf0b::t_dbca2a6da29538 29,31,41,66
+server/internal/daemon/repocache/process_lock_test.go
+  s_0bdbb27d9ddf0b::t_2fee7087e201f6 1-39
+server/internal/daemon/repocache/process_lock.go
+  s_0bdbb27d9ddf0b::t_b4d2f9f23cfeb5 1-30,34-38,43-76
+  s_0bdbb27d9ddf0b::t_2647c6f44c582e 31-33,39-42
+server/internal/daemon/repocache/process_lock_windows.go
+  s_0bdbb27d9ddf0b::t_b4d2f9f23cfeb5 1-18
+server/internal/daemon/gc.go
+  s_0bdbb27d9ddf0b::t_46ec071bc43774 136-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7f354e34e2726475d51823643f0f9327534eed61",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 31,57,171-174,184,188-189,191,203-212
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 30,54,143-145,151,155-156,158,166-170
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 680
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 663
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 143
+server/internal/handler/runtime_pool_capacity.go
+  h_33a1bf155b9880 35
+server/internal/handler/runtime_pool_capacity_test.go
+  h_33a1bf155b9880 18,35-36,38-42,63,66,75-83,90
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_33a1bf155b9880 28,37-38,44-45,49,65,67,252
+server/internal/handler/runtime_pool_shared_binding_test.go
+  h_33a1bf155b9880 1-111
+server/internal/handler/runtime_pool_workspace_test.go
+  h_33a1bf155b9880 44-47,77-80,117
+server/internal/handler/workspace_delete_manifest_test.go
+  h_33a1bf155b9880 130-135
+server/internal/poolab/agents.go
+  h_33a1bf155b9880 11,30,69,79,88,90-91
+server/internal/poolab/agents_test.go
+  h_33a1bf155b9880 11,24,84,92,95,103,105
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 28
+server/internal/service/builtin_skills/multica-platform/references/runtime-pools-source-map.md
+  h_33a1bf155b9880 11
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 166-167,171,297
+server/internal/service/runtime_pool_binding.go
+  h_33a1bf155b9880 5,9,20-23,25-33,42,51,74,81,85,93,100,103
+server/internal/service/runtime_pool_binding_test.go
+  h_33a1bf155b9880 10,26,28,35,40,48,50-61,65-71,76,81-83,85-86,91,98-102,108,111,119,144-145,157
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 28-29,211,215
+server/migrations/ant_20261020_003_runtime_pool_agent_binding.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261020_003_runtime_pool_agent_binding.up.sql
+  h_33a1bf155b9880 1-12
+server/migrations/ant_20261020_004_runtime_pool_agent_binding_unique.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261020_004_runtime_pool_agent_binding_unique.up.sql
+  h_33a1bf155b9880 1
+server/pkg/db/generated/models.go
+  h_33a1bf155b9880 2016-2025
+server/pkg/db/generated/runtime_pool_binding.sql.go
+  h_33a1bf155b9880 15-16,19-20,28-29,33-34,38,46-49,58-60,74,77-79,93-94,98-99,103,111-112,115-116
+server/pkg/db/queries/runtime_pool_binding.sql
+  h_33a1bf155b9880 2,5-7,11-12,15-16,19-20,23-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "207d97ddab1d7c3d9e05c653ab5ffba6b5a0c946",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

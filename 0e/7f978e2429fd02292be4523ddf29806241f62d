@@ -1,0 +1,22 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 177
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 151
+server/internal/poolab/command.go
+  h_33a1bf155b9880 13,26
+server/internal/poolab/command_test.go
+  h_33a1bf155b9880 21
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "0e7f978e2429fd02292be4523ddf29806241f62d",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

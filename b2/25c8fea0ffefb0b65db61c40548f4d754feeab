@@ -1,0 +1,19 @@
+.gitignore
+  s_94d712c2087b59::t_52a9590fb8b7e4 75-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b225c8fea0ffefb0b65db61c40548f4d754feeab",
+  "prompts": {},
+  "sessions": {
+    "s_94d712c2087b59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a15-7cc5-7241-b078-cc3b7042d4c3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

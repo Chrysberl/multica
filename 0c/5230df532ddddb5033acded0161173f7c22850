@@ -1,0 +1,247 @@
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 67-79
+conf/docker/scripts/admin/bin/start.sh
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 235
+packages/views/locales/zh-Hans/runtimes.json
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 624,626-627,629,632,664,681,692,701,705,720-726
+packages/views/editor/code-block-iframe.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 16-17,25,27-28,52-72,75,80
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 17-18,20,68-114
+  s_6e5b1bb2cb9102::t_790b14c4e5185e 115
+server/pkg/db/queries/agent.sql
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 151,158-160
+server/cmd/server/router.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1930,2222,2432
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 20-27,34
+packages/views/locales/en/agents.json
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 260-264,462,465,467-471,549,551,557,559-560,563,565,571-573
+packages/core/global-admins/index.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 5-6
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 49,61
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 70,84-86
+  s_6e5b1bb2cb9102::t_05a1bcab59b08d 87
+apps/docs/content/docs/cli.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 171-187,381
+packages/views/attachments/attachment-preview-page.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1,132,140,159
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 15
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 3,9,13,16-17,19-20,28-33,45-47,49-57,74,76,82,84-85,97-98,100,104-108,112,115-133
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-5,11-30,38,61,69,71-72,78,81,85-179
+server/internal/antdingtalk/dingtalk/replier.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 46-47
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 16,49-50,63,127,186-195,643-644
+  s_6e5b1bb2cb9102::t_bbfb3dc8d5a79b 645
+packages/core/types/index.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 107-109
+apps/docs/content/docs/environment-variables.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 70,84-86
+  s_6e5b1bb2cb9102::t_4954d326f17fa9 87
+packages/core/api/client.test.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 4548-4568
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 3,11-12,16,34,38,53,57,76,79-81,89,94,96,118-175
+server/internal/handler/comment.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 663,669,1504-1506,1850-1853,1995-2002,2119,2185-2190
+server/pkg/db/queries/workspace.sql
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 423-435
+server/internal/service/builtin_skills/multica-platform/references/workspace-directory-source-map.md
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-9
+server/cmd/multica/cmd_issue_test.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 564-565
+packages/views/runtime-pools/pool-quota-fields.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-114
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 17,57,97-100,108,120-228,321
+docs/workflow-skill-source-map.md
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 15
+server/internal/handler/dingtalk_test.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 784-859
+apps/web/app/[workspaceSlug]/layout.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 51-52
+server/internal/handler/global_admin.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 7,12,144-156,287-350
+e2e/iframe-external-link-bridge.spec.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-69
+packages/views/agents/components/agent-detail-inspector.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 26-32,34-43,117,184-204,235-238,283,285-288,348-371,412-427,437,494
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 147-164
+apps/docs/content/docs/cli.zh.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 167-183,352
+packages/core/global-admins/queries.test.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-36
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 229-246
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 15-22
+packages/views/editor/extensions/code-block-view.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 23-24
+server/internal/handler/comment_steer_auto_test.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-274
+server/pkg/db/generated/agent.sql.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 10983-10994,11011,11043
+apps/docs/content/docs/agents.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 25,38
+packages/views/locales/zh-Hans/settings.json
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1965-1970,1998,2004-2006,2040-2042
+server/internal/handler/dingtalk.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 754-755,792-812
+apps/docs/content/docs/issues.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 188-189
+packages/views/agents/components/agent-detail-page.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 46-50,515-547
+  s_6e5b1bb2cb9102::t_016f19bed4e046 548-549
+server/internal/handler/runtime_pool_agent_test.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 572-643
+packages/views/locales/en/settings.json
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1976-1981,2012,2018-2020,2054-2056
+packages/views/locales/zh-Hans/agents.json
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 251-255,452,455,457-461,538,540,546,548-549,552,554,560-562
+packages/views/locales/en/runtimes.json
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 643,645-646,648,651,683,721,740-744
+server/pkg/db/generated/workspace.sql.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 14-31,443-479,483,485-486,488
+  s_6e5b1bb2cb9102::t_acfba8a9ff2479 480-482,484,487,489
+server/internal/handler/agent_owner_transfer_test.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-73
+packages/core/api/client.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 80-81,565,1315-1317,1323-1329
+  s_6e5b1bb2cb9102::t_390c8e6fd5b3b0 1330-1332
+apps/docs/content/docs/runtime-pools.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 25,78,140,148,210,214-223,787-789
+  s_6e5b1bb2cb9102::t_3304e17249fec4 790
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 3-5,13,32-33,39-52,68-70,75-76,78-81,85-89,97,101-102,118-121
+server/internal/antdingtalk/dingtalk/replier_test.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 171,177
+apps/docs/content/docs/agents.zh.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 31,44
+packages/views/agents/components/runtime-routing-execution-fields.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-50
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 27,49,53,78
+server/cmd/multica/cmd_issue.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 709-710,2612-2615,2636-2638,2771
+server/internal/handler/agent.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1930,2167-2187,2201,2205,2211-2213,2245-2257,2276-2279,2426,2631,2768-2783
+  s_6e5b1bb2cb9102::t_5858e3b40a9e9c 2784-2785
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 87,237,317
+server/internal/service/autopilot.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 929-936
+conf/docker/scripts/admin/config/cors.sh
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-2
+apps/docs/content/docs/issues.zh.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 191-192
+packages/views/runtime-pools/pool-scheduling.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 62-64,66-68,70-71,73,133,139
+packages/views/runtime-pools/pool-settings.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 7,21,35,109,126-132,260,270-275,277-278,314-315,318-320,326,336-349
+packages/views/runtime-pools/pool-settings.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 11,50,67-69,72,76-78,82,99,119-122,130-142,171-182,247-249,256,258
+packages/views/editor/code-block-iframe.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-80
+server/cmd/multica/cmd_issue_comment_steer_test.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-211
+packages/views/editor/utils/iframe-external-link-bridge.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-38
+server/cmd/multica/cmd_issue_comment_steer.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-136
+packages/views/editor/attachment-preview-modal.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1,363-364,366,385,410
+packages/core/types/agent.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 860-864
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 350-379
+packages/views/runtime-pools/pool-quota-fields.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-63
+server/internal/service/autopilot_project_notification_test.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-126
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 119,215,287
+packages/views/settings/components/dingtalk-tab.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 65,263-266,605-641
+  s_6e5b1bb2cb9102::t_f2d4b481bc2780 642-643
+packages/views/agents/components/runtime-policy-picker.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 9,14,31,36
+packages/views/settings/components/dingtalk-tab.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 526-528,537,539,551-555,566-567,790,1419,1433,1587,1598
+packages/core/api/schemas.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 3704-3707
+packages/core/types/workspace.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 192-203
+packages/views/agents/components/dynamic-execution-fields.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 150
+server/internal/handler/comment_steer.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-104
+packages/views/runtime-pools/pool-execution-config.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 8,12,15,18-57,61,67,70-83,126,129-134
+packages/core/global-admins/queries.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 3,28-57
+packages/views/agents/components/agent-detail-page.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 173-174,176,178
+packages/core/paths/workspace-resolution.test.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-35
+server/cmd/server/comment_steer_integration_test.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 1-43
+server/internal/handler/global_admin_test.go
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 6,9-10,381-461
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 27-30
+packages/views/runtime-pools/pool-capacity.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 28,33
+packages/core/paths/hooks.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 7,55-56,64-66,71
+packages/views/layout/use-dashboard-guard.ts
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 11,15,49,56-57,61
+packages/views/attachments/attachment-preview-page.tsx
+  s_6e5b1bb2cb9102::t_c2ecedac77a5d0 42,142,146,148-149
+packages/core/api/runtime-pool-schema.ts
+  s_6e5b1bb2cb9102::t_75aad9f3cbe36c 117
+packages/core/api/runtime-pools.test.ts
+  s_6e5b1bb2cb9102::t_b962db4315f9e0 9
+packages/core/properties/pending-writes.test.ts
+  s_6e5b1bb2cb9102::t_864d85c723eef5 11,31
+packages/views/ant-dingtalk/group-configuration.tsx
+  s_6e5b1bb2cb9102::t_74ff92f52cd962 2-3,133,135
+packages/views/chat/components/chat-fab.tsx
+  s_6e5b1bb2cb9102::t_2af3c649565871 2-3,177
+packages/views/common/mika-mark.tsx
+  s_6e5b1bb2cb9102::t_c1c3e9c1316c38 1,15
+packages/views/common/static-asset-src.ts
+  s_6e5b1bb2cb9102::t_0d894470a602d3 1-4
+packages/views/layout/antmultica-mark.tsx
+  s_6e5b1bb2cb9102::t_f2b805016550fc 1,9-10
+packages/views/layout/help-launcher.tsx
+  s_6e5b1bb2cb9102::t_900dc067409408 2-3,101
+packages/views/layout/loading-logo.tsx
+  s_6e5b1bb2cb9102::t_ecb16f3ee87b40 1,10-11
+packages/views/runtimes/components/provider-logo.tsx
+  s_6e5b1bb2cb9102::t_74a25da2922874 1
+packages/views/runtimes/components/runtime-footer-entry.tsx
+  s_6e5b1bb2cb9102::t_0439ee501ff157 2-3,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0c5230df532ddddb5033acded0161173f7c22850",
+  "prompts": {},
+  "sessions": {
+    "s_6e5b1bb2cb9102": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18acf-e57b-78d1-8f67-cfcbf564de8a",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

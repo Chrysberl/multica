@@ -1,0 +1,150 @@
+server/cmd/multica/cmd_issue_checkouts_test.go
+  s_97444412cefe1d::t_38b2c9e9c24424 52-54
+  s_97444412cefe1d::t_4c9b8ee095f2ef 21,63-64
+  s_97444412cefe1d::t_bd3d2aa37694a8 55
+  s_97444412cefe1d::t_1040ce0d61967e 28
+  s_97444412cefe1d::t_b1ed61d0bf987b 1-20,22-27,29-51,56-62,65-69
+server/internal/handler/issue_repo_checkout_test.go
+  s_97444412cefe1d::t_0421335d034134 72-74
+  s_97444412cefe1d::t_38b2c9e9c24424 130-151
+  s_97444412cefe1d::t_bd3d2aa37694a8 7,48-49,51-52
+  s_97444412cefe1d::t_e76e65a5780112 19,119
+  s_97444412cefe1d::t_4c9b8ee095f2ef 80-82,86,89,92,95-98,106
+  s_97444412cefe1d::t_7d003e497042d2 1-6,8-18,20,22-39,53-54,60-71,75-79,83-84,87-88,90-91,99-105,107-118,121-126,173-174
+  s_97444412cefe1d::t_1040ce0d61967e 21,45,50,57,85,93-94,120
+  s_97444412cefe1d::t_23df0d28b1962b 40-44,46-47,55-56,58-59,127-129,152-172
+docs/references/issues-source-map.md
+  s_97444412cefe1d::t_7b75e2914cdba7 66,74-75
+  s_97444412cefe1d::t_9ab9d615585a24 70
+  s_97444412cefe1d::t_4c9b8ee095f2ef 69
+  s_97444412cefe1d::t_43f5a38abb2d9d 63-65,67-68,71-73,76-78
+apps/docs/content/docs/cli.zh.mdx
+  s_97444412cefe1d::t_4c9b8ee095f2ef 398
+  s_97444412cefe1d::t_43f5a38abb2d9d 389-390,392-397,399-401
+  s_97444412cefe1d::t_7b75e2914cdba7 391
+apps/docs/content/docs/cli.mdx
+  s_97444412cefe1d::t_e76e65a5780112 410-411,413-418,420,422
+  s_97444412cefe1d::t_4c9b8ee095f2ef 419
+  s_97444412cefe1d::t_59c541cbebd625 412,421
+server/internal/daemon/repo_checkout_history_test.go
+  s_97444412cefe1d::t_b1ed61d0bf987b 1-29,31-53,55-89
+  s_97444412cefe1d::t_1040ce0d61967e 30,54
+server/internal/daemon/repocache/cache.go
+  s_97444412cefe1d::t_bd3d2aa37694a8 806,821,831-832,834-838
+  s_97444412cefe1d::t_6688727efc84d2 7,769,830,833,1002-1035
+  s_97444412cefe1d::t_6fb007687d7cc9 1036-1037
+server/pkg/db/queries/workspace_delete.sql
+  s_97444412cefe1d::t_3dac88eb445ca1 666-668
+server/cmd/multica/cmd_issue_checkouts.go
+  s_97444412cefe1d::t_f737393179c067 1-26,28-58,60-75,77,79-80
+  s_97444412cefe1d::t_1040ce0d61967e 27,76,78
+  s_97444412cefe1d::t_4c9b8ee095f2ef 59
+server/cmd/multica/cmd_repo_test.go
+  s_97444412cefe1d::t_23df0d28b1962b 851-866,868-870
+  s_97444412cefe1d::t_5381c29698de20 867
+server/pkg/protocol/repo_checkout.go
+  s_97444412cefe1d::t_1040ce0d61967e 6
+  s_97444412cefe1d::t_f737393179c067 7-11
+  s_97444412cefe1d::t_e11a87d105f8f2 1-5,12
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_97444412cefe1d::t_43f5a38abb2d9d 23-25,27-28,31-33,36-38
+  s_97444412cefe1d::t_4c9b8ee095f2ef 29
+  s_97444412cefe1d::t_9ab9d615585a24 30
+  s_97444412cefe1d::t_7b75e2914cdba7 26,34-35
+server/migrations/ant_20261102_001_issue_repo_checkout.up.sql
+  s_97444412cefe1d::t_3dac88eb445ca1 1-13
+server/cmd/migrate/main.go
+  s_97444412cefe1d::t_5468650c0c1b49 175-176
+server/migrations/ant_20261102_002_issue_repo_checkout_id.up.sql
+  s_97444412cefe1d::t_3dac88eb445ca1 1
+server/migrations/ant_20261102_003_issue_repo_checkout_history.down.sql
+  s_97444412cefe1d::t_3dac88eb445ca1 1
+server/migrations/ant_20261102_003_issue_repo_checkout_history.up.sql
+  s_97444412cefe1d::t_3dac88eb445ca1 1
+server/migrations/ant_20261102_004_issue_repo_checkout_head_sha.up.sql
+  s_97444412cefe1d::t_bd3d2aa37694a8 1
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_97444412cefe1d::t_7b75e2914cdba7 34
+  s_97444412cefe1d::t_43f5a38abb2d9d 40
+server/migrations/ant_20261102_001_issue_repo_checkout.down.sql
+  s_97444412cefe1d::t_3dac88eb445ca1 1
+server/pkg/db/generated/workspace_delete.sql.go
+  s_97444412cefe1d::t_c5c2828bb7970b 266-268
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_97444412cefe1d::t_be598c3f4a582e 662
+  s_97444412cefe1d::t_4c9b8ee095f2ef 667,671-672
+  s_97444412cefe1d::t_7b75e2914cdba7 675-681
+  s_97444412cefe1d::t_43f5a38abb2d9d 663-666,668-670,673-674,682-690
+server/cmd/server/router.go
+  s_97444412cefe1d::t_e11a87d105f8f2 2475,2491
+server/migrations/ant_20261102_004_issue_repo_checkout_head_sha.down.sql
+  s_97444412cefe1d::t_bd3d2aa37694a8 1
+server/migrations/ant_20261102_005_issue_repo_checkout_base_sha.up.sql
+  s_97444412cefe1d::t_6688727efc84d2 1
+server/pkg/db/generated/models.go
+  s_97444412cefe1d::t_bd3d2aa37694a8 1512
+  s_97444412cefe1d::t_c5c2828bb7970b 1500-1511,1514-1515
+  s_97444412cefe1d::t_fbc698cfd18b0c 1513
+server/pkg/db/generated/issue_repo_checkout.sql.go
+  s_97444412cefe1d::t_bd3d2aa37694a8 16,49,51
+  s_97444412cefe1d::t_b14299dc2d393b 15,29,43,50,61-76,82,84,97
+  s_97444412cefe1d::t_4c9b8ee095f2ef 77
+  s_97444412cefe1d::t_c5c2828bb7970b 1-14,17-28,30-42,44-48,52-60,78-81,83,85-96,98-107
+server/pkg/db/generated/issue.sql.go
+  s_97444412cefe1d::t_c5c2828bb7970b 517-519
+server/migrations/ant_20261102_005_issue_repo_checkout_base_sha.down.sql
+  s_97444412cefe1d::t_6688727efc84d2 1
+server/migrations/ant_20261102_002_issue_repo_checkout_id.down.sql
+  s_97444412cefe1d::t_3dac88eb445ca1 1
+server/pkg/db/queries/issue_repo_checkout.sql
+  s_97444412cefe1d::t_3dac88eb445ca1 1,4-5,9
+  s_97444412cefe1d::t_bd3d2aa37694a8 3
+  s_97444412cefe1d::t_4c9b8ee095f2ef 10
+  s_97444412cefe1d::t_6688727efc84d2 6-8
+  s_97444412cefe1d::t_1040ce0d61967e 2
+server/internal/handler/issue_repo_checkout.go
+  s_97444412cefe1d::t_6688727efc84d2 81,84-90
+  s_97444412cefe1d::t_1040ce0d61967e 66
+  s_97444412cefe1d::t_e11a87d105f8f2 1-3,9,13-16,78-80,107-109,122
+  s_97444412cefe1d::t_4c9b8ee095f2ef 115,121
+  s_97444412cefe1d::t_bd3d2aa37694a8 4,82-83,91
+  s_97444412cefe1d::t_5468650c0c1b49 21-30,52,60-61,65
+  s_97444412cefe1d::t_f737393179c067 5-8,10-12,17-20,31-51,53-59,62-64,67-77,92-106,110-114,116-120
+server/internal/daemon/health_test.go
+  s_97444412cefe1d::t_4896f5bbc2bd8b 791-794
+server/internal/daemon/repocache/existing_checkout_test.go
+  s_97444412cefe1d::t_78c648b3d941bc 437,439-449,452-455
+  s_97444412cefe1d::t_1040ce0d61967e 74-75,438,450-451
+  s_97444412cefe1d::t_bd3d2aa37694a8 76
+server/cmd/multica/cmd_repo.go
+  s_97444412cefe1d::t_f737393179c067 738-740,748
+server/internal/daemon/repocache/checkout_base_test.go
+  s_97444412cefe1d::t_6c79570bf85307 1-36,44-53
+  s_97444412cefe1d::t_f27e350e6b1257 37-43
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  s_97444412cefe1d::t_43f5a38abb2d9d 124,130-134
+  s_97444412cefe1d::t_7b75e2914cdba7 125-129
+server/internal/daemon/health.go
+  s_97444412cefe1d::t_1040ce0d61967e 564
+  s_97444412cefe1d::t_23df0d28b1962b 10
+  s_97444412cefe1d::t_f737393179c067 19,556-563,565-569,571
+server/pkg/db/queries/issue.sql
+  s_97444412cefe1d::t_3dac88eb445ca1 544-545
+  s_97444412cefe1d::t_7b00177a36a2f7 543
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0c8f6ad32de0f834fd7bb866aef68b8886f524c8",
+  "prompts": {},
+  "sessions": {
+    "s_97444412cefe1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b3a-22dc-7070-9ba8-9b82a02c1da2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

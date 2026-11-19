@@ -1,0 +1,29 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_4fd2b1157368f2::t_2479a51a9e7bb1 33-34
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_4fd2b1157368f2::t_094bc16db277ff 46-47
+server/internal/handler/daemon_test.go
+  s_4fd2b1157368f2::t_068dcfbeb61d99 710-711,3722-3726,3788-3793,3795-3814,3816-3826
+server/internal/handler/issue_wakeup_join_test.go
+  s_4fd2b1157368f2::t_acd2642e1713ca 75-83,96,185-203,205-218
+server/internal/handler/runtime_pool_claim_behavior_test.go
+  s_4fd2b1157368f2::t_a112b809c562a9 1-46
+server/internal/service/runtime_capabilities.go
+  s_4fd2b1157368f2::t_076911aa374d51 128-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2ec26bbb4647fa4066a63b20d390f8bb0ccf86be",
+  "prompts": {},
+  "sessions": {
+    "s_4fd2b1157368f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c893-7467-74c0-bef3-d1d9cd85ae7d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+apps/docs/content/docs/tasks.mdx
+  s_422cf50eee6aea::t_2883204e3a4cb1 131,139,148-149,155-158
+apps/docs/content/docs/tasks.zh.mdx
+  s_422cf50eee6aea::t_865ce042d8ab67 168,176,185-186,192-195
+docs/task-failure-reasons.md
+  s_422cf50eee6aea::t_e7bc959c85cc90 1-119
+packages/core/dashboard/failure-class.test.ts
+  s_422cf50eee6aea::t_ff6718de7f817f 26-27
+packages/core/dashboard/failure-class.ts
+  s_422cf50eee6aea::t_9ac47ba192d962 79-80
+packages/views/agents/components/tabs/task-failure.ts
+  s_422cf50eee6aea::t_176ff484cd6a73 47-48
+packages/views/chat/components/chat-message-list.test.tsx
+  s_422cf50eee6aea::t_4698c18783d605 809-818
+packages/views/chat/components/chat-message-list.tsx
+  s_422cf50eee6aea::t_23997f095ba75a 1008-1010
+packages/views/locales/en/agents.json
+  s_422cf50eee6aea::t_5f05fbb2cc23f6 1178-1179
+packages/views/locales/en/chat.json
+  s_422cf50eee6aea::t_9bb32381aef9d6 60-62
+packages/views/locales/zh-Hans/agents.json
+  s_422cf50eee6aea::t_80baded2f89b16 1157-1158
+packages/views/locales/zh-Hans/chat.json
+  s_422cf50eee6aea::t_babc62f15a41a9 58-60
+server/internal/daemon/daemon.go
+  s_422cf50eee6aea::t_e05b79765aaee6 8028
+server/internal/daemon/environment_prepare_failure_test.go
+  s_422cf50eee6aea::t_0cbbfe666edd8f 23-24
+server/internal/service/unknown_failure_retry_test.go
+  s_422cf50eee6aea::t_b00baf2570c1cd 1-40
+server/pkg/taskfailure/classify.go
+  s_422cf50eee6aea::t_24a8691c451f7d 33-36,47-50,91-93,104-108,117-121,139-141,161-163,173,177-186,194-195,198,200,246,289-290,327,330-338,344-369,491-493,497,635-641
+server/pkg/taskfailure/classify_test.go
+  s_422cf50eee6aea::t_b3d86fd656a14a 307-309,320-322,326-327,401,404,459,462,588,591
+server/pkg/taskfailure/environment_prepare_test.go
+  s_422cf50eee6aea::t_ac8b2d5fd11a97 22-23
+server/pkg/taskfailure/failure.go
+  s_422cf50eee6aea::t_09fe4fd71a0f9f 24-25,33,39-41,52,105-107,109-110,268-275,284,326-327
+server/pkg/taskfailure/unknown_errors_test.go
+  s_422cf50eee6aea::t_e7e91abab787cd 1-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "34e30b52aa26da33b8c0b8769a8f2acd31325a23",
+  "prompts": {},
+  "sessions": {
+    "s_422cf50eee6aea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1814f-de82-7b10-8623-e05ad68be945",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

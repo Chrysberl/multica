@@ -1,0 +1,30 @@
+packages/views/issues/components/issue-detail.test.tsx
+  s_832c6ee712a16a::t_6055cc9da5ce7f 2275-2276,2284,2299,2312,2321,2336-2338,2342,2345-2353,2362,2364
+  s_832c6ee712a16a::t_8889db879e0dbe 2357-2359
+apps/docs/content/docs/issues.mdx
+  s_832c6ee712a16a::t_8b8bd831b52e9a 33
+packages/views/locales/en/issues.json
+  s_832c6ee712a16a::t_8b8bd831b52e9a 386
+packages/views/locales/zh-Hans/issues.json
+  s_832c6ee712a16a::t_8b8bd831b52e9a 380
+apps/docs/content/docs/issues.zh.mdx
+  s_832c6ee712a16a::t_8b8bd831b52e9a 34
+packages/views/issues/components/issue-detail.tsx
+  s_832c6ee712a16a::t_8b8bd831b52e9a 3318-3323,3325-3371,3373-3378,3380,3382-3423
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2457a5466fcab63286d2b63af817ff14162dcbfe",
+  "prompts": {},
+  "sessions": {
+    "s_832c6ee712a16a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a40d-eb2e-7f81-b67d-dc5f447729ad",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

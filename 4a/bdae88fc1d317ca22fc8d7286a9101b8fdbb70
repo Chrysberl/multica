@@ -1,0 +1,177 @@
+apps/docs/content/docs/members-roles.mdx
+  s_e69756f3c1cbfe::t_9dc9204848c6eb 62
+  s_e69756f3c1cbfe::t_3dca7e7641bf39 68-69
+  s_e69756f3c1cbfe::t_765e5e08ee477d 58-61,63-67
+server/internal/handler/workspace_join_request_test.go
+  s_e69756f3c1cbfe::t_eb3a985b952498 1-23,25-53,57-70,74,79,83-85,89-92,96-101,103-104,110-111,115,117,124-126,131-134,138,145-149,178-180,203
+  s_e69756f3c1cbfe::t_238e97523dea62 24,54-56,71-73,75-78,80-82,86-88,93-95,102,105-109,112-114,116,118-123,127-130,135-137,139-144,150-177,181-202
+  s_e69756f3c1cbfe::t_9a9a4ee0c2195f 204-218
+packages/views/locales/en/workspace.json
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 38-49,54-56
+  s_e69756f3c1cbfe::t_f1c4be8f95012b 50,52-53
+  s_e69756f3c1cbfe::t_99230a2b432744 51
+packages/core/package.json
+  s_e69756f3c1cbfe::t_be6a734c1b541c 34
+server/migrations/ant_20261104_001_workspace_join_request.down.sql
+  s_e69756f3c1cbfe::t_07b0625160d0fa 1
+packages/views/workspace/join-request-form.tsx
+  s_e69756f3c1cbfe::t_cac66f654094f1 139-140,144-157
+  s_e69756f3c1cbfe::t_9dc9204848c6eb 141,143,161,165-169,171-174
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 1-6,9-17,19-33,35-39,43,45,48-64,66-67,70-73,75,77-83,86-88,97-100,103-104,106-117,120,126,128,130-136,159,176-178,180-183
+  s_e69756f3c1cbfe::t_be6a734c1b541c 89-90,93-96
+  s_e69756f3c1cbfe::t_ac2a3cb76faff1 41-42,44,46-47,65,74,91,102,119,121-122,138,142,162-164,170
+  s_e69756f3c1cbfe::t_f1c4be8f95012b 7,34,123-125,158
+  s_e69756f3c1cbfe::t_f771c688d4ada3 8,18,40,68-69,76,84-85,92,101,105,118,127,129,137,160,175,179
+packages/views/settings/components/members-tab.tsx
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 3-4,104,429,901,904,913,915,921
+  s_e69756f3c1cbfe::t_126122e989e7e8 914
+packages/views/locales/en/settings.json
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 962-964,2201-2211
+  s_e69756f3c1cbfe::t_d310783dcee363 2212-2214
+server/migrations/ant_20261104_002_join_request_id.up.sql
+  s_e69756f3c1cbfe::t_07b0625160d0fa 1
+server/internal/handler/workspace_labs.go
+  s_e69756f3c1cbfe::t_07b0625160d0fa 13-16,64-66,159
+packages/views/locales/zh-Hans/workspace.json
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 38-49,54-56
+  s_e69756f3c1cbfe::t_f1c4be8f95012b 50,52-53
+  s_e69756f3c1cbfe::t_99230a2b432744 51
+packages/views/workspace/no-access-page.tsx
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 3,21-22,24,63
+server/pkg/db/queries/workspace_join_request.sql
+  s_e69756f3c1cbfe::t_07b0625160d0fa 1-20,23-46
+  s_e69756f3c1cbfe::t_b76ae258c1f967 54-64
+  s_e69756f3c1cbfe::t_ce4d312103c7f1 21-22,47-53
+server/internal/service/builtin_skills/multica-platform/references/workspace-join.md
+  s_e69756f3c1cbfe::t_30d7e0b4d91e40 1-38
+  s_e69756f3c1cbfe::t_99230a2b432744 39-47
+packages/core/api/client.ts
+  s_e69756f3c1cbfe::t_0e3cf29817e6c8 1,3704,3709,3730
+  s_e69756f3c1cbfe::t_ac2a3cb76faff1 3707-3708,3725
+  s_e69756f3c1cbfe::t_f1c4be8f95012b 3714-3720
+  s_e69756f3c1cbfe::t_765e5e08ee477d 3724,3729
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 3702-3703,3705-3706,3710-3713,3726-3728,3731-3733
+  s_e69756f3c1cbfe::t_9a86fff9a23fbc 2,3721-3723,3734
+server/pkg/db/generated/workspace_join_request.sql.go
+  s_e69756f3c1cbfe::t_07b0625160d0fa 1-13,49-52,54-71,74-86,88-112,115-124,126-150,153-185,187-204,207-215,217-234,237-245,247-248,251-259,274-275,278-292,295-300,302-309,317,323,327-330,332,335-345,347-364,367-395,412-442
+  s_e69756f3c1cbfe::t_b76ae258c1f967 14-48,53,72-73,87,113-114,125,151-152,186,205-206,216,235-236,246,260-273,293-294,346,365-366,396-411
+  s_e69756f3c1cbfe::t_466296b25968cc 249-250,276-277,301,310-316,318-322,324-326,331,333-334
+server/migrations/ant_20261104_004_join_request_list.down.sql
+  s_e69756f3c1cbfe::t_07b0625160d0fa 1
+apps/docs/content/docs/members-roles.zh.mdx
+  s_e69756f3c1cbfe::t_99230a2b432744 63
+  s_e69756f3c1cbfe::t_77e947528cd63c 59-62,64-68
+  s_e69756f3c1cbfe::t_3dca7e7641bf39 69-70
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_e69756f3c1cbfe::t_30d7e0b4d91e40 34
+packages/core/api/workspace-join-schema.test.ts
+  s_e69756f3c1cbfe::t_cac66f654094f1 24,40,54,58,74,84-86
+  s_e69756f3c1cbfe::t_ac2a3cb76faff1 61,77
+  s_e69756f3c1cbfe::t_9a9a4ee0c2195f 65
+  s_e69756f3c1cbfe::t_704d2dbbe37064 1-23,25-39,41-53,55-57,59-60,62-64,66-73,75-76,78-83,87-88
+packages/views/workspace/join-request-form.test.tsx
+  s_e69756f3c1cbfe::t_cac66f654094f1 168-169,173,175-179,182-192
+  s_e69756f3c1cbfe::t_d72350d30ee8f4 14-17,19,22-23
+  s_e69756f3c1cbfe::t_a214cee3be1728 1-13,24-27,31-32,38-40,43-46,48-58,60-87,89-98,102-115,117-119,121-124,128-130,132-133,135-144,146-157,159-161,163-164,193
+  s_e69756f3c1cbfe::t_ac2a3cb76faff1 28-30,33-37,41-42,99-101,125,134,145,170-172,174,180-181
+  s_e69756f3c1cbfe::t_9a9a4ee0c2195f 18,165-167
+  s_e69756f3c1cbfe::t_31c2f75a202529 20-21,47,59,88,116,120,126-127,131,158,162
+server/internal/antdingtalk/user_card_test.go
+  s_e69756f3c1cbfe::t_9a9a4ee0c2195f 23-24,29,31-32,35-36,39,42,45-46,50,56-57,62,67,71,74,77,81,85,90-93,95-96,99-100,104,109,111-112,119-121,124-166
+  s_e69756f3c1cbfe::t_8e708ad4c56a54 1-22,25-28,30,33-34,37-38,40-41,43-44,47-49,51-55,58-61,63-66,68-70,72-73,75-76,78-80,82-84,86-89,94,97-98,101-103,105-108,110,113-118,122-123
+packages/core/api/workspace-join-schema.ts
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 1-2,59-60
+  s_e69756f3c1cbfe::t_0e3cf29817e6c8 68-69
+  s_e69756f3c1cbfe::t_ac2a3cb76faff1 3-58,62-67
+  s_e69756f3c1cbfe::t_9006011056a185 61
+server/migrations/ant_20261104_004_join_request_list.up.sql
+  s_e69756f3c1cbfe::t_07b0625160d0fa 1
+server/pkg/db/generated/models.go
+  s_e69756f3c1cbfe::t_07b0625160d0fa 2700,2714-2715
+  s_e69756f3c1cbfe::t_b76ae258c1f967 2701-2713
+packages/views/settings/components/labs-tab.tsx
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 70-76
+  s_e69756f3c1cbfe::t_c34c8721483e18 69
+packages/views/settings/components/join-requests-list.tsx
+  s_e69756f3c1cbfe::t_30db475065058d 32,34,36-38,41-44
+  s_e69756f3c1cbfe::t_ac2a3cb76faff1 48,56-57,102-113
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 1-6,8-17,23-25,27-29,45-47,49,51-53,55,58-60,62,64-78,81-87,89,91-96,122
+  s_e69756f3c1cbfe::t_1805330b802dec 7,18-22,26,30-31,33,35,39-40,50,54,61,63,79-80,88,90,97-101,114-121
+server/pkg/db/queries/workspace_delete.sql
+  s_e69756f3c1cbfe::t_07b0625160d0fa 824-826
+server/internal/antdingtalk/user_card.go
+  s_e69756f3c1cbfe::t_57ae0e2a96b7c6 1-23,26-71,108-110,124-139,143-153,155-183,185-186,188,192-196,202-241
+  s_e69756f3c1cbfe::t_b76ae258c1f967 24-25,72-73,86-88,106-107,121-123,142,154,184
+  s_e69756f3c1cbfe::t_f1c4be8f95012b 74-85,89-105,111-120,187,189-191
+  s_e69756f3c1cbfe::t_be6a734c1b541c 197-201
+  s_e69756f3c1cbfe::t_ff0095a1b20699 140-141
+server/migrations/ant_20261104_002_join_request_id.down.sql
+  s_e69756f3c1cbfe::t_07b0625160d0fa 1
+apps/web/app/[workspaceSlug]/layout.tsx
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 122
+  s_e69756f3c1cbfe::t_602814af619f47 37-41,121
+packages/core/workspace/join-requests.ts
+  s_e69756f3c1cbfe::t_cac66f654094f1 67-68
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 1-3,5-18,20-23,27-28,31,33-37,39-48,50-51,53-61
+  s_e69756f3c1cbfe::t_ac2a3cb76faff1 38
+  s_e69756f3c1cbfe::t_f1c4be8f95012b 62-66,69-70
+  s_e69756f3c1cbfe::t_ba26cc30733517 4,19,24-26,29-30,32,49,52
+docs/workspace-join-requests.md
+  s_e69756f3c1cbfe::t_92df46bdd2521f 86-89,94-100
+  s_e69756f3c1cbfe::t_99230a2b432744 21-31,83-85,93
+  s_e69756f3c1cbfe::t_eaec609289d945 90-92
+  s_e69756f3c1cbfe::t_30d7e0b4d91e40 1-20,32-82
+packages/core/api/schemas.ts
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 3862
+server/cmd/migrate/main.go
+  s_e69756f3c1cbfe::t_238e97523dea62 175-177
+server/internal/service/builtin_skills/multica-platform/references/workspace-join-source-map.md
+  s_e69756f3c1cbfe::t_30d7e0b4d91e40 1-13
+  s_e69756f3c1cbfe::t_99230a2b432744 14-15
+packages/core/types/workspace.ts
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 152
+packages/views/locales/zh-Hans/settings.json
+  s_e69756f3c1cbfe::t_02dc7a4de0b122 957-959,2186-2196
+  s_e69756f3c1cbfe::t_51e410cf967293 2197-2199
+server/migrations/ant_20261104_003_join_request_pending.up.sql
+  s_e69756f3c1cbfe::t_07b0625160d0fa 1
+server/migrations/ant_20261104_003_join_request_pending.down.sql
+  s_e69756f3c1cbfe::t_07b0625160d0fa 1
+server/migrations/ant_20261104_001_workspace_join_request.up.sql
+  s_e69756f3c1cbfe::t_b76ae258c1f967 9-10
+  s_e69756f3c1cbfe::t_07b0625160d0fa 1-8,11-15
+apps/web/app/[workspaceSlug]/layout.test.tsx
+  s_e69756f3c1cbfe::t_602814af619f47 269-277
+  s_e69756f3c1cbfe::t_ffe9e6e9cf5bda 77-78
+packages/views/settings/components/members-tab.test.tsx
+  s_e69756f3c1cbfe::t_602814af619f47 9-11,35,53,87,280-291
+server/internal/handler/workspace_join_request.go
+  s_e69756f3c1cbfe::t_d72350d30ee8f4 250,262,268,271,275,279,285,294,298,301,310,317-318,321-322,325-326,329,332-333,337-338,353,360,364,374,377,381-384,387-388,463,466,472-477,482-483,486-487,490,497-498,501-502,508,511-512,516-517,521-522,525-526,529-530,533-534,540,543-544,553-554,558-559,563-564
+  s_e69756f3c1cbfe::t_f1c4be8f95012b 28-248,252,260,266,277,283,289,293,296,308,312,316,320,324,335,341,354,358,362,366,369,379,386,391,396,398-411,413-415,418,424,428-429,447,449-450,456,469,479-481,485,491,495,524,528,556,561,566
+  s_e69756f3c1cbfe::t_7beb31d31d30af 1-27,249,251,253-259,261,263-265,267,269-270,272-274,276,278,280-282,284,286-288,290-292,295,297,299-300,302-307,309,311,313-315,319,323,327-328,330-331,334,336,339-340,342-352,355-357,359,361,363,365,367-368,370-373,375-376,378,380,385,389-390,392-395,397,412,416-417,419-423,425-427,430-446,448,451-455,457-462,464-465,467-468,470-471,478,484,488-489,492-494,496,499-500,503-507,509-510,513-515,518-520,523,527,531-532,535-539,541-542,545-552,555,557,560,562,565
+server/cmd/server/router.go
+  s_e69756f3c1cbfe::t_f1c4be8f95012b 2041
+  s_e69756f3c1cbfe::t_d6dc383dbca9a9 1901-1902,2039-2040,2042,2104-2105
+server/pkg/db/generated/workspace_delete.sql.go
+  s_e69756f3c1cbfe::t_07b0625160d0fa 78-80
+packages/views/settings/components/labs-tab.test.tsx
+  s_e69756f3c1cbfe::t_602814af619f47 99-105
+server/internal/antdingtalk/testdata/user_card_sdk_wire.json
+  s_e69756f3c1cbfe::t_6d5ea8b69db2f2 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4abdae88fc1d317ca22fc8d7286a9101b8fdbb70",
+  "prompts": {},
+  "sessions": {
+    "s_e69756f3c1cbfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1b4-94a2-7343-9b83-cd06cd8ec422",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

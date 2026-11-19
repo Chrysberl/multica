@@ -1,0 +1,34 @@
+apps/desktop/src/renderer/src/components/workspace-route-layout.test.tsx
+  h_33a1bf155b9880 3,16,23,29-32,105-110,128,149,173-174,183-217
+apps/desktop/src/renderer/src/components/workspace-route-layout.tsx
+  h_33a1bf155b9880 15,76,86,90,92,96-98,198-207
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 78-79
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 74-75
+apps/web/app/[workspaceSlug]/layout.test.tsx
+  h_33a1bf155b9880 2,10,15-16,47-62,137-138,144,154-184
+apps/web/app/[workspaceSlug]/layout.tsx
+  h_33a1bf155b9880 12,52-53,55,59,63,65,118-127
+packages/views/locales/en/workspace.json
+  h_33a1bf155b9880 28-32
+packages/views/locales/zh-Hans/workspace.json
+  h_33a1bf155b9880 28-32
+packages/views/package.json
+  h_33a1bf155b9880 46
+packages/views/workspace/workspace-load-error.test.tsx
+  h_33a1bf155b9880 1-16
+packages/views/workspace/workspace-load-error.tsx
+  h_33a1bf155b9880 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "c6cfa265f42602e655401d93d100dc097eb33d0f",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

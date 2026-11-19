@@ -1,0 +1,63 @@
+packages/views/locales/en/personal.json
+  s_a309811e803e9c::t_4691434e45cb06 44
+  s_a309811e803e9c::t_72910290ab0dc6 99-102
+packages/core/personal/index.ts
+  s_a309811e803e9c::t_72910290ab0dc6 63
+server/migrations/ant_20261108_001_personal_canonical_memory_group_route.up.sql
+  s_a309811e803e9c::t_c6de8258e65c90 1-51
+server/internal/handler/public_account.go
+  s_a309811e803e9c::t_0e95609c19dd0d 471-487
+  s_a309811e803e9c::t_f9f915dfa9aee1 245-249,254-260,272-278,291-305,312,318-322,324,335-341,355-360,381-397,488-489
+  s_a309811e803e9c::t_947eae132f3436 329-330
+server/internal/handler/personal.go
+  s_a309811e803e9c::t_6e3626e6af83d0 75-98,257-258
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_a309811e803e9c::t_a8750bf9ad5f66 22-24,28-30,42,44,48-50
+  s_a309811e803e9c::t_42317e83ba7637 12
+server/migrations/ant_20261108_001_personal_canonical_memory_group_route.down.sql
+  s_a309811e803e9c::t_c6de8258e65c90 1-12
+server/internal/personal/worker.go
+  s_a309811e803e9c::t_bd80fa050abd5d 225-228
+  s_a309811e803e9c::t_3313301d597500 5-6,31-37,61,65-68,141-143,158-224,229-234
+server/internal/personal/service.go
+  s_a309811e803e9c::t_26f170dcbcd7a1 6-7,10-11,24-28,91,97-100,103,107-111,158,213-216,218,226-227,324-325,328-332,337,342-405
+  s_a309811e803e9c::t_211ac8cfaff354 29,219-225
+  s_a309811e803e9c::t_37af3a14bca491 406
+server/internal/personal/service_test.go
+  s_a309811e803e9c::t_8a958b36639899 45,180,209-237
+docs/specs/personal-agent-canonical-session.md
+  s_a309811e803e9c::t_470956645dd826 1-81
+server/pkg/db/generated/models.go
+  s_a309811e803e9c::t_a0573018228de4 571-572,1969-1980,2039
+packages/views/locales/zh-Hans/personal.json
+  s_a309811e803e9c::t_4691434e45cb06 44
+  s_a309811e803e9c::t_72910290ab0dc6 99-102
+packages/views/personal/public-account-settings.tsx
+  s_a309811e803e9c::t_72910290ab0dc6 14,28,30-32
+apps/docs/content/docs/personal-assistant.mdx
+  s_a309811e803e9c::t_a8750bf9ad5f66 22-24,28-30,42,44,48-50
+  s_a309811e803e9c::t_42317e83ba7637 12
+server/pkg/db/generated/personal.sql.go
+  s_a309811e803e9c::t_a0573018228de4 15,37-69,118-143,208,229,235,261-262,370-403,531,553,566,591-592,773-812,814
+  s_a309811e803e9c::t_92f385006b4e25 813
+server/pkg/db/queries/personal.sql
+  s_a309811e803e9c::t_c6de8258e65c90 31-37,45-59
+server/internal/personal/worker_test.go
+  s_a309811e803e9c::t_9452dcba6f48c1 31-35,58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cc0cd9a7ca0f2636af7d910d940c51f88d5c799a",
+  "prompts": {},
+  "sessions": {
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

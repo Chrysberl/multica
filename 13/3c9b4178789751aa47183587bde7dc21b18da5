@@ -1,0 +1,156 @@
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_8052c4d426f3a4 157-158,162-163
+server/pkg/agent/claude.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1234-1236
+server/internal/daemon/repocache/checkout_base_test.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-67
+packages/views/issues/components/issue-timeline-view.test.tsx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 106-225,251,346,350-352,665-668,675,731-749,769,823-824,843-844,885-886
+server/pkg/db/queries/workspace_delete.sql
+  s_2328bb477f0aa2::t_8052c4d426f3a4 666-668
+packages/views/issues/components/execution-log-section.tsx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 55,181,183,196-197,199-201,765,772,789
+server/internal/handler/issue_repo_checkout.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-122
+server/internal/daemon/health.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 10,19,556-568
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  s_2328bb477f0aa2::t_8052c4d426f3a4 122-137
+.aci/cli-release-test.yml
+  s_2328bb477f0aa2::t_8052c4d426f3a4 21
+server/internal/daemon/health_test.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 791-794
+apps/docs/content/docs/squads.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 341,345
+docs/upstream-sync.md
+  s_2328bb477f0aa2::t_8052c4d426f3a4 58-75
+server/internal/handler/agent.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 2465-2471
+apps/docs/content/docs/environment-variables.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 85
+apps/docs/content/docs/agents.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 41-42
+packages/views/issues/components/issue-runs-dialog.tsx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 4-5,222,339,342-345,349-354,433-443,458-459,484,491,496,509,529,560,589,607,782-787,820,843-845,866-871,976-987
+server/internal/handler/issue_repo_checkout_test.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-174
+server/cmd/multica/cmd_agent_routing_test.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-128
+scripts/release-cli-aci.test.sh
+  s_2328bb477f0aa2::t_8052c4d426f3a4 30-50
+server/internal/daemon/repocache/existing_checkout_test.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 74-76,437-454
+  s_2328bb477f0aa2::t_e85dbbf3aee63d 455
+conf/docker/scripts/admin/config/cors.sh
+  s_2328bb477f0aa2::t_8052c4d426f3a4 2
+server/internal/daemon/repocache/checkout_ref_test.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-52
+server/pkg/db/generated/issue.sql.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 517-519
+server/pkg/db/generated/issue_repo_checkout.sql.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-107
+CLI_RELEASE.md
+  s_2328bb477f0aa2::t_16e4de8311d990 408
+apps/docs/content/docs/agents.zh.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 47-48
+server/migrations/ant_20261102_003_issue_repo_checkout_history.up.sql
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_2328bb477f0aa2::t_8052c4d426f3a4 662-697
+server/cmd/multica/cmd_issue_checkout_records.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-80
+apps/docs/content/docs/cli.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 410-424
+apps/docs/content/docs/issues.zh.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 195,197,199,201,203
+server/internal/handler/runtime_dynamic_settings_test.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-87
+server/migrations/ant_20261102_001_issue_repo_checkout.up.sql
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-14
+server/internal/daemon/repocache/cache.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 7,769-772,807,822,831-840,896-902,1011-1044
+  s_2328bb477f0aa2::t_f41503bbac3b6c 1045-1046
+packages/views/issues/components/execution-log-section.test.tsx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 526,555,559,564,567-569,574,576-578,588,594,629,646
+server/migrations/ant_20261102_003_issue_repo_checkout_history.down.sql
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1
+server/migrations/ant_20261102_002_issue_repo_checkout_id.up.sql
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1
+.aci/cli-release-formal.yml
+  s_2328bb477f0aa2::t_8052c4d426f3a4 24,142
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_2328bb477f0aa2::t_8052c4d426f3a4 23-35
+.aci/base-images.yml
+  s_2328bb477f0aa2::t_8052c4d426f3a4 35
+packages/views/issues/components/issue-runs-dialog.test.tsx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 255-266
+packages/views/locales/en/issues.json
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1104-1105,1111,1254-1255
+server/pkg/protocol/repo_checkout.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-12
+server/migrations/ant_20261102_001_issue_repo_checkout.down.sql
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1
+server/migrations/ant_20261102_002_issue_repo_checkout_id.down.sql
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1
+server/cmd/multica/cmd_issue_checkout_records_test.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-76
+apps/docs/content/docs/cli.zh.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 389-403
+scripts/bootstrap-cli-release-tools.sh
+  s_2328bb477f0aa2::t_8052c4d426f3a4 5-6
+apps/docs/content/docs/agents-create.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 260-269
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 85
+server/pkg/db/generated/workspace_delete.sql.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 266-268
+server/cmd/multica/cmd_agent.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 196,796-802,832-848
+server/pkg/agent/claude_alignment_test.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 132-160
+apps/docs/content/docs/issues.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 240,242,244,246,248
+docs/references/issues-source-map.md
+  s_2328bb477f0aa2::t_8052c4d426f3a4 63-75
+apps/docs/content/docs/agents-create.zh.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 258-267
+server/internal/daemon/repo_checkout_history_test.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-172
+apps/docs/content/docs/squads.zh.mdx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 335,339
+packages/views/issues/components/issue-timeline-view.tsx
+  s_2328bb477f0aa2::t_8052c4d426f3a4 10,23,52-57,161-164,170-172,181-183,188-192,198-199,417-452,471,473,476,480-491,495,512,517-528,531,546,557,635-670,680,686,696,698-708,723,741,745,763,883,904,938,995-998,1033,1053-1059,1061,1213,1249,1258,1266-1267,1272,1274-1275,1278,1300-1301,1309,1320,1325,1530,1592,1620,1667-1684,1724,1786-1795
+server/cmd/migrate/main.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 175-176
+packages/views/locales/zh-Hans/issues.json
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1062-1063,1069,1210-1211
+server/pkg/db/queries/issue_repo_checkout.sql
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1-10
+server/cmd/server/router.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 2475,2491
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_2328bb477f0aa2::t_8052c4d426f3a4 34,40
+server/pkg/db/generated/models.go
+  s_2328bb477f0aa2::t_8052c4d426f3a4 1500-1514
+conf/docker/Dockerfile.cli-release-runner
+  s_2328bb477f0aa2::t_8052c4d426f3a4 7,22
+server/pkg/db/queries/issue.sql
+  s_2328bb477f0aa2::t_8052c4d426f3a4 544-545
+  s_2328bb477f0aa2::t_b28487f3f7ef57 543
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "133c9b4178789751aa47183587bde7dc21b18da5",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

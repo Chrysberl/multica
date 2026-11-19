@@ -1,0 +1,66 @@
+server/internal/service/workflow_v2_context.go
+  s_1aec35ee9f7d6d::t_7921f80c3b0cb4 136-139,141-144
+  s_1aec35ee9f7d6d::t_7e8f7342ea7320 34-35,46-53,56-61,64-65,69,71-72,81-84,133-135,140,145-149,308,319-320,326
+  s_1aec35ee9f7d6d::t_ba6060e95158fb 54-55,62-63,66-68,70,73-80
+packages/views/workflows/components/workflow-editor.test.tsx
+  s_1aec35ee9f7d6d::t_26fcb146bb3cfc 115
+server/internal/service/workflow_def_test.go
+  s_1aec35ee9f7d6d::t_26fcb146bb3cfc 735,737
+  s_1aec35ee9f7d6d::t_6e959f906d59ea 444-472
+server/pkg/db/queries/workflow_run.sql
+  s_1aec35ee9f7d6d::t_36c90b972134bd 9,12
+  s_1aec35ee9f7d6d::t_52bc622ed4d3a5 18-19
+server/internal/service/builtin_skills/multica-squads/SKILL.md
+  s_1aec35ee9f7d6d::t_1e5336586f7680 247-248
+server/internal/service/builtin_skills/multica-workflows/references/workflow-source-map.md
+  s_1aec35ee9f7d6d::t_1e5336586f7680 8
+server/internal/service/workflow_v2_execute_test.go
+  s_1aec35ee9f7d6d::t_599933b1844057 132-171,175-183
+  s_1aec35ee9f7d6d::t_7a44f512ae131c 172-174
+apps/docs/content/docs/squads.zh.mdx
+  s_1aec35ee9f7d6d::t_640d4a77dbd222 180
+  s_1aec35ee9f7d6d::t_ac1720635e376b 132,181-196
+apps/docs/content/docs/squads.mdx
+  s_1aec35ee9f7d6d::t_640d4a77dbd222 180
+  s_1aec35ee9f7d6d::t_ac1720635e376b 132,181-196
+server/internal/service/builtin_skills/multica-squads/references/squad-source-map.md
+  s_1aec35ee9f7d6d::t_ff1b1f61b1696c 221-223
+packages/core/workflows/source.test.ts
+  s_1aec35ee9f7d6d::t_26fcb146bb3cfc 70
+docs/workflow-design-philosophy.md
+  s_1aec35ee9f7d6d::t_26fcb146bb3cfc 154-157
+server/internal/service/workflow_v2_execute.go
+  s_1aec35ee9f7d6d::t_d87ba5dd49b058 15,54,109-114,120-121,145,254-264,294
+  s_1aec35ee9f7d6d::t_8499c52e25a6c9 115-119,266-268,272-273,276
+  s_1aec35ee9f7d6d::t_47de80979dc50b 265,269-271,274-275,277-279,285-293,295-298
+server/internal/service/workflow_source_convert.go
+  s_1aec35ee9f7d6d::t_8499c52e25a6c9 74-98
+server/internal/service/workflow_def.go
+  s_1aec35ee9f7d6d::t_885d838a1df443 50,60-101,606-629,1028-1031,1040,1049,1054-1059
+  s_1aec35ee9f7d6d::t_cca05799d80acc 47-49
+server/internal/service/workflow_v2_context_test.go
+  s_1aec35ee9f7d6d::t_9e573ac8598a03 79,86-102
+  s_1aec35ee9f7d6d::t_7a44f512ae131c 103-107
+  s_1aec35ee9f7d6d::t_c4fbe542ed03af 108-109
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_1aec35ee9f7d6d::t_640d4a77dbd222 279-280
+  s_1aec35ee9f7d6d::t_1e5336586f7680 272-278,281,283-284
+server/pkg/db/generated/workflow_run.sql.go
+  s_1aec35ee9f7d6d::t_48da18c7602381 302,308-311,317-331,334,345-346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "4c03bdfd010dfc40f0edae2fee60abcd235625df",
+  "prompts": {},
+  "sessions": {
+    "s_1aec35ee9f7d6d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0cc30-514c-77a1-9e7c-0bae334be4a8",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    }
+  }
+}

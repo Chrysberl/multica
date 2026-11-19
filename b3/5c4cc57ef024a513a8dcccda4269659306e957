@@ -1,0 +1,16 @@
+.aci/runtime-pool-test-start.sh
+  h_33a1bf155b9880 1-10
+.aci/runtime-pool-test.Dockerfile
+  h_33a1bf155b9880 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "b35c4cc57ef024a513a8dcccda4269659306e957",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

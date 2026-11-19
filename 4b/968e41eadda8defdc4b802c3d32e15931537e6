@@ -1,0 +1,85 @@
+docs/workspace-join-requests.md
+  s_e69756f3c1cbfe::t_33d22c0058b59f 44,46-55,57-72,99
+server/third_party/antoneid-go/constants/constants.go
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-39
+server/third_party/antoneid-go/types/idp.go
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-27
+server/third_party/antoneid-go/types/jwt.go
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-24
+server/third_party/antoneid-go/go.mod
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-15
+server/third_party/antoneid-go/helper/utils.go
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-84
+Dockerfile
+  s_e69756f3c1cbfe::t_a77deda2402cb4 10
+server/internal/handler/workspace_join_request.go
+  s_e69756f3c1cbfe::t_aade048e2affc8 442,502-504,508-510,514-538,576
+  s_e69756f3c1cbfe::t_f05507e238ff4b 7
+server/third_party/antoneid-go/.aci.yml
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-35
+server/internal/antdingtalk/callback_test.go
+  s_e69756f3c1cbfe::t_9d2ec278dc30cd 1-30
+server/third_party/antoneid-go/README.md
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-9
+apps/docs/content/docs/members-roles.mdx
+  s_e69756f3c1cbfe::t_33d22c0058b59f 68
+server/third_party/antoneid-go/context_holder.go
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-201
+server/internal/handler/workspace_join_request_test.go
+  s_e69756f3c1cbfe::t_f9b02c001f23ce 379,383,403-404
+  s_e69756f3c1cbfe::t_f05507e238ff4b 6,20,44-52,167,172,335,343-378,380-382,384-402
+  s_e69756f3c1cbfe::t_78eea8d48dd091 188-189,298-310
+server/third_party/antoneid-go/.gitignore
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-5
+server/third_party/antoneid-go/antoneid.go
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-337
+server/internal/antdingtalk/callback.go
+  s_e69756f3c1cbfe::t_bb25acfc8f8b45 1-30
+server/third_party/antoneid-go/helper/spiffe.go
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-239
+conf/docker/Dockerfile.base-go
+  s_e69756f3c1cbfe::t_9d2ec278dc30cd 17
+server/third_party/antoneid-go/types/subject.go
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-48
+server/go.mod
+  s_e69756f3c1cbfe::t_78eea8d48dd091 77
+  s_e69756f3c1cbfe::t_a77deda2402cb4 87-88
+  s_e69756f3c1cbfe::t_5154cb7041084d 34
+server/third_party/antoneid-go/identity_context.go
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-306
+server/third_party/antoneid-go/client/client.go
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-497
+server/internal/service/builtin_skills/multica-platform/references/workspace-join.md
+  s_e69756f3c1cbfe::t_33d22c0058b59f 38-40
+server/third_party/antoneid-go/helper/jwt.go
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-282
+conf/docker/Dockerfile
+  s_e69756f3c1cbfe::t_a77deda2402cb4 16
+server/internal/service/builtin_skills/multica-platform/references/workspace-join-source-map.md
+  s_e69756f3c1cbfe::t_78eea8d48dd091 4
+  s_e69756f3c1cbfe::t_33d22c0058b59f 3,5,15-18
+apps/docs/content/docs/members-roles.zh.mdx
+  s_e69756f3c1cbfe::t_33d22c0058b59f 69
+server/third_party/antoneid-go/LEGAL.md
+  s_e69756f3c1cbfe::t_a77deda2402cb4 1-7
+server/go.sum
+  s_e69756f3c1cbfe::t_46e30b807f663f 195-196
+server/third_party/antoneid-go/go.sum
+  s_e69756f3c1cbfe::t_8d9aae242b06c5 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4b968e41eadda8defdc4b802c3d32e15931537e6",
+  "prompts": {},
+  "sessions": {
+    "s_e69756f3c1cbfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1b4-94a2-7343-9b83-cd06cd8ec422",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

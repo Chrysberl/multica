@@ -1,0 +1,32 @@
+server/internal/service/workflow_v2_signal.go
+  s_b00b641ca4de70::t_3eb685f0fca766 762-777
+server/cmd/multica/cmd_issue_comment_outcomes_test.go
+  s_b00b641ca4de70::t_e9ecd6f9014d50 1-46
+server/internal/service/workflow_v2_task_failure.go
+  s_b00b641ca4de70::t_76bc233c37c74a 24-31,34-50
+  s_b00b641ca4de70::t_fa4dbce7af1527 32-33
+server/internal/cli/errors_test.go
+  s_b00b641ca4de70::t_8abfc932c271b0 705-761
+server/cmd/multica/cmd_issue.go
+  s_b00b641ca4de70::t_2bba98106e6727 2923,2937-2942,2944-2946,2949
+  s_b00b641ca4de70::t_0097e4d496d049 2902
+server/internal/cli/errors.go
+  s_b00b641ca4de70::t_dc51217dcc6540 567-576,586-609
+  s_b00b641ca4de70::t_c4dc6c225f27cc 610
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "22c02d1869640fe6e64d32b567d952f00de50eee",
+  "prompts": {},
+  "sessions": {
+    "s_b00b641ca4de70": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1ed5d-9a1f-76c2-808d-05be432c097d",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

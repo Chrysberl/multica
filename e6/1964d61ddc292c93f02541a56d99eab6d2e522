@@ -1,0 +1,40 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 61-62,136-137
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 24-25,37,47
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  h_33a1bf155b9880 1-41
+packages/views/agents/create/pool-runtime-fields.tsx
+  h_33a1bf155b9880 8,26-29
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 503,505-506
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 637,662
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 1998-1999
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 492,494-495
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 620,645
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 1984-1985
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 40-41
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_33a1bf155b9880 42,64
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 102-104,109
+packages/views/runtime-pools/pool-settings.tsx
+  h_33a1bf155b9880 99,112,118-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e61964d61ddc292c93f02541a56d99eab6d2e522",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

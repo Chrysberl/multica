@@ -1,0 +1,46 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 310,318-331
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 313,321-334
+docs/workflow-design-philosophy.md
+  h_736e25de75185c 269-272
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 11
+server/internal/handler/comment.go
+  h_736e25de75185c 1730-1746,1749,2007-2008
+server/internal/handler/comment_workflow_new_session.go
+  h_736e25de75185c 1-42
+server/internal/handler/daemon.go
+  h_736e25de75185c 3145,3148,3157,3180
+server/internal/handler/workflow_new_session_test.go
+  h_736e25de75185c 1-314
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_736e25de75185c 13
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  h_736e25de75185c 133-142
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_736e25de75185c 37-43
+server/internal/service/task_workflow_v2.go
+  h_736e25de75185c 37-38,57-61,283-286,288-292,298,335-339
+server/internal/service/workflow_v2_new_session.go
+  h_736e25de75185c 1-288
+server/pkg/db/generated/agent.sql.go
+  h_736e25de75185c 4956-4974,5302-5303,5323,5331-5336,5741-5778,10786-10867
+server/pkg/db/queries/agent.sql
+  h_736e25de75185c 1580-1598,1679-1680,3453-3480
+specs/multica-ad-442/PRODUCT.md
+  h_736e25de75185c 1-12
+specs/multica-ad-442/TECH.md
+  h_736e25de75185c 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "91101dbdf4764485114f0a908e3220c769b6e9eb",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 500
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 505
+server/internal/service/autopilot_issue_event.go
+  h_d9dee50117b31f 332-333
+server/internal/service/autopilot_issue_event_test.go
+  h_d9dee50117b31f 640-691
+server/migrations/ant_20261022_001_autopilot_issue_event_pause_fence.down.sql
+  h_d9dee50117b31f 1-12
+server/migrations/ant_20261022_001_autopilot_issue_event_pause_fence.up.sql
+  h_d9dee50117b31f 1-25
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 465,539,1169,1202,1208,1256,1262,1270-1296,1333,1359,1386-1412,1457,1674,1717,2183,2223,2364,2406,2416,2458,3004,3066
+server/pkg/db/generated/autopilot_antcode.sql.go
+  h_d9dee50117b31f 15,55
+server/pkg/db/generated/autopilot_counted.sql.go
+  h_d9dee50117b31f 48,80,147,199,255,287,294,338
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  h_d9dee50117b31f 191,229
+server/pkg/db/generated/autopilot_once.sql.go
+  h_d9dee50117b31f 35,67,206,253,266,298,313,347,363,401
+server/pkg/db/generated/models.go
+  h_d9dee50117b31f 725-732
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "779c310cd99c1a3065bec50975a7a3007874104f",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

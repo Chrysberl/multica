@@ -1,0 +1,94 @@
+packages/views/agents/create/runtime-choice-list.tsx
+  s_8ebb69de74a6a8::t_2564ce1ea76144 127,144,148
+  s_8ebb69de74a6a8::t_ab61554a128f80 5,125-126,128-143,145-147,149-155,535-536,564,608,770
+packages/views/agents/create/use-manual-draft-sync.test.tsx
+  s_8ebb69de74a6a8::t_ba4c12d88c7f3b 38-64
+packages/views/agents/create/manual-create-agent-page.tsx
+  s_8ebb69de74a6a8::t_a1d9cd93cecedc 53,58,129-139,262
+  s_8ebb69de74a6a8::t_999ca27be406d5 10,67,114,144-145
+  s_8ebb69de74a6a8::t_b9cb0b521c35dd 13-14,51-52
+packages/views/agents/create/use-manual-draft-sync.ts
+  s_8ebb69de74a6a8::t_999ca27be406d5 11,47,49,64,70
+  s_8ebb69de74a6a8::t_cc7b5975b1802d 63
+packages/views/agents/create/choose-runtime-page.test.tsx
+  s_8ebb69de74a6a8::t_ebf404d92e637f 40,58-65
+  s_8ebb69de74a6a8::t_7c6c97b5a3696c 32
+  s_8ebb69de74a6a8::t_acb97a3217480a 9,33-39,148-152,154-157,159-160,162
+  s_8ebb69de74a6a8::t_22c888289aa71a 2-8,10-31,41-45,47-52,54-56,66-72,75-83,85-89,163-170,172
+  s_8ebb69de74a6a8::t_f3db1b442b5744 46,91-95,97-105,108,111,113-120,122
+  s_8ebb69de74a6a8::t_93f0df96d31242 125-147
+  s_8ebb69de74a6a8::t_e55012f69f5098 1,53,57,73-74,84,90,96,106-107,109-110,112,121,123-124,153,158,161,171
+packages/views/agents/create/use-create-agent-form.ts
+  s_8ebb69de74a6a8::t_42ae1bab1a804d 183
+  s_8ebb69de74a6a8::t_999ca27be406d5 14,63,132,144-146,153-156
+  s_8ebb69de74a6a8::t_cc7b5975b1802d 6,135,137-143,152
+  s_8ebb69de74a6a8::t_fb60ecdfb3fd41 134
+packages/views/agents/create/agent-configuration-panel.tsx
+  s_8ebb69de74a6a8::t_999ca27be406d5 9,245-246
+  s_8ebb69de74a6a8::t_a1d9cd93cecedc 261,272
+apps/docs/content/docs/agents-create.mdx
+  s_8ebb69de74a6a8::t_2c44c055f5264b 37
+  s_8ebb69de74a6a8::t_40b52ee135cc84 42
+  s_8ebb69de74a6a8::t_6d1ab53f43742e 47,60
+packages/views/agents/create/use-create-agent-submit.test.tsx
+  s_8ebb69de74a6a8::t_65ce6396b23d11 232
+packages/views/agents/create/use-create-agent-form.test.tsx
+  s_8ebb69de74a6a8::t_ff1d8063a9f00e 111-126
+  s_8ebb69de74a6a8::t_ba4c12d88c7f3b 96-110
+packages/views/agents/create/choose-runtime-page.tsx
+  s_8ebb69de74a6a8::t_5abf89b1e7ce39 5,10,83,86,354,357,360-364
+  s_8ebb69de74a6a8::t_3485f6b1ed80be 82
+  s_8ebb69de74a6a8::t_bebc29e5e24ba9 28,34,122-130,307-320,355-356,359,367-374,380
+  s_8ebb69de74a6a8::t_ba91eb7df90ba0 4,31,284-285,290-291,293,296-301,358,365-366,375-379
+  s_8ebb69de74a6a8::t_c4d738b263bf25 8-9,68-69,81,84-85,87-88,206-207,216-221,337
+  s_8ebb69de74a6a8::t_b10ea16854dbbd 381
+packages/views/locales/en/agents.json
+  s_8ebb69de74a6a8::t_6d1ab53f43742e 480-481
+  s_8ebb69de74a6a8::t_39c1012215c037 523
+  s_8ebb69de74a6a8::t_2c44c055f5264b 488-489
+  s_8ebb69de74a6a8::t_0f0e89f7be7505 524
+  s_8ebb69de74a6a8::t_960271f8d703b4 485
+packages/views/locales/zh-Hans/agents.json
+  s_8ebb69de74a6a8::t_39c1012215c037 510
+  s_8ebb69de74a6a8::t_0f0e89f7be7505 511
+  s_8ebb69de74a6a8::t_6d1ab53f43742e 470-471
+  s_8ebb69de74a6a8::t_960271f8d703b4 475
+  s_8ebb69de74a6a8::t_2c44c055f5264b 478-479
+packages/core/agents/draft.ts
+  s_8ebb69de74a6a8::t_999ca27be406d5 100-111
+packages/views/agents/create/squad-param.ts
+  s_8ebb69de74a6a8::t_c4d738b263bf25 16,21
+apps/docs/content/docs/agents-create.zh.mdx
+  s_8ebb69de74a6a8::t_6d1ab53f43742e 47,60
+  s_8ebb69de74a6a8::t_2c44c055f5264b 37
+  s_8ebb69de74a6a8::t_40b52ee135cc84 42
+packages/views/agents/create/agent-created-page.tsx
+  s_8ebb69de74a6a8::t_42ae1bab1a804d 10-11,38-45,83-85
+packages/views/agents/create/manual-create-agent-page.test.tsx
+  s_8ebb69de74a6a8::t_b9cb0b521c35dd 9,91,105,109-114
+  s_8ebb69de74a6a8::t_56594383d3c9a0 4,7-8,19,64-67,115-139
+  s_8ebb69de74a6a8::t_ba4c12d88c7f3b 104,106-108,140-141
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  s_8ebb69de74a6a8::t_5c3409e401810b 116,118-124
+  s_8ebb69de74a6a8::t_65ce6396b23d11 144,151,162,171,184,191
+  s_8ebb69de74a6a8::t_ebf404d92e637f 117
+  s_8ebb69de74a6a8::t_44283947fd627e 125-126
+packages/views/agents/create/agent-created-page.test.tsx
+  s_8ebb69de74a6a8::t_b0cd2a66317624 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1178e44d7fe8c512a027965252ba858bd584322d",
+  "prompts": {},
+  "sessions": {
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

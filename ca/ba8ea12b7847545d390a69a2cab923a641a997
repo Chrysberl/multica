@@ -1,0 +1,21 @@
+docs/ui-design-contract.md
+  s_e304e5bf3b1ae0::t_e994a37509678f 3-4
+packages/views/runtimes/components/runtimes-page.tsx
+  s_e304e5bf3b1ae0::t_e994a37509678f 532-533,539
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "caba8ea12b7847545d390a69a2cab923a641a997",
+  "prompts": {},
+  "sessions": {
+    "s_e304e5bf3b1ae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec8f-dbd9-7cb3-b22f-5198d48eaeaa",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

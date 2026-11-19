@@ -1,0 +1,26 @@
+server/internal/handler/market_personal_squad.go
+  s_f5990153f650b8::t_9aeebcb301b00c 400,512,517,521,527
+server/internal/handler/market_personal_squad_atc_test.go
+  s_f5990153f650b8::t_9aeebcb301b00c 71,73,121-122
+  s_f5990153f650b8::t_fb2769d4959a24 123
+apps/docs/content/docs/squads.mdx
+  s_f5990153f650b8::t_61f44cdc90c611 115-116
+apps/docs/content/docs/squads.zh.mdx
+  s_f5990153f650b8::t_a09b4939fb9ad4 117-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "18af879ab276cadaa01c059664f250ea6e75fac4",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

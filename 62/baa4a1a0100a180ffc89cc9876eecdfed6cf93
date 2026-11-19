@@ -1,0 +1,23 @@
+apps/docs/content/docs/autopilots.zh.mdx
+  s_f0887fb3b9942c::t_7054a0e5fa5b76 125
+server/internal/service/autopilot_antcode_pr.go
+  s_f0887fb3b9942c::t_4a7bf42e03e03c 337
+apps/docs/content/docs/autopilots.mdx
+  s_f0887fb3b9942c::t_7054a0e5fa5b76 86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "62baa4a1a0100a180ffc89cc9876eecdfed6cf93",
+  "prompts": {},
+  "sessions": {
+    "s_f0887fb3b9942c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5e-e47d-74f2-aff5-e936521eb479",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
