@@ -1,0 +1,21 @@
+server/internal/daemon/repocache/legacy.go
+  s_0bdbb27d9ddf0b::t_52536f0f961790 43-47,75
+server/internal/daemon/repocache/legacy_test.go
+  s_0bdbb27d9ddf0b::t_52536f0f961790 29-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "aa6264553fe9e7c8703e4589737d08cac10d4313",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
