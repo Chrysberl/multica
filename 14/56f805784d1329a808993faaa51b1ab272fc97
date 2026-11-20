@@ -1,0 +1,29 @@
+server/internal/integrations/dingtalk/inbox_notifier.go
+  s_3d3a27f0555c17::t_d340ced79dd794 17,29,37-41,98-106,128-135,273,279-282,286-292,314,319,536,538,542,544,546,548,564,566
+server/cmd/server/router.go
+  s_3d3a27f0555c17::t_a9fea960a16553 1147-1150
+server/internal/handler/avatar.go
+  s_3d3a27f0555c17::t_3421d0d264574d 171-175
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  s_3d3a27f0555c17::t_3a2ed321f6fe05 36-40,177,204-206,219-225,229-234,244,250-255
+server/internal/integrations/dingtalk/notification_client.go
+  s_3d3a27f0555c17::t_bbfe937eea0e10 43,48,167,296-303,423,425,436-437,440-444,458-470
+server/internal/integrations/dingtalk/notification_client_test.go
+  s_3d3a27f0555c17::t_e583142f382731 242,247-248,250,261,290,298-299,307,310,407,411,417,422-438
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1456f805784d1329a808993faaa51b1ab272fc97",
+  "prompts": {},
+  "sessions": {
+    "s_3d3a27f0555c17": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f28b-7a13-7931-8227-6dbd52cca9bb",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

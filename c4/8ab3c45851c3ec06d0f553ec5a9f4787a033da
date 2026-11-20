@@ -1,0 +1,25 @@
+.aci/cli-release-formal.yml
+  s_158807af2b6563::t_d39e8f6b54537f 24,142
+.aci/cli-release-test.yml
+  s_158807af2b6563::t_751645aaaa7b3a 21
+CLI_RELEASE.md
+  s_158807af2b6563::t_22370488ac220d 453
+scripts/release-pipelines.test.sh
+  s_158807af2b6563::t_d8103c07e283e8 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c48ab3c45851c3ec06d0f553ec5a9f4787a033da",
+  "prompts": {},
+  "sessions": {
+    "s_158807af2b6563": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1a9-5713-78e1-b179-a81348c7025e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}
