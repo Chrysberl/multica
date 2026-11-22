@@ -1,0 +1,25 @@
+server/internal/personal/service.go
+  s_e60fac5fe3a650::t_e0f90c4b9ec66c 433,463
+apps/docs/content/docs/personal-assistant.mdx
+  s_e60fac5fe3a650::t_193e18d59ed947 98
+server/internal/personal/service_test.go
+  s_e60fac5fe3a650::t_e0f90c4b9ec66c 292-306
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_e60fac5fe3a650::t_193e18d59ed947 98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "61976de187a9a173797e9010d6a171ef80e3f5d8",
+  "prompts": {},
+  "sessions": {
+    "s_e60fac5fe3a650": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c59e-6dcd-7723-810b-444c05434c8e",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

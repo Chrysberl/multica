@@ -1,0 +1,54 @@
+apps/docs/content/docs/agents.mdx
+  h_e75ef2383ef522 22-23
+apps/docs/content/docs/agents.zh.mdx
+  h_e75ef2383ef522 22-23
+apps/docs/content/docs/cli.mdx
+  h_e75ef2383ef522 268,271-272
+apps/docs/content/docs/cli.zh.mdx
+  h_e75ef2383ef522 264,267-268
+packages/core/api/client.ts
+  h_e75ef2383ef522 6977,7023
+packages/core/api/market-managed.test.ts
+  h_e75ef2383ef522 1,9-33
+packages/core/types/market.ts
+  h_e75ef2383ef522 2
+packages/views/locales/en/market.json
+  h_e75ef2383ef522 185
+packages/views/locales/zh-Hans/market.json
+  h_e75ef2383ef522 185
+packages/views/market/market-page.render.test.tsx
+  h_e75ef2383ef522 104-129
+packages/views/market/market-page.tsx
+  h_e75ef2383ef522 32,146-147,188,193,386-394
+server/cmd/multica/cmd_agent.go
+  h_e75ef2383ef522 248,1166-1187,1189
+server/cmd/multica/cmd_agent_skill_url.go
+  h_e75ef2383ef522 1-34
+server/cmd/multica/cmd_agent_skill_url_test.go
+  h_e75ef2383ef522 1-108
+server/internal/handler/market.go
+  h_e75ef2383ef522 378,391,405,410-417,446,486
+server/internal/handler/market_admin_browse_test.go
+  h_e75ef2383ef522 1-101
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_e75ef2383ef522 549-550
+server/internal/service/builtin_skills/multica-platform/references/skill-import-source-map.md
+  h_e75ef2383ef522 3-4
+server/internal/service/builtin_skills/multica-platform/references/skill-import.md
+  h_e75ef2383ef522 177-184
+server/pkg/db/generated/market.sql.go
+  h_e75ef2383ef522 1994,2006,2010,2013,2019,2022,2030,2057,2398,2410,2414,2417,2423,2426-2429,2446,2493
+server/pkg/db/queries/market.sql
+  h_e75ef2383ef522 13,29,115,131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "06df5642ace9f52272abf08dce875a21a1c49ea3",
+  "prompts": {},
+  "humans": {
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

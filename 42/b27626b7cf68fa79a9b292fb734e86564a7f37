@@ -1,0 +1,37 @@
+conf/docker/scripts/admin/bin/start.sh
+  s_5f1c6db2022220::t_a1d4244aa12876 235-240
+server/internal/publicaccount/notifications.go
+  s_5f1c6db2022220::t_43b86f45f52617 122
+  s_5f1c6db2022220::t_701587182afd9e 1-121,123-216
+server/internal/handler/public_account.go
+  s_5f1c6db2022220::t_701587182afd9e 530,581,614-618
+.aci/antmulticadws-stable-deploy.yml
+  s_5f1c6db2022220::t_a1d4244aa12876 42
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  s_5f1c6db2022220::t_8724a86c6166aa 657-671
+server/internal/publicaccount/notifications_test.go
+  s_5f1c6db2022220::t_8724a86c6166aa 1-112,114-161
+  s_5f1c6db2022220::t_43b86f45f52617 113
+server/cmd/server/router.go
+  s_5f1c6db2022220::t_8aa7159ce2c821 1143-1152,1157-1160
+server/cmd/server/main.go
+  s_5f1c6db2022220::t_fbfdf75b2b60dc 944-951
+server/internal/integrations/dingtalk/inbox_notifier.go
+  s_5f1c6db2022220::t_8aa7159ce2c821 33-38,95-103,125-132,208-217
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "42b27626b7cf68fa79a9b292fb734e86564a7f37",
+  "prompts": {},
+  "sessions": {
+    "s_5f1c6db2022220": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b627-6597-7890-8d80-1ccdf28dbae3",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

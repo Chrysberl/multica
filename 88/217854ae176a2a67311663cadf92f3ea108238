@@ -1,0 +1,21 @@
+server/cmd/server/notification_listeners.go
+  s_3d3a27f0555c17::t_71c3ed100aa3b2 614,698-699,764,953,1014
+server/cmd/server/notification_mentions_test.go
+  s_3d3a27f0555c17::t_0a917dac56c1a8 109-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "88217854ae176a2a67311663cadf92f3ea108238",
+  "prompts": {},
+  "sessions": {
+    "s_3d3a27f0555c17": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f28b-7a13-7931-8227-6dbd52cca9bb",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

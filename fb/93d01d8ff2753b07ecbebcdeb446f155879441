@@ -1,0 +1,49 @@
+docs/design-docs/active/2026-11-08-agent-storage-cleanup-ux.md
+  s_2328bb477f0aa2::t_4804f581d9a8ff 87-95
+packages/views/agents/components/agent-storage-details.test.tsx
+  s_2328bb477f0aa2::t_d796ae591405fd 222-235,303-319
+  s_2328bb477f0aa2::t_c959d58a7799c0 409-425
+  s_2328bb477f0aa2::t_bef61213d29c20 378
+  s_2328bb477f0aa2::t_83c0db05b7d0f4 320,408,426-440,442-444,447-448,450-451
+  s_2328bb477f0aa2::t_3a28810042989d 321,441,445-446,449
+server/internal/aaf/client_test.go
+  s_2328bb477f0aa2::t_c52d6cbdd08997 47-54
+server/internal/daemon/config.go
+  s_2328bb477f0aa2::t_a56144aca41ea1 74-82,564,576-579
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_7c3a7deeae973d 146
+  s_2328bb477f0aa2::t_22ee33d4af671c 150
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_ade6f82ce434ef 44
+packages/views/agents/components/agent-storage-details.tsx
+  s_2328bb477f0aa2::t_03395fd6bf8f7b 74-76
+  s_2328bb477f0aa2::t_ade6f82ce434ef 288
+  s_2328bb477f0aa2::t_1a8a92208dd9c5 298
+  s_2328bb477f0aa2::t_562ce428e5f56f 48,50-51,55,60-61,63
+  s_2328bb477f0aa2::t_64f4e5b1e3d264 259-260,281,290-297,299-300
+  s_2328bb477f0aa2::t_afa322938a57f2 262-277,279-280
+  s_2328bb477f0aa2::t_80013cffeec981 261,278
+docs/engineering/agent-storage-cleanup-validation.md
+  s_2328bb477f0aa2::t_4804f581d9a8ff 193-202
+  s_2328bb477f0aa2::t_dabf3272c6aad1 10,35,59,63,65,70,82
+server/internal/aaf/client.go
+  s_2328bb477f0aa2::t_c52d6cbdd08997 60-61,64-65
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_a2e0f656efc66e 166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fb93d01d8ff2753b07ecbebcdeb446f155879441",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

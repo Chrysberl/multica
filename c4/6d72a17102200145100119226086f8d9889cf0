@@ -1,0 +1,24 @@
+server/internal/poolstorage/identity_unix.go
+  s_2328bb477f0aa2::t_b94acec7c129ec 15-16,18-21
+server/internal/poolstorage/registration_test.go
+  s_2328bb477f0aa2::t_3960473596ee28 6,9-11,21,35,41-77
+  s_2328bb477f0aa2::t_35f0b4b3309f38 78-79
+docs/engineering/agent-storage-cleanup-validation.md
+  s_2328bb477f0aa2::t_b1d8249d57ec8a 156-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c46d72a17102200145100119226086f8d9889cf0",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

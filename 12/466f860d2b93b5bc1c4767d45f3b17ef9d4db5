@@ -1,0 +1,53 @@
+packages/core/autopilots/index.ts
+  s_4b0e82c6224101::t_cef35aa3684f1b 41
+packages/views/locales/en/autopilots.json
+  s_4b0e82c6224101::t_ef45a9dd5f9f89 936
+  s_4b0e82c6224101::t_38b0c9902a5c7a 913
+  s_4b0e82c6224101::t_839ae76101d482 892-896,938
+  s_4b0e82c6224101::t_ec8c0f52286257 905,926,932
+  s_4b0e82c6224101::t_52cd6c253ed2fc 939
+packages/views/locales/zh-Hans/autopilots.json
+  s_4b0e82c6224101::t_ef45a9dd5f9f89 932
+  s_4b0e82c6224101::t_839ae76101d482 888-892,934
+  s_4b0e82c6224101::t_52cd6c253ed2fc 935
+  s_4b0e82c6224101::t_38b0c9902a5c7a 909
+  s_4b0e82c6224101::t_ec8c0f52286257 901,922,928
+packages/views/autopilots/components/antcode-event-filters.tsx
+  s_4b0e82c6224101::t_1a04289c6ef93e 3,5-6,10,15-18,20-21,24-28,31-36,38-49,51-57,59-61,64,66-70,72-73,75-140
+packages/core/autopilots/antcode-config.test.ts
+  s_4b0e82c6224101::t_502e23195a35c1 4
+  s_4b0e82c6224101::t_9e9a08f91a4596 36,44-50
+apps/docs/content/docs/autopilots.zh.mdx
+  s_4b0e82c6224101::t_6dfd31c1ddb3f9 111,151,156,158
+packages/core/autopilots/antcode-config.ts
+  s_4b0e82c6224101::t_2e0d4547fd725a 25
+  s_4b0e82c6224101::t_cef35aa3684f1b 59
+  s_4b0e82c6224101::t_b451309be5270d 38
+  s_4b0e82c6224101::t_cef1b47d0e7504 24,26-32
+apps/docs/content/docs/antcode-integration.mdx
+  s_4b0e82c6224101::t_6dfd31c1ddb3f9 80
+packages/views/autopilots/components/antcode-pr-actions.test.tsx
+  s_4b0e82c6224101::t_be5882f7cf08b9 31
+  s_4b0e82c6224101::t_b5826a7b3c8565 32-34
+  s_4b0e82c6224101::t_b5d83111f732d9 39-40
+apps/docs/content/docs/autopilots.mdx
+  s_4b0e82c6224101::t_6dfd31c1ddb3f9 72,113,117,119
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_4b0e82c6224101::t_6dfd31c1ddb3f9 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "12466f860d2b93b5bc1c4767d45f3b17ef9d4db5",
+  "prompts": {},
+  "sessions": {
+    "s_4b0e82c6224101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e78d-dbf8-7ca1-8225-610c2318e6e4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

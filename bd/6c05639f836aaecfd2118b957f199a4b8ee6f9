@@ -1,0 +1,14 @@
+server/pkg/db/generated/market.sql.go
+  h_dd9f7e963c6b73 3114,3157,3283,3327
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bd6c05639f836aaecfd2118b957f199a4b8ee6f9",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

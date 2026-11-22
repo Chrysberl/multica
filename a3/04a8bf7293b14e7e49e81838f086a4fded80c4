@@ -1,0 +1,40 @@
+server/pkg/db/generated/autopilot_antcode.sql.go
+  s_4b0e82c6224101::t_0fd8fcd2972a56 785-807
+server/internal/handler/autopilot_antcode_filters.go
+  s_4b0e82c6224101::t_9e0702814be8f4 7,60-72
+  s_4b0e82c6224101::t_d7c759fdd20277 73
+server/internal/handler/autopilot.go
+  s_4b0e82c6224101::t_bbb0738c913f9c 2537,2539,2542-2543,2551-2552,2555
+  s_4b0e82c6224101::t_02a4bcbbba41a5 2547-2550
+  s_4b0e82c6224101::t_51696f7e10eb2e 2553-2554
+server/internal/service/autopilot_antcode_comment_filters_test.go
+  s_4b0e82c6224101::t_5e386c82ffad80 83-117
+server/pkg/db/queries/autopilot_antcode.sql
+  s_4b0e82c6224101::t_c90f4eb0b77221 22-29
+server/internal/handler/autopilot_antcode.go
+  s_4b0e82c6224101::t_d562172399f97f 51-53
+server/internal/service/autopilot_antcode_filters.go
+  s_4b0e82c6224101::t_dbcfc3e220b244 252-259,263-312,314,316-341
+  s_4b0e82c6224101::t_5a7ac73731da06 260-262
+  s_4b0e82c6224101::t_aaf12b08248c3d 313,315
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_4b0e82c6224101::t_b78ed79482bea6 29,664,693,695
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_4b0e82c6224101::t_b78ed79482bea6 59,446-448,493,567
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a304a8bf7293b14e7e49e81838f086a4fded80c4",
+  "prompts": {},
+  "sessions": {
+    "s_4b0e82c6224101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e78d-dbf8-7ca1-8225-610c2318e6e4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

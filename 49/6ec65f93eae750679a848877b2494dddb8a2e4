@@ -1,0 +1,31 @@
+specs/multica-cdsd-446/TECH.md
+  s_63bb9f31957b39::t_8183924e49ae98 1-21
+server/internal/service/antcode_task_result.go
+  s_63bb9f31957b39::t_ab71a5c19cac3f 90-91
+apps/docs/content/docs/autopilots.mdx
+  s_63bb9f31957b39::t_ab71a5c19cac3f 84
+server/internal/service/antcode_task_result_test.go
+  s_63bb9f31957b39::t_8183924e49ae98 31-61
+apps/docs/content/docs/autopilots.zh.mdx
+  s_63bb9f31957b39::t_ab71a5c19cac3f 123
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_63bb9f31957b39::t_7716e529ed7250 83-88
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_63bb9f31957b39::t_7716e529ed7250 5-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "496ec65f93eae750679a848877b2494dddb8a2e4",
+  "prompts": {},
+  "sessions": {
+    "s_63bb9f31957b39": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e836-d67d-7d03-834d-76004aa308ac",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
