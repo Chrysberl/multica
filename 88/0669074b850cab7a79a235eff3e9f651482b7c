@@ -1,0 +1,29 @@
+apps/docs/content/docs/workspaces.zh.mdx
+  s_467b4d91e70703::t_d48754e334218e 46
+apps/docs/content/docs/cloud-quickstart.zh.mdx
+  s_467b4d91e70703::t_d48754e334218e 30,137,141-143
+packages/views/onboarding/onboarding-flow.tsx
+  s_467b4d91e70703::t_d48754e334218e 99-101,343-346,355
+apps/docs/content/docs/workspaces.mdx
+  s_467b4d91e70703::t_d48754e334218e 45
+apps/docs/content/docs/cloud-quickstart.mdx
+  s_467b4d91e70703::t_d48754e334218e 27,129,133-135
+packages/views/onboarding/onboarding-flow-skip.test.tsx
+  s_467b4d91e70703::t_bd4f438dc0bbab 99,107,114-116,131-132,143-150,160,164,171,179,181-182,212-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "880669074b850cab7a79a235eff3e9f651482b7c",
+  "prompts": {},
+  "sessions": {
+    "s_467b4d91e70703": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f301-ed7d-7ea3-9f6d-f863b6b3c2cf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
