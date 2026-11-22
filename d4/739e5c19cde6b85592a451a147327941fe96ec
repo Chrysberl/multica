@@ -1,0 +1,37 @@
+packages/views/invite/invite-page.tsx
+  s_467b4d91e70703::t_a5f507e84a8263 45,51,65-84,101,174-187
+packages/views/onboarding/onboarding-flow.tsx
+  s_467b4d91e70703::t_a5f507e84a8263 168
+  s_467b4d91e70703::t_c55101ba284028 466
+apps/docs/content/docs/workspaces.zh.mdx
+  s_467b4d91e70703::t_6303195866c80f 49
+  s_467b4d91e70703::t_8d2534c93dbc9b 48
+packages/views/onboarding/steps/step-runtime-connect.test.tsx
+  s_467b4d91e70703::t_70d8875ceaa9d3 40,52,73-83
+  s_467b4d91e70703::t_7d929ee7452ae2 84-85
+packages/views/onboarding/steps/step-runtime-connect.tsx
+  s_467b4d91e70703::t_a5f507e84a8263 44,55,81,109,119,200,204-205,208,217,220-221,224
+packages/views/invite/invite-page.test.tsx
+  s_467b4d91e70703::t_70d8875ceaa9d3 1-32
+apps/docs/content/docs/workspaces.mdx
+  s_467b4d91e70703::t_6303195866c80f 42
+  s_467b4d91e70703::t_a03dafa9673e9b 41
+packages/views/runtimes/components/compact-runtime-row.tsx
+  s_467b4d91e70703::t_57c7d9b7ffeacc 40,43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d4739e5c19cde6b85592a451a147327941fe96ec",
+  "prompts": {},
+  "sessions": {
+    "s_467b4d91e70703": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f301-ed7d-7ea3-9f6d-f863b6b3c2cf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
