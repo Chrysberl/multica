@@ -1,0 +1,27 @@
+apps/docs/content/docs/cli.mdx
+  s_bb52f421b3553b::t_22df646fdd00d3 493
+apps/docs/content/docs/cli.zh.mdx
+  s_bb52f421b3553b::t_452e4b53bc0388 465
+server/cmd/multica/cmd_autopilot.go
+  s_bb52f421b3553b::t_65ebb08e9b91f6 262-265
+server/cmd/multica/cmd_autopilot_test.go
+  s_bb52f421b3553b::t_86778b3f324230 8,83-111
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_bb52f421b3553b::t_dc3c1e7133eff9 101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e2b5a7a9bb0b8bed14d57b73be5eff243ab45259",
+  "prompts": {},
+  "sessions": {
+    "s_bb52f421b3553b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207d7-e334-70a2-a4dd-ea93175271d6",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}
