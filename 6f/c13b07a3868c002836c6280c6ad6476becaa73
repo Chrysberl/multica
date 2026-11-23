@@ -1,0 +1,25 @@
+apps/docs/content/docs/cli.mdx
+  s_bb52f421b3553b::t_dbb2cfd3b1d763 304-305,313,493
+apps/docs/content/docs/cli.zh.mdx
+  s_bb52f421b3553b::t_a9efca1a212549 465
+server/cmd/multica/cmd_agent.go
+  s_bb52f421b3553b::t_b9b5eadc2799b1 69-75
+server/cmd/multica/cmd_autopilot.go
+  s_bb52f421b3553b::t_2058cd63350827 29-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6fc13b07a3868c002836c6280c6ad6476becaa73",
+  "prompts": {},
+  "sessions": {
+    "s_bb52f421b3553b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207d7-e334-70a2-a4dd-ea93175271d6",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}
