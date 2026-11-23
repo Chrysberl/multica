@@ -1,0 +1,57 @@
+server/cmd/server/router.go
+  s_6c592814369c49::t_5f7cbf010fda79 491-496,2522,2529,2559,2561,2669,2678,2793,2802,2807,2812
+server/migrations/ant_20261123_001_pat_payload_rate_limits.down.sql
+  s_6c592814369c49::t_5f7cbf010fda79 1-2
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  s_6c592814369c49::t_db985da84f2d65 3
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_6c592814369c49::t_db985da84f2d65 443-445
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_6c592814369c49::t_db985da84f2d65 18-20
+server/cmd/server/router_pat_payload_limit_test.go
+  s_6c592814369c49::t_770c19d74c4176 1-87
+apps/docs/content/docs/environment-variables.mdx
+  s_6c592814369c49::t_db985da84f2d65 201,203,205-212,214,216,218
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_6c592814369c49::t_db985da84f2d65 3
+server/cmd/server/main.go
+  s_6c592814369c49::t_5f7cbf010fda79 871
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_6c592814369c49::t_db985da84f2d65 3-6
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_6c592814369c49::t_db985da84f2d65 315-317
+server/internal/middleware/pat_query_ratelimit.go
+  s_6c592814369c49::t_5f7cbf010fda79 28-29
+  s_6c592814369c49::t_55361b596ece5e 90-94
+server/migrations/ant_20261123_001_pat_payload_rate_limits.up.sql
+  s_6c592814369c49::t_5f7cbf010fda79 1-7
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_6c592814369c49::t_db985da84f2d65 201,203,205-212,214,216,218
+server/internal/middleware/pat_query_config_test.go
+  s_6c592814369c49::t_55361b596ece5e 22-26,31-32,47-52,54,89,91,96,98,101,103,105,215,324,328,330,334,336
+  s_6c592814369c49::t_770c19d74c4176 212,225-256,271-286
+server/internal/metrics/http.go
+  s_6c592814369c49::t_770c19d74c4176 49
+server/internal/middleware/pat_query_config.go
+  s_6c592814369c49::t_55361b596ece5e 81,87
+  s_6c592814369c49::t_5f7cbf010fda79 34,45-48,69,78,80,82-83,85-86,88,90,132,135,144-147,149-152,159,162
+  s_6c592814369c49::t_d32187a43b21b8 10,70-71,84,95,97,129
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  s_6c592814369c49::t_db985da84f2d65 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "41c958af84f9acc4f19866dbb2f89153248fb2c7",
+  "prompts": {},
+  "sessions": {
+    "s_6c592814369c49": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20628-52b4-7551-8566-f08b2493b2b1",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
