@@ -1,0 +1,64 @@
+server/internal/daemon/prompt_test.go
+  s_e1d75063dca3e0::t_f56637fc254dba 521,523-544
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_e1d75063dca3e0::t_f56637fc254dba 393-397
+server/internal/service/task.go
+  s_e1d75063dca3e0::t_f56637fc254dba 2042
+server/internal/daemon/daemon_test.go
+  s_e1d75063dca3e0::t_f56637fc254dba 757,789-794
+  s_e1d75063dca3e0::t_13a8b517262282 795-797
+server/internal/handler/dingtalk_send_test.go
+  s_e1d75063dca3e0::t_f56637fc254dba 73-75,78-79
+server/internal/antdingtalk/dingtalk/resolvers.go
+  s_e1d75063dca3e0::t_f56637fc254dba 67-72
+server/internal/antdingtalk/send.go
+  s_e1d75063dca3e0::t_f56637fc254dba 17,124-125,135-151,182-184
+server/internal/antdingtalk/session.go
+  s_e1d75063dca3e0::t_f56637fc254dba 71-79
+server/internal/handler/agent.go
+  s_e1d75063dca3e0::t_f56637fc254dba 594
+server/internal/handler/daemon.go
+  s_e1d75063dca3e0::t_f56637fc254dba 3881-3889
+server/internal/daemon/daemon.go
+  s_e1d75063dca3e0::t_f56637fc254dba 196,203-205
+  s_e1d75063dca3e0::t_4940bc9eeca05b 206
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_e1d75063dca3e0::t_f56637fc254dba 385-389
+server/internal/service/agent_invocation.go
+  s_e1d75063dca3e0::t_f56637fc254dba 40,42,46,56
+server/internal/cli/config.go
+  s_e1d75063dca3e0::t_f56637fc254dba 20-22
+server/internal/antdingtalk/send_test.go
+  s_e1d75063dca3e0::t_f56637fc254dba 96,112-170,206-246,314-362
+server/internal/daemon/types.go
+  s_e1d75063dca3e0::t_f56637fc254dba 163
+server/internal/antdingtalk/dingtalk/send_error.go
+  s_e1d75063dca3e0::t_f56637fc254dba 21-27
+server/cmd/multica/cmd_dingtalk.go
+  s_e1d75063dca3e0::t_f56637fc254dba 23-25,59-60,62-63,103-104
+  s_e1d75063dca3e0::t_18c98685cd74b4 105
+server/internal/daemon/prompt.go
+  s_e1d75063dca3e0::t_f56637fc254dba 869-870
+server/internal/handler/daemon_claim_channel_type_test.go
+  s_e1d75063dca3e0::t_f56637fc254dba 9-10,96-100,233-274
+  s_e1d75063dca3e0::t_3973c520b32997 275-276
+server/cmd/multica/cmd_dingtalk_test.go
+  s_e1d75063dca3e0::t_f56637fc254dba 28,60-62,73-124
+  s_e1d75063dca3e0::t_dc9bf88f93edf6 125-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ad60a1cb96ec5bd73ee541ab09df6ee3a3a48079",
+  "prompts": {},
+  "sessions": {
+    "s_e1d75063dca3e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7a1-5859-7913-8677-3a25c1e76061",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
