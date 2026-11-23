@@ -1,0 +1,238 @@
+packages/views/issues/components/execution-log-section.test.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 750
+server/pkg/db/queries/agent.sql
+  s_3590c57316e0cd::t_6da9a502c3af7f 3369,3374,3379,3427-3434
+  s_3590c57316e0cd::t_9e82723be0e362 3435-3436
+apps/mobile/data/queries/my-issues.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 9-11,15-16,20,35,46-85
+packages/core/types/events.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 122,124-125
+packages/core/api/client.test.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 345-361,3364-3388
+  s_3590c57316e0cd::t_ec1c8ec518188c 3389
+apps/mobile/data/queries/issue-keys.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 12-14,25
+server/pkg/db/generated/agent.sql.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 8277,8282,8287,8335-8342
+  s_3590c57316e0cd::t_83c0e03a8191a1 8343-8344
+packages/views/issues/components/mika-troubleshooting-button.test.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-217
+server/internal/service/builtin_skills_test.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 865-890
+CLI_RELEASE.md
+  s_3590c57316e0cd::t_6da9a502c3af7f 441-443,450-454,460,472
+packages/views/locales/en/issues.json
+  s_3590c57316e0cd::t_b653eafd26e67a 2072
+  s_3590c57316e0cd::t_c3462a17746353 2-12,1064-1066,1101-1103,2073-2074
+packages/core/issues/stores/my-issues-view-store.test.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 11,15
+server/internal/handler/agent.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 3549,3551
+scripts/aci-cli-release.test.py
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-150
+scripts/harness-release-pipelines.test.py
+  s_3590c57316e0cd::t_6da9a502c3af7f 144-148
+packages/views/issues/components/inline-comment-run.test.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 529
+packages/views/locales/zh-Hans/modals.json
+  s_3590c57316e0cd::t_6da9a502c3af7f 240-249
+packages/views/runtimes/components/runtimes-page.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 4,8,26,820,843-845
+scripts/aci-cli-release.sh
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-144
+packages/views/issues/components/mika-troubleshooting-button.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-178
+server/pkg/db/queries/issue_view.sql
+  s_3590c57316e0cd::t_6da9a502c3af7f 24-28
+packages/core/issues/ws-updaters.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 4,36-44
+  s_3590c57316e0cd::t_e923b8fcec9ace 45
+apps/mobile/data/api.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 32-33,75,659-665
+  s_3590c57316e0cd::t_dc2230001e3f7a 666-667
+apps/mobile/locales/zh-Hans/issues.json
+  s_3590c57316e0cd::t_6da9a502c3af7f 9,121,123-124
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 12-14,57-61,68-70,96-191,198,223
+packages/core/api/schemas.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 82,1125
+packages/core/realtime/use-realtime-sync-subscribers.test.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-103
+apps/docs/content/docs/chat.mdx
+  s_3590c57316e0cd::t_6da9a502c3af7f 65-75
+AGENTS.md
+  s_3590c57316e0cd::t_6da9a502c3af7f 54
+apps/mobile/data/realtime/issue-ws-updaters.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 8,13,398-422
+  s_3590c57316e0cd::t_9fb66f4d62b43e 423-424
+packages/core/autopilots/dima-queries.test.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 3,15-19,27-39
+  s_3590c57316e0cd::t_f2196102b1c78d 40
+apps/docs/content/docs/chat.zh.mdx
+  s_3590c57316e0cd::t_6da9a502c3af7f 65-72
+packages/views/chat/components/use-chat-controller.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 40,160
+packages/views/issues/components/dima-import-scope-filter.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-203
+packages/views/my-issues/components/my-issues-scope-tabs.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 21,40
+server/pkg/db/queries/issue_view_preference.sql
+  s_3590c57316e0cd::t_6da9a502c3af7f 5-11
+packages/views/issues/components/issue-runs-dialog.test.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 452
+.aci/pipeline.md
+  s_3590c57316e0cd::t_6da9a502c3af7f 6
+server/internal/handler/issue_table_query.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 597-599,603-611
+apps/docs/content/docs/issues.zh.mdx
+  s_3590c57316e0cd::t_6da9a502c3af7f 21,39-44,177-195,295-297
+apps/mobile/locales/en/issues.json
+  s_3590c57316e0cd::t_6da9a502c3af7f 9,123-124,126-127
+packages/views/issues/components/issue-runs-dialog.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 4,1001
+packages/core/chat/message-cache.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 3-20
+server/internal/handler/mika_agent.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 114-119,135-136
+  s_3590c57316e0cd::t_da3358210817b8 137-139
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_3590c57316e0cd::t_6da9a502c3af7f 3-16
+server/internal/service/builtin_skills/multica-troubleshooting/references/evidence.md
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-145
+packages/core/issues/stores/my-issues-view-store.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 13,15-16,24,53
+packages/core/types/api.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 336-337,343
+packages/views/issues/components/mika-troubleshooting-context.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-29
+apps/docs/content/docs/issues.mdx
+  s_3590c57316e0cd::t_6da9a502c3af7f 98-102,220-246,345-347
+packages/views/my-issues/components/my-issues-header.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 32,36
+packages/views/runtimes/components/mika-setup-dialog.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-71
+server/internal/handler/issue_view_preference.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 4,139,145-152,164-231
+server/internal/service/builtin_skills/multica-troubleshooting/references/failure-paths.md
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-244
+packages/views/locales/zh-Hans/issues.json
+  s_3590c57316e0cd::t_c3462a17746353 2-12,1022-1024,1059-1061,1999-2000
+  s_3590c57316e0cd::t_b653eafd26e67a 1998
+.aci/cli-release-formal.yml
+  s_3590c57316e0cd::t_6da9a502c3af7f 23-36,39-40,52-64,67-68
+server/internal/handler/issue_status_position_test.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 8,11,118-190
+  s_3590c57316e0cd::t_cc3734e059f794 191
+server/migrations/ant_20261119_001_issue_view_subscription_variant.up.sql
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-10
+packages/views/issues/components/save-view-dialog.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 71,79-80,93-94,102-103,548-550,635,780-783,801-803
+.aci/harness/prod-release.yml
+  s_3590c57316e0cd::t_6da9a502c3af7f 12,20-21,37-42,170-231
+server/internal/handler/pin.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 6,10,78-89,93,154
+packages/core/types/autopilot.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 259
+packages/core/onboarding/use-mika-troubleshooting.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-118
+apps/mobile/app/(app)/[workspace]/(tabs)/my-issues.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 2-3,12-14,30,32,47,55,75-79,81-102,109-114,127-129,154-156,166,170-171,186-187,197-205,276,279,288,301
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 801,817-819
+packages/core/types/agent.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 251-253
+packages/views/issues/components/comment-card.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 4-6,353,365-367,391,407
+packages/views/issues/components/execution-log-section.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 6,743
+packages/views/issues/components/inline-comment-run.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 6,235
+packages/views/locales/en/modals.json
+  s_3590c57316e0cd::t_6da9a502c3af7f 242-251
+scripts/release-cli-aci.test.sh
+  s_3590c57316e0cd::t_6da9a502c3af7f 10,66,68-71,74-76,79,82
+server/internal/handler/agent_test.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 334,488-501
+packages/views/issues/components/mika-troubleshooting-context.test.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-42
+server/internal/service/builtin_skills/multica-troubleshooting/SKILL.md
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-83
+packages/core/issues/surface/query-plan.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 55-56
+server/internal/service/builtin_skills.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 44-45
+apps/mobile/data/realtime/use-my-issues-realtime.test.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-212
+.aci/harness/pipeline.md
+  s_3590c57316e0cd::t_6da9a502c3af7f 6-8,13,21-23,38,40,48-56,64,67-74,88,90
+packages/core/api/client.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 928,2353,3940,4909-4912,4961,4972,5005-5008,5718,5727,5750,5759,5766,5788,5801,5807
+server/migrations/ant_20261119_001_issue_view_subscription_variant.down.sql
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-10
+packages/views/locales/en/my-issues.json
+  s_3590c57316e0cd::t_6da9a502c3af7f 6-10,15-17
+packages/views/issues/components/dima-work-item-picker.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 49,82,114,150,164-165,221,241,248-252,423-457,556-578
+packages/core/autopilots/dima-queries.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 125
+packages/views/my-issues/components/my-issues-page.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 9,35,67-85
+server/internal/handler/issue_view.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 32,37-46,192,274-278,298,411-412
+docs/release-policy.md
+  s_3590c57316e0cd::t_6da9a502c3af7f 211-212
+apps/mobile/data/realtime/use-my-issues-realtime.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 23-24,30,41-51,56-59,62-67,71,82-90
+packages/views/chat/components/chat-window-messages.pagination.test.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-114
+server/internal/handler/mika_dynamic_test.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-193
+server/pkg/db/generated/issue_view.sql.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 279-309
+packages/core/onboarding/index.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 36
+server/internal/handler/issue.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 4496,4512-4514,5356,5359
+packages/core/issues/surface/scope.test.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 116-117
+server/internal/handler/issue_subscriber_filter_test.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 9,18-88
+  s_3590c57316e0cd::t_ce3ee562b483f7 89
+server/internal/handler/issue_view_test.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 9,12-13,16-79
+  s_3590c57316e0cd::t_97ffae475dcfd1 80
+server/pkg/db/generated/issue_view_preference.sql.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 45-71
+packages/core/issues/surface/scope.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 1,9,51-60
+packages/core/issues/mutations.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 40,59,1186,1244-1246,1261,1272-1274
+packages/views/locales/zh-Hans/my-issues.json
+  s_3590c57316e0cd::t_6da9a502c3af7f 6-10,15-17
+packages/views/chat/components/chat-message-list.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 198-199,289-296,382
+packages/core/onboarding/use-mika-troubleshooting.test.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 1-211
+packages/core/realtime/use-realtime-sync.ts
+  s_3590c57316e0cd::t_6da9a502c3af7f 47,1373,1385
+packages/views/my-issues/components/my-issues-scope-tabs.test.tsx
+  s_3590c57316e0cd::t_6da9a502c3af7f 12,26,36-37,61,77,80
+server/internal/integrations/dima/client_test.go
+  s_3590c57316e0cd::t_6da9a502c3af7f 517-548
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eafd0cef1dc3ba1c019cc3c137fd20f8711c727d",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
