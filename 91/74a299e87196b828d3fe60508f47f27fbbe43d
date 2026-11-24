@@ -1,0 +1,29 @@
+server/internal/handler/workflow_v2.go
+  s_1c41dc065e2e94::t_b121570c52915a 20,219-228
+  s_1c41dc065e2e94::t_7a5a569490b2d5 229
+server/internal/service/workflow_v2_api.go
+  s_1c41dc065e2e94::t_b121570c52915a 319-320
+server/internal/service/workflow_v2_terminate_step_test.go
+  s_1c41dc065e2e94::t_a06f7a97d075b9 6,198-230
+  s_1c41dc065e2e94::t_9bb1bd9a57408a 231
+server/internal/handler/workflow_v2_retry_test.go
+  s_1c41dc065e2e94::t_a06f7a97d075b9 148-157,165,168
+server/internal/service/workflow_v2_control.go
+  s_1c41dc065e2e94::t_b121570c52915a 577-585
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9174a299e87196b828d3fe60508f47f27fbbe43d",
+  "prompts": {},
+  "sessions": {
+    "s_1c41dc065e2e94": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f80b-e093-7b42-bb7a-d38949eeea16",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

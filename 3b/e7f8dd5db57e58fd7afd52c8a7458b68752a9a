@@ -1,0 +1,21 @@
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  s_1c41dc065e2e94::t_404f749413c8be 233
+e2e/workflow-rerun-design.spec.ts
+  s_1c41dc065e2e94::t_886cba7a858d47 111-118,121-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3be7f8dd5db57e58fd7afd52c8a7458b68752a9a",
+  "prompts": {},
+  "sessions": {
+    "s_1c41dc065e2e94": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f80b-e093-7b42-bb7a-d38949eeea16",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}
