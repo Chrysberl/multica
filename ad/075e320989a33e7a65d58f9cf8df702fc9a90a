@@ -1,0 +1,26 @@
+server/cmd/server/router.go
+  h_dd9f7e963c6b73 1086-1087,1093,1117-1125
+server/internal/antdingtalk/official.go
+  h_dd9f7e963c6b73 11,31-34,49-55,147-183,192,209-213,215,220-235
+server/internal/antdingtalk/official_stream_guard_test.go
+  h_dd9f7e963c6b73 1-128
+server/internal/antdingtalk/stream_lock.go
+  h_dd9f7e963c6b73 1-145
+server/internal/antdingtalk/stream_owner.go
+  h_dd9f7e963c6b73 1-78
+server/internal/integrations/dingtalk/platform_robot_config.go
+  h_dd9f7e963c6b73 25-28,84-87
+server/internal/integrations/dingtalk/platform_robot_config_test.go
+  h_dd9f7e963c6b73 53-55,67-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ad075e320989a33e7a65d58f9cf8df702fc9a90a",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
