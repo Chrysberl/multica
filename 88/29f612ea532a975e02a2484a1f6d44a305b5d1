@@ -1,0 +1,153 @@
+server/internal/issuecompletion/worker_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 81,131,187,210
+server/pkg/db/generated/models.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1054
+server/internal/handler/comment.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 30-46,112-122,132,778,875,966,1027-1028,1059-1060,1446,1872,1876-1910,2140,2183,2193-2195,2201-2206,2229-2236
+apps/mobile/data/comment-source-schema.test.ts
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-11
+server/pkg/db/generated/agent.sql.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 7471,7592
+server/pkg/db/generated/supplement.sql.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 300,314,355,400
+server/pkg/protocol/comment_source.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-20
+packages/core/api/comment-source-schema.test.ts
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-14
+server/cmd/multica/cmd_issue_comment_receipt.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-76
+server/internal/inboxmsgbroker/event.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-47
+server/cmd/server/inbox_msgbroker.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-54
+server/internal/issuecompletion/config.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 52-59
+apps/mobile/locales/zh-Hans/issues.json
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 2-4
+apps/mobile/locales/en/issues.json
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 2-4
+server/internal/handler/file.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 451-456,697-702,728-732,736-742
+packages/core/types/activity.ts
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1,35
+server/internal/inboxmsgbroker/worker_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-150
+server/cmd/multica/cmd_issue.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 26,740-741,2749-2750,2756-2759,2801-2803,2805-2810,2819,2821,2843-2850,2853-2860
+server/migrations/ant_20261119_003_comment_source.down.sql
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1
+server/pkg/db/generated/comment.sql.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 20,54,94,145,241-242,244,246,263,290,323,350,370,415,434,480,541,571,577,612,618,664,670,716,722,770,776,825,831,881,896,936,942,982,988,1027,1084,1150,1164,1172,1186,1216,1249,1265,1278,1288,1326,1371,1384,1438,1451-1452,1515,1528,1580,1609,1685,1731,1767,1834,1849,1987,2029,2062,2106,2151,2185,2229,2261,2268,2277,2290,2295,2302,2336,2390,2511,2563,2579,2625,2639,2677,2693,2732,2768,2798,2821,2855,2873,2906,2939
+server/internal/inboxmsgbroker/worker.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-108
+apps/docs/content/docs/issues.zh.mdx
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 216-217
+packages/core/api/schemas.ts
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1,1536,1707
+apps/docs/content/docs/inbox.zh.mdx
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 84-87
+server/internal/integrations/msgbroker/publisher.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 33-35,107-111
+server/internal/inboxmsgbroker/config.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-16
+server/migrations/ant_20261119_003_comment_source.up.sql
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1
+server/pkg/db/generated/comment_row.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 8,36
+server/cmd/multica/cmd_issue_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 566
+packages/views/issues/components/comment-card.tsx
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 732,738
+packages/views/locales/en/issues.json
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 2072-2074
+apps/mobile/components/issue/comment-card.tsx
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 426,546
+apps/docs/content/docs/inbox.mdx
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 84-91
+apps/docs/content/docs/issues.mdx
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 267-268
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 33
+server/cmd/multica/cmd_issue_comment_steer_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 19
+server/cmd/multica/cmd_issue_session_upload.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 14,27-30,36-40,67,70-77,94,116
+server/pkg/db/generated/autopilot_antcode.sql.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 15,65
+packages/views/locales/zh-Hans/issues.json
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1998-2000
+server/cmd/server/inbox_msgbroker_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-144
+server/internal/handler/comment_upload.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-54
+server/internal/cli/client.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 520-529,551,579
+server/cmd/multica/cmd_issue_comment_submission_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-274
+apps/mobile/data/schemas.ts
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1,95
+apps/docs/content/docs/cli.zh.mdx
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 182-219,521
+server/cmd/server/router.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1999,2507-2508
+server/internal/handler/comment_upload_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-89
+server/cmd/server/comment_submission_integration_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-37
+server/internal/integrations/msgbroker/queue.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-141
+server/cmd/server/main.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 771-776
+  s_2d1ad9e8015d36::t_c46886df3c4b84 1163
+server/cmd/multica/cmd_issue_comment_steer.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 30-31,45-46
+  s_2d1ad9e8015d36::t_2382fb525dcf43 47
+packages/core/types/comment.ts
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-3,40
+packages/views/issues/components/comment-card-copy-link.test.tsx
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 178-189
+server/cmd/server/notification_listeners_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1114,1117
+server/pkg/db/queries/comment.sql
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 111,157,198,205,214,227,232,239,304,491-492,712,730,977
+server/internal/integrations/msgbroker/queue_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-130
+server/internal/handler/comment_submission_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-259
+packages/core/types/index.ts
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 170
+apps/mobile/data/realtime/issue-ws-updaters.ts
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 665
+server/internal/issuecompletion/worker.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 14,21-22,40,50,54,57,126-140,142,196-197
+packages/views/issues/hooks/use-issue-timeline.ts
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 69
+server/internal/handler/comment_submission.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-199
+apps/docs/content/docs/cli.mdx
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 186-232,558
+server/internal/inboxmsgbroker/config_test.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 1-31
+server/internal/handler/activity.go
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 16,39-44,319
+apps/mobile/data/realtime/issue-ws-updaters.test.ts
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 342,346
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_2d1ad9e8015d36::t_20893da7a7f2b5 391-412
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8829f612ea532a975e02a2484a1f6d44a305b5d1",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
