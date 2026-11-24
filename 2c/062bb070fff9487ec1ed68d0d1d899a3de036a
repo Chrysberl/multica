@@ -1,0 +1,19 @@
+buildconfig.json
+  s_d68b2c97880c2f::t_06168652530614 13-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2c062bb070fff9487ec1ed68d0d1d899a3de036a",
+  "prompts": {},
+  "sessions": {
+    "s_d68b2c97880c2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8b7-fcb3-7893-a8cc-8e470f9c0dd6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

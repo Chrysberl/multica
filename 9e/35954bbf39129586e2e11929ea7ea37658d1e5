@@ -1,0 +1,25 @@
+server/internal/daemon/execenv/codex_marketplaces.go
+  s_afcc6070a83ac2::t_428083abc4a437 33-36,82
+server/internal/daemon/execenv/codex_marketplaces_test.go
+  s_afcc6070a83ac2::t_428083abc4a437 59,147,212,214,221,239
+apps/docs/content/docs/providers.zh.mdx
+  s_afcc6070a83ac2::t_428083abc4a437 150
+apps/docs/content/docs/providers.mdx
+  s_afcc6070a83ac2::t_428083abc4a437 151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9e35954bbf39129586e2e11929ea7ea37658d1e5",
+  "prompts": {},
+  "sessions": {
+    "s_afcc6070a83ac2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6da-1813-7cb3-9321-7e9bf682c1b5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

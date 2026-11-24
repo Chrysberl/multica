@@ -1,0 +1,42 @@
+apps/docs/content/docs/workflows.zh.mdx
+  s_1c41dc065e2e94::t_fc205e93e8bf89 121
+apps/docs/content/docs/workflows.mdx
+  s_1c41dc065e2e94::t_fc205e93e8bf89 121-123,128-130
+docs/workflow-skill-source-map.md
+  s_1c41dc065e2e94::t_75b7da3d1d6e1f 101
+e2e/workflow-leader-rerun.spec.ts
+  s_1c41dc065e2e94::t_f17fe5462ffea2 73,83,86-89,97
+  s_1c41dc065e2e94::t_4634be79457e39 74-75,78,80-82
+  s_1c41dc065e2e94::t_d97de9fe44ae7d 23,76,79
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_1c41dc065e2e94::t_f8d390ae533144 180
+  s_1c41dc065e2e94::t_32d665feb28a38 176-179,183-185
+docs/workflow-design-philosophy.md
+  s_1c41dc065e2e94::t_e0a7587c7fda4e 396
+  s_1c41dc065e2e94::t_56c6acc677f077 185-186
+server/internal/daemon/execenv/workflow_leader_brief_test.go
+  s_1c41dc065e2e94::t_17fd168f8a56d4 19-20
+  s_1c41dc065e2e94::t_4634be79457e39 18
+server/internal/daemon/execenv/runtime_config_sections.go
+  s_1c41dc065e2e94::t_6fe2c2177a1c38 639
+server/internal/service/workflow_v2_control.go
+  s_1c41dc065e2e94::t_b6d2f367080d46 561
+server/internal/service/workflow_v2_manual_retry.go
+  s_1c41dc065e2e94::t_216318ece3744b 89-92,94-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ddbcff4a833100511937194f6c131197dffcb384",
+  "prompts": {},
+  "sessions": {
+    "s_1c41dc065e2e94": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f80b-e093-7b42-bb7a-d38949eeea16",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}
