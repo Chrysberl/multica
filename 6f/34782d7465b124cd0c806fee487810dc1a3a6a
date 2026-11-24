@@ -1,0 +1,42 @@
+apps/docs/content/docs/auth-tokens.mdx
+  s_bb2902c2be51e2::t_75656f9233f74c 33
+server/cmd/server/cors_patterns.go
+  s_bb2902c2be51e2::t_6c0901015a3405 1-73,75-99
+  s_bb2902c2be51e2::t_ec33a7bdbafe63 74
+apps/docs/content/docs/auth-tokens.zh.mdx
+  s_bb2902c2be51e2::t_75656f9233f74c 33
+specs/studio-origin-patterns/TECH.md
+  s_bb2902c2be51e2::t_2f0c63b2f559a9 1-50
+server/cmd/server/cors_config.go
+  s_bb2902c2be51e2::t_6c0901015a3405 19,27-31,46-60
+server/cmd/server/cors_patterns_router_test.go
+  s_bb2902c2be51e2::t_3cc119ca4558ea 1-113,120-123
+  s_bb2902c2be51e2::t_2f0c63b2f559a9 114-119
+server/cmd/server/cors_patterns_test.go
+  s_bb2902c2be51e2::t_208d2adb7ee456 7-8,19-142
+  s_bb2902c2be51e2::t_eb096bc776a03d 145-167
+  s_bb2902c2be51e2::t_94917456d35d14 13,172-176,227
+  s_bb2902c2be51e2::t_a6a067aca188d7 1-6,9-12,14-18,143-144,168-171,177-226,228-242
+apps/docs/content/docs/environment-variables.mdx
+  s_bb2902c2be51e2::t_ae403d028572c1 89
+  s_bb2902c2be51e2::t_2f0c63b2f559a9 91-97
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_bb2902c2be51e2::t_ae403d028572c1 89
+  s_bb2902c2be51e2::t_2f0c63b2f559a9 91-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6f34782d7465b124cd0c806fee487810dc1a3a6a",
+  "prompts": {},
+  "sessions": {
+    "s_bb2902c2be51e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207cb-1036-74b0-aed4-faef518bfb6a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}
