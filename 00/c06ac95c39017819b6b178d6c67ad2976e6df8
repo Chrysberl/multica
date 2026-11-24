@@ -1,0 +1,52 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 341
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 330-331
+conf/docker/scripts/admin/bin/start.sh
+  h_dd9f7e963c6b73 117,130,141,150,156-160,255-257,259
+scripts/dingtalk-deploy-config.test.sh
+  h_dd9f7e963c6b73 122,126-127,136-173
+server/cmd/server/router.go
+  h_dd9f7e963c6b73 387-389,1063-1064,1066,1068-1072,1123
+server/internal/antdingtalk/composite_store.go
+  h_dd9f7e963c6b73 5,137-213
+server/internal/antdingtalk/install.go
+  h_dd9f7e963c6b73 32-40,56-61,188,217
+server/internal/antdingtalk/runtime_store.go
+  h_dd9f7e963c6b73 8-9,25-28,30-86,125-128,151-156,161-180,184-189,192-217,220,224,227-281
+server/internal/antdingtalk/stream_lock.go
+  h_dd9f7e963c6b73 1-145
+server/internal/antdingtalk/stream_owner.go
+  h_dd9f7e963c6b73 1-78
+server/internal/antdingtalk/stream_owner_test.go
+  h_dd9f7e963c6b73 1-403
+server/internal/integrations/dingtalk/platform_robot_config.go
+  h_dd9f7e963c6b73 25-28,84-87
+server/internal/integrations/dingtalk/platform_robot_config_test.go
+  h_dd9f7e963c6b73 53-55,67-69
+server/migrations/ant_20261124_001_ant_dingtalk_stream_owner_env.down.sql
+  h_dd9f7e963c6b73 1-2
+server/migrations/ant_20261124_001_ant_dingtalk_stream_owner_env.up.sql
+  h_dd9f7e963c6b73 1-2
+server/pkg/db/generated/ant_dingtalk_runtime.sql.go
+  h_dd9f7e963c6b73 21-24,30,34-38,41-56,954,984,1201,1224,1230,1255,1261,1290,1296,1326,1385,1416,1690,1723,1737,1770,2164,2192,2461-2466,2470-2474,2477-2492,2743,2892,2896,2904,2908,2919,2931,2950
+server/pkg/db/generated/dingtalk_notification_installation.sql.go
+  h_dd9f7e963c6b73 16,49
+server/pkg/db/generated/models.go
+  h_dd9f7e963c6b73 430
+server/pkg/db/queries/ant_dingtalk_runtime.sql
+  h_dd9f7e963c6b73 160,164,172,181,207-210,216,224-227,229
+start.local.sh
+  h_dd9f7e963c6b73 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "00c06ac95c39017819b6b178d6c67ad2976e6df8",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
