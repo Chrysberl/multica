@@ -1,0 +1,57 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_6c592814369c49::t_d6f45f502a9b77 354,368,884
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_6c592814369c49::t_c8286830295b0d 317,326,730
+server/internal/handler/runtime_pool_dispatch_test.go
+  s_0bdbb27d9ddf0b::t_b1e77b9cafd60f 522-587
+server/internal/poolab/agents.go
+  s_a03d1d6f9bc475::t_0b9fa6579c4973 98-109
+server/internal/poolab/spec.go
+  s_0bdbb27d9ddf0b::t_f3ae91207b7cc0 12,14,214-221
+server/internal/poolab/startup_scripts.go
+  s_6c592814369c49::t_9f2fd383e0f564 34-42,59,74,77-83,87,97,109-113,115-118,123-125,133,136
+server/internal/poolab/startup_scripts_test.go
+  s_6c592814369c49::t_c694e00fd4e1f1 228-274
+server/internal/service/builtin_skills/multica-troubleshooting/references/failure-paths.md
+  s_a03d1d6f9bc475::t_589689b943a531 43-44
+server/internal/service/runtime_pool_binding.go
+  s_0bdbb27d9ddf0b::t_83f166e70fd282 18,151-156,159-167,171
+server/internal/service/runtime_pool_dispatcher.go
+  s_a03d1d6f9bc475::t_034d4683fe640a 480-485,946-951
+server/internal/service/runtime_pool_git_binding_test.go
+  s_6c592814369c49::t_096a532a5b2b38 251-276
+server/internal/service/runtime_pool_workspace.go
+  s_0bdbb27d9ddf0b::t_68f0f4e8f911e3 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f6851653baf3a8bde3978f6112d6701a348faca6",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_6c592814369c49": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20628-52b4-7551-8566-f08b2493b2b1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_a03d1d6f9bc475": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20705-72b5-7cd2-a936-78c7fb18264c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
