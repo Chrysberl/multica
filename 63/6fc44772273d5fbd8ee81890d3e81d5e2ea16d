@@ -1,0 +1,70 @@
+apps/web/spa/issues.tsx
+  s_6f8d6988fa401d::t_83170012e6f435 1-16
+apps/web/proxy.test.ts
+  s_6f8d6988fa401d::t_61d1f17ad2721d 314-354
+CONTRIBUTING.md
+  s_6f8d6988fa401d::t_bc6b3e529912f6 318-327,335-341
+  s_6f8d6988fa401d::t_76263c69c7e38a 328-334
+apps/web/package.json
+  s_6f8d6988fa401d::t_9cd86cf71771b6 8-9
+  s_6f8d6988fa401d::t_a4e0430d45fd7b 92
+.aci/dev-deploy.yml
+  s_6f8d6988fa401d::t_85f2a9589d97be 5,30
+apps/web/spa/vite.config.ts
+  s_6f8d6988fa401d::t_9cd86cf71771b6 1-69
+.gitignore
+  s_6f8d6988fa401d::t_83170012e6f435 94
+apps/web/spa/main.tsx
+  s_6f8d6988fa401d::t_83170012e6f435 1-22,24-76
+  s_6f8d6988fa401d::t_7919f44930d234 23
+apps/web/spa/fonts.css
+  s_6f8d6988fa401d::t_7919f44930d234 1-27
+e2e/issue-spa-prototype.spec.ts
+  s_6f8d6988fa401d::t_50b1c70c086cd1 72-84
+  s_6f8d6988fa401d::t_bc6b3e529912f6 38,43-45,47,49,51
+  s_6f8d6988fa401d::t_d7623cf113d924 1-37,39-42,46,48,50,52-71,85-87
+.aci/harness/dev-deploy.yml
+  s_6f8d6988fa401d::t_85f2a9589d97be 5,30
+apps/web/platform/issue-spa-navigation.tsx
+  s_6f8d6988fa401d::t_83170012e6f435 2-47,52-86
+  s_6f8d6988fa401d::t_c3ae66fe419c42 1,48-51
+conf/docker/Dockerfile
+  s_6f8d6988fa401d::t_85f2a9589d97be 143-148,157-158
+  s_6f8d6988fa401d::t_ddf3d9be5bfd86 159
+apps/web/app/[workspaceSlug]/layout.tsx
+  s_6f8d6988fa401d::t_c6c348f6277584 3-5,7,16,18,20
+apps/web/components/browser-core-providers.tsx
+  s_6f8d6988fa401d::t_009fb4e94aae62 1-100
+apps/web/components/web-providers.tsx
+  s_6f8d6988fa401d::t_24f51ff55c20be 3-4,8,12-13,16,21
+apps/web/components/workspace-layout.tsx
+  s_6f8d6988fa401d::t_c58398532e29bc 1-129
+apps/web/platform/issue-spa-navigation.test.tsx
+  s_6f8d6988fa401d::t_6923b53156926a 1-43
+apps/web/platform/issue-spa-route.ts
+  s_6f8d6988fa401d::t_6891f3a50b62ef 1-14
+apps/web/platform/use-issue-view-url-sync.ts
+  s_6f8d6988fa401d::t_c61f4409de46e4 34,49
+apps/web/proxy.ts
+  s_6f8d6988fa401d::t_b6012d41e6fd19 9-11,112-142
+apps/web/spa/index.html
+  s_6f8d6988fa401d::t_0bd3cb2c880a0e 1-13
+pnpm-lock.yaml
+  s_6f8d6988fa401d::t_b64aaab1c1c211 866-868
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "636fc44772273d5fbd8ee81890d3e81d5e2ea16d",
+  "prompts": {},
+  "sessions": {
+    "s_6f8d6988fa401d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ede4-6025-76c1-b120-717bf5c97524",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
