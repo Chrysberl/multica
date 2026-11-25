@@ -1,0 +1,47 @@
+server/internal/handler/runtime_pool_templates.go
+  s_0bdbb27d9ddf0b::t_2368a7cd560825 94-106,233
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  s_0bdbb27d9ddf0b::t_63b4abca742f55 122,165,215-217
+  s_0bdbb27d9ddf0b::t_764a0c2da9b2fe 6,93,98-109
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_63b4abca742f55 102
+packages/views/runtime-pools/pool-template-dialog.tsx
+  s_0bdbb27d9ddf0b::t_63b4abca742f55 164,200,410,417,426,436-437,440-442,448
+  s_0bdbb27d9ddf0b::t_fb72462a484110 154-155,172
+  s_0bdbb27d9ddf0b::t_bc83f72d908666 196,203,380
+server/internal/poolab/workspace_templates_test.go
+  s_0bdbb27d9ddf0b::t_2368a7cd560825 124-127,130,204
+  s_0bdbb27d9ddf0b::t_c4d5b71f6aff9c 77,98,121-122,202-203
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_63b4abca742f55 98
+packages/views/locales/zh-Hans/runtimes.json
+  s_0bdbb27d9ddf0b::t_63b4abca742f55 717
+server/internal/poolab/workspace_templates.go
+  s_0bdbb27d9ddf0b::t_2368a7cd560825 456,582,591
+  s_0bdbb27d9ddf0b::t_aedd3c3852d3ca 525,531,534,541,562-565,570
+packages/core/runtime-pools/index.ts
+  s_0bdbb27d9ddf0b::t_2368a7cd560825 213-214
+  s_0bdbb27d9ddf0b::t_fb72462a484110 175,177
+packages/views/locales/en/runtimes.json
+  s_0bdbb27d9ddf0b::t_63b4abca742f55 737
+packages/core/api/client.ts
+  s_0bdbb27d9ddf0b::t_2368a7cd560825 2593-2594
+packages/core/api/workspace-pool-templates.test.ts
+  s_0bdbb27d9ddf0b::t_2368a7cd560825 64,72-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "64689147d3b9936461312a42e8c7212f99ae13a0",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
