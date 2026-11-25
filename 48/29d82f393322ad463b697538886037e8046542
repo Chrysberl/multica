@@ -1,0 +1,25 @@
+server/cmd/migrate/main.go
+  s_1c41dc065e2e94::t_247b534cf1fdcb 1310,1320-1327,1333-1335
+server/cmd/migrate/workflow_step_terminated_migration.go
+  s_1c41dc065e2e94::t_247b534cf1fdcb 1-53
+server/cmd/migrate/README.md
+  s_1c41dc065e2e94::t_05be161649632c 264-276
+server/cmd/migrate/workflow_step_terminated_migration_test.go
+  s_1c41dc065e2e94::t_8a890108bad28d 1-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4829d82f393322ad463b697538886037e8046542",
+  "prompts": {},
+  "sessions": {
+    "s_1c41dc065e2e94": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f80b-e093-7b42-bb7a-d38949eeea16",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}
