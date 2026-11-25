@@ -1,0 +1,27 @@
+apps/docs/content/docs/skills.mdx
+  s_8ac7eb2ac01ed0::t_ea4cd5a8f9e2e1 127-128
+apps/docs/content/docs/skills.zh.mdx
+  s_8ac7eb2ac01ed0::t_d85b58b0fc6f20 125-126
+server/internal/handler/skill_import_antskill.go
+  s_8ac7eb2ac01ed0::t_fd27ea854650d8 100-102,115-117,139-141,297-305,353,410,463
+server/internal/handler/skill_import_antskill_test.go
+  s_8ac7eb2ac01ed0::t_b2e8ace1525c29 809-866
+server/internal/skillatc/failure.go
+  s_8ac7eb2ac01ed0::t_772ebe69179f83 12-15,17-22,24-28,30-33,43,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "b51a819e03d6fd14f123d0317f81d2b0256f6f55",
+  "prompts": {},
+  "sessions": {
+    "s_8ac7eb2ac01ed0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa7-c698-7472-9319-b01ce5479ecb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

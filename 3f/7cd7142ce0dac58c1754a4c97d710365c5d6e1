@@ -1,0 +1,29 @@
+server/internal/service/workflow_v2_leader_retry_test.go
+  s_1c41dc065e2e94::t_74bf079178b40e 8,76-83
+docs/workflow-skill-source-map.md
+  s_1c41dc065e2e94::t_5612800dfa0067 101
+apps/docs/content/docs/workflows.mdx
+  s_1c41dc065e2e94::t_7366c1d52f9a64 131-132
+apps/docs/content/docs/workflows.zh.mdx
+  s_1c41dc065e2e94::t_3e074d00a8d7fe 121-122
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_1c41dc065e2e94::t_a18a8011c9bbdc 180-189
+server/internal/service/workflow_v2_leader.go
+  s_1c41dc065e2e94::t_7cecb480b6fb22 218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3f7cd7142ce0dac58c1754a4c97d710365c5d6e1",
+  "prompts": {},
+  "sessions": {
+    "s_1c41dc065e2e94": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f80b-e093-7b42-bb7a-d38949eeea16",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}
