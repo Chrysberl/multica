@@ -1,0 +1,37 @@
+scripts/start-local-config.test.sh
+  s_09f9031a2f7f78::t_073c80a41e45b4 46
+CONTRIBUTING.md
+  s_09f9031a2f7f78::t_f1265fb2bc7a7f 18-24,380-391
+  s_09f9031a2f7f78::t_2f45c23245d4dd 392
+docs/upstream-sync.md
+  s_09f9031a2f7f78::t_f1265fb2bc7a7f 107-110,115,118,263
+  s_09f9031a2f7f78::t_bf366b8169a7aa 30-47,168
+  s_09f9031a2f7f78::t_13bf7ecaedc99e 119
+AGENTS.md
+  s_09f9031a2f7f78::t_3e3fdc4628f28f 23,25-26
+  s_09f9031a2f7f78::t_f1265fb2bc7a7f 1,3,5,7-11,13,17,19,21,27,29,31-34,36,38-47,49-53,55,57,59-62,64,66,68-73,75,77,79-90,92,94,96-98,100,102-106,108,110,112-114,138,143,154-155,158-168
+docs/antmultica-internal-features.md
+  s_09f9031a2f7f78::t_837421a271f72e 11,13
+  s_09f9031a2f7f78::t_f1265fb2bc7a7f 1-10,12,14-49
+.aci/pipeline.md
+  s_09f9031a2f7f78::t_3e3fdc4628f28f 12
+docs/antmultica-development.md
+  s_09f9031a2f7f78::t_073c80a41e45b4 165
+  s_09f9031a2f7f78::t_f1265fb2bc7a7f 1-164,166-223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c329dd45a927ec018f0e5e7f1143aa7c65e1e025",
+  "prompts": {},
+  "sessions": {
+    "s_09f9031a2f7f78": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a49a-eefc-7023-a6c7-222fd6fb81e7",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

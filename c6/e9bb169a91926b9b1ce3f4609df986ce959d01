@@ -1,0 +1,27 @@
+AGENTS.md
+  s_8413c1de3e9d64::t_e0f8de08433213 54
+.aci/harness/pipeline.md
+  s_8413c1de3e9d64::t_1c6ad37523d92c 6,21,38,52,55,69,71
+scripts/harness-release-pipelines.test.py
+  s_8413c1de3e9d64::t_1c6ad37523d92c 144-148
+docs/release-policy.md
+  s_8413c1de3e9d64::t_1c6ad37523d92c 211
+CLI_RELEASE.md
+  s_8413c1de3e9d64::t_1c6ad37523d92c 472
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c6e9bb169a91926b9b1ce3f4609df986ce959d01",
+  "prompts": {},
+  "sessions": {
+    "s_8413c1de3e9d64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211f7-5f58-77b2-8944-f197e00ab73a",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}
