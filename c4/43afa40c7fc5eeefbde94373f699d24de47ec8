@@ -1,0 +1,93 @@
+packages/core/api/workspace-pool-templates.test.ts
+  s_0bdbb27d9ddf0b::t_73135a1e2d3fc3 6-59
+  s_0bdbb27d9ddf0b::t_5fea50c74746a9 1-5,60-62
+server/internal/handler/runtime_pool_templates_test.go
+  s_0bdbb27d9ddf0b::t_50ef19805ca5fd 1-76
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  s_0bdbb27d9ddf0b::t_154b2b6b1e7be6 10
+  s_0bdbb27d9ddf0b::t_1a753b43d8c910 60,126,146,156-166
+packages/views/runtime-pools/pool-execution-config.tsx
+  s_0bdbb27d9ddf0b::t_154b2b6b1e7be6 8,16,55,59,67-68,99-100
+  s_0bdbb27d9ddf0b::t_8de04922ed9fef 73-78,97-98,101-102,107
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  s_0bdbb27d9ddf0b::t_154b2b6b1e7be6 13
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_b2730bb6bfd3ce 96,98-102
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_b2730bb6bfd3ce 92,94-98
+packages/views/runtime-pools/pool-template-dialog.tsx
+  s_0bdbb27d9ddf0b::t_9bfc8e71d6c9fb 8-74,76-77,79-82,85-424
+  s_0bdbb27d9ddf0b::t_64876e2e971667 1-7,75,78,83-84
+packages/views/locales/zh-Hans/runtimes.json
+  s_0bdbb27d9ddf0b::t_de22dceb54402c 715,719-728,730-760,766
+  s_0bdbb27d9ddf0b::t_34962805c28535 716
+  s_0bdbb27d9ddf0b::t_154b2b6b1e7be6 729
+  s_0bdbb27d9ddf0b::t_1e5f0727bd2b0b 717-718,761-765,960
+server/cmd/server/main.go
+  s_0bdbb27d9ddf0b::t_c51a1cdbacd320 837-838
+packages/views/runtime-pools/pool-template-form.tsx
+  s_0bdbb27d9ddf0b::t_e019d03d6fb867 1-13,30-31,46-53,61,280,283
+  s_0bdbb27d9ddf0b::t_9bfc8e71d6c9fb 14-29,32-45,54-60,62-279,281-282
+server/cmd/server/runtime_pool_quota.go
+  s_0bdbb27d9ddf0b::t_c51a1cdbacd320 48-56
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  s_0bdbb27d9ddf0b::t_9bfc8e71d6c9fb 10-167,169-188
+  s_0bdbb27d9ddf0b::t_184c9a347831ce 1-9,168
+server/internal/handler/runtime_pool_templates.go
+  s_0bdbb27d9ddf0b::t_8fb122d1968369 200-206,209-211
+  s_0bdbb27d9ddf0b::t_e91b9277774a2f 32-33,179-181
+  s_0bdbb27d9ddf0b::t_c3e6b41a8971cd 1-4,6-31,34-82,84-178,182-199,212-240
+  s_0bdbb27d9ddf0b::t_a257a02e9719b6 5,83,207-208
+server/internal/poolab/agents.go
+  s_0bdbb27d9ddf0b::t_c51a1cdbacd320 167-169,186
+  s_0bdbb27d9ddf0b::t_cbc515405df60d 9,29,31-53,170,175,177,187-194,198,200
+packages/views/locales/en/runtimes.json
+  s_0bdbb27d9ddf0b::t_154b2b6b1e7be6 749
+  s_0bdbb27d9ddf0b::t_de22dceb54402c 735,739-748,750-780,786
+  s_0bdbb27d9ddf0b::t_34962805c28535 736
+  s_0bdbb27d9ddf0b::t_87e02b30b8c41c 737-738,781-785,982
+server/internal/poolab/workspace_templates.go
+  s_0bdbb27d9ddf0b::t_97c12ed46d51b5 1-81,83-128,130-397,399,412-422,424,434,437,439,442-443,474-475,478,480-482,486,488-512,514
+  s_0bdbb27d9ddf0b::t_4e00f40045c525 82,129,398,400-411,423,425-433,435-436,438,440-441,444-473,476-477,479,483-485,487,513
+server/internal/service/runtime_pool_workspace.go
+  s_0bdbb27d9ddf0b::t_c51a1cdbacd320 206-216
+packages/core/api/client.ts
+  s_0bdbb27d9ddf0b::t_1daf8c044fda97 2571
+  s_0bdbb27d9ddf0b::t_65d3f1d5e2d91b 4,2555-2570,2572-2595
+  s_0bdbb27d9ddf0b::t_514c9119011df0 2596
+packages/core/runtime-pools/index.ts
+  s_0bdbb27d9ddf0b::t_65d3f1d5e2d91b 163-214
+packages/core/api/schema.ts
+  s_0bdbb27d9ddf0b::t_1daf8c044fda97 17-18,53
+server/cmd/server/router.go
+  s_0bdbb27d9ddf0b::t_c51a1cdbacd320 2793-2794
+  s_0bdbb27d9ddf0b::t_c3e6b41a8971cd 2795-2797
+server/internal/handler/handler.go
+  s_0bdbb27d9ddf0b::t_c51a1cdbacd320 520-535
+packages/core/api/workspace-pool-template-schema.ts
+  s_0bdbb27d9ddf0b::t_1daf8c044fda97 31,33-35
+  s_0bdbb27d9ddf0b::t_65d3f1d5e2d91b 1-3,5,7-18,20-30,32,36-42
+  s_0bdbb27d9ddf0b::t_d22da455e5ed21 4,6,19
+server/internal/poolab/spec.go
+  s_0bdbb27d9ddf0b::t_c51a1cdbacd320 26-27,158
+packages/views/runtime-pools/pool-scheduling.tsx
+  s_0bdbb27d9ddf0b::t_7f01e0d9786145 16,73-74,84,144
+server/internal/poolab/workspace_templates_test.go
+  s_0bdbb27d9ddf0b::t_e63df25dfa2214 1-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c443afa40c7fc5eeefbde94373f699d24de47ec8",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
