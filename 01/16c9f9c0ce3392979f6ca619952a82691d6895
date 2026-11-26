@@ -1,0 +1,25 @@
+server/internal/handler/avatar.go
+  s_ecf1daae616e65::t_628d2cfa12fe49 172-190,289-290
+server/internal/handler/avatar_test.go
+  s_ecf1daae616e65::t_b38587ed4cdeae 15,38-72
+server/internal/integrations/dingtalk/inbox_notifier.go
+  s_ecf1daae616e65::t_4eba91640c9c8d 42,106,318,329,394,396
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  s_ecf1daae616e65::t_780c43f97f21ac 237-240,829
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0116c9f9c0ce3392979f6ca619952a82691d6895",
+  "prompts": {},
+  "sessions": {
+    "s_ecf1daae616e65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215e5-23c1-78c1-9b42-04d1b91640aa",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
