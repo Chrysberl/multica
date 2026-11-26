@@ -1,0 +1,68 @@
+packages/views/onboarding/steps/step-platform-fork.tsx
+  s_467b4d91e70703::t_261d27b629120b 111-117,184,259,261,272,276
+packages/views/runtimes/components/mika-runtime-choice.tsx
+  s_467b4d91e70703::t_2f837711363f34 86
+apps/web/app/(auth)/onboarding/page.tsx
+  s_467b4d91e70703::t_470a3ca568b93b 3,12-13,42,44,52,63,65,73-76
+packages/views/onboarding/onboarding-flow.tsx
+  s_467b4d91e70703::t_261d27b629120b 359
+  s_467b4d91e70703::t_470a3ca568b93b 127,148,245-254,261,269,305,354,375
+  s_467b4d91e70703::t_149596aa3df6d2 125-126,146-147,170,172,280,283
+packages/core/api/client.ts
+  s_467b4d91e70703::t_2f837711363f34 961-964,3347,3354,3368,3372
+apps/web/app/(auth)/onboarding/page.test.tsx
+  s_467b4d91e70703::t_920bc779b56748 2,41-43,73-79
+  s_467b4d91e70703::t_4b988509705706 80-81
+packages/views/locales/zh-Hans/onboarding.json
+  s_467b4d91e70703::t_261d27b629120b 210
+  s_467b4d91e70703::t_b357878b4309e1 140
+packages/views/onboarding/steps/step-platform-fork.test.tsx
+  s_467b4d91e70703::t_261d27b629120b 24-25,111-112,411-430,435
+  s_467b4d91e70703::t_0bb976efae546f 182,187-190
+  s_467b4d91e70703::t_c81247aac03edf 181,193
+  s_467b4d91e70703::t_caf914b0f28c09 183-186,191-192,194-200
+packages/core/runtimes/models.ts
+  s_467b4d91e70703::t_2f837711363f34 7-8,70,72,80,119,122,124,139,142-143
+apps/docs/content/docs/cloud-quickstart.zh.mdx
+  s_467b4d91e70703::t_82111cedae283c 39-41
+packages/views/workspace/welcome-after-onboarding.test.tsx
+  s_467b4d91e70703::t_c81247aac03edf 345
+packages/views/agents/components/model-dropdown.tsx
+  s_467b4d91e70703::t_2f837711363f34 38,48,63,125
+apps/docs/content/docs/cloud-quickstart.mdx
+  s_467b4d91e70703::t_82111cedae283c 39-41
+packages/views/onboarding/onboarding-flow-skip.test.tsx
+  s_467b4d91e70703::t_261d27b629120b 90
+packages/views/locales/en/onboarding.json
+  s_467b4d91e70703::t_261d27b629120b 208
+  s_467b4d91e70703::t_59165751c1b864 140
+apps/web/app/(auth)/workspaces/new/page.tsx
+  s_467b4d91e70703::t_149596aa3df6d2 27,38
+  s_467b4d91e70703::t_0ad9902b712cc4 9-10,47-49
+apps/web/components/web-onboarding-flow.tsx
+  s_467b4d91e70703::t_69a330c16e3c7b 1-42
+e2e/onboarding-smoke.spec.ts
+  s_467b4d91e70703::t_3022020cf281b8 9,13-14,28-32,35,38-40,74,81-84,98-118
+packages/core/api/client.test.ts
+  s_467b4d91e70703::t_cd27bb0e943a1f 3468-3481
+packages/views/runtimes/components/mika-runtime-choice.test.tsx
+  s_467b4d91e70703::t_eb1ca6c6932ddd 2,12-15,43-47
+packages/views/workspace/welcome-after-onboarding.tsx
+  s_467b4d91e70703::t_bc6104b909ad0a 117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e3173b04d4c0259e5d8dda642be80fd7043a4f0f",
+  "prompts": {},
+  "sessions": {
+    "s_467b4d91e70703": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f301-ed7d-7ea3-9f6d-f863b6b3c2cf",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
