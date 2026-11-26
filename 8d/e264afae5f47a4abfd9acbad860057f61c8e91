@@ -1,0 +1,27 @@
+.aci/harness/pipeline.md
+  s_9cb6d55d36efbb::t_d2066e6b8cdc50 6,64,69-70
+.aci/harness/prod-release.yml
+  s_9cb6d55d36efbb::t_34f4fed499f02f 6,58-59,62,194,224
+scripts/aci-cli-release.sh
+  s_9cb6d55d36efbb::t_a01ccbbc43130a 38-47
+scripts/aci-cli-release.test.py
+  s_9cb6d55d36efbb::t_e4f56dfd034891 114-119
+scripts/harness-release-pipelines.test.py
+  s_9cb6d55d36efbb::t_da048b2c41f4a2 146-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8de264afae5f47a4abfd9acbad860057f61c8e91",
+  "prompts": {},
+  "sessions": {
+    "s_9cb6d55d36efbb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20c1e-cfe4-7f31-a435-d257ccd0f7ea",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

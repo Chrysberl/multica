@@ -1,0 +1,16 @@
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 37
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_33a1bf155b9880 382,384
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1a3462bd2d0503edc5f078c5cab6d35d2058607c",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

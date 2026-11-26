@@ -1,0 +1,25 @@
+apps/desktop/electron-builder.yml
+  s_932b16639fcdee::t_58142b8823378e 42
+apps/docs/content/docs/desktop-app.mdx
+  s_932b16639fcdee::t_1d876ccc65b32c 13
+apps/docs/content/docs/desktop-app.zh.mdx
+  s_932b16639fcdee::t_1d876ccc65b32c 13
+apps/desktop/scripts/mac-display-name.mjs
+  s_932b16639fcdee::t_58142b8823378e 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7c99f7f3304dbb9173f17cf439f9bbdda224b2f5",
+  "prompts": {},
+  "sessions": {
+    "s_932b16639fcdee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a202c0-35d2-7d01-a5b0-b1f28f6d0e1b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
