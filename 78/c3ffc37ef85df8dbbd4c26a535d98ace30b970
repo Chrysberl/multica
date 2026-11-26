@@ -1,0 +1,128 @@
+packages/views/locales/en/autopilots.json
+  s_c4fcfe79d85253::t_a2914152d8e8db 307-308
+  s_c4fcfe79d85253::t_c9c56dcc38cf5b 230-235,237-245,269,299
+  s_c4fcfe79d85253::t_ac08fff974ba16 236,246-268,303-306,309-327
+server/internal/service/autopilot.go
+  s_c4fcfe79d85253::t_4cf908a1d7d57b 673
+  s_c4fcfe79d85253::t_ee797d916c22ae 217-219,229
+  s_c4fcfe79d85253::t_f6b0ec774d4b7a 1272,1896-1899,1902
+server/internal/service/antcode_task_result_test.go
+  s_c4fcfe79d85253::t_11a4cc8040b7a6 166
+server/internal/handler/webhook_delivery_worker.go
+  s_c4fcfe79d85253::t_6af7f88e176992 210,334-335,338-339,358,366
+  s_c4fcfe79d85253::t_cc2126b69e1f62 382
+  s_c4fcfe79d85253::t_c2fccb3ec03370 204,209,211,328-333,336-337,359-365
+  s_c4fcfe79d85253::t_e1a256f3ad6d34 367-368
+server/internal/handler/autopilot_webhook_handler_test.go
+  s_c4fcfe79d85253::t_11e69e8a40eb10 1010-1012
+server/internal/service/webhook_ignore_reason.go
+  s_c4fcfe79d85253::t_cc2126b69e1f62 21-24
+  s_c4fcfe79d85253::t_edcad0d6c86a33 8-9
+  s_c4fcfe79d85253::t_f6b0ec774d4b7a 1-7,10-20,25
+server/internal/handler/autopilot_antcode_replies_test.go
+  s_c4fcfe79d85253::t_11e69e8a40eb10 16
+  s_c4fcfe79d85253::t_646864a18b785c 106,109-111
+  s_c4fcfe79d85253::t_11a4cc8040b7a6 163,169,177
+  s_c4fcfe79d85253::t_5944e67243971a 112
+server/internal/service/autopilot_antcode_pr.go
+  s_c4fcfe79d85253::t_f6b0ec774d4b7a 471-480
+packages/views/locales/zh-Hans/autopilots.json
+  s_c4fcfe79d85253::t_c9c56dcc38cf5b 230-235,237-245,269,299
+  s_c4fcfe79d85253::t_ac08fff974ba16 236,246-268,303-306,309-327
+  s_c4fcfe79d85253::t_a2914152d8e8db 307-308
+server/internal/service/autopilot_antcode_filters.go
+  s_c4fcfe79d85253::t_144611e87b27c6 164,166,169,172,180,189,198,206,229,232
+  s_c4fcfe79d85253::t_646864a18b785c 173,177-179,186-188,194-197
+apps/docs/content/docs/autopilots.mdx
+  s_c4fcfe79d85253::t_d43c8adc9cce6d 382
+  s_c4fcfe79d85253::t_2f205db0750c7b 384-386
+server/internal/service/autopilot_antcode_actions_test.go
+  s_c4fcfe79d85253::t_11a4cc8040b7a6 45
+server/pkg/db/queries/autopilot.sql
+  s_c4fcfe79d85253::t_f6b0ec774d4b7a 590,610
+packages/views/autopilots/components/webhook-deliveries-section.tsx
+  s_c4fcfe79d85253::t_69ca7754e9239c 60-61
+  s_c4fcfe79d85253::t_ee797d916c22ae 471
+  s_c4fcfe79d85253::t_01d6a0108d2626 112-132
+  s_c4fcfe79d85253::t_8aa5d84d035322 23-24,108,149,246,400,403,410-412
+  s_c4fcfe79d85253::t_b82ebce1b2da52 100-107,109-111,133-148,150-155,228,244-245,247-251,401-402,404-406
+  s_c4fcfe79d85253::t_646864a18b785c 441,460
+  s_c4fcfe79d85253::t_a2914152d8e8db 485-486,488
+  s_c4fcfe79d85253::t_b10813afa09713 439-440,442-459,461-470,472-484,487,489-492
+  s_c4fcfe79d85253::t_cbc88787bfb060 407
+server/internal/dispatch/reason.go
+  s_c4fcfe79d85253::t_f6b0ec774d4b7a 95
+  s_c4fcfe79d85253::t_cc2126b69e1f62 93-94
+packages/core/types/autopilot.ts
+  s_c4fcfe79d85253::t_edcad0d6c86a33 502-514
+packages/views/autopilots/components/webhook-deliveries-section.test.tsx
+  s_c4fcfe79d85253::t_58fbc3329c27f7 1-69
+server/internal/handler/autopilot_antcode_pr_test.go
+  s_c4fcfe79d85253::t_4cf908a1d7d57b 45,59-70,250,254-259,264
+  s_c4fcfe79d85253::t_11e69e8a40eb10 263
+  s_c4fcfe79d85253::t_407696641e2cf9 265-267,271,273-277
+  s_c4fcfe79d85253::t_11a4cc8040b7a6 152,156,160,652
+  s_c4fcfe79d85253::t_a2914152d8e8db 268-270,272
+  s_c4fcfe79d85253::t_0cd58a43480db2 260-262
+server/internal/service/autopilot_antcode_comment_filters_test.go
+  s_c4fcfe79d85253::t_11a4cc8040b7a6 38,53,57,74,139,143
+server/internal/handler/autopilot_antcode_webhook_test.go
+  s_c4fcfe79d85253::t_11a4cc8040b7a6 191,194,300
+server/internal/service/autopilot_quota.go
+  s_c4fcfe79d85253::t_f6b0ec774d4b7a 274
+server/internal/handler/antcode_summary_replay_test.go
+  s_c4fcfe79d85253::t_2f205db0750c7b 115-122
+server/pkg/db/queries/webhook_delivery.sql
+  s_c4fcfe79d85253::t_f6b0ec774d4b7a 129
+server/internal/handler/autopilot_antcode_filters.go
+  s_c4fcfe79d85253::t_c2fccb3ec03370 79-87,90-106,109,181-192
+  s_c4fcfe79d85253::t_11a4cc8040b7a6 21,31,36,40,44,47,51,54,58,76,117,121,151,154,174,203,207,213,225,229,233,236
+server/internal/handler/webhook_ignore_reason_test.go
+  s_c4fcfe79d85253::t_0cd58a43480db2 18-20,25-30,38-40,43,46-48,54-56
+  s_c4fcfe79d85253::t_407696641e2cf9 1-17,21-24,31-37,41-42,44-45,49-53,57-75
+apps/docs/content/docs/autopilots.zh.mdx
+  s_c4fcfe79d85253::t_d43c8adc9cce6d 396
+  s_c4fcfe79d85253::t_2f205db0750c7b 398-400
+server/migrations/ant_20261126_001_webhook_reason_detail.down.sql
+  s_c4fcfe79d85253::t_f6b0ec774d4b7a 1
+packages/core/api/schemas.ts
+  s_c4fcfe79d85253::t_edcad0d6c86a33 3402-3417
+server/internal/handler/webhook_delivery_test.go
+  s_c4fcfe79d85253::t_e8448a949c2f16 1035-1037
+server/migrations/ant_20261126_001_webhook_reason_detail.up.sql
+  s_c4fcfe79d85253::t_f6b0ec774d4b7a 3
+  s_c4fcfe79d85253::t_646864a18b785c 1-2,4
+server/internal/handler/webhook_delivery.go
+  s_c4fcfe79d85253::t_beb72ea987223e 15,233
+  s_c4fcfe79d85253::t_c2fccb3ec03370 58,143-148
+  s_c4fcfe79d85253::t_b763b608a9bfff 230-232,234-239
+  s_c4fcfe79d85253::t_cc2126b69e1f62 55-57
+packages/core/api/webhook-reason-schema.test.ts
+  s_c4fcfe79d85253::t_58fbc3329c27f7 1-29
+server/internal/service/autopilot_antcode_filters_test.go
+  s_c4fcfe79d85253::t_4cf908a1d7d57b 61-77
+  s_c4fcfe79d85253::t_11a4cc8040b7a6 26,32,44,48,52,56,107,138,184
+  s_c4fcfe79d85253::t_646864a18b785c 78-89
+server/pkg/db/generated/autopilot.sql.go
+  s_c4fcfe79d85253::t_cdf89273c748c5 3000-3001,3009,3022-3027,3103
+server/pkg/db/generated/models.go
+  s_c4fcfe79d85253::t_44cc887e8ffb92 2622
+server/pkg/db/generated/webhook_delivery.sql.go
+  s_c4fcfe79d85253::t_bc77cc9597771b 20,64,74,112,133,173,185,192,202,213,245,263,340,353,396,402,438,444,495,501,543,549,591,713,763,776,828,842,896
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "78c3ffc37ef85df8dbbd4c26a535d98ace30b970",
+  "prompts": {},
+  "sessions": {
+    "s_c4fcfe79d85253": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c5-5fad-7f80-9c5e-d836e0d6b39f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
