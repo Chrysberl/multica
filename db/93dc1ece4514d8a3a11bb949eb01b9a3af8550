@@ -47,9 +47,9 @@ server/internal/handler/runtime.go
 server/internal/service/workflow_v2_notifications.go
   s_3590c57316e0cd::t_cbd2105f51c7fa 12,26,48,192,242,258,268,273
 apps/docs/content/docs/inbox.mdx
-  s_3590c57316e0cd::t_e6d8b0bb234594 92-93
+  s_3590c57316e0cd::t_e6d8b0bb234594 92-93,93
 apps/docs/content/docs/inbox.zh.mdx
-  s_3590c57316e0cd::t_e6d8b0bb234594 88-89
+  s_3590c57316e0cd::t_e6d8b0bb234594 88-89,89
 server/cmd/server/autopilot_failure_monitor.go
   s_3590c57316e0cd::t_cbd2105f51c7fa 276
 server/cmd/server/autopilot_failure_notification.go
