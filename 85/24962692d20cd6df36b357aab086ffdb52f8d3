@@ -1,0 +1,52 @@
+server/pkg/db/generated/models.go
+  s_0bdbb27d9ddf0b::t_194a38d6cc128a 570-575
+  s_0bdbb27d9ddf0b::t_6a65c027b66dbf 576-583
+server/pkg/db/generated/workspace_delete.sql.go
+  s_0bdbb27d9ddf0b::t_7c62bd8059da8a 712
+  s_0bdbb27d9ddf0b::t_194a38d6cc128a 710-711
+server/internal/handler/runtime_pool_templates_test.go
+  s_0bdbb27d9ddf0b::t_d9af154b16f5ac 186-298
+  s_0bdbb27d9ddf0b::t_441182cb52de28 185,299
+server/pkg/db/queries/workspace_delete.sql
+  s_0bdbb27d9ddf0b::t_7c62bd8059da8a 816
+  s_0bdbb27d9ddf0b::t_a507ccde3189a1 814-815
+server/pkg/db/generated/ant_pool_template_snapshot.sql.go
+  s_0bdbb27d9ddf0b::t_194a38d6cc128a 1-42
+server/cmd/migrate/main.go
+  s_0bdbb27d9ddf0b::t_7c62bd8059da8a 175
+  s_0bdbb27d9ddf0b::t_aa2bceecdf98ed 176
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_f71dc027851ee3 78-79
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_fc214b08ac3e37 71-72
+server/internal/handler/runtime_pool_templates.go
+  s_0bdbb27d9ddf0b::t_6d16eec715e547 260-273
+server/internal/handler/workspace_delete_lock_test.go
+  s_0bdbb27d9ddf0b::t_adfac16785ca3d 163-167,177-180
+server/migrations/ant_20261126_003_pool_template_snapshot.down.sql
+  s_0bdbb27d9ddf0b::t_f98ff9ca48e862 1
+server/migrations/ant_20261126_003_pool_template_snapshot.up.sql
+  s_0bdbb27d9ddf0b::t_d483cb00a83a04 1-7
+server/migrations/ant_20261126_004_pool_template_snapshot_scope.down.sql
+  s_0bdbb27d9ddf0b::t_70756fc78775e8 1
+server/migrations/ant_20261126_004_pool_template_snapshot_scope.up.sql
+  s_0bdbb27d9ddf0b::t_46b17c7b0db0a1 1
+server/pkg/db/queries/ant_pool_template_snapshot.sql
+  s_0bdbb27d9ddf0b::t_d6f1ebfd618e90 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8524962692d20cd6df36b357aab086ffdb52f8d3",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

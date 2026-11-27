@@ -1,0 +1,55 @@
+specs/multica-ad-684/TECH.md
+  s_2d1ad9e8015d36::t_c46cdff874ae61 9,18,21-22,115
+apps/docs/content/docs/dima-integration.mdx
+  s_2d1ad9e8015d36::t_7060d2ee5555c1 6,19
+  s_2d1ad9e8015d36::t_c46cdff874ae61 51,55,57,59
+specs/multica-ad-684/PRODUCT.md
+  s_2d1ad9e8015d36::t_7060d2ee5555c1 20
+  s_2d1ad9e8015d36::t_c46cdff874ae61 108,110,112,118
+packages/views/settings/components/dima-sync-section.tsx
+  s_2d1ad9e8015d36::t_77b891573cd319 4,112-115,133-138,145,148-149,154-155,165-166,176-180,185-186,196-197,207-208,213,217,243,247-249,253-257,287-288,292,301-302,305-309,317-318,329-330,353,356-359,366-373,384,411,416-419,430-431,439-440,690-691,740,849,854
+  s_2d1ad9e8015d36::t_131b69312f27fc 109-111,117-132,139-144,150-153,160-164,167-175,181-184,187-195,198-206,210,214-216,218-242,244-246,250-252,289-291,293-300,303,310-316,322-328,331-334,336-338,360-365,374-383,385-410,412-415,420-429,432-438
+packages/views/settings/components/settings-page.tsx
+  s_2d1ad9e8015d36::t_ba3948f9e77b22 287-288
+  s_2d1ad9e8015d36::t_7060d2ee5555c1 4-5,59-60,73,121-122,127,130-132,136-137
+  s_2d1ad9e8015d36::t_5c4f4ab8d2d470 123-126,128-129,286,289-292
+apps/docs/content/docs/dima-integration.zh.mdx
+  s_2d1ad9e8015d36::t_7060d2ee5555c1 6,19
+  s_2d1ad9e8015d36::t_ca692304ea7bc7 55,57,59
+  s_2d1ad9e8015d36::t_c46cdff874ae61 51
+packages/views/ant-integrations/integrations-tab.tsx
+  s_2d1ad9e8015d36::t_7060d2ee5555c1 71
+packages/views/locales/zh-Hans/settings.json
+  s_2d1ad9e8015d36::t_ba3948f9e77b22 21-24,30,66-69
+packages/views/ant-integrations/integrations-tab.test.tsx
+  s_2d1ad9e8015d36::t_13208871cf19a4 89-95
+packages/views/settings/components/settings-page.test.tsx
+  s_2d1ad9e8015d36::t_2ca9e25403a233 1,3,14,111-119
+  s_2d1ad9e8015d36::t_913d72edb53748 2,109-110,120
+  s_2d1ad9e8015d36::t_13208871cf19a4 32,50,57-64,132,140-170
+  s_2d1ad9e8015d36::t_48e662864ac7d4 121
+packages/views/settings/components/dima-sync-section.test.tsx
+  s_2d1ad9e8015d36::t_1bf9628100846d 76,84,87-90,93-97
+  s_2d1ad9e8015d36::t_3fcc2c8f6635db 91-92
+  s_2d1ad9e8015d36::t_131b69312f27fc 101-106,119-124,126-142,148-150,156-158,175-177,198-200,203-205,211-213,223-228,234-236
+  s_2d1ad9e8015d36::t_ba3948f9e77b22 153,162,243
+  s_2d1ad9e8015d36::t_ec951f25a989da 11,18-20,98-100,107-118,125,143-144
+packages/views/locales/en/settings.json
+  s_2d1ad9e8015d36::t_ba3948f9e77b22 21-24,30,66-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1bf822ba579d2640f5de5e850da02ccc04a2c20f",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
