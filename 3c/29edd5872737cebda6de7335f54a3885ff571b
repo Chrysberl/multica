@@ -1,0 +1,40 @@
+server/cmd/multica/cmd_issue.go
+  s_d0443ed105bdb0::t_b94d04bb97afe9 2929-2930,2942-2945,2960-2962
+server/internal/service/task.go
+  s_d0443ed105bdb0::t_b94d04bb97afe9 8334,8341-8343
+server/internal/service/workflow_v2_reconcile.go
+  s_d0443ed105bdb0::t_b94d04bb97afe9 24-26,28-30,38-39,199-200,258-260
+server/internal/service/workflow_v2_notifications.go
+  s_d0443ed105bdb0::t_b94d04bb97afe9 92-93
+server/internal/handler/workflow_v2.go
+  s_d0443ed105bdb0::t_b94d04bb97afe9 203-204,867-868
+server/internal/cli/errors.go
+  s_d0443ed105bdb0::t_b94d04bb97afe9 567-569,585-586
+server/internal/handler/daemon.go
+  s_d0443ed105bdb0::t_b94d04bb97afe9 5733-5735,5775
+  s_d0443ed105bdb0::t_24d8ef13a81ff8 5737-5739
+server/internal/service/workflow_v2_leader.go
+  s_d0443ed105bdb0::t_b94d04bb97afe9 19-20,28-29,47-49,54-55,59-60
+server/internal/cli/outcomes.go
+  s_d0443ed105bdb0::t_b94d04bb97afe9 5-7,15-17
+server/internal/handler/comment.go
+  s_d0443ed105bdb0::t_b94d04bb97afe9 1800-1802,1825-1828,1830,2264-2265,2275-2276
+server/internal/service/workflow_v2_task_failure.go
+  s_d0443ed105bdb0::t_b94d04bb97afe9 25-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3c29edd5872737cebda6de7335f54a3885ff571b",
+  "prompts": {},
+  "sessions": {
+    "s_d0443ed105bdb0": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a21bcd-b7c5-7085-a44b-7310de7995e5",
+        "model": "deepseek-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}
