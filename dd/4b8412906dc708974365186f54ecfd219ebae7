@@ -1,0 +1,21 @@
+server/internal/service/task_workflow_comment_delivery_test.go
+  s_cfeda2873e6d69::t_0182e2a7c52a2f 75-82,197-202
+server/internal/service/workflow_v2_reconcile.go
+  s_cfeda2873e6d69::t_2cdbd40ebe5c70 43-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "dd4b8412906dc708974365186f54ecfd219ebae7",
+  "prompts": {},
+  "sessions": {
+    "s_cfeda2873e6d69": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2169f-fd0c-73d9-8e27-1ba7b81796bb",
+        "model": "deepseek-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}
