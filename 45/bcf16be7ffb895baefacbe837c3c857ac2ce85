@@ -1,0 +1,29 @@
+apps/docs/content/docs/issues.mdx
+  s_94d712c2087b59::t_b46c8db801a7d5 240
+apps/docs/content/docs/issues.zh.mdx
+  s_94d712c2087b59::t_f5f5b05bec36dd 195
+docs/ui-design-contract.md
+  s_94d712c2087b59::t_c016ef7a97527f 162-163
+docs/upstream-sync.md
+  s_94d712c2087b59::t_1b185be4d4058d 63
+packages/views/issues/components/execution-log-section.test.tsx
+  s_94d712c2087b59::t_ef43b168e4bee6 473,476-477,480,597,601,617,621,626-637,639-643,656-696,709,714-718,734,745-746
+packages/views/issues/components/execution-log-section.tsx
+  s_94d712c2087b59::t_3cf1e1930008da 24,39,41-42,54,211,234,240,245,256-400,403-417,428-431,441-442,447,469,727
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "45bcf16be7ffb895baefacbe837c3c857ac2ce85",
+  "prompts": {},
+  "sessions": {
+    "s_94d712c2087b59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a15-7cc5-7241-b078-cc3b7042d4c3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

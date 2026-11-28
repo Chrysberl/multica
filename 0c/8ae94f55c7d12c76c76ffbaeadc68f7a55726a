@@ -1,0 +1,20 @@
+server/internal/daemon/execenv/isolation_test.go
+  h_33a1bf155b9880 123-155
+server/internal/daemon/pool_worker.go
+  h_33a1bf155b9880 147
+server/internal/daemon/pool_worker_hooks.go
+  h_33a1bf155b9880 12-13
+server/internal/daemon/pool_worker_test.go
+  h_33a1bf155b9880 310
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0c8ae94f55c7d12c76c76ffbaeadc68f7a55726a",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

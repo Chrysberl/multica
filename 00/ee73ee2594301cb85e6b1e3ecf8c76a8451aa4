@@ -1,0 +1,21 @@
+apps/desktop/src/renderer/src/components/tab-bar.tsx
+  s_bd5a5dfb6b88c3::t_cac726c03ebbb3 240,592-599,601
+apps/desktop/src/main/index.ts
+  s_bd5a5dfb6b88c3::t_cac726c03ebbb3 3,377-378,381,384,390,401-414,417
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "00ee73ee2594301cb85e6b1e3ecf8c76a8451aa4",
+  "prompts": {},
+  "sessions": {
+    "s_bd5a5dfb6b88c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8e7-424f-77b2-a8e5-e0a709c8c7dc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

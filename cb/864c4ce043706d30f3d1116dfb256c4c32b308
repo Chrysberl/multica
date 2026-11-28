@@ -1,0 +1,22 @@
+apps/docs/content/docs/squads.mdx
+  h_9bd5a639df3eb2 326
+apps/docs/content/docs/squads.zh.mdx
+  h_9bd5a639df3eb2 329
+packages/views/locales/en/workflows.json
+  h_9bd5a639df3eb2 74
+packages/views/locales/zh-Hans/workflows.json
+  h_9bd5a639df3eb2 74
+packages/views/workflows/components/workflow-activity-help.tsx
+  h_9bd5a639df3eb2 21-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cb864c4ce043706d30f3d1116dfb256c4c32b308",
+  "prompts": {},
+  "humans": {
+    "h_9bd5a639df3eb2": {
+      "author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

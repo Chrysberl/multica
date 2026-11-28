@@ -1,0 +1,19 @@
+server/internal/service/squad_new_session.go
+  s_18632f806397d2::t_ebc76274f1d684 432-435
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "425bc04e8a4bdd082d1b1c08f5c954b3c1846f5e",
+  "prompts": {},
+  "sessions": {
+    "s_18632f806397d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13e3a-b720-77d3-9ba4-7eba32eea1ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

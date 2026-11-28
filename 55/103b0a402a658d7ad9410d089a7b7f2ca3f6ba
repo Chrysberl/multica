@@ -1,0 +1,16 @@
+packages/core/issues/comment-target.test.ts
+  h_9bd5a639df3eb2 1,23-37
+packages/core/issues/comment-target.ts
+  h_9bd5a639df3eb2 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "55103b0a402a658d7ad9410d089a7b7f2ca3f6ba",
+  "prompts": {},
+  "humans": {
+    "h_9bd5a639df3eb2": {
+      "author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

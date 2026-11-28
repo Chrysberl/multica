@@ -1,0 +1,29 @@
+apps/docs/content/docs/autopilots.mdx
+  s_e4ecd34f8706ed::t_6c1b1739efd0ff 147-149,155,157,160,300-301
+apps/docs/content/docs/autopilots.zh.mdx
+  s_e4ecd34f8706ed::t_39b5485f7bf38f 166-168,174,176,179,313-314
+packages/views/squads/components/squad-detail-page.test.tsx
+  s_e4ecd34f8706ed::t_43fb888344c5ad 6,40-43,59-119
+packages/views/squads/components/squad-detail-page.tsx
+  s_e4ecd34f8706ed::t_8fedb522cc481b 1500-1503,1542
+server/internal/integrations/dima/client.go
+  s_e4ecd34f8706ed::t_a0de95e6daf75b 205,210
+server/internal/integrations/dima/client_test.go
+  s_e4ecd34f8706ed::t_4f9f0a33eaab05 550-623
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "8bc6e0ae86cfaf68fe8c9317aa76f34c5527e272",
+  "prompts": {},
+  "sessions": {
+    "s_e4ecd34f8706ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c875-9735-76d1-a50d-dcd01afa033b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

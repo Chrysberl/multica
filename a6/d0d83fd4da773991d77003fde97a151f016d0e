@@ -1,0 +1,21 @@
+packages/core/autopilots/antcode-schema.test.ts
+  s_4b0e82c6224101::t_ff86b8a0a06c9d 26
+packages/core/api/schemas.ts
+  s_4b0e82c6224101::t_ff86b8a0a06c9d 3597
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a6d0d83fd4da773991d77003fde97a151f016d0e",
+  "prompts": {},
+  "sessions": {
+    "s_4b0e82c6224101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e78d-dbf8-7ca1-8225-610c2318e6e4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

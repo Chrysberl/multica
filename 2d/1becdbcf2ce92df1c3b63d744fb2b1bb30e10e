@@ -1,0 +1,18 @@
+server/internal/handler/autopilot_antcode_hooks_test.go
+  h_d9dee50117b31f 93,125,239
+server/internal/integrations/antcode/automation_facts_test.go
+  h_d9dee50117b31f 7,42,46,49-50,63-86
+server/internal/integrations/antcode/automation_hook.go
+  h_d9dee50117b31f 5,23-24,39-43,46,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2d1becdbcf2ce92df1c3b63d744fb2b1bb30e10e",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

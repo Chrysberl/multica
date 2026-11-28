@@ -1,0 +1,142 @@
+packages/core/aci/index.ts
+  s_b08ad26fc41d97::t_7c6e8d353a7a2a 1-3
+server/pkg/db/generated/models.go
+  s_b08ad26fc41d97::t_0e45974703e405 13-28
+packages/core/package.json
+  s_b08ad26fc41d97::t_7c6e8d353a7a2a 26
+server/pkg/db/generated/workspace_delete.sql.go
+  s_b08ad26fc41d97::t_0e45974703e405 230-233,254-256
+packages/views/issues/components/pipeline-run-list.tsx
+  s_b08ad26fc41d97::t_8e8ecf787b6179 7,25-28,127-128
+server/pkg/db/queries/issue.sql
+  s_b08ad26fc41d97::t_754379e5baafeb 378-381
+  s_b08ad26fc41d97::t_264ab42d98970b 377
+server/migrations/ant_20260918_004_aci_pipeline_status_observation_workspace_idx.down.sql
+  s_b08ad26fc41d97::t_754379e5baafeb 1
+packages/views/locales/zh-Hans/issues.json
+  s_b08ad26fc41d97::t_8e8ecf787b6179 423
+server/pkg/db/generated/issue.sql.go
+  s_b08ad26fc41d97::t_0e45974703e405 391-395
+packages/views/issues/components/pipeline-run-list.test.tsx
+  s_b08ad26fc41d97::t_8e8ecf787b6179 83-95
+server/pkg/db/queries/workspace_delete.sql
+  s_b08ad26fc41d97::t_754379e5baafeb 630-632,693-696
+server/migrations/ant_20260918_001_aci_workspace_subscription.up.sql
+  s_b08ad26fc41d97::t_754379e5baafeb 1-21
+packages/views/locales/en/issues.json
+  s_b08ad26fc41d97::t_8e8ecf787b6179 430
+apps/docs/content/docs/aci-pipeline-integration.mdx
+  s_b08ad26fc41d97::t_ec7108446655a3 12,17
+  s_b08ad26fc41d97::t_0adefe4bcd6baa 23,27-34
+  s_b08ad26fc41d97::t_0941b72e00f786 44
+  s_b08ad26fc41d97::t_fcf34a6a8745d7 64
+  s_b08ad26fc41d97::t_69447eafe9e88e 45-51
+  s_b08ad26fc41d97::t_9307843e6a7079 60
+server/internal/handler/aci_pipeline.go
+  s_b08ad26fc41d97::t_963cda397f2733 50,236,239-243,248-249,253,343,366,390-391
+  s_b08ad26fc41d97::t_b316f574f6c68f 133-142,150-166
+  s_b08ad26fc41d97::t_3be454a7318b40 392-393
+  s_b08ad26fc41d97::t_3faf9140ef7433 237-238,244-247,371
+  s_b08ad26fc41d97::t_fcf34a6a8745d7 144,167,346-348,369-370
+  s_b08ad26fc41d97::t_28841abbe137e1 250
+packages/core/aci/queries.ts
+  s_b08ad26fc41d97::t_7c6e8d353a7a2a 1-15
+server/migrations/ant_20260918_002_aci_workspace_subscription_uidx.up.sql
+  s_b08ad26fc41d97::t_754379e5baafeb 1
+server/pkg/db/generated/issue_pipeline_run.sql.go
+  s_b08ad26fc41d97::t_3be454a7318b40 212-217
+packages/core/aci/client.test.ts
+  s_b08ad26fc41d97::t_5031f5c4713e21 39-45
+  s_b08ad26fc41d97::t_36fc3510d3c318 1-38,46
+packages/core/aci/mutations.ts
+  s_b08ad26fc41d97::t_7c6e8d353a7a2a 1-15
+server/internal/handler/aci_subscription_test.go
+  s_b08ad26fc41d97::t_afa9a0311d3d80 80-95
+  s_b08ad26fc41d97::t_e4e8dee8178aef 1-79,96-116
+server/migrations/ant_20260918_003_aci_pipeline_status_observation_uidx.down.sql
+  s_b08ad26fc41d97::t_754379e5baafeb 1
+packages/core/aci/types.ts
+  s_b08ad26fc41d97::t_7c6e8d353a7a2a 1-13
+server/pkg/db/queries/aci_workspace_subscription.sql
+  s_b08ad26fc41d97::t_d45acc689056b8 1-6
+  s_b08ad26fc41d97::t_754379e5baafeb 7-35
+packages/core/types/pipeline-run.ts
+  s_b08ad26fc41d97::t_8e8ecf787b6179 3
+server/internal/handler/aci_subscription.go
+  s_b08ad26fc41d97::t_d45acc689056b8 1-139
+server/migrations/ant_20260918_003_aci_pipeline_status_observation_uidx.up.sql
+  s_b08ad26fc41d97::t_754379e5baafeb 1
+server/migrations/ant_20260918_004_aci_pipeline_status_observation_workspace_idx.up.sql
+  s_b08ad26fc41d97::t_754379e5baafeb 1
+server/migrations/ant_20260918_002_aci_workspace_subscription_uidx.down.sql
+  s_b08ad26fc41d97::t_754379e5baafeb 1
+server/pkg/db/queries/issue_pipeline_run.sql
+  s_b08ad26fc41d97::t_fcf34a6a8745d7 61-66
+server/pkg/db/generated/aci_workspace_subscription.sql.go
+  s_b08ad26fc41d97::t_0e45974703e405 1-111
+server/cmd/server/router.go
+  s_b08ad26fc41d97::t_d203ea968811d2 1809,1860
+packages/views/locales/en/settings.json
+  s_b08ad26fc41d97::t_63b0626d2be750 1851-1875
+  s_b08ad26fc41d97::t_823394d89050ee 2-13
+packages/core/api/client.ts
+  s_b08ad26fc41d97::t_5031f5c4713e21 5352,5358-5361
+  s_b08ad26fc41d97::t_e49412a2ab259c 305-306
+  s_b08ad26fc41d97::t_36fc3510d3c318 292-294,5330-5351,5353-5357,5362
+  s_b08ad26fc41d97::t_f488ae0c92e6e7 291,5363
+server/migrations/ant_20260918_001_aci_workspace_subscription.down.sql
+  s_b08ad26fc41d97::t_754379e5baafeb 1-2
+packages/views/locales/zh-Hans/settings.json
+  s_b08ad26fc41d97::t_823394d89050ee 2-13
+  s_b08ad26fc41d97::t_63b0626d2be750 1887-1911
+apps/docs/content/docs/aci-pipeline-integration.zh.mdx
+  s_b08ad26fc41d97::t_fcf34a6a8745d7 64
+  s_b08ad26fc41d97::t_0adefe4bcd6baa 23,27-34
+  s_b08ad26fc41d97::t_ec7108446655a3 12,17
+  s_b08ad26fc41d97::t_69447eafe9e88e 45-51
+  s_b08ad26fc41d97::t_9307843e6a7079 60
+  s_b08ad26fc41d97::t_0941b72e00f786 44
+server/internal/handler/aci_pipeline_comment.go
+  s_b08ad26fc41d97::t_b316f574f6c68f 1-55,57-65,67-69,78-186,188-192,198-199,206-212,215-217
+  s_b08ad26fc41d97::t_fd4c4a84a94ce3 56,66,70-77,187,193-197,200-205,213-214
+server/internal/handler/aci_pipeline_test.go
+  s_b08ad26fc41d97::t_e4e8dee8178aef 15,19,77-78,81-90,92-117,129-137,143-149,157-198
+  s_b08ad26fc41d97::t_ab26f1f9b1ebbc 348-357,540-570
+  s_b08ad26fc41d97::t_3be454a7318b40 199,464-465,571-573
+  s_b08ad26fc41d97::t_fd4c4a84a94ce3 79-80,91
+  s_b08ad26fc41d97::t_0ffacc5048de74 327-347,391-398,417-418,432-449,452-463
+  s_b08ad26fc41d97::t_9a4380063fe60b 118-119,127-128,138-142,150-153
+  s_b08ad26fc41d97::t_a9ce1098eb8bf5 519-526
+  s_b08ad26fc41d97::t_3faf9140ef7433 450-451
+  s_b08ad26fc41d97::t_334c0b4745a514 120-126,154-156
+  s_b08ad26fc41d97::t_0ba65818b3345b 200,466
+packages/views/ant-integrations/aci-tab.tsx
+  s_b08ad26fc41d97::t_f2186c169d227b 1-133
+packages/views/ant-integrations/integrations-tab.test.tsx
+  s_b08ad26fc41d97::t_b3225d6e325948 2,5-27,29-60,63-85,88-92,99-111,118-129,131-133,135-142,144-145,151-153,155-158,162-163
+  s_b08ad26fc41d97::t_eb4e3809277d49 93-98,112-117,134,147-149,159-161
+packages/views/ant-integrations/aci-tab.test.tsx
+  s_b08ad26fc41d97::t_b3225d6e325948 1-64
+packages/views/ant-integrations/integrations-tab.tsx
+  s_b08ad26fc41d97::t_f2186c169d227b 3-4,6,10-11,13-18,20-37,41,43-110,112-170,174-207
+packages/core/api/schemas.ts
+  s_b08ad26fc41d97::t_7c6e8d353a7a2a 115
+  s_b08ad26fc41d97::t_36fc3510d3c318 117-132
+  s_b08ad26fc41d97::t_ba800bc8671431 116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "55a17e7a66b60ab97e417176ab13bb2b8e1224e7",
+  "prompts": {},
+  "sessions": {
+    "s_b08ad26fc41d97": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0af80-cbcb-7d53-9b08-5d9db03db8ee",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

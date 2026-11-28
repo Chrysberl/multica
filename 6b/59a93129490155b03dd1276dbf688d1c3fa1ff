@@ -1,0 +1,16 @@
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 1504-1517
+server/internal/handler/autopilot_continuity_test.go
+  h_d9dee50117b31f 66-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6b59a93129490155b03dd1276dbf688d1c3fa1ff",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

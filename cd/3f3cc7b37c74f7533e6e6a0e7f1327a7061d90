@@ -1,0 +1,14 @@
+specs/workflow-node-hooks/VALIDATION.md
+  h_736e25de75185c 3-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "cd3f3cc7b37c74f7533e6e6a0e7f1327a7061d90",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

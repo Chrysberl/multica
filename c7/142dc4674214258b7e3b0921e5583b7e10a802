@@ -1,0 +1,43 @@
+server/internal/antdingtalk/user_card.go
+  s_90dde0fc9be5ec::t_973d1403325dc0 215-220,224,230,232
+  s_90dde0fc9be5ec::t_c27661211b95bd 221-223,225-229,231
+server/internal/antdingtalk/dingtalk/link_preview.go
+  s_90dde0fc9be5ec::t_973d1403325dc0 1-12
+  s_90dde0fc9be5ec::t_0566d41047845e 13-14
+server/internal/handler/workspace_join_request.go
+  s_90dde0fc9be5ec::t_973d1403325dc0 205,363,410,482
+server/internal/antdingtalk/dingtalk/ws_connector.go
+  s_90dde0fc9be5ec::t_973d1403325dc0 72,246,288-304
+  s_90dde0fc9be5ec::t_42615ae931a923 305-316
+server/internal/handler/dingtalk_link_preview.go
+  s_90dde0fc9be5ec::t_408a373c503c1e 1-21,24-27,29-31,33-35,39-40,42-47,49-50,53-60,62-66,68-71,73-75,77-78,80-82,84-85,87-90,92-101,103-104,112,114,143-144,148,159-161,164,168,170-174,177-178,180-181,183-184,186-192,194-200,202-204,206-207,209-210,212,214-215,217,219-222,224,228,230-231,233,235-238,242-250,252-254
+  s_90dde0fc9be5ec::t_002ecdab1208b9 22-23,28,32,36-38,41,48,51-52,61,67,72,76,79,83,86,91,102,105-111,113,115-142,145-147,149-158,162-163,165-167,169,175-176,179,182,185,193,201,205,208,211,213,216,218,223,225-227,229,232,234,239-241,251
+.env.example
+  s_90dde0fc9be5ec::t_f55b13996e4468 667-669
+server/cmd/server/dingtalk_link_preview.go
+  s_90dde0fc9be5ec::t_bac6efa805a939 1-46
+server/cmd/server/main.go
+  s_90dde0fc9be5ec::t_188d5613b5aba8 869
+server/internal/antdingtalk/dingtalk/ws_connector_test.go
+  s_90dde0fc9be5ec::t_69f48a7d3b75da 496-523
+server/internal/antdingtalk/dingtalk/ws_endpoint.go
+  s_90dde0fc9be5ec::t_a59162e36dfd91 89-95
+server/internal/handler/dingtalk_link_preview_test.go
+  s_90dde0fc9be5ec::t_1e3e5e98ab865a 1-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c7142dc4674214258b7e3b0921e5583b7e10a802",
+  "prompts": {},
+  "sessions": {
+    "s_90dde0fc9be5ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f7e9-27ec-7a63-8619-d529931e0993",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

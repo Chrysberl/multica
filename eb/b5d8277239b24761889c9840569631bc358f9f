@@ -1,0 +1,88 @@
+packages/views/issues/components/batch-action-toolbar.confirm.test.tsx
+  s_de4af68daf04fb::t_33fe3f5b889cdf 4,120,127,138,143,145,153,155,163,165,175,182,195,200,202
+  s_de4af68daf04fb::t_2457003cbf7217 1-2,109,209-219
+packages/views/issues/components/batch-action-toolbar.test.tsx
+  s_de4af68daf04fb::t_33fe3f5b889cdf 1
+packages/views/issues/components/table-view.tsx
+  s_de4af68daf04fb::t_563382a1a90b05 126,2189-2190
+  s_de4af68daf04fb::t_8fc98120848309 1336,2188,2195
+packages/views/issues/actions/__tests__/use-issue-actions.test.tsx
+  s_de4af68daf04fb::t_2457003cbf7217 171
+  s_de4af68daf04fb::t_33fe3f5b889cdf 51-55,57,170,193,195,206,252,254,272,296,298,304,307,317,320,336,340,357,366,380,383,394,397,619
+  s_de4af68daf04fb::t_1be8a136800cb3 241,260,450,485,507,527,550,616
+packages/views/issues/components/batch-action-toolbar.tsx
+  s_de4af68daf04fb::t_20d2210330c66b 33,114,128,131-132,162-163
+  s_de4af68daf04fb::t_39e180d2c0e007 98,127
+packages/views/issues/actions/use-workflow-issue-edit-guard.ts
+  s_de4af68daf04fb::t_bb83a95850709e 19-20
+  s_de4af68daf04fb::t_20d2210330c66b 1-11,13-17,23-43,45
+  s_de4af68daf04fb::t_33fe3f5b889cdf 44
+  s_de4af68daf04fb::t_8fc98120848309 18,21-22
+  s_de4af68daf04fb::t_39e180d2c0e007 12
+apps/docs/content/docs/issues.mdx
+  s_de4af68daf04fb::t_1be8a136800cb3 311-312
+packages/views/issues/actions/use-issue-actions.ts
+  s_de4af68daf04fb::t_7a4881b461e677 4-5,14,133,135-136
+  s_de4af68daf04fb::t_8fc98120848309 73,134,140
+  s_de4af68daf04fb::t_9f35b775385cc6 143
+packages/views/modals/registry.tsx
+  s_de4af68daf04fb::t_bb83a95850709e 75
+  s_de4af68daf04fb::t_468a467111cff9 14-15,73-74,76
+packages/views/issues/surface/use-issue-surface-actions.ts
+  s_de4af68daf04fb::t_8fc98120848309 53,66,89,98,123,138,150,158-159
+  s_de4af68daf04fb::t_20d2210330c66b 11-13,52,61,67-69,93,99-101,149,151-152
+packages/views/modals/run-confirm.test.tsx
+  s_de4af68daf04fb::t_8fc98120848309 1-2,127,263-271
+  s_de4af68daf04fb::t_b66529b77ce2b0 137
+  s_de4af68daf04fb::t_55665ca34e4a7d 272-273
+packages/views/modals/workflow-status-change.test.tsx
+  s_de4af68daf04fb::t_2457003cbf7217 1,4,15,54-72
+packages/views/issues/surface/actions-context.tsx
+  s_de4af68daf04fb::t_20d2210330c66b 31
+  s_de4af68daf04fb::t_811b2c36c600dd 27
+packages/views/modals/run-confirm.tsx
+  s_de4af68daf04fb::t_39e180d2c0e007 117
+  s_de4af68daf04fb::t_20d2210330c66b 16,148-151
+apps/docs/content/docs/issues.zh.mdx
+  s_de4af68daf04fb::t_1be8a136800cb3 267-268
+packages/core/issues/workflow-edit.test.ts
+  s_de4af68daf04fb::t_62e9e013a9be8d 1-52
+packages/views/issues/surface/use-issue-surface-controller.test.tsx
+  s_de4af68daf04fb::t_33fe3f5b889cdf 1
+  s_de4af68daf04fb::t_1be8a136800cb3 567
+  s_de4af68daf04fb::t_11e22a2f460b1e 556
+packages/views/modals/workflow-status-change.tsx
+  s_de4af68daf04fb::t_1be8a136800cb3 87
+  s_de4af68daf04fb::t_468a467111cff9 3,5-6,48-86,88-89
+  s_de4af68daf04fb::t_ce30cf592024ff 90
+packages/core/package.json
+  s_de4af68daf04fb::t_5e13cb15676df3 54
+packages/views/issues/actions/use-workflow-issue-edit-guard.test.tsx
+  s_de4af68daf04fb::t_33fe3f5b889cdf 1-39,41-44,67-78
+  s_de4af68daf04fb::t_86f0d459b3c8ca 45-66
+  s_de4af68daf04fb::t_1be8a136800cb3 40
+packages/core/issues/workflow-edit.ts
+  s_de4af68daf04fb::t_5e13cb15676df3 1-48
+packages/views/issues/components/table-view-editing.test.tsx
+  s_de4af68daf04fb::t_57f62c2339ec82 1-2,246-247,272,274
+packages/views/locales/en/workflows.json
+  s_de4af68daf04fb::t_0299e1a0779283 97-100
+packages/views/locales/zh-Hans/workflows.json
+  s_de4af68daf04fb::t_b5b87f8753d122 97-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ebb5d8277239b24761889c9840569631bc358f9f",
+  "prompts": {},
+  "sessions": {
+    "s_de4af68daf04fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a13-392c-7123-9a7e-3a939a6c234b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

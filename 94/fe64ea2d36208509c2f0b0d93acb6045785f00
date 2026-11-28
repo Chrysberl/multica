@@ -1,0 +1,28 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 254
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 398
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 11
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_736e25de75185c 197-198
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_736e25de75185c 147-151
+server/internal/service/workflow_v2_source.go
+  h_736e25de75185c 60-72,74,78,80-81,524-525,529-536
+server/internal/service/workflow_v2_source_mixed_test.go
+  h_736e25de75185c 1-221
+specs/multica-ad-245/TECH.md
+  h_736e25de75185c 172-197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "94fe64ea2d36208509c2f0b0d93acb6045785f00",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

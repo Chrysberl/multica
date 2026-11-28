@@ -1,0 +1,21 @@
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_b8c44a3d7019af::t_3e1c7437614e0b 24
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_b8c44a3d7019af::t_97ecefe5840e4c 91-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6c1fb02ff680bfafb2f32cc5964c5b88f3aa4246",
+  "prompts": {},
+  "sessions": {
+    "s_b8c44a3d7019af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08974-8223-7673-a312-1edb6f222a28",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

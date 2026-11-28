@@ -1,0 +1,26 @@
+apps/docs/content/docs/agents.mdx
+  h_33a1bf155b9880 38
+apps/docs/content/docs/agents.zh.mdx
+  h_33a1bf155b9880 44
+packages/views/agents/components/agent-detail-page.test.tsx
+  h_33a1bf155b9880 46-50,515-549
+packages/views/agents/components/agent-detail-page.tsx
+  h_33a1bf155b9880 173-174,176,178
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 25-26
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_33a1bf155b9880 29
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_33a1bf155b9880 160-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b35eb9ab8f476d044de04dd74c795704de2f7926",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

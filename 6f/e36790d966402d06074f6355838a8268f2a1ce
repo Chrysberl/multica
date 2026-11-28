@@ -1,0 +1,23 @@
+scripts/pool-worker-bootstrap.sh
+  s_2328bb477f0aa2::t_9103c29de96dd0 48,80-82
+server/migrations/ant_20261030_002_pool_worker_receipt.down.sql
+  s_2328bb477f0aa2::t_ab74938a835f0d 1-128
+server/migrations/ant_20261030_002_pool_worker_receipt.up.sql
+  s_2328bb477f0aa2::t_2bf39cf20b3ff0 1-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6fe36790d966402d06074f6355838a8268f2a1ce",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

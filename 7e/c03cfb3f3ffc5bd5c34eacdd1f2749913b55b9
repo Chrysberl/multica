@@ -1,0 +1,41 @@
+server/internal/handler/skill_owner.go
+  s_b8c44a3d7019af::t_fd72ce098e5527 1-20
+apps/docs/content/docs/agents-create.zh.mdx
+  s_b8c44a3d7019af::t_3bbb8f94ebcaf2 14
+apps/docs/content/docs/cli.mdx
+  s_b8c44a3d7019af::t_7dff5f2121daea 372-373
+apps/docs/content/docs/cli.zh.mdx
+  s_b8c44a3d7019af::t_179cdb2823d4e2 361-363
+apps/docs/content/docs/skills.mdx
+  s_b8c44a3d7019af::t_003ebbb41c3d17 55-70
+apps/docs/content/docs/skills.zh.mdx
+  s_b8c44a3d7019af::t_cf1ebd0a5ff012 53-68
+server/cmd/multica/cmd_resource_owner.go
+  s_b8c44a3d7019af::t_b514fffa850f2c 15-19,23-25,29,32,44-45
+server/cmd/multica/cmd_skill.go
+  s_b8c44a3d7019af::t_3f4b1c45a6a4ae 131,356-364,388,392-394
+server/cmd/server/router.go
+  s_b8c44a3d7019af::t_d68f14240946ed 1730,2438
+server/internal/handler/agent_owner.go
+  s_b8c44a3d7019af::t_a7eaeca991a6d3 3,6
+server/internal/handler/resource_owner.go
+  s_b8c44a3d7019af::t_abe7d51218b836 1-39
+server/internal/handler/skill.go
+  s_b8c44a3d7019af::t_3f6705ff7b3e73 277,508-511,514,522,530-563,593-596
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "7ec03cfb3f3ffc5bd5c34eacdd1f2749913b55b9",
+  "prompts": {},
+  "sessions": {
+    "s_b8c44a3d7019af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08974-8223-7673-a312-1edb6f222a28",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

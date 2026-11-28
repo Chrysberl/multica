@@ -1,0 +1,36 @@
+apps/docs/content/docs/comments.mdx
+  s_d68b2c97880c2f::t_98ca5d932af918 17-18
+apps/docs/content/docs/comments.zh.mdx
+  s_d68b2c97880c2f::t_98ca5d932af918 17-18
+apps/mobile/lib/composer-attachment-ids.ts
+  s_d68b2c97880c2f::t_117b47346a97d2 3-12
+  s_d68b2c97880c2f::t_a0bfab1fef7e89 1-2,13
+apps/mobile/data/api.ts
+  s_d68b2c97880c2f::t_6658f3f45593b9 164,1328-1329,1337,1351,1371,1373-1376,1380-1381,1387-1392,1395,1397,1420,1424,1426
+  s_d68b2c97880c2f::t_a1b1a689812641 165,1377-1379,1382-1386
+apps/mobile/lib/composer-attachment-ids.test.ts
+  s_d68b2c97880c2f::t_a0bfab1fef7e89 1-22
+apps/mobile/components/issue/composer-attachment-row.tsx
+  s_d68b2c97880c2f::t_98ca5d932af918 246-248
+apps/mobile/data/api.test.ts
+  s_d68b2c97880c2f::t_b006ab2b90d1ca 90-94,99-104,112,119,137,143-160,168-171
+  s_d68b2c97880c2f::t_0e2eb16987fa05 88-89,95-98,105-111,113-118,120-136,138-142,161-167,172-176
+apps/mobile/components/composer/message-composer.tsx
+  s_d68b2c97880c2f::t_914773518c63e8 58,236,241,280,301,320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d496d4c277954469b2244b3e7324f7add2478447",
+  "prompts": {},
+  "sessions": {
+    "s_d68b2c97880c2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8b7-fcb3-7893-a8cc-8e470f9c0dd6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+packages/core/issues/status-category.ts
+  s_d68b2c97880c2f::t_83060ba872c4b0 9,11
+apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
+  s_d68b2c97880c2f::t_74ca5e133c78b7 52
+apps/mobile/lib/workspace-agent-availability.ts
+  s_d68b2c97880c2f::t_74ca5e133c78b7 14
+packages/core/package.json
+  s_d68b2c97880c2f::t_74ca5e133c78b7 109,151
+apps/mobile/lib/use-agent-presence.test.ts
+  s_d68b2c97880c2f::t_74ca5e133c78b7 32
+apps/mobile/app/(app)/[workspace]/project/[id]/add-resource.tsx
+  s_d68b2c97880c2f::t_74ca5e133c78b7 24
+packages/core/issues/config/status.ts
+  s_d68b2c97880c2f::t_83060ba872c4b0 1,17-20,26,49-96
+  s_d68b2c97880c2f::t_8a603c107f1ee1 97
+apps/mobile/components/issue/mention-suggestion-bar.tsx
+  s_d68b2c97880c2f::t_74ca5e133c78b7 29
+apps/mobile/lib/use-agent-presence.ts
+  s_d68b2c97880c2f::t_74ca5e133c78b7 10-11,28,32
+packages/core/search/cancelled-rank.ts
+  s_d68b2c97880c2f::t_83060ba872c4b0 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9c31ced44bbc1c61e59b341f4ac7ca41256c76c6",
+  "prompts": {},
+  "sessions": {
+    "s_d68b2c97880c2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8b7-fcb3-7893-a8cc-8e470f9c0dd6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

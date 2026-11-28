@@ -1,0 +1,21 @@
+packages/views/runtime-pools/pool-quota-fields.test.tsx
+  s_0bdbb27d9ddf0b::t_73e60076274cfb 76-102
+packages/views/runtime-pools/pool-quota-fields.tsx
+  s_0bdbb27d9ddf0b::t_c7481f8058e30c 105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3c17fbb5e1f1bf86c3f2e9be3fc9abd70089a3fa",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

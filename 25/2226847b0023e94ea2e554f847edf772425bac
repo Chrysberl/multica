@@ -1,0 +1,21 @@
+server/internal/antdingtalk/dingtalk/ant_shared.go
+  s_fc282494518a75::t_5bb13cd29b27a6 51-54
+server/internal/antdingtalk/dingtalk/outbound_send_test.go
+  s_fc282494518a75::t_6894638e5bdc8e 86-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "252226847b0023e94ea2e554f847edf772425bac",
+  "prompts": {},
+  "sessions": {
+    "s_fc282494518a75": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f863-99ed-7c60-99fb-6ec56f389993",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

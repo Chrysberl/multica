@@ -1,0 +1,31 @@
+server/cmd/migrate/main.go
+  s_c5697ccf70d79a::t_ed8193a39791fb 561
+server/migrations/ant_20261102_002_retire_issue_wide_pending_guard.up.sql
+  s_c5697ccf70d79a::t_cd1a30b81c59a8 1-4
+apps/docs/content/docs/squads.zh.mdx
+  s_c5697ccf70d79a::t_5a35cf4ae8341e 148
+server/migrations/ant_20261102_002_retire_issue_wide_pending_guard.down.sql
+  s_c5697ccf70d79a::t_cd1a30b81c59a8 1-7
+server/internal/handler/squad_worker_comment_wakes_leader_test.go
+  s_c5697ccf70d79a::t_5a35cf4ae8341e 248-250
+server/internal/handler/squad_comment_trigger_test.go
+  s_c5697ccf70d79a::t_01d226046aac49 748-772
+apps/docs/content/docs/squads.mdx
+  s_c5697ccf70d79a::t_5a35cf4ae8341e 144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "52d639513f8b0a163866e797bee52d04a85a0126",
+  "prompts": {},
+  "sessions": {
+    "s_c5697ccf70d79a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18577-8260-74b0-a7b9-07f2bdf1c904",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

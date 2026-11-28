@@ -1,0 +1,28 @@
+server/cmd/sync-holiday-cn/main_test.go
+  s_44cddd5ab9599d::t_56ad5feb381625 15-16,18,23-29,32-33,35-37,41-44
+server/cmd/sync-holiday-cn/main.go
+  s_44cddd5ab9599d::t_8bbc4f7279f362 49,65
+  s_44cddd5ab9599d::t_56ad5feb381625 10,19,23,40,44,53,55-58,60,73-74,77-83,137-138,140,142,144,146-157,161-163
+apps/docs/content/docs/autopilots.zh.mdx
+  s_44cddd5ab9599d::t_56ad5feb381625 69
+apps/docs/content/docs/autopilots.mdx
+  s_44cddd5ab9599d::t_56ad5feb381625 52
+conf/docker/Dockerfile
+  s_44cddd5ab9599d::t_56ad5feb381625 20,23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "051ce8279f95cc8290cd842ce444b42031c6fdc2",
+  "prompts": {},
+  "sessions": {
+    "s_44cddd5ab9599d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a085c7-020c-75b2-bd7a-6824ba9cf4ee",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

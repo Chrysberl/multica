@@ -1,0 +1,19 @@
+server/pkg/agent/codex_antcodex_home_test.go
+  s_de8322580eeada::t_affc0c5ad11cd6 114-131,145,171-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d8c59bc31aa71049465d68f484ef14748d7c50d7",
+  "prompts": {},
+  "sessions": {
+    "s_de8322580eeada": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bff6-dfcd-7b13-b20b-3ece709052fe",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

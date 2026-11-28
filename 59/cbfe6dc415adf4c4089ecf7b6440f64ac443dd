@@ -1,0 +1,42 @@
+docs/design-docs/active/2026-11-05-agent-storage-cleanup.md
+  s_2328bb477f0aa2::t_d7304d2f4a6de0 26
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_d7304d2f4a6de0 149,153,158,160
+packages/views/locales/zh-Hans/runtimes.json
+  s_2328bb477f0aa2::t_7b33b631057972 852-853
+packages/views/agents/components/agent-storage-details.tsx
+  s_2328bb477f0aa2::t_7b33b631057972 13,72,191-205
+docs/design-docs/active/2026-11-08-agent-storage-cleanup-ux.md
+  s_2328bb477f0aa2::t_d7304d2f4a6de0 6
+packages/views/locales/en/runtimes.json
+  s_2328bb477f0aa2::t_7b33b631057972 873-874
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_d7304d2f4a6de0 44
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_d7304d2f4a6de0 133,137,142
+packages/views/agents/components/agent-storage-details.test.tsx
+  s_2328bb477f0aa2::t_7b33b631057972 309,349-373
+  s_2328bb477f0aa2::t_e8e67fd47a6480 374
+server/cmd/server/main.go
+  s_2328bb477f0aa2::t_03adbac71ce67b 838
+server/internal/handler/runtime_pool_storage_lifecycle_test.go
+  s_2328bb477f0aa2::t_859c81148ae0cb 166
+server/internal/service/runtime_pool_storage_test.go
+  s_2328bb477f0aa2::t_cc262ad2ec4db7 154-156,158-171,181,190,275,422
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "59cbfe6dc415adf4c4089ecf7b6440f64ac443dd",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
