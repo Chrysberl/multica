@@ -1,0 +1,177 @@
+.env.example
+  s_c5c7b679d34842::t_48b4ce519f23d0 7,51,140,151-152,155-158
+apps/docs/content/docs/developers/contributing.mdx
+  s_c5c7b679d34842::t_b52d63d019f912 75,133
+apps/docs/content/docs/developers/contributing.zh.mdx
+  s_c5c7b679d34842::t_9e33ee76afa471 75,119
+apps/docs/content/docs/environment-variables.mdx
+  s_c5c7b679d34842::t_ee6e691f46d9e6 58,60
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_c5c7b679d34842::t_b4c8e6df578c5a 58,60
+apps/docs/next-env.d.ts
+  s_c5c7b679d34842::t_43352ca173465c 3-4
+apps/docs/tsconfig.json
+  s_c5c7b679d34842::t_9f57ca5661924e 22
+apps/web/config/runtime-urls.ts
+  s_c5c7b679d34842::t_9bacca3705a147 72-75,77-80
+apps/web/next.config.ts
+  s_c5c7b679d34842::t_9cb2334f525a2b 16,22
+docs/memory/next-generation/README.md
+  s_c5c7b679d34842::t_85a323a6537623 1,3,5,7-10,12-16,18,20-31,33,35,37-40,42-44,46-48,50,52-53,55-56
+docs/memory/next-generation/migrations.md
+  s_c5c7b679d34842::t_616fd7738f6aca 3-25,31-41
+docs/memory/next-generation/skill-source-map.md
+  s_c5c7b679d34842::t_c3452b5ee2b8a5 36,46
+packages/views/agents/components/tabs/agent-memory-list.tsx
+  s_c5c7b679d34842::t_70bcf86dc0e101 41,44
+packages/views/agents/components/tabs/memory-tab.tsx
+  s_c5c7b679d34842::t_a441b16659a606 95,124
+server/cmd/migrate/main.go
+  s_c5c7b679d34842::t_279f8a40527da1 1280,1323-1324,1330-1331
+server/cmd/migrate/memory_migration_test.go
+  s_c5c7b679d34842::t_04c00ce813127f 12-14,17-23,26,31-34,37-39,45,49,54,56-57,59-61,63,68,71-75,77-79,81-87,89-90,92-95,98,103-131
+server/cmd/migrate/migrate_agent_task_history_index_test.go
+  s_c5c7b679d34842::t_1d996abb70042e 22,64-66
+server/cmd/migrate/migrate_mul5999_index_retry_test.go
+  s_c5c7b679d34842::t_2ee2bf61f79971 46,78-80,201-210
+server/cmd/migrate/steps.go
+  s_c5c7b679d34842::t_d31342c62a1fc2 12,14,20
+server/cmd/server/main.go
+  s_c5c7b679d34842::t_bccc769af22d69 815
+server/cmd/server/router.go
+  s_c5c7b679d34842::t_3559e96f133370 583
+server/internal/handler/agent_memory.go
+  s_c5c7b679d34842::t_bef05ca6fc62e9 447,455
+server/internal/handler/daemon.go
+  s_c5c7b679d34842::t_a63ce91438f7ea 2958,2961,2996
+server/internal/handler/global_admin_memory_test.go
+  s_c5c7b679d34842::t_159dc7378f2016 26,55
+server/internal/handler/memory_agent_retrieval.go
+  s_c5c7b679d34842::t_b7833f414a28cb 24,61-62,141-142,176
+server/internal/handler/memory_agent_retrieval_test.go
+  s_c5c7b679d34842::t_9afea2b17047c3 11
+server/internal/handler/memory_archive.go
+  s_c5c7b679d34842::t_b65c06d582ffba 37-38
+server/internal/handler/memory_archive_test.go
+  s_c5c7b679d34842::t_66543367b35521 36
+server/internal/handler/memory_detail_history.go
+  s_c5c7b679d34842::t_b519c511027cdd 42
+server/internal/handler/memory_detail_history_test.go
+  s_c5c7b679d34842::t_ec3d643abf2258 7-8,32
+server/internal/handler/memory_distillation_runtime_test.go
+  s_c5c7b679d34842::t_572ec19b52ba55 133
+server/internal/handler/memory_falsification_test.go
+  s_c5c7b679d34842::t_61903fa4833200 24
+server/internal/handler/memory_feedback.go
+  s_c5c7b679d34842::t_c64255dc90488d 119
+server/internal/handler/memory_feedback_test.go
+  s_c5c7b679d34842::t_a897ee091cd8ed 6-7,21
+server/internal/handler/memory_gates.go
+  s_c5c7b679d34842::t_9220a211e1adf8 58
+server/internal/handler/memory_gates_test.go
+  s_c5c7b679d34842::t_e570dc1bf78e3b 6-7,150,162,165,173,175,180,182
+server/internal/handler/memory_kernel.go
+  s_c5c7b679d34842::t_faa34ce0339ade 60-61
+server/internal/handler/memory_kernel_test.go
+  s_c5c7b679d34842::t_8088038bd434ee 6-8,58
+server/internal/handler/memory_next_generation_store.go
+  s_c5c7b679d34842::t_34d34a9f24ff71 22-23,60-61,87-88,91,100
+server/internal/handler/memory_next_generation_store_test.go
+  s_c5c7b679d34842::t_b8e0e313c00a41 79
+server/internal/handler/memory_notes.go
+  s_c5c7b679d34842::t_3777fe68bd6ca2 117,138
+server/internal/handler/memory_notes_test.go
+  s_c5c7b679d34842::t_aea8909625f60b 11,23,101,149
+server/internal/handler/memory_phase_one_test.go
+  s_c5c7b679d34842::t_b4ab4c0f6b11b0 10,19,48,108-119
+server/internal/handler/memory_preferences.go
+  s_c5c7b679d34842::t_3d80743da901ab 39,72
+server/internal/handler/memory_preferences_test.go
+  s_c5c7b679d34842::t_39a05594c23456 136,154
+server/internal/handler/memory_process.go
+  s_c5c7b679d34842::t_f67cc73d93b233 65-66
+server/internal/handler/memory_process_test.go
+  s_c5c7b679d34842::t_79bc6ebfddcf65 5-6,60,96
+server/internal/handler/memory_recall_skill.go
+  s_c5c7b679d34842::t_94a3e4da7506f9 22-23
+server/internal/handler/memory_recall_skill_test.go
+  s_c5c7b679d34842::t_45e8ae6ec3d9e3 13,20,48,85
+server/internal/handler/memory_resolver.go
+  s_c5c7b679d34842::t_2dacd53d57f0e0 10,15
+server/internal/handler/memory_task_material.go
+  s_c5c7b679d34842::t_95d4f51db86122 154-155,288
+server/internal/handler/memory_topics.go
+  s_c5c7b679d34842::t_e1302afea081b0 7,16
+server/internal/handler/workspace_labs.go
+  s_c5c7b679d34842::t_9f806d034d92e8 141
+server/internal/handler/workspace_labs_next_memory_test.go
+  s_c5c7b679d34842::t_2449a0112d5377 101,163,189,274,415,461,531
+server/internal/handler/workspace_memory.go
+  s_c5c7b679d34842::t_8325bc91df4934 637-638,869-870,1158,1348-1349
+server/internal/handler/workspace_memory_category_test.go
+  s_c5c7b679d34842::t_af2b549fe723b3 7-8,46
+server/internal/memory/architecture_integration_test.go
+  s_c5c7b679d34842::t_4985535238d699 49
+server/internal/memory/cancelled_job_integration_test.go
+  s_c5c7b679d34842::t_cfec1264e0d7b1 50
+server/internal/memory/delivery_recovery_integration_test.go
+  s_c5c7b679d34842::t_503948cc639d35 63,73,81
+server/internal/memory/feedback.go
+  s_c5c7b679d34842::t_13e14c15280ae2 79,97
+server/internal/memory/issue.go
+  s_c5c7b679d34842::t_69ea737a7445db 25,66,100,145,178
+server/internal/memory/issue_integration_test.go
+  s_c5c7b679d34842::t_011e7e8fd6c67a 47,223
+server/internal/memory/issue_sweep_integration_test.go
+  s_c5c7b679d34842::t_98c725d602afcd 98,111-112,122
+server/internal/memory/kernel_integration_test.go
+  s_c5c7b679d34842::t_b591582cf6c687 89,114
+server/internal/memory/preferences_integration_test.go
+  s_c5c7b679d34842::t_b5453c40d7b29f 131
+server/internal/memory/reflection.go
+  s_c5c7b679d34842::t_9c368c3b10bfbb 25,74,85,110,125,132,158
+server/internal/memory/reflection_validation_test.go
+  s_c5c7b679d34842::t_37fe7da598255d 56
+server/internal/memory/sparse_feedback_integration_test.go
+  s_c5c7b679d34842::t_0e74276063aaa8 75
+server/internal/memory/task_input.go
+  s_c5c7b679d34842::t_2baa6dbf5e5c58 1,10,14-15,23,47
+server/internal/memory/topic_integration_test.go
+  s_c5c7b679d34842::t_962a073c6d503b 133
+server/internal/memory/worker.go
+  s_c5c7b679d34842::t_394dae657f874c 40,131-132,136-137,206,289,311,354,415,477,503,532,562,585,639,646,653,676,690,728,925,1288,1300,1311
+server/internal/middleware/auth.go
+  s_c5c7b679d34842::t_d1f86999db58ba 173
+server/internal/middleware/task_token_workspace_test.go
+  s_c5c7b679d34842::t_efcb1c550a33bf 58
+server/internal/migrations/migrations_lint_test.go
+  s_c5c7b679d34842::t_f2832a4f7eaf93 96-97,99,171
+server/internal/migrations/migrations_test.go
+  s_c5c7b679d34842::t_1d1c86c2f6f501 24
+server/migrations/ant_20260909_001_episodic_memory_core.up.sql
+  s_c5c7b679d34842::t_fb7ceb6437d0e2 19,72,75-76,90,92-94,129-151,157-158,162,165-172
+server/pkg/db/generated/models.go
+  s_c5c7b679d34842::t_83509c76119ef0 1978-1979,2050-2051,2110
+server/pkg/db/generated/task_token.sql.go
+  s_c5c7b679d34842::t_7b123f1bc83b1e 72,93,105,107,117
+server/pkg/memorykernel/completion_test.go
+  s_c5c7b679d34842::t_58fc0855cad102 11,46,59,67
+server/pkg/memorykernel/kernel_test.py
+  s_c5c7b679d34842::t_2de598677205ab 181-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5dbef6aed3886f17157dc0a06ce3529a98d153e4",
+  "prompts": {},
+  "sessions": {
+    "s_c5c7b679d34842": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21144-85be-7561-811a-23c28fdb4e97",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
