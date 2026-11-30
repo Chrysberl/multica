@@ -1,0 +1,136 @@
+.aci/stable-deploy.yml
+  s_e83d6843ed8b8b::t_6d18a3ae505573 7,46
+server/internal/integrations/dingtalk/inbox_notification_card.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-776
+server/internal/migrations/dingtalk_notification_channel_migration_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 260,376-384,386,397,406,419,448,457,460-533
+server/internal/antdingtalk/dingtalk/resolvers.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 284-338,340,352-361,586-589,825-827,833-846
+  s_e83d6843ed8b8b::t_bfd06a653bcb48 847
+server/internal/handler/dingtalk_project_notification_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 12-13,249-350
+server/migrations/ant_20261130_005_dingtalk_notification_delivery_stream_owner.up.sql
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-2
+server/cmd/server/notification_listeners.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 7,479,549,658,665,699-711,722,734,941,1001
+server/internal/antdingtalk/dingtalk/group_card.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 25-30,149-162,211
+server/internal/handler/workspace_join_request.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 206,366,413,485
+server/internal/antdingtalk/card_template_config_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-45
+server/internal/antdingtalk/notification_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 228-276
+server/internal/antdingtalk/dingtalk/ws_connector_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 496-523
+server/migrations/ant_20261130_005_dingtalk_notification_delivery_stream_owner.down.sql
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-2
+server/migrations/ant_20261130_004_dingtalk_inbox_notification_card_template.up.sql
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-14
+.env.example
+  s_e83d6843ed8b8b::t_6d18a3ae505573 663-664,668,672-674
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_e83d6843ed8b8b::t_6d18a3ae505573 133
+server/internal/antdingtalk/dingtalk/speaker_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 141-263
+server/internal/handler/dingtalk_link_preview.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-261
+server/internal/antdingtalk/install.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 14,24,34-45,58-59,74-80,404-407
+  s_e83d6843ed8b8b::t_c8f6fa1bfbad0d 408
+conf/docker/scripts/admin/bin/start.sh
+  s_e83d6843ed8b8b::t_6d18a3ae505573 118,166,267
+server/internal/antdingtalk/dingtalk/replier.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 44-49,154,266-269,275-280,289
+server/cmd/server/main.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 873
+server/pkg/db/generated/models.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 510
+server/internal/handler/dingtalk_project_notification.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 8,23,27,34-35,274-278,283-287,301-306,403,416-420,431-437,445,553-881,903-904,907-910,915-918,921-924
+server/cmd/server/dingtalk_link_preview.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-57
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_e83d6843ed8b8b::t_6d18a3ae505573 254-255
+server/internal/antdingtalk/dingtalk/inbound.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 27-28,87-88,123-139,141-153,158-166,174,186,278-280,390-392
+server/pkg/db/generated/dingtalk_issue_notification.sql.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 16-25,37,40-46,68,81,113,199,204-205,209,213-221,234,257,303,309-315,318-324
+server/internal/antdingtalk/card_template_config.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-55
+server/internal/integrations/dingtalk/platform_robot_config.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 22-64,75,81-83,85-88,90,93-97,100-103
+server/internal/integrations/dingtalk/inbox_notification_card_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-466
+server/internal/antdingtalk/dingtalk/external_group_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-312
+server/internal/integrations/dingtalk/card_template_config.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 18-22,24-27
+server/internal/antdingtalk/dingtalk/group_notification_card_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-316
+server/internal/antdingtalk/dingtalk/replier_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 275-353
+docs/dingtalk-source-map.md
+  s_e83d6843ed8b8b::t_6d18a3ae505573 4-6
+server/cmd/server/notification_mentions_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 117-150
+apps/docs/content/docs/environment-variables.mdx
+  s_e83d6843ed8b8b::t_6d18a3ae505573 254-255
+server/migrations/ant_20261130_003_dingtalk_group_notification_card_template.up.sql
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-13
+server/internal/antdingtalk/dingtalk/link_preview.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-14
+server/migrations/ant_20261130_003_dingtalk_group_notification_card_template.down.sql
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-4
+server/internal/antdingtalk/user_card.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 267-284
+docs/dingtalk-group-reply-card.md
+  s_e83d6843ed8b8b::t_6d18a3ae505573 29-30
+server/internal/integrations/dingtalk/platform_robot_config_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 28-53
+server/internal/antdingtalk/dingtalk/inbound_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 258-323
+server/internal/antdingtalk/dingtalk/dingtalk_channel.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 9,153-155,200
+server/internal/antdingtalk/dingtalk/group_notification_card.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-473
+server/migrations/ant_20261130_004_dingtalk_inbox_notification_card_template.down.sql
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-4
+server/internal/integrations/dingtalk/inbox_notifier.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 10,34-41,53-56,123-126,153-156,158-161,308-324,326-348,350-356,360-370,372,375-382,393-399,511-512,514,516,519-520,523-540,543-553,705-706
+server/pkg/db/queries/dingtalk_issue_notification.sql
+  s_e83d6843ed8b8b::t_6d18a3ae505573 85,90-91,99-108,123,129-135
+server/internal/antdingtalk/dingtalk/ws_connector.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 72,246,288-316
+server/internal/antdingtalk/dingtalk/ws_endpoint.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 89-94
+  s_e83d6843ed8b8b::t_0a3f95f7e6bbc4 95
+server/internal/handler/dingtalk_notification_channel.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 660-663,669-675
+server/internal/antdingtalk/notification.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 125-148,176
+server/internal/handler/dingtalk_link_preview_test.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 1-120
+server/internal/integrations/dingtalk/notification_client.go
+  s_e83d6843ed8b8b::t_6d18a3ae505573 54-60,188-199,242-243,265-266
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_e83d6843ed8b8b::t_1183703c84c47d 98
+server/internal/handler/ant_dingtalk_group_setup.go
+  s_e83d6843ed8b8b::t_69f3f26f545520 48,86,145,202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fbdd2b942c7710785689ea463c85ef5bf96397dd",
+  "prompts": {},
+  "sessions": {
+    "s_e83d6843ed8b8b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b21-6581-7181-95d0-0b1a7a191f9e",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
