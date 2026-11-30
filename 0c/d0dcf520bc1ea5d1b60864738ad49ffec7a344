@@ -1,0 +1,27 @@
+server/pkg/memorykernel/kernel.go
+  s_336ed7f66708ed::t_69902a5dac1a40 73,75,80-83,85,87,98-115
+  s_336ed7f66708ed::t_4dd7d92a135a3b 116-117
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_336ed7f66708ed::t_69902a5dac1a40 193
+apps/docs/content/docs/agent-memory.mdx
+  s_336ed7f66708ed::t_69902a5dac1a40 193
+server/pkg/memorykernel/kernel_test.go
+  s_336ed7f66708ed::t_93543189b6db62 179,194
+  s_336ed7f66708ed::t_69902a5dac1a40 70,93,139,155-178,180-193,195-278
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "0cd0dcf520bc1ea5d1b60864738ad49ffec7a344",
+  "prompts": {},
+  "sessions": {
+    "s_336ed7f66708ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22759-950e-7ae3-a395-fc20b4ea0b8a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
