@@ -1,0 +1,226 @@
+server/migrations/ant_20261130_104_memory_job_source_task_job_ordinal_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_116_memory_reflection_due_time_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_106_memory_task_run_job_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_124_memory_preference_pending.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_121_memory_usage_task_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_132_memory_agent_task_job_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_110_memory_revision_number_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_115_memory_reflection_due_agent_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_111_memory_evidence_id_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_117_memory_reflection_job_agent_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_119_memory_topic_name_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+apps/docs/content/docs/agent-memory.mdx
+  s_336ed7f66708ed::t_8e1d0064b66e87 22-23
+  s_336ed7f66708ed::t_d32b18e206974c 26,184,202-206
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_336ed7f66708ed::t_8e1d0064b66e87 22-23
+  s_336ed7f66708ed::t_8a0c09ed91d9ab 26,184,200-204
+server/migrations/ant_20261130_118_memory_topic_id_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_125_memory_preference_subject.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_114_memory_use_feedback_revision_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_131_memory_agent_task_task_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_109_memory_revision_id_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_105_memory_job_pending_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_107_memory_task_run_task_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+docs/antmultica-development.md
+  s_336ed7f66708ed::t_8e1d0064b66e87 109
+  s_336ed7f66708ed::t_ed85d6bd5eae78 110
+server/migrations/ant_20261130_126_memory_item_listing_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_130_memory_delivery_outbox_pending_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_112_memory_item_active_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_101_memory_ingest_event_id_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_127_memory_ingest_event_issue_sweep_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_128_memory_delivery_outbox_id_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_108_memory_item_id_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_122_memory_usage_revision_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_113_memory_use_feedback_task_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_129_memory_delivery_outbox_source_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_102_memory_job_id_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_103_memory_job_dedupe_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_120_memory_topic_catalog_idx.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+server/migrations/ant_20261130_123_memory_preference_input_identity.down.sql
+  s_336ed7f66708ed::t_8e1d0064b66e87 1
+packages/views/agents/components/tabs/memory-process.test.tsx
+  s_c5c7b679d34842::t_c8d122f3d019ec 41,43,152,160,170-173
+packages/views/agents/components/tabs/memory-task-history.tsx
+  s_c5c7b679d34842::t_d404a9c24046d7 296
+server/cmd/migrate/main.go
+  s_c5c7b679d34842::t_4669e7346ea193 175-224
+server/cmd/migrate/memory_migration_test.go
+  s_336ed7f66708ed::t_5b5fde69eb8d22 4-5,9-18,24,62,66,75,81-168
+server/internal/daemon/daemon.go
+  s_c5c7b679d34842::t_aec35c21f2ac2a 7923-7926,7928,8062,8121,8902,9273-9274,9291,9295,9408
+server/internal/daemon/memory_skill_bundle_test.go
+  s_c5c7b679d34842::t_91894c98c209ae 15-30,32-36
+server/internal/daemon/memory_task_executor.go
+  s_c5c7b679d34842::t_51d091dfcd9e51 1-121
+server/internal/daemon/memory_task_executor_test.go
+  s_c5c7b679d34842::t_070cf8f3e1943e 1-141
+server/internal/daemon/runtime_skill_policy_test.go
+  s_c5c7b679d34842::t_52bb9c89dadaed 28,79,225-230
+server/internal/daemon/task_executor.go
+  s_c5c7b679d34842::t_7787d88cb6b55e 1-73
+server/internal/memory/applicability.go
+  s_c5c7b679d34842::t_4e95d12d377ed5 114
+server/internal/memory/applicability_test.go
+  s_c5c7b679d34842::t_f5a51f7275bdd6 39-52
+server/internal/memory/lifecycle.go
+  s_8ac7eb2ac01ed0::t_c86c552d02e95f 22-27,49-51,76-81,83-84,86,89-93,97,100,104,108,112,116,123,125,129-130,132,134
+server/internal/memory/lifecycle_test.go
+  s_c5c7b679d34842::t_5ee04877ed0e08 1-79
+server/internal/memorysnapshot/snapshot_test.go
+  s_c5c7b679d34842::t_ae3a1549468bdb 41-62
+server/internal/service/builtin_skills/multica-memory-distiller/SKILL.md
+  s_c5c7b679d34842::t_adfea4028036ea 10
+server/internal/service/builtin_skills/multica-memory-distiller/pipeline.json
+  s_c5c7b679d34842::t_9de82f4f037f89 3
+server/internal/service/builtin_skills/multica-memory-distiller/references/episode-pipeline.md
+  s_c5c7b679d34842::t_b1b30c25a1fc10 3,98
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/distill.py
+  s_c5c7b679d34842::t_5589dafb018e06 22
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/preflight.py
+  s_c5c7b679d34842::t_a512787d5bde9d 1
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/tasks.py
+  s_c5c7b679d34842::t_02f252e01cb179 9
+server/internal/service/builtin_skills/multica-memory-kernel/scripts/workflow.py
+  s_c5c7b679d34842::t_1382fc27131731 377-378
+server/internal/service/memory_distiller_pipeline_test.go
+  s_c5c7b679d34842::t_f7287e2b45aecf 25,28,32,34
+server/internal/service/testdata/memory_kernel_workflow_test.py
+  s_c5c7b679d34842::t_48bbc0a020ac7d 461-481
+server/internal/service/testdata/memory_tasks_test.py
+  s_c5c7b679d34842::t_b7745198c28a53 12-15,18,41,115,120,127,144,148,150,158,167,178,180-183,185,188,190-194,196-199,209,214-216
+server/migrations/ant_20261130_101_memory_ingest_event_id_idx.up.sql
+  s_c5c7b679d34842::t_86cde7053f3587 1
+server/migrations/ant_20261130_102_memory_job_id_idx.up.sql
+  s_c5c7b679d34842::t_6b93ca36127ab0 1
+server/migrations/ant_20261130_103_memory_job_dedupe_idx.up.sql
+  s_c5c7b679d34842::t_122052983232e4 1
+server/migrations/ant_20261130_104_memory_job_source_task_job_ordinal_idx.up.sql
+  s_c5c7b679d34842::t_a8ec2966a095bc 1
+server/migrations/ant_20261130_105_memory_job_pending_idx.up.sql
+  s_c5c7b679d34842::t_418a443465fad9 1
+server/migrations/ant_20261130_106_memory_task_run_job_idx.up.sql
+  s_c5c7b679d34842::t_f5a41ac715e332 1
+server/migrations/ant_20261130_107_memory_task_run_task_idx.up.sql
+  s_c5c7b679d34842::t_1924f29b360768 1
+server/migrations/ant_20261130_108_memory_item_id_idx.up.sql
+  s_c5c7b679d34842::t_4326d1a0615f9f 1
+server/migrations/ant_20261130_109_memory_revision_id_idx.up.sql
+  s_c5c7b679d34842::t_5587fe3fb58ae8 1
+server/migrations/ant_20261130_110_memory_revision_number_idx.up.sql
+  s_c5c7b679d34842::t_c87436d632bf0a 1
+server/migrations/ant_20261130_111_memory_evidence_id_idx.up.sql
+  s_c5c7b679d34842::t_acd4d901ae05fa 1
+server/migrations/ant_20261130_112_memory_item_active_idx.up.sql
+  s_c5c7b679d34842::t_91e8a3b67d570e 1
+server/migrations/ant_20261130_113_memory_use_feedback_task_idx.up.sql
+  s_c5c7b679d34842::t_d844dcdcc63c4e 1
+server/migrations/ant_20261130_114_memory_use_feedback_revision_idx.up.sql
+  s_c5c7b679d34842::t_54f2be9d1a45f3 1
+server/migrations/ant_20261130_115_memory_reflection_due_agent_idx.up.sql
+  s_c5c7b679d34842::t_3c64e6fe75696e 1
+server/migrations/ant_20261130_116_memory_reflection_due_time_idx.up.sql
+  s_c5c7b679d34842::t_051dc8e661d81b 1
+server/migrations/ant_20261130_117_memory_reflection_job_agent_idx.up.sql
+  s_c5c7b679d34842::t_b34be531505cf8 1
+server/migrations/ant_20261130_118_memory_topic_id_idx.up.sql
+  s_c5c7b679d34842::t_78cae90d99ac6b 1
+server/migrations/ant_20261130_119_memory_topic_name_idx.up.sql
+  s_c5c7b679d34842::t_b3a4fede53f2f5 1
+server/migrations/ant_20261130_120_memory_topic_catalog_idx.up.sql
+  s_c5c7b679d34842::t_e898279b78da88 1
+server/migrations/ant_20261130_121_memory_usage_task_idx.up.sql
+  s_c5c7b679d34842::t_5306f6c9731bc8 1
+server/migrations/ant_20261130_122_memory_usage_revision_idx.up.sql
+  s_c5c7b679d34842::t_780d988d3034a9 1
+server/migrations/ant_20261130_123_memory_preference_input_identity.up.sql
+  s_c5c7b679d34842::t_9188b40ff95ab2 1
+server/migrations/ant_20261130_124_memory_preference_pending.up.sql
+  s_c5c7b679d34842::t_1b34867ec35976 1
+server/migrations/ant_20261130_125_memory_preference_subject.up.sql
+  s_c5c7b679d34842::t_5a8f235570650e 1
+server/migrations/ant_20261130_126_memory_item_listing_idx.up.sql
+  s_c5c7b679d34842::t_b987970f8d68d0 1-3
+server/migrations/ant_20261130_127_memory_ingest_event_issue_sweep_idx.up.sql
+  s_c5c7b679d34842::t_96e1e80401aacc 1-3
+server/migrations/ant_20261130_128_memory_delivery_outbox_id_idx.up.sql
+  s_c5c7b679d34842::t_d3896446c7cb95 1
+server/migrations/ant_20261130_129_memory_delivery_outbox_source_idx.up.sql
+  s_c5c7b679d34842::t_4314c23712e686 1
+server/migrations/ant_20261130_130_memory_delivery_outbox_pending_idx.up.sql
+  s_c5c7b679d34842::t_f7e8c00c070d90 1
+server/migrations/ant_20261130_131_memory_agent_task_task_idx.up.sql
+  s_c5c7b679d34842::t_a6f747ffff86e7 1
+server/migrations/ant_20261130_132_memory_agent_task_job_idx.up.sql
+  s_c5c7b679d34842::t_46e14f266331b8 1
+server/pkg/agent/claude_alignment_test.go
+  s_c5c7b679d34842::t_5a57f53fb23773 121
+server/pkg/memorykernel/kernel.py
+  s_c5c7b679d34842::t_58144b81e8875e 76-81
+server/pkg/memorykernel/kernel_test.py
+  s_c5c7b679d34842::t_78ac0651fb8820 181-200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "0f3691d85232dc30814e4fee2164d657042743f4",
+  "prompts": {},
+  "sessions": {
+    "s_336ed7f66708ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22759-950e-7ae3-a395-fc20b4ea0b8a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_8ac7eb2ac01ed0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa7-c698-7472-9319-b01ce5479ecb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_c5c7b679d34842": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21144-85be-7561-811a-23c28fdb4e97",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
