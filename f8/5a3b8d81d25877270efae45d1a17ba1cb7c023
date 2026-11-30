@@ -1,0 +1,27 @@
+apps/docs/content/docs/agent-memory.mdx
+  s_336ed7f66708ed::t_a92df26bdef09b 22-23
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_336ed7f66708ed::t_c5190dd5bc0cb0 22-23
+packages/views/agents/components/tabs/memory-tab.tsx
+  s_336ed7f66708ed::t_f9cd2ba5d9627e 287-289
+packages/views/locales/en/agents.json
+  s_336ed7f66708ed::t_b30a15596d4d64 1074
+packages/views/locales/zh-Hans/agents.json
+  s_336ed7f66708ed::t_641b4fe3cdd875 1054
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f85a3b8d81d25877270efae45d1a17ba1cb7c023",
+  "prompts": {},
+  "sessions": {
+    "s_336ed7f66708ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22759-950e-7ae3-a395-fc20b4ea0b8a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

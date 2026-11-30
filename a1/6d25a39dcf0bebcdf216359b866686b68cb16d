@@ -1,0 +1,36 @@
+.env.example
+  h_dd9f7e963c6b73 667
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 359
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 359
+apps/docs/content/docs/environment-variables.mdx
+  h_dd9f7e963c6b73 254-256
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_dd9f7e963c6b73 254-256
+server/internal/integrations/dingtalk/card_template_config.go
+  h_dd9f7e963c6b73 20,25
+server/internal/integrations/dingtalk/card_template_config_test.go
+  h_dd9f7e963c6b73 43-57,59,92,160,163,166-171,176,181-184,199-209,211-212
+server/internal/integrations/dingtalk/inbox_notifier.go
+  h_dd9f7e963c6b73 10,45,115,145-148,150,302,385-424,672-673
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  h_dd9f7e963c6b73 699,704,712,761-766,835,865,942,964-970,972
+server/internal/integrations/dingtalk/notification_client.go
+  h_dd9f7e963c6b73 188-189,191-192,518-519,546-572
+server/migrations/ant_20261130_001_dingtalk_inbox_card_templates_v2.down.sql
+  h_dd9f7e963c6b73 1-4
+server/migrations/ant_20261130_001_dingtalk_inbox_card_templates_v2.up.sql
+  h_dd9f7e963c6b73 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a16d25a39dcf0bebcdf216359b866686b68cb16d",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
