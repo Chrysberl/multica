@@ -1,0 +1,21 @@
+server/internal/handler/workflow_leader_agent_reply_db_test.go
+  s_f4b23777793fc0::t_b7993fec7e20bf 9
+  s_f4b23777793fc0::t_8fb4645ba98d21 98,100,102,108-112
+  s_f4b23777793fc0::t_bf5fbb216ff310 113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "27736919550a25640db3d93a7f3a72565db24a41",
+  "prompts": {},
+  "sessions": {
+    "s_f4b23777793fc0": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a21be5-a902-7324-b40c-4c5c12cf07ba",
+        "model": "deepseek-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

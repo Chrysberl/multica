@@ -1,0 +1,23 @@
+server/internal/service/workflow_v2_leader_wake_test.go
+  s_f4b23777793fc0::t_4b656bb488244b 1-47
+server/internal/service/workflow_v2_leader.go
+  s_f4b23777793fc0::t_ac63402d6b28f0 240,242
+  s_f4b23777793fc0::t_b394018f70914b 247-261
+  s_f4b23777793fc0::t_52ef5b731d593c 241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "96cfc6159f52fd00324d5916ed452ca7a049d3f8",
+  "prompts": {},
+  "sessions": {
+    "s_f4b23777793fc0": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a21be5-a902-7324-b40c-4c5c12cf07ba",
+        "model": "deepseek-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}
