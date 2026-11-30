@@ -1,0 +1,19 @@
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_4e5399683b6313::t_b1cad894b6d350 39,53,55,86-87,132,138,147,151-155,332-333,339-340,368-371,374,386-413
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9a6a66dba3e5f8a8c576c04512ca976f0a085157",
+  "prompts": {},
+  "sessions": {
+    "s_4e5399683b6313": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09ee7-ce23-7263-8639-25822421bb6f",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

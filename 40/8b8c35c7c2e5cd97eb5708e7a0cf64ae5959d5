@@ -1,0 +1,16 @@
+packages/views/ant-dingtalk/official-groups.test.tsx
+  h_dd9f7e963c6b73 9,18,66-68
+packages/views/ant-dingtalk/official-groups.tsx
+  h_dd9f7e963c6b73 5,30,146-147,149-150,163-167,176-197,199-332,334-335
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "408b8c35c7c2e5cd97eb5708e7a0cf64ae5959d5",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
