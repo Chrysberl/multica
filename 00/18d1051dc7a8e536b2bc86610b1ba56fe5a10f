@@ -1,0 +1,44 @@
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_d68b2c97880c2f::t_581fbd00601847 15
+apps/mobile/lib/open-file-attachment.test.ts
+  s_d68b2c97880c2f::t_eed1f63e4c1c0a 5-6,12,19,23-28
+  s_d68b2c97880c2f::t_f26f3820e6e51e 33,35-36,52-58
+apps/mobile/data/api.test.ts
+  s_d68b2c97880c2f::t_581fbd00601847 177-198
+apps/docs/content/docs/mobile-app.mdx
+  s_d68b2c97880c2f::t_581fbd00601847 15
+apps/mobile/components/issue/comment-attachment-list.tsx
+  s_d68b2c97880c2f::t_27aedf6b38e561 101
+apps/mobile/components/issue/composer-attachment-row.tsx
+  s_d68b2c97880c2f::t_bbad6aa8ac99e2 197
+apps/mobile/data/api.ts
+  s_d68b2c97880c2f::t_5767503c8502e2 755-763
+apps/mobile/data/schemas.ts
+  s_d68b2c97880c2f::t_2bbbbe8e0f641b 63
+apps/mobile/lib/file-preview.test.ts
+  s_d68b2c97880c2f::t_7bef6f4da87a9a 22
+apps/mobile/lib/file-preview.ts
+  s_d68b2c97880c2f::t_a0ebd75b4a65b7 23
+apps/mobile/lib/markdown/markdown.tsx
+  s_d68b2c97880c2f::t_fd5e831f14ac51 172
+apps/mobile/lib/open-file-attachment.ts
+  s_d68b2c97880c2f::t_6677aa4e338a81 2,9-11,18-32,35-36,42-48,50
+apps/mobile/modules/attachment-preview/apple/AntAttachmentPreview.m
+  s_d68b2c97880c2f::t_a7ee2e3b8b551b 66-73,110,121-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0018d1051dc7a8e536b2bc86610b1ba56fe5a10f",
+  "prompts": {},
+  "sessions": {
+    "s_d68b2c97880c2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8b7-fcb3-7893-a8cc-8e470f9c0dd6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
