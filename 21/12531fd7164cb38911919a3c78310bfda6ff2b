@@ -1,0 +1,19 @@
+server/internal/handler/workflow_leader_agent_reply_db_test.go
+  s_cfeda2873e6d69::t_f4079417eaf433 156-250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2112531fd7164cb38911919a3c78310bfda6ff2b",
+  "prompts": {},
+  "sessions": {
+    "s_cfeda2873e6d69": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2169f-fd0c-73d9-8e27-1ba7b81796bb",
+        "model": "deepseek-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

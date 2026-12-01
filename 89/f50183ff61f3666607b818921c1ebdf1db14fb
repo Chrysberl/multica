@@ -1,0 +1,28 @@
+server/internal/handler/dingtalk_project_notification.go
+  h_dd9f7e963c6b73 269-273,278-282,296-301,429,558-559,562-565,570-573,576-579
+server/internal/handler/dingtalk_project_notification_test.go
+  h_dd9f7e963c6b73 12,248-264
+server/internal/migrations/dingtalk_notification_channel_migration_test.go
+  h_dd9f7e963c6b73 260,376-384,386,397,406,419,448,457,460-533
+server/migrations/ant_20261130_005_dingtalk_notification_delivery_stream_owner.down.sql
+  h_dd9f7e963c6b73 1-2
+server/migrations/ant_20261130_005_dingtalk_notification_delivery_stream_owner.up.sql
+  h_dd9f7e963c6b73 1-2
+server/pkg/db/generated/dingtalk_issue_notification.sql.go
+  h_dd9f7e963c6b73 16-25,37,40-46,68,81,113,199,204-205,209,213-221,234,257,303,309-315,318-324
+server/pkg/db/generated/models.go
+  h_dd9f7e963c6b73 509
+server/pkg/db/queries/dingtalk_issue_notification.sql
+  h_dd9f7e963c6b73 85,90-91,99-108,123,129-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "89f50183ff61f3666607b818921c1ebdf1db14fb",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

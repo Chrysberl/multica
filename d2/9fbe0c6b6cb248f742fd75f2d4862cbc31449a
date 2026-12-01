@@ -1,0 +1,41 @@
+apps/docs/content/docs/agent-memory.mdx
+  s_c5c7b679d34842::t_3f5520dff50e6f 184,196-197,212-213
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_c5c7b679d34842::t_9e012d2d0e17b4 184,210-213
+packages/core/agents/queries.test.ts
+  s_c5c7b679d34842::t_e865429dffdcde 6,32-42
+packages/core/agents/queries.ts
+  s_c5c7b679d34842::t_6986bae209c572 175-182
+packages/core/api/client.test.ts
+  s_c5c7b679d34842::t_f4ae4a9c24a6c1 2183-2195
+packages/core/api/client.ts
+  s_c5c7b679d34842::t_52c9d0b24022db 3506,3516
+packages/views/agents/components/tabs/activity-tab.render.test.tsx
+  s_c5c7b679d34842::t_414551dafcec9d 37,46-49,104,219-220,228-232
+packages/views/agents/components/tabs/activity-tab.tsx
+  s_c5c7b679d34842::t_319770b507f75a 29,78,106,119
+server/internal/handler/agent.go
+  s_c5c7b679d34842::t_5f530c693f9ec9 3411-3414,3515,3544-3567
+server/internal/handler/workspace_labs_next_memory_test.go
+  s_c5c7b679d34842::t_dbcf9572b553ea 15,670-671,699,722-755
+server/pkg/db/generated/agent.sql.go
+  s_c5c7b679d34842::t_47220f9117e604 4521-4529,5799
+server/pkg/db/queries/agent.sql
+  s_c5c7b679d34842::t_cd98902a593ff7 440-448,456
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "d29fbe0c6b6cb248f742fd75f2d4862cbc31449a",
+  "prompts": {},
+  "sessions": {
+    "s_c5c7b679d34842": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21144-85be-7561-811a-23c28fdb4e97",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

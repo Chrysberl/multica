@@ -1,0 +1,14 @@
+.aci/desktop-oss-upload.yml
+  h_1c1b5bd8cd69f3 72,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ad867ead149d7b93430b3b0b989736712c1ba752",
+  "prompts": {},
+  "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
