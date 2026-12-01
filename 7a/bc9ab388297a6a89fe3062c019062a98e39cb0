@@ -1,0 +1,41 @@
+server/pkg/agent/agent.go
+  s_df4e4f14873973::t_fd540dd22097e7 345
+  s_df4e4f14873973::t_8c1fc6ebe59165 346
+server/internal/daemon/execenv/codex_home.go
+  s_df4e4f14873973::t_fd540dd22097e7 350,1186,1228
+  s_df4e4f14873973::t_b47d6a626bafad 1233
+  s_df4e4f14873973::t_1d02603fbb7728 1229-1232,1234-1237
+server/pkg/agent/codex.go
+  s_df4e4f14873973::t_fd540dd22097e7 1768
+  s_df4e4f14873973::t_a2c80c57845881 1766-1767
+apps/docs/content/docs/providers.mdx
+  s_df4e4f14873973::t_b47d6a626bafad 145-146
+server/internal/daemon/execenv/codex_model_snapshot.go
+  s_df4e4f14873973::t_1d02603fbb7728 1-4,6-76,103,109-116,120-121,146-148,150-154,165-170,172-179,181-184,186-195,198,201,204-207,209-210,212-221,223-224,226,228-248,250-253
+  s_df4e4f14873973::t_b47d6a626bafad 5,77-101,117-119,149,185,199-200,202-203,211
+  s_df4e4f14873973::t_ffcf90b28c2746 102,104-108,122-145,155-164,171,180,196-197,208,222,225,227,249
+apps/docs/content/docs/providers.zh.mdx
+  s_df4e4f14873973::t_b47d6a626bafad 144-145
+server/internal/daemon/daemon.go
+  s_df4e4f14873973::t_1d02603fbb7728 9090-9101
+server/internal/daemon/execenv/codex_model_snapshot_test.go
+  s_df4e4f14873973::t_17029a4010da6b 1-148
+server/pkg/agent/codex_test.go
+  s_df4e4f14873973::t_d8d74d2d5c830f 3540,3548,3557-3565
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7abc9ab388297a6a89fe3062c019062a98e39cb0",
+  "prompts": {},
+  "sessions": {
+    "s_df4e4f14873973": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21b2b-e922-74a0-89a1-b1e6d3a4ef03",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
