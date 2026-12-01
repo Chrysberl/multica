@@ -1,0 +1,21 @@
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_0b645f14c27651::t_0a89aab49fd446 355
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_0b645f14c27651::t_4933306fd68960 355
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e79432a4191ec909348162aebcd8aaec36048edd",
+  "prompts": {},
+  "sessions": {
+    "s_0b645f14c27651": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212a0-46e0-7d40-9fb4-45692f864962",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}
