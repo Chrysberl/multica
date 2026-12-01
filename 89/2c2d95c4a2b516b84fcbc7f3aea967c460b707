@@ -1,0 +1,27 @@
+apps/mobile/components/chat/chat-message-list.tsx
+  s_d68b2c97880c2f::t_a8154348819c4d 165,204-206
+apps/mobile/components/composer/message-composer.tsx
+  s_d68b2c97880c2f::t_a8154348819c4d 554,612-613
+apps/docs/content/docs/chat.mdx
+  s_d68b2c97880c2f::t_b819ae22b5a0fc 15-16
+apps/docs/content/docs/chat.zh.mdx
+  s_d68b2c97880c2f::t_b819ae22b5a0fc 15-16
+apps/mobile/components/chat/chat-empty-state.tsx
+  s_d68b2c97880c2f::t_a8154348819c4d 18,52-57,88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "892c2d95c4a2b516b84fcbc7f3aea967c460b707",
+  "prompts": {},
+  "sessions": {
+    "s_d68b2c97880c2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8b7-fcb3-7893-a8cc-8e470f9c0dd6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

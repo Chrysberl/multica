@@ -1,0 +1,19 @@
+server/internal/handler/runtime_pool_templates_test.go
+  s_0bdbb27d9ddf0b::t_b8b2b92ccdad47 330-332
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8752676cf5be598bbda25e597077df93c8d39ab8",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

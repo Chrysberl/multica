@@ -1,0 +1,19 @@
+server/internal/poolab/workspace_templates.go
+  s_0bdbb27d9ddf0b::t_da22c7b3149714 10,583-586,722,725,731,736,739
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c70f7e08e6db8f52dbe43be411632982a0208379",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
