@@ -1,0 +1,16 @@
+server/internal/antdingtalk/install.go
+  h_dd9f7e963c6b73 383,391-395
+server/internal/antdingtalk/official_test.go
+  h_dd9f7e963c6b73 128-135,140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "90e5ae8719d514cfbbf2941c498d4c2f61e5e9c3",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
