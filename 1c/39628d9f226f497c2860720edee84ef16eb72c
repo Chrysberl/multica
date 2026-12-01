@@ -1,0 +1,25 @@
+apps/mobile/data/api.ts
+  s_d68b2c97880c2f::t_843975c0dfff3e 236,1363
+apps/mobile/scripts/partner-ipa.sh
+  s_d68b2c97880c2f::t_7ad0db30eb631c 7
+apps/mobile/data/realtime/realtime-provider.tsx
+  s_d68b2c97880c2f::t_843975c0dfff3e 105
+apps/mobile/app.config.ts
+  s_d68b2c97880c2f::t_7ad0db30eb631c 54,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1c39628d9f226f497c2860720edee84ef16eb72c",
+  "prompts": {},
+  "sessions": {
+    "s_d68b2c97880c2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8b7-fcb3-7893-a8cc-8e470f9c0dd6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
