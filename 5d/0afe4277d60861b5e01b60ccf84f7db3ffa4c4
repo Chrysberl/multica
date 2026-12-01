@@ -1,0 +1,34 @@
+server/internal/handler/runtime_pool_agent.go
+  s_0bdbb27d9ddf0b::t_52ef78826819e1 38
+server/internal/poolab/workspace_templates.go
+  s_0bdbb27d9ddf0b::t_52ef78826819e1 652-655,658
+  s_0bdbb27d9ddf0b::t_06bb712c7a38c9 657,659-660,669
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_d9147a3d9524fa 430
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_aff5089db0d7b9 376
+packages/core/runtime-pools/index.ts
+  s_0bdbb27d9ddf0b::t_0488609fe67f28 169
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_0bdbb27d9ddf0b::t_e74483c858d37a 45
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  s_0bdbb27d9ddf0b::t_88ce29eb41c869 92,100
+server/internal/poolab/workspace_templates_test.go
+  s_0bdbb27d9ddf0b::t_c6e6bd75f85c89 426-451
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5d0afe4277d60861b5e01b60ccf84f7db3ffa4c4",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
