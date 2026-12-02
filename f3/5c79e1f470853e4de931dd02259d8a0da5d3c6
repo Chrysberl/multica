@@ -1,0 +1,64 @@
+server/cmd/migrate/dima_sync_migration_test.go
+  s_2d1ad9e8015d36::t_45fb2090118fce 71
+server/internal/handler/dima_sync_concurrency_test.go
+  s_2d1ad9e8015d36::t_0414f33c00cc8e 14,120-162
+  s_2d1ad9e8015d36::t_b7bbf4065082ae 163
+server/internal/handler/dima_sync.go
+  s_2d1ad9e8015d36::t_45fb2090118fce 165-169,370
+apps/docs/content/docs/dima-integration.zh.mdx
+  s_2d1ad9e8015d36::t_7620ff344acb80 51
+server/pkg/db/generated/dima_sync.sql.go
+  s_2d1ad9e8015d36::t_e0a2b0669ee7c5 46,59-61,101,134-136,153-154,166-168,227,289,292,322-324,452,479-481,540-543,622-623,642-644,679-681,684-706,712-713,793-797,801,803,808-809,811,815
+  s_2d1ad9e8015d36::t_feaf6b368635da 798
+server/internal/handler/dima_sync_review_test.go
+  s_2d1ad9e8015d36::t_45fb2090118fce 314
+server/pkg/db/generated/models.go
+  s_2d1ad9e8015d36::t_e0a2b0669ee7c5 1138-1140
+server/pkg/db/queries/dima_sync.sql
+  s_2d1ad9e8015d36::t_e0a2b0669ee7c5 74,130,143-145,147-151,161-163,193,197-198,202-205
+  s_2d1ad9e8015d36::t_3d4e9637847016 135-137,152
+server/cmd/migrate/main.go
+  s_2d1ad9e8015d36::t_e0a2b0669ee7c5 177-183
+server/migrations/ant_20261201_007_dima_sync_job_cleanup.up.sql
+  s_2d1ad9e8015d36::t_e0a2b0669ee7c5 1
+server/migrations/ant_20261201_001_dima_sync_schema.up.sql
+  s_2d1ad9e8015d36::t_e0a2b0669ee7c5 1-47
+server/internal/handler/dima_sync_worker.go
+  s_2d1ad9e8015d36::t_45fb2090118fce 582-583,608,612,615-616,648,653,656,663,691,727,732
+  s_2d1ad9e8015d36::t_d0e99ddeb182cb 224,258-262,587,589,619-620,622
+  s_2d1ad9e8015d36::t_2e470f4b71e9b9 263-269,618,621,624-625
+  s_2d1ad9e8015d36::t_49f7e4e220e2cb 270,623
+apps/docs/content/docs/dima-integration.mdx
+  s_2d1ad9e8015d36::t_7620ff344acb80 51
+server/internal/handler/issue_external_link.go
+  s_2d1ad9e8015d36::t_45fb2090118fce 473,492
+server/internal/handler/dima_sync_test.go
+  s_2d1ad9e8015d36::t_45fb2090118fce 179-181,296,345,601-602,604
+  s_2d1ad9e8015d36::t_0414f33c00cc8e 532-589
+server/pkg/db/queries/issue.sql
+  s_2d1ad9e8015d36::t_e0a2b0669ee7c5 517-524
+  s_2d1ad9e8015d36::t_3d4e9637847016 525
+server/cmd/migrate/migrate_invalid_index_test.go
+  s_2d1ad9e8015d36::t_e0a2b0669ee7c5 117-123
+server/pkg/db/generated/issue.sql.go
+  s_2d1ad9e8015d36::t_e0a2b0669ee7c5 485-492
+  s_2d1ad9e8015d36::t_182b7fcefbad01 493
+server/migrations/ant_20261201_001_dima_sync_schema.down.sql
+  s_2d1ad9e8015d36::t_e0a2b0669ee7c5 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f35c79e1f470853e4de931dd02259d8a0da5d3c6",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
