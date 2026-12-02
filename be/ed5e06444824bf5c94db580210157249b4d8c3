@@ -1,0 +1,61 @@
+server/internal/daemon/memory_task_executor_test.go
+  s_336ed7f66708ed::t_0b36261c24c484 125-130,143-144,156-157
+docs/memory/next-generation/skill-source-map.md
+  s_336ed7f66708ed::t_c1e27d4a5d8347 40
+server/internal/daemon/execenv/runtime_skill_policy.go
+  s_336ed7f66708ed::t_0b36261c24c484 35
+apps/docs/content/docs/agent-memory.mdx
+  s_336ed7f66708ed::t_55698e62c07226 86
+server/pkg/agent/claude_alignment_test.go
+  s_336ed7f66708ed::t_55698e62c07226 25,133,140-142,146
+server/pkg/agent/claude.go
+  s_336ed7f66708ed::t_55698e62c07226 102,1107-1108
+server/internal/daemon/execenv/runtime_skill_policy_test.go
+  s_336ed7f66708ed::t_0b36261c24c484 11,14-15,17-18,24
+server/internal/daemon/execenv/execenv.go
+  s_336ed7f66708ed::t_0b36261c24c484 925
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_336ed7f66708ed::t_c1e27d4a5d8347 86
+server/internal/contextinjection/config.go
+  s_990da73d610276::t_597b5a301c2056 18
+server/internal/memory/lifecycle.go
+  s_c5c7b679d34842::t_0d5858cbb0729c 47,49-50,61,63,73,75,85,88,92,96,99,107,111,113,123,126,128-129,133,143,145,155
+server/internal/memory/lifecycle_test.go
+  s_c5c7b679d34842::t_b27b29ca34ac4f 40,42-43,52-53,56,64-70
+server/internal/service/task.go
+  s_c5c7b679d34842::t_58f98a2c3155cd 112-113,942-956,5038,5080,5082,5187,5548,5576,5578,5806
+server/internal/service/task_memory_failure_test.go
+  s_c5c7b679d34842::t_dde901268e41d9 36-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "beed5e06444824bf5c94db580210157249b4d8c3",
+  "prompts": {},
+  "sessions": {
+    "s_336ed7f66708ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22759-950e-7ae3-a395-fc20b4ea0b8a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_990da73d610276": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2303c-9f9f-7ba1-93a5-be8e9ee9584b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_c5c7b679d34842": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21144-85be-7561-811a-23c28fdb4e97",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
