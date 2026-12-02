@@ -1,0 +1,77 @@
+packages/views/autopilots/components/autopilot-dialog.validation.test.tsx
+  s_1c65e1411f6a3d::t_3d27d1bada08fb 136
+packages/views/locales/en/autopilots.json
+  s_1c65e1411f6a3d::t_92b940a526c0ef 872
+  s_1c65e1411f6a3d::t_9642fad7850aed 900-901
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_1c65e1411f6a3d::t_22104d573fd6e3 50
+apps/docs/content/docs/autopilots.mdx
+  s_1c65e1411f6a3d::t_22104d573fd6e3 102
+  s_1c65e1411f6a3d::t_92b940a526c0ef 84,100,386
+server/internal/integrations/antcode/pr_actions_test.go
+  s_1c65e1411f6a3d::t_163f24b3b30e27 8
+  s_1c65e1411f6a3d::t_14c5b33607472c 12
+packages/views/autopilots/components/antcode-event-filters.tsx
+  s_1c65e1411f6a3d::t_fa1a4381b6e84e 5,51,105-106,115
+  s_1c65e1411f6a3d::t_9642fad7850aed 94,96
+  s_1c65e1411f6a3d::t_92b940a526c0ef 118,139
+packages/core/autopilots/antcode-config.ts
+  s_1c65e1411f6a3d::t_fa1a4381b6e84e 4-28,42,55,80,88
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_1c65e1411f6a3d::t_fa1a4381b6e84e 27,621,653,659-660,663,859
+server/internal/service/autopilot_antcode_filters.go
+  s_1c65e1411f6a3d::t_ee66e4a9b4f543 85
+packages/views/autopilots/components/webhook-deliveries-section.tsx
+  s_1c65e1411f6a3d::t_9642fad7850aed 479
+server/internal/service/autopilot_antcode_pr.go
+  s_1c65e1411f6a3d::t_9642fad7850aed 358
+packages/views/autopilots/components/antcode-pr-actions.test.tsx
+  s_1c65e1411f6a3d::t_dfbe21bedeb5b6 6,14,21,35-37,42
+packages/core/autopilots/antcode-config.test.ts
+  s_1c65e1411f6a3d::t_dfbe21bedeb5b6 4,7-16
+packages/views/autopilots/components/antcode-event-filters.test.tsx
+  s_1c65e1411f6a3d::t_dfbe21bedeb5b6 6,15,27,64,87-88,93-96
+  s_1c65e1411f6a3d::t_42203f3e183ead 97
+packages/views/autopilots/components/autopilot-dialog.project.test.tsx
+  s_1c65e1411f6a3d::t_b4a94c3747cb83 24-25,184-195,215-222,240-241,328-329
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  s_1c65e1411f6a3d::t_bdc67c60a7071b 4,82
+packages/views/autopilots/components/issue-event-add-trigger.test.tsx
+  s_1c65e1411f6a3d::t_bdc67c60a7071b 26-27
+packages/views/locales/zh-Hans/autopilots.json
+  s_1c65e1411f6a3d::t_9642fad7850aed 896-897
+  s_1c65e1411f6a3d::t_92b940a526c0ef 868
+server/internal/integrations/antcode/automation_event.go
+  s_1c65e1411f6a3d::t_2caf16a97f2b0b 182
+  s_1c65e1411f6a3d::t_9642fad7850aed 203-204,211
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_1c65e1411f6a3d::t_22104d573fd6e3 62
+packages/views/autopilots/components/autopilot-detail-page.dima-trigger.test.tsx
+  s_1c65e1411f6a3d::t_bdc67c60a7071b 11-12
+server/internal/service/autopilot_antcode_actions_test.go
+  s_1c65e1411f6a3d::t_52215c2826568e 13,21
+  s_1c65e1411f6a3d::t_163f24b3b30e27 25
+packages/core/autopilots/index.ts
+  s_1c65e1411f6a3d::t_fa1a4381b6e84e 40
+apps/docs/content/docs/autopilots.zh.mdx
+  s_1c65e1411f6a3d::t_92b940a526c0ef 123,139,400
+  s_1c65e1411f6a3d::t_22104d573fd6e3 141
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_1c65e1411f6a3d::t_fa1a4381b6e84e 59,241,435-438,446
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a32c367fe909c878f23bb647b5c483bfa5088223",
+  "prompts": {},
+  "sessions": {
+    "s_1c65e1411f6a3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a230a2-6d7c-7652-b534-d957a09b1f89",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
