@@ -1,0 +1,41 @@
+server/internal/handler/runtime_pool_quota_test.go
+  s_0bdbb27d9ddf0b::t_b6b086125f1d7a 5
+  s_0bdbb27d9ddf0b::t_fd837b290ee091 330,332,341,343
+  s_0bdbb27d9ddf0b::t_776593d184ac2d 325-329,331,333-340,342,344-347
+server/internal/handler/runtime_pool_quota.go
+  s_0bdbb27d9ddf0b::t_e10a8044674faa 407-413,415-416,421,423-424,426,432
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "86955f13756271956532d5c4cf48abf1cccea066",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_03d146cd687151": 18,
+    "t_1569474fe1cdf7": 18,
+    "t_1ea0fc1636ecbb": 20,
+    "t_206d86151cad20": 20,
+    "t_564a28873949c4": 18,
+    "t_67b0d7fecb005d": 20,
+    "t_776593d184ac2d": 18,
+    "t_7c679a0fbcde84": 20,
+    "t_9379e5e2172f3c": 20,
+    "t_a0937e0262a14f": 20,
+    "t_b6b086125f1d7a": 18,
+    "t_bd36fa398fc12a": 17,
+    "t_c91aff77f69c5a": 20,
+    "t_e10a8044674faa": 20,
+    "t_fcaf9cda31af84": 17,
+    "t_fd837b290ee091": 20
+  }
+}
