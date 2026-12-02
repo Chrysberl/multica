@@ -1,0 +1,38 @@
+packages/views/settings/components/settings-page.tsx
+  s_2d1ad9e8015d36::t_d1c8936e14a232 290
+packages/views/settings/components/dima-sync-section.test.tsx
+  s_2d1ad9e8015d36::t_e4313d62519295 29-30,210,212-213,215-219,222,227,231,239-245,247-249
+  s_2d1ad9e8015d36::t_03757d6d9cbb4d 228
+  s_2d1ad9e8015d36::t_2c288448bda338 230
+  s_2d1ad9e8015d36::t_1cc406527d668a 246
+  s_2d1ad9e8015d36::t_4b34cc02979296 250-251
+packages/views/locales/en/settings.json
+  s_2d1ad9e8015d36::t_d1c8936e14a232 16-20
+packages/views/settings/components/dima-sync-section.tsx
+  s_2d1ad9e8015d36::t_9d8e49794bf0ee 311
+  s_2d1ad9e8015d36::t_d1c8936e14a232 5,36,135
+apps/docs/content/docs/dima-integration.zh.mdx
+  s_2d1ad9e8015d36::t_ba4dd71b5b3571 10,19
+packages/views/locales/zh-Hans/settings.json
+  s_2d1ad9e8015d36::t_d1c8936e14a232 16-20
+packages/views/settings/components/dima-sync-scope-picker.tsx
+  s_2d1ad9e8015d36::t_bf7f6c5853f137 1-11,13-84,86-97,99-107,109,111-115,117,120-128,130-134
+  s_2d1ad9e8015d36::t_d48392b36487b3 85
+  s_2d1ad9e8015d36::t_20c85c558176e3 12,98,108,110,116,118-119,129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "463e864bead5813dba122dbbcd3b16612f14756a",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
