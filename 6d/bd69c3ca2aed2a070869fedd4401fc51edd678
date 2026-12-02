@@ -1,0 +1,19 @@
+docs/webhook-capture-target-20261202.md
+  s_f07342cd074d6f::t_7efad17e266fa8 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6dbd69c3ca2aed2a070869fedd4401fc51edd678",
+  "prompts": {},
+  "sessions": {
+    "s_f07342cd074d6f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234a7-2a1c-74a0-842c-8d73e69d09af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
