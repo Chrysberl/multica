@@ -1,0 +1,25 @@
+apps/mobile/scripts/partner-jdk.sh
+  s_83cd4bbb7bb394::t_4da6635b28e34c 6
+  s_83cd4bbb7bb394::t_6ee10d202cfd4e 1-5,7-27
+apps/mobile/scripts/partner-jdk.test.sh
+  s_83cd4bbb7bb394::t_4da6635b28e34c 6
+  s_83cd4bbb7bb394::t_7c1c5cbf22f1e2 1-5,7-12
+apps/mobile/scripts/android-test-apk.sh
+  s_83cd4bbb7bb394::t_6ee10d202cfd4e 11-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7c8cd7cd6c895fa40467fff9c147c9ba0a7489ab",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
