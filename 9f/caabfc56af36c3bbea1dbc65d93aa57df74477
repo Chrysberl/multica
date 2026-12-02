@@ -1,0 +1,47 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_9379e5e2172f3c 112
+server/internal/service/runtime_pool_dispatcher.go
+  s_0bdbb27d9ddf0b::t_67b0d7fecb005d 516-517
+server/cmd/server/main.go
+  s_0bdbb27d9ddf0b::t_c91aff77f69c5a 838-839
+server/internal/handler/handler.go
+  s_0bdbb27d9ddf0b::t_67b0d7fecb005d 537
+  s_0bdbb27d9ddf0b::t_c91aff77f69c5a 538-539
+server/internal/poolab/workspace_templates.go
+  s_0bdbb27d9ddf0b::t_c91aff77f69c5a 665-678
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_9379e5e2172f3c 108
+server/internal/handler/runtime_pool_templates_test.go
+  s_0bdbb27d9ddf0b::t_a0937e0262a14f 16,20,315,405-414,421-424,509-511
+  s_0bdbb27d9ddf0b::t_206d86151cad20 285-293
+  s_0bdbb27d9ddf0b::t_03d146cd687151 226,233,239,252,254-260,283
+  s_0bdbb27d9ddf0b::t_9379e5e2172f3c 12,142-145,225,227-232,234-238,240-251,253,261-282,284,294-314
+  s_0bdbb27d9ddf0b::t_3148425b31a95b 316-317
+server/internal/handler/runtime_pool_templates.go
+  s_0bdbb27d9ddf0b::t_564a28873949c4 234-235,238-239
+  s_0bdbb27d9ddf0b::t_67b0d7fecb005d 209-210
+  s_0bdbb27d9ddf0b::t_c91aff77f69c5a 10,17,48-80,216-228,232-233,237,244,263,294-308
+  s_0bdbb27d9ddf0b::t_e10a8044674faa 229-231,236
+server/internal/handler/runtime_pool_agent.go
+  s_0bdbb27d9ddf0b::t_67b0d7fecb005d 17,21-22,25,35-47,161
+server/internal/handler/runtime_pool_dispatch_test.go
+  s_0bdbb27d9ddf0b::t_206d86151cad20 563-580,582-589,591-596
+  s_0bdbb27d9ddf0b::t_7c679a0fbcde84 581
+  s_0bdbb27d9ddf0b::t_1ea0fc1636ecbb 590
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9fcaabfc56af36c3bbea1dbc65d93aa57df74477",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
