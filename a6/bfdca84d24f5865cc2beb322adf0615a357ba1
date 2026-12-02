@@ -1,0 +1,70 @@
+apps/web/next.config.ts
+  s_336ed7f66708ed::t_1cefc0746cd45f 51
+  s_336ed7f66708ed::t_5274e374e26bf8 52
+  s_336ed7f66708ed::t_d1488c522df590 49-50,53-63
+packages/views/agents/components/tabs/memory-detail.test.tsx
+  s_336ed7f66708ed::t_3264204c92e574 283-284
+  s_336ed7f66708ed::t_73346beb5a7ac7 282,285-297
+apps/docs/content/docs/agent-memory.mdx
+  s_c5c7b679d34842::t_d170a07f024ff0 38-39,190-192,200-201,261,279-280
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_c5c7b679d34842::t_c2fb5e68948c13 38-39,190-192,200-201,261,279-280
+packages/views/agents/components/tabs/memory-detail-body.tsx
+  s_336ed7f66708ed::t_b210348095b810 16,19-21
+server/internal/handler/agent_memory.go
+  s_c5c7b679d34842::t_53cd2ac7e639de 495-497,500
+server/internal/handler/agent_memory_permission_test.go
+  s_c5c7b679d34842::t_8422fb575a5358 11,15,151-152,175-179,195
+server/internal/handler/memory_kernel.go
+  s_c5c7b679d34842::t_5c6ecb431d56a1 10,15-33,35,55-59
+server/internal/handler/memory_kernel_test.go
+  s_c5c7b679d34842::t_03c36c7811ff7e 7,10,12,20-74,80-86,118,134-137
+server/internal/memorysnapshot/preferences.go
+  s_c5c7b679d34842::t_eb1f28790deef1 34
+server/internal/memorysnapshot/preferences_test.go
+  s_c5c7b679d34842::t_3a4382cd955f20 28,33,35,64
+server/internal/service/builtin_skills/multica-memory-kernel/SKILL.md
+  s_2382d5a3773130::t_6bcd37b9aad23d 10,19
+server/internal/service/builtin_skills/multica-memory-recall/SKILL.md
+  s_c5c7b679d34842::t_039ea839687eba 16-37
+server/internal/service/memory_recall_skill.go
+  s_c5c7b679d34842::t_95c6a6af2aad36 15
+server/internal/service/memory_recall_skill_test.go
+  s_c5c7b679d34842::t_3f440a608fc898 99-101,121-135,144
+server/pkg/memorykernel/kernel.py
+  s_2382d5a3773130::t_e953e3c9beb606 230-236
+server/pkg/memorykernel/platform_test.py
+  s_2382d5a3773130::t_18c2d109f00123 133-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a6bfdca84d24f5865cc2beb322adf0615a357ba1",
+  "prompts": {},
+  "sessions": {
+    "s_2382d5a3773130": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e246-f9c0-7a33-abaf-9d3b01f7812c",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_336ed7f66708ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22759-950e-7ae3-a395-fc20b4ea0b8a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_c5c7b679d34842": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21144-85be-7561-811a-23c28fdb4e97",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

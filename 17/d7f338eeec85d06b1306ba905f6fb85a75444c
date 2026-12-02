@@ -1,0 +1,24 @@
+packages/views/ant-dingtalk/group-issue-links.test.tsx
+  h_dd9f7e963c6b73 1-157
+packages/views/ant-dingtalk/group-issue-links.tsx
+  h_dd9f7e963c6b73 4-5,7-8,10-12,14-17,20-106,113-150,152-169,171-253
+packages/views/ant-dingtalk/official-groups.test.tsx
+  h_dd9f7e963c6b73 4,31-35,56-63
+packages/views/ant-dingtalk/official-groups.tsx
+  h_dd9f7e963c6b73 15-21,26,148,162,168-170,172-219,221-235
+packages/views/locales/en/ant-dingtalk.json
+  h_dd9f7e963c6b73 24-29,36
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  h_dd9f7e963c6b73 24-29,36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "17d7f338eeec85d06b1306ba905f6fb85a75444c",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

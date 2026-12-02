@@ -1,0 +1,40 @@
+packages/core/ant-dingtalk/client.test.ts
+  h_dd9f7e963c6b73 15-30
+packages/core/ant-dingtalk/client.ts
+  h_dd9f7e963c6b73 3-12,84-103
+packages/core/ant-dingtalk/index.ts
+  h_dd9f7e963c6b73 2
+packages/core/ant-dingtalk/schemas.ts
+  h_dd9f7e963c6b73 22-31
+packages/views/ant-dingtalk/official-groups.test.tsx
+  h_dd9f7e963c6b73 8,16,35,56-73
+packages/views/ant-dingtalk/official-groups.tsx
+  h_dd9f7e963c6b73 61-81,98,115-126,129
+packages/views/locales/en/ant-dingtalk.json
+  h_dd9f7e963c6b73 31-38
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  h_dd9f7e963c6b73 31-38
+server/cmd/server/router.go
+  h_dd9f7e963c6b73 2309-2310
+server/internal/antdingtalk/scene_groups.go
+  h_dd9f7e963c6b73 6,92-95,102-104,110-112,114-120,125-127,133-137
+server/internal/antdingtalk/scene_groups_test.go
+  h_dd9f7e963c6b73 1-163
+server/internal/antdingtalk/user_card.go
+  h_dd9f7e963c6b73 21-28,32-45,86-107,112,123-130,139,143,224,226,232
+server/internal/handler/ant_dingtalk_group_setup.go
+  h_dd9f7e963c6b73 4,7-8,12,19,21,24-134,152,236-242,248,254-256,267,295-300,302-303,307-324
+server/internal/handler/ant_dingtalk_group_setup_test.go
+  h_dd9f7e963c6b73 12,32-34,48-70,86-94,100-101,118-141,155-168,179-186,214-219
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "33e966be30dde9f73fb08d80c464a21ff3609b44",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

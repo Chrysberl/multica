@@ -1,0 +1,23 @@
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_f4b23777793fc0::t_9a40ead71bf3de 164-166,176-183
+apps/docs/content/docs/workflows.mdx
+  s_f4b23777793fc0::t_42a5903f79b7e0 127
+apps/docs/content/docs/workflows.zh.mdx
+  s_f4b23777793fc0::t_e919a88f2b268d 127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f9db702d15a8d3da198e3e7cd19116d5918f86b1",
+  "prompts": {},
+  "sessions": {
+    "s_f4b23777793fc0": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a21be5-a902-7324-b40c-4c5c12cf07ba",
+        "model": "deepseek-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}
