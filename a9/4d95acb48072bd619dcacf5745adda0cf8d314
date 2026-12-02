@@ -1,0 +1,21 @@
+apps/docs/content/docs/autopilots.zh.mdx
+  s_db26a647f77029::t_61b9e6533f3533 115
+apps/docs/content/docs/autopilots.mdx
+  s_db26a647f77029::t_527804f52f5a28 76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a94d95acb48072bd619dcacf5745adda0cf8d314",
+  "prompts": {},
+  "sessions": {
+    "s_db26a647f77029": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234a7-4da9-7250-81f0-e411daf3f861",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}
