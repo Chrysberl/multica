@@ -1,0 +1,20 @@
+server/internal/antdingtalk/dingtalk/group_notification_card.go
+  h_dd9f7e963c6b73 268-270,273,287,289,292,307,311,314-318,332-337,339-340
+server/internal/antdingtalk/dingtalk/group_notification_card_test.go
+  h_dd9f7e963c6b73 153-154,164-165,170-175,182,196-197,202-207,209-211,213,220,233
+server/internal/antdingtalk/notification.go
+  h_dd9f7e963c6b73 126,129,133-140,142,151,153-163,185
+server/internal/antdingtalk/notification_test.go
+  h_dd9f7e963c6b73 236-242,269,272-273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ba61b0024679de9096b4fddd8060ecf6ec884727",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
