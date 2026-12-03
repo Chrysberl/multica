@@ -1,0 +1,962 @@
+apps/mobile/data/schemas.ts
+  s_db26a647f77029::t_d87c84563b6160 63
+.aci/ios-oss-publish.yml
+  s_db26a647f77029::t_d87c84563b6160 1-37
+server/internal/handler/webhook_delivery_worker.go
+  s_db26a647f77029::t_d87c84563b6160 204,209-212,344-355,372
+server/internal/service/runtime_pool_dispatcher.go
+  s_db26a647f77029::t_d87c84563b6160 32,406-408,480-486,509-510,514-521,523,532,774,853
+server/internal/poolab/git_setup_test.go
+  s_db26a647f77029::t_d87c84563b6160 39,47,75-77
+  s_db26a647f77029::t_8f86d59f81f674 78-79
+server/internal/service/runtime_pool_identity_test.go
+  s_db26a647f77029::t_d87c84563b6160 95-101,103-108,116-121,157,172-173,178-180,200
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  s_db26a647f77029::t_d87c84563b6160 48,57-58,64
+packages/views/runtimes/components/mika-runtime-choice.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 2,12-15,43-47
+apps/mobile/lib/markdown/preprocess.ts
+  s_db26a647f77029::t_d87c84563b6160 76-83
+packages/views/runtime-pools/workspace-environment-settings.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-26
+server/pkg/db/queries/workspace_join_request.sql
+  s_db26a647f77029::t_d87c84563b6160 18-19
+packages/core/api/workspace-pool-templates.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1-91
+server/internal/poolab/create_diagnostic.go
+  s_db26a647f77029::t_d87c84563b6160 1-85
+apps/mobile/locales/zh-Hans/common.json
+  s_db26a647f77029::t_d87c84563b6160 2
+server/internal/handler/dingtalk_project_notification_test.go
+  s_db26a647f77029::t_d87c84563b6160 12,248-263
+  s_db26a647f77029::t_f58bd560006a27 264
+apps/mobile/app.config.test.ts
+  s_db26a647f77029::t_d87c84563b6160 11-65
+packages/core/api/client.ts
+  s_db26a647f77029::t_d87c84563b6160 4,651,964-967,2532-2538,2569-2616,3405,3412,3426,3430
+server/internal/handler/workflow_reassignment_test.go
+  s_db26a647f77029::t_d87c84563b6160 70-99
+server/internal/handler/dingtalk_project_notification.go
+  s_db26a647f77029::t_d87c84563b6160 269-273,278-282,296-301,429,558-559,562-565,570-573,576-579
+packages/views/editor/attachment-preview-modal.tsx
+  s_db26a647f77029::t_d87c84563b6160 396,474,532-542,546,783,837,840,865-877,880-892,894,1028-1029,1033
+apps/mobile/app/+native-intent.ts
+  s_db26a647f77029::t_d87c84563b6160 1-9
+packages/views/onboarding/steps/step-workspace.tsx
+  s_db26a647f77029::t_d87c84563b6160 4-5,18,32-33,47-48,139,180,203-207,211-213,216,229-244,246-249,329,332-333,341-342,350,352-353,357,366-368,375,379,389,403-404,410-411,425-430,437,494,499,501-503,546,548,588,598
+apps/mobile/modules/attachment-preview/apple/AntAttachmentPreview.m
+  s_db26a647f77029::t_d87c84563b6160 1-169
+packages/core/api/runtime-pool-schema.ts
+  s_db26a647f77029::t_d87c84563b6160 88
+server/internal/service/workflow_v2_eject.go
+  s_db26a647f77029::t_d87c84563b6160 47,365-369
+server/internal/service/issue.go
+  s_db26a647f77029::t_d87c84563b6160 1160
+packages/views/autopilots/components/webhook-deliveries-section.tsx
+  s_db26a647f77029::t_d87c84563b6160 23-24,60,99-134,174,207-209,216,225-237,239,242,245-262,294,302-303,392-399,402-411,438-510
+  s_db26a647f77029::t_cf80c09dc182b0 511
+packages/core/agents/draft.ts
+  s_db26a647f77029::t_d87c84563b6160 37,105,289
+server/internal/integrations/antcode/comments.go
+  s_db26a647f77029::t_d87c84563b6160 6,19-26,35-42,47,57-77
+apps/mobile/locales/zh-Hans/auth.json
+  s_db26a647f77029::t_d87c84563b6160 2-9
+packages/views/autopilots/components/dima-multi-select.test.ts
+  s_db26a647f77029::t_d87c84563b6160 2-6,38-67
+  s_db26a647f77029::t_379293d9d708e8 68
+packages/views/onboarding/onboarding-flow-mode.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 2-3,56,59,61,63,94-116
+packages/views/onboarding/components/setup-screen.css
+  s_db26a647f77029::t_d87c84563b6160 1-135
+packages/views/agents/components/model-dropdown.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 80-87,148-149,160
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 13
+apps/web/app/(auth)/workspaces/new/page.tsx
+  s_db26a647f77029::t_d87c84563b6160 4,9-10,27-35,41-44,46,48,57-59,68-73
+apps/web/app/(auth)/onboarding/page.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 2,41-43,73-79
+  s_db26a647f77029::t_eaefe8ab6b64d5 80-81
+packages/views/onboarding/components/workspace-scene.css
+  s_db26a647f77029::t_d87c84563b6160 1-68
+packages/views/issues/components/issue-detail.tsx
+  s_db26a647f77029::t_d87c84563b6160 38-39,56,370,390-409,415,417,421-422,454-455,507-517,519-520,525,527-534,589,591,610-670,874,893,1033-1039,1044-1048,1051-1066,1069,1080-1089,1111-1123,1145-1153,2304-2319,2557-2562,2975,4172,4328-4332,4440,4572,4585,4588-4592,4706,5583-5584,5597
+server/pkg/db/generated/autopilot.sql.go
+  s_db26a647f77029::t_d87c84563b6160 3000-3001,3009,3022-3027,3103
+server/internal/handler/antcode_summary_replay_test.go
+  s_db26a647f77029::t_d87c84563b6160 115-122
+server/internal/poolab/worker_command_test.go
+  s_db26a647f77029::t_d87c84563b6160 48-50,380-382,396-398,406,414-427,429,452-480
+  s_db26a647f77029::t_eca7aa59223ca5 481-482
+server/pkg/agent/claude_test.go
+  s_db26a647f77029::t_d87c84563b6160 17-51
+apps/mobile/components/chat/chat-empty-state.tsx
+  s_db26a647f77029::t_d87c84563b6160 18,52-57,88
+server/internal/handler/market_personal.go
+  s_db26a647f77029::t_d87c84563b6160 4,552-553
+server/internal/service/workflow_v2_execute.go
+  s_db26a647f77029::t_d87c84563b6160 81,378-382,401
+server/internal/handler/webhook_delivery.go
+  s_db26a647f77029::t_d87c84563b6160 15,47,56-59,84,145-151,167-177,244-253
+apps/desktop/scripts/anc-build-all.mjs
+  s_db26a647f77029::t_d87c84563b6160 21,247
+server/internal/inbox/event.go
+  s_db26a647f77029::t_d87c84563b6160 1-44
+apps/docs/content/docs/comments.mdx
+  s_db26a647f77029::t_d87c84563b6160 17-18,23-25,29
+packages/views/onboarding/components/onboarding-artwork.ts
+  s_db26a647f77029::t_d87c84563b6160 1-25
+server/internal/handler/runtime_caselike_models_test.go
+  s_db26a647f77029::t_d87c84563b6160 1-214
+scripts/build-pool-startup.py
+  s_db26a647f77029::t_d87c84563b6160 1-45
+packages/views/runtimes/components/mika-runtime-choice.tsx
+  s_db26a647f77029::t_d87c84563b6160 86
+server/pkg/agent/claude.go
+  s_db26a647f77029::t_d87c84563b6160 516-518,549,553,566
+packages/views/editor/preview-sequence-context.tsx
+  s_db26a647f77029::t_d87c84563b6160 12-13,44,52,93,105,113,122,160-162,164-179,184-185,191-192,207-208,228-238,242,247,252-253,266,277-278,290,293,300-305,326,353,356,375,377-378,381,383-384
+packages/core/onboarding/welcome-store.ts
+  s_db26a647f77029::t_d87c84563b6160 16-17,25-28
+server/pkg/db/generated/inbox.sql.go
+  s_db26a647f77029::t_d87c84563b6160 271-274,292-310,313,328,345
+apps/mobile/data/session-renewal.ts
+  s_db26a647f77029::t_d87c84563b6160 93-95
+packages/views/onboarding/components/workspace-scene.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-57
+packages/views/search/search-command.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 61,93-95,152-154,213,264,321,369-371,820-826,838,845-876
+  s_db26a647f77029::t_2c00768ea28eb0 877
+server/cmd/server/autopilot_failure_monitor.go
+  s_db26a647f77029::t_d87c84563b6160 276
+server/internal/service/antcode_task_result_test.go
+  s_db26a647f77029::t_d87c84563b6160 166
+server/pkg/db/generated/antcc_routing.sql.go
+  s_db26a647f77029::t_d87c84563b6160 1-123
+server/internal/daemon/daemon.go
+  s_db26a647f77029::t_d87c84563b6160 5805-5815,7900,9810-9811,9919,10063,10186-10194
+server/internal/service/runtime_pool_workspace.go
+  s_db26a647f77029::t_d87c84563b6160 9,19-34,87-88,92-95,228-238
+apps/mobile/data/api.ts
+  s_db26a647f77029::t_d87c84563b6160 139,159-165,226,236,240,246,311,330,397-414,755-763,1337-1338,1346,1360,1363,1380,1382-1401,1404,1406,1429,1433,1435
+server/internal/handler/agent.go
+  s_db26a647f77029::t_d87c84563b6160 418-422,427,877,954-963,999,2344,2347,2366-2367,3042
+packages/views/runtime-pools/pool-scheduling.tsx
+  s_db26a647f77029::t_d87c84563b6160 16,73-74,84,144
+apps/mobile/lib/use-agent-presence.ts
+  s_db26a647f77029::t_d87c84563b6160 10-11,28,32
+server/internal/poolab/template_upload.go
+  s_db26a647f77029::t_d87c84563b6160 1-26
+packages/views/workspace/welcome-after-onboarding.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-349
+server/internal/handler/runtime_pool_agent_test.go
+  s_db26a647f77029::t_d87c84563b6160 876-923
+server/migrations/ant_20261126_004_pool_template_snapshot_scope.down.sql
+  s_db26a647f77029::t_d87c84563b6160 1
+scripts/pool-entrypoint.sh
+  s_db26a647f77029::t_d87c84563b6160 6,40
+packages/core/types/autopilot.ts
+  s_db26a647f77029::t_d87c84563b6160 493,503-515
+packages/views/onboarding/components/use-runtime-picker.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-93
+server/migrations/ant_20261126_001_webhook_reason_detail.down.sql
+  s_db26a647f77029::t_d87c84563b6160 1
+server/migrations/ant_20261130_005_dingtalk_notification_delivery_stream_owner.up.sql
+  s_db26a647f77029::t_d87c84563b6160 1-2
+server/internal/handler/webhook_ignore_reason_test.go
+  s_db26a647f77029::t_d87c84563b6160 1-101
+server/internal/handler/workspace_join_request.go
+  s_db26a647f77029::t_d87c84563b6160 27,257-259
+apps/docs/content/docs/comments.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 17-18,25-27,31
+server/cmd/migrate/main.go
+  s_db26a647f77029::t_d87c84563b6160 175-176
+apps/mobile/lib/open-file-attachment.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1-58
+apps/docs/content/docs/workspaces.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 38-43,46-55,138
+  s_db26a647f77029::t_6aded0ddf51244 139
+packages/views/autopilots/components/pickers/agent-picker.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-187
+packages/views/onboarding/steps/step-welcome.tsx
+  s_db26a647f77029::t_d87c84563b6160 7-8,23-27,34,71-75,77-105,107-112
+packages/core/api/runtime-pool-schema.test.ts
+  s_db26a647f77029::t_d87c84563b6160 114,118-119
+server/internal/handler/market_personal_dependency_scope_test.go
+  s_db26a647f77029::t_d87c84563b6160 271,275-276,285-288,348,363
+server/internal/antdingtalk/dingtalk/inbound_test.go
+  s_db26a647f77029::t_d87c84563b6160 258-323
+server/internal/handler/runtime_pool_templates.go
+  s_db26a647f77029::t_d87c84563b6160 1-366
+packages/views/onboarding/components/connection-summary.ts
+  s_db26a647f77029::t_d87c84563b6160 1-22
+apps/docs/content/docs/squads.mdx
+  s_db26a647f77029::t_d87c84563b6160 498-499,538-540
+  s_db26a647f77029::t_310e264f168d04 541
+packages/views/editor/preview-sequence-context.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 12,179-256,309,320,325,331,445
+server/pkg/db/generated/workspace_join_request.sql.go
+  s_db26a647f77029::t_d87c84563b6160 246-247,275,302
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_db26a647f77029::t_d87c84563b6160 6,8,28,45-54,72,83,96-102,133-144,153
+apps/docs/content/docs/autopilots.mdx
+  s_db26a647f77029::t_d87c84563b6160 53-56,84-87,396-406,408
+apps/docs/content/docs/issues.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 177-178,230-233,256-261,266
+  s_db26a647f77029::t_4116a16c187572 267
+apps/mobile/locales/en/common.json
+  s_db26a647f77029::t_d87c84563b6160 2
+server/internal/handler/autopilot_antcode_webhook_test.go
+  s_db26a647f77029::t_d87c84563b6160 191,194,300
+apps/mobile/app/(app)/[workspace]/switch-workspace.tsx
+  s_db26a647f77029::t_d87c84563b6160 67-72,82-90,92
+apps/mobile/scripts/partner-ipa.sh
+  s_db26a647f77029::t_d87c84563b6160 1-70
+packages/views/issues/components/issue-peek.tsx
+  s_db26a647f77029::t_d87c84563b6160 151
+server/internal/handler/market_listing_admin_test.go
+  s_db26a647f77029::t_d87c84563b6160 1-233
+server/internal/service/runtime_pool_dispatcher_test.go
+  s_db26a647f77029::t_d87c84563b6160 9-10,17-21,379-396,401
+server/internal/handler/market_withdraw.go
+  s_db26a647f77029::t_d87c84563b6160 27-32,41-44,74,112-113,126-127
+packages/views/issues/components/issue-agent-header-chip.tsx
+  s_db26a647f77029::t_d87c84563b6160 201
+packages/views/onboarding/components/welcome-scene.css
+  s_db26a647f77029::t_d87c84563b6160 1-105
+packages/views/runtime-pools/template-ports.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-73
+server/internal/handler/daemon.go
+  s_db26a647f77029::t_d87c84563b6160 2895-2897,3179,6336-6374
+  s_db26a647f77029::t_baa2c7c6d20a49 6375
+packages/core/api/webhook-reason-schema.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1-34
+apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
+  s_db26a647f77029::t_d87c84563b6160 52
+scripts/publish-ios-oss.py
+  s_db26a647f77029::t_d87c84563b6160 1-151
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_db26a647f77029::t_d87c84563b6160 125,341
+server/migrations/ant_20261126_003_pool_template_snapshot.up.sql
+  s_db26a647f77029::t_d87c84563b6160 1-7
+apps/docs/content/docs/chat.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 15-16
+server/migrations/ant_20261126_003_pool_template_snapshot.down.sql
+  s_db26a647f77029::t_d87c84563b6160 1
+packages/views/runtimes/components/mika-start-dialog.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-54
+server/internal/inboxmsgbroker/worker_test.go
+  s_db26a647f77029::t_d87c84563b6160 52,69-70
+  s_db26a647f77029::t_cce3ee23810525 71
+packages/core/package.json
+  s_db26a647f77029::t_d87c84563b6160 101,110,152
+packages/views/settings/components/join-requests-list.tsx
+  s_db26a647f77029::t_d87c84563b6160 61,92-98
+server/internal/antdingtalk/dingtalk/dingtalk_channel.go
+  s_db26a647f77029::t_d87c84563b6160 9,153-155,200
+server/pkg/db/queries/ant_pool_template_snapshot.sql
+  s_db26a647f77029::t_d87c84563b6160 1-6
+server/internal/antdingtalk/dingtalk/external_group_test.go
+  s_db26a647f77029::t_d87c84563b6160 1-312
+server/pkg/db/queries/dingtalk_issue_notification.sql
+  s_db26a647f77029::t_d87c84563b6160 85,90-91,99-108,123,129-135
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 22-23,71-73,96-106,108,170,340,376-377,411-412,438,440,453,626-628,808
+  s_db26a647f77029::t_554d2f2cb3f5b8 809
+server/cmd/server/runtime_pool_quota.go
+  s_db26a647f77029::t_d87c84563b6160 48-56
+apps/mobile/lib/composer-attachment-ids.ts
+  s_db26a647f77029::t_d87c84563b6160 1-13
+packages/views/invitations/invitations-page.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 108-118
+apps/mobile/components/composer/message-composer.tsx
+  s_db26a647f77029::t_d87c84563b6160 58,236,241,280,301,320,554,612-613
+packages/views/onboarding/components/workspace-avatar-picker.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-61
+server/internal/inbox/create.go
+  s_db26a647f77029::t_d87c84563b6160 14,17,20
+server/internal/service/autopilot_antcode_scope_test.go
+  s_db26a647f77029::t_d87c84563b6160 5-19
+packages/views/workspace/welcome-after-onboarding.tsx
+  s_db26a647f77029::t_d87c84563b6160 3-4,7,10,12,23-25,28,46,60,62-63,69-70,74,76-77,81,85-86,90-97,103-106,117,120,126,135,143-147,151-193,195-231,233-253,263,266,268,271-272,276-277,289,293,298-299,306,308
+server/internal/handler/auth_buc.go
+  s_db26a647f77029::t_d87c84563b6160 4,108,291
+apps/mobile/lib/use-agent-presence.test.ts
+  s_db26a647f77029::t_d87c84563b6160 32
+server/internal/service/autopilot_quota_notifications.go
+  s_db26a647f77029::t_d87c84563b6160 64,124,158,179,184
+packages/views/agents/components/dynamic-execution-fields.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 3,11-13,16,20,30-43
+packages/core/issues/status-category.ts
+  s_db26a647f77029::t_d87c84563b6160 9,11
+server/internal/handler/autopilot_antcode_replies_test.go
+  s_db26a647f77029::t_d87c84563b6160 15,55,86-91,93,108,111-114,137-138,165,171,179
+server/internal/integrations/wecom/outbound_test.go
+  s_db26a647f77029::t_d87c84563b6160 914
+server/migrations/ant_20261126_002_pool_template_upload_scope.down.sql
+  s_db26a647f77029::t_d87c84563b6160 1
+apps/mobile/lib/parse-response.ts
+  s_db26a647f77029::t_d87c84563b6160 16-17,29-30
+server/internal/service/autopilot_antcode_comment_filters_test.go
+  s_db26a647f77029::t_d87c84563b6160 38,53,57,74,139,143
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 20,28-29,37-41,253-269
+  s_db26a647f77029::t_240f896edc26e3 270-271
+packages/views/runtimes/components/poolab-runtime-step.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 195-202
+apps/mobile/lib/file-preview.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1-36
+docs/ui-design-contract.md
+  s_db26a647f77029::t_d87c84563b6160 320-327
+packages/core/api/workspace-pool-template-schema.ts
+  s_db26a647f77029::t_d87c84563b6160 1-59
+packages/views/workspace/runtime-welcome-header.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-14
+packages/core/issues/config/status.ts
+  s_db26a647f77029::t_d87c84563b6160 1,17-20,26,49-96
+  s_db26a647f77029::t_7aa28a38aba7d0 97
+packages/core/paths/paths.ts
+  s_db26a647f77029::t_d87c84563b6160 86
+apps/mobile/data/auth-store.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1-124
+server/internal/service/autopilot.go
+  s_db26a647f77029::t_d87c84563b6160 1230,1246,1870-1875,1878
+server/pkg/db/generated/dingtalk_issue_notification.sql.go
+  s_db26a647f77029::t_d87c84563b6160 16-25,37,40-46,68,81,113,199,204-205,209,213-221,234,257,303,309-315,318-324
+packages/views/agents/create/agent-configuration-panel.tsx
+  s_db26a647f77029::t_d87c84563b6160 42,92,253-254
+packages/views/onboarding/components/welcome-artwork.ts
+  s_db26a647f77029::t_d87c84563b6160 1-19
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 10,60,126,146,156-176
+packages/views/agents/components/model-dropdown.tsx
+  s_db26a647f77029::t_d87c84563b6160 38,48,63,125,227
+server/internal/featureflags/keys.go
+  s_db26a647f77029::t_d87c84563b6160 11-12,97
+packages/views/issues/components/inline-comment-run.tsx
+  s_db26a647f77029::t_d87c84563b6160 20,86-89,126,162,198-203,233-243,248-250,252,264
+server/internal/events/bus.go
+  s_db26a647f77029::t_d87c84563b6160 32-34
+server/internal/service/runtime_pool_git_binding_test.go
+  s_db26a647f77029::t_d87c84563b6160 9,19-24,174,299-301
+  s_db26a647f77029::t_2b0e39c92b19f8 302-303
+packages/views/runtime-pools/pool-execution-config.tsx
+  s_db26a647f77029::t_d87c84563b6160 8,16,55,59,67-69,74-79,98-104,109
+scripts/dingtalk-deploy-config.test.sh
+  s_db26a647f77029::t_d87c84563b6160 147,154-159,165,169-180
+server/internal/antdingtalk/dingtalk/inbound.go
+  s_db26a647f77029::t_d87c84563b6160 27-28,87-88,123-139,141-153,158-166,174,186,278-280,390-392
+server/internal/handler/agent_scheduling_admin_test.go
+  s_db26a647f77029::t_d87c84563b6160 35,41-43,48-52,92-95,100
+apps/mobile/lib/markdown/markdown.tsx
+  s_db26a647f77029::t_d87c84563b6160 42,48-49,169-175,183
+apps/docs/content/docs/squads.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 496-497,528-530
+  s_db26a647f77029::t_9ed4251556d223 531
+packages/views/issues/components/issue-wakeup-header-chip.tsx
+  s_db26a647f77029::t_d87c84563b6160 75
+packages/views/onboarding/components/connection-summary.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1-41
+packages/views/issues/components/issue-detail.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 13,29,31,35,140,471-472,834-838,841,1197-1199,1203,1261,1265,1322-1323,1327,1346-1347,1361,1367-1392,1410-1454,1790-1792,1811,1814,1832,2817-2877,4778-4783,4790,5441-5485,5618-5708
+  s_db26a647f77029::t_53c7ad76894c22 5709
+server/internal/handler/attribution_response_test.go
+  s_db26a647f77029::t_d87c84563b6160 34-71
+server/internal/migrations/pool_antcode_user_home_test.go
+  s_db26a647f77029::t_d87c84563b6160 5,7,67-71
+server/pkg/agent/claude_alignment_test.go
+  s_db26a647f77029::t_d87c84563b6160 145,152-155
+server/internal/service/autopilot_antcode_pr.go
+  s_db26a647f77029::t_d87c84563b6160 471-476
+e2e/onboarding-smoke.spec.ts
+  s_db26a647f77029::t_d87c84563b6160 1-2,5-46,50-71,74-95,98-140,142-157
+server/internal/handler/workspace_repos_antcode_regression_test.go
+  s_db26a647f77029::t_d87c84563b6160 37-44
+server/internal/caselike/models.go
+  s_db26a647f77029::t_d87c84563b6160 1-202
+apps/mobile/app/(app)/[workspace]/project/[id]/add-resource.tsx
+  s_db26a647f77029::t_d87c84563b6160 24
+server/internal/daemon/client.go
+  s_db26a647f77029::t_d87c84563b6160 671-678
+packages/views/agents/components/runtime-routing-execution-fields.tsx
+  s_db26a647f77029::t_d87c84563b6160 21,24,32
+apps/docs/content/docs/issues.mdx
+  s_db26a647f77029::t_d87c84563b6160 220-221,259-264,287-290,317
+  s_db26a647f77029::t_5a24462f0e753c 318
+apps/mobile/components/issue/composer-attachment-row.tsx
+  s_db26a647f77029::t_d87c84563b6160 13,29,31,197,237-239
+server/migrations/ant_20261130_005_dingtalk_notification_delivery_stream_owner.down.sql
+  s_db26a647f77029::t_d87c84563b6160 1-2
+scripts/generate-app-icons.mjs
+  s_db26a647f77029::t_d87c84563b6160 2,61,113
+server/internal/handler/autopilot_antcode_pr_test.go
+  s_db26a647f77029::t_d87c84563b6160 59,141,145,149,238-239,244-307,682
+server/internal/handler/antcode_webhook_diagnostics.go
+  s_db26a647f77029::t_d87c84563b6160 1-188
+packages/core/api/schema.ts
+  s_db26a647f77029::t_d87c84563b6160 17-18,53
+server/cmd/server/inbox_msgbroker_test.go
+  s_db26a647f77029::t_d87c84563b6160 21,26,33-42,46,49-53,61,75-92,103-106,119
+server/internal/handler/market.go
+  s_db26a647f77029::t_d87c84563b6160 555-558,585-587,627,632-634,703,708-710,718,1489-1491
+server/migrations/ant_20261125_001_market_owner_acl.down.sql
+  s_db26a647f77029::t_d87c84563b6160 1
+scripts/publish-ios-oss.test.py
+  s_db26a647f77029::t_d87c84563b6160 1-138
+server/migrations/ant_20261126_001_webhook_reason_detail.up.sql
+  s_db26a647f77029::t_d87c84563b6160 1-4
+server/internal/poolab/worker_command.go
+  s_db26a647f77029::t_d87c84563b6160 159-178,181
+server/internal/poolab/workspace_templates.go
+  s_db26a647f77029::t_d87c84563b6160 1-837
+server/internal/handler/runtime_pool_dispatch_test.go
+  s_db26a647f77029::t_d87c84563b6160 51-57
+server/internal/handler/workspace_delete_lock_test.go
+  s_db26a647f77029::t_d87c84563b6160 163-167,177-180
+apps/mobile/data/api.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1,14-59,88-198
+apps/mobile/data/native-session.ts
+  s_db26a647f77029::t_d87c84563b6160 1-114
+packages/views/issues/components/pickers/custom-property-picker.tsx
+  s_db26a647f77029::t_d87c84563b6160 372
+apps/web/app/(auth)/onboarding/page.tsx
+  s_db26a647f77029::t_d87c84563b6160 3,12-13,42,44,52,63,65,73-76
+server/internal/poolab/workspace_templates_test.go
+  s_db26a647f77029::t_d87c84563b6160 1-484
+packages/views/autopilots/components/dima-multi-select.tsx
+  s_db26a647f77029::t_d87c84563b6160 27-52,65,87,108,129-149,207-215,217-219,221-222,224-239,241-243
+  s_db26a647f77029::t_7e3cea3e78b928 223,240
+packages/views/onboarding/components/workspace-scene.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-34
+packages/views/settings/components/settings-page.tsx
+  s_db26a647f77029::t_d87c84563b6160 80-81,218
+apps/docs/content/docs/providers.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 75,81
+packages/views/onboarding/components/step-shell.tsx
+  s_db26a647f77029::t_d87c84563b6160 7,9-13,77,89-91,108,120-121,126-163
+server/pkg/agent/codex_test.go
+  s_db26a647f77029::t_d87c84563b6160 2290-2292,2304,2401-2403,2423
+server/pkg/db/queries/agent.sql
+  s_db26a647f77029::t_d87c84563b6160 969,1018
+server/pkg/db/queries/autopilot.sql
+  s_db26a647f77029::t_d87c84563b6160 590,610
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 485-516
+server/internal/handler/webhook_delivery_test.go
+  s_db26a647f77029::t_d87c84563b6160 1035-1037
+packages/views/onboarding/components/workspace-avatar-picker.css
+  s_db26a647f77029::t_d87c84563b6160 1-9
+server/internal/poolab/startup_oss.sh
+  s_db26a647f77029::t_d87c84563b6160 1-26
+packages/views/onboarding/onboarding-flow-skip.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 8,10-11,21,24,27,44,68-69,87,89-93,99,101-102,104-112,114-116,118,122-124,126-127,131-132,134-141,143-148,151-152,157-158,160-168,171-172,175-178,181-189,193-196,200-201,203,206-212,215-223,225-234,236
+packages/views/invite/invite-page.tsx
+  s_db26a647f77029::t_d87c84563b6160 18,23,45,51,65-84,101,174-187,293-308,311
+packages/views/onboarding/steps/step-runtime-connect.tsx
+  s_db26a647f77029::t_d87c84563b6160 44,55,81,109,119,200,204-205,208,217,220-221,224,247,287,300,377,399,486,558
+server/internal/handler/runtime_pool_agent.go
+  s_db26a647f77029::t_d87c84563b6160 4,6,9-10,12,17-51,54-67,72-75,89-95,106-109,140-159
+server/migrations/ant_20261126_002_pool_template_upload_scope.up.sql
+  s_db26a647f77029::t_d87c84563b6160 1
+apps/docs/content/docs/agents.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 62-63,264
+  s_db26a647f77029::t_3377ee65890f1d 265
+packages/views/onboarding/components/step-shell.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 25-63,114-115,152,154,156,159,173,179
+packages/views/autopilots/components/antcode-trigger-section.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 29-47,49-52
+  s_db26a647f77029::t_875407231b3edf 10-16
+  s_db26a647f77029::t_52914a22bc60ec 48
+  s_db26a647f77029::t_92130d896a73df 53
+server/internal/service/webhook_ignore_reason.go
+  s_db26a647f77029::t_d87c84563b6160 1-63
+server/pkg/db/queries/runtime_pool_launch.sql
+  s_db26a647f77029::t_d87c84563b6160 5-8
+packages/views/onboarding/steps/step-platform-fork.tsx
+  s_db26a647f77029::t_d87c84563b6160 3,36,39-41,51-52,60-61,64,74,81,86,91-93,100-102,107-121,152-160,163,169-170,175-178,180-188,191-193,200-204,219-220,226,231-235,238-249,258-267,271-273,275-276,282-284,296,312,355,358,364-365,367,373-374,379,383,390-403,409,411,444-445,448-449,468-483,489,498-515,519,525,541-554,557-561,566,573-574,578
+server/internal/service/runtime_pool_selector.go
+  s_db26a647f77029::t_d87c84563b6160 14,23-26,85-86
+  s_db26a647f77029::t_71692de51d0bcb 87
+server/internal/handler/market_listing_admin.go
+  s_db26a647f77029::t_d87c84563b6160 1-246
+server/pkg/db/queries/webhook_delivery.sql
+  s_db26a647f77029::t_d87c84563b6160 129-130,181-192
+server/pkg/db/queries/antcc_routing.sql
+  s_db26a647f77029::t_d87c84563b6160 1-25
+packages/views/agents/components/inspector/model-picker.tsx
+  s_db26a647f77029::t_d87c84563b6160 217
+buildconfig.json
+  s_db26a647f77029::t_d87c84563b6160 13-23
+packages/views/onboarding/steps/step-runtime-connect.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 2,40,52,73-85,151-171
+server/internal/poolab/git_setup.sh
+  s_db26a647f77029::t_d87c84563b6160 1-103
+apps/mobile/patches/expo-modules-core@57.0.21.patch
+  s_db26a647f77029::t_d87c84563b6160 39-95
+server/internal/poolab/agents.go
+  s_db26a647f77029::t_d87c84563b6160 9,29,31-53,81-86,133,173-176,181,183,192-200,204,206
+apps/mobile/modules/attachment-preview/expo-module.config.json
+  s_db26a647f77029::t_d87c84563b6160 1-4
+apps/docs/content/docs/runtime-pools.mdx
+  s_db26a647f77029::t_d87c84563b6160 31-32,78-80,100-110,112,167,382,430-431,465-466,512,514,528,662,970
+  s_db26a647f77029::t_3a17e4d4391723 971
+.aci/stable-deploy.yml
+  s_db26a647f77029::t_d87c84563b6160 7,43
+packages/views/workspace/workspace-avatar.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-28
+server/internal/daemon/types.go
+  s_db26a647f77029::t_d87c84563b6160 279
+apps/docs/content/docs/agents.mdx
+  s_db26a647f77029::t_d87c84563b6160 54-55,259
+  s_db26a647f77029::t_82e71152a786e7 260
+apps/mobile/lib/agent-schema.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1,4,73-81
+  s_db26a647f77029::t_6bccf219e9c858 82-83
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 13-16,19-22,59-65
+  s_db26a647f77029::t_aad37ec0285165 66
+packages/core/runtime-pools/index.ts
+  s_db26a647f77029::t_d87c84563b6160 9,164-224
+packages/core/search/cancelled-rank.ts
+  s_db26a647f77029::t_d87c84563b6160 23
+packages/views/issues/components/pickers/property-picker.tsx
+  s_db26a647f77029::t_d87c84563b6160 3,52-54,74-76,122-147,151-153,228-235,238-239,353,357
+apps/mobile/data/session-renewal.test.ts
+  s_db26a647f77029::t_d87c84563b6160 58,69,109-113
+  s_db26a647f77029::t_39d573adb12e48 114-115
+apps/mobile/components/chat/chat-message-list.tsx
+  s_db26a647f77029::t_d87c84563b6160 165,204-206
+CLI_RELEASE.md
+  s_db26a647f77029::t_d87c84563b6160 866-878
+packages/views/common/actor-avatar-profile-link.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 128,136-137
+packages/views/issues/components/comment-runs.ts
+  s_db26a647f77029::t_d87c84563b6160 154-159,165-166,168,170
+server/internal/integrations/antcode/automation_event_test.go
+  s_db26a647f77029::t_d87c84563b6160 39-52
+server/pkg/db/generated/webhook_delivery.sql.go
+  s_db26a647f77029::t_d87c84563b6160 20,64,74,112,133,173,185-186,193,203,214,246,264,341,354,397,403,439,445,496,502,544,550,592,604-615,655,704,727,777,790,842,856,910
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 89,331
+apps/docs/content/docs/chat.mdx
+  s_db26a647f77029::t_d87c84563b6160 15-16
+packages/views/locales/en/settings.json
+  s_db26a647f77029::t_d87c84563b6160 1452-1454,2132-2134,2239
+apps/mobile/locales/en/auth.json
+  s_db26a647f77029::t_d87c84563b6160 2-9
+server/cmd/server/router.go
+  s_db26a647f77029::t_d87c84563b6160 1907,1996-1997,2797,2801-2806
+server/pkg/db/queries/workspace_delete.sql
+  s_db26a647f77029::t_d87c84563b6160 814-816
+apps/docs/content/docs/providers.mdx
+  s_db26a647f77029::t_d87c84563b6160 71,77
+apps/docs/content/docs/developers/contributing.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 209-224
+server/pkg/db/queries/inbox.sql
+  s_db26a647f77029::t_d87c84563b6160 106-109
+server/internal/handler/workspace.go
+  s_db26a647f77029::t_d87c84563b6160 547-548,599,604,727-730
+server/internal/handler/workflow_v2.go
+  s_db26a647f77029::t_d87c84563b6160 1026-1027
+server/internal/service/workflow_v2_activity.go
+  s_db26a647f77029::t_d87c84563b6160 6,9,29-79,157,164
+conf/docker/scripts/admin/bin/start.sh
+  s_db26a647f77029::t_d87c84563b6160 125-127,132-133
+server/pkg/db/queries/market.sql
+  s_db26a647f77029::t_d87c84563b6160 279,286-291,308,691-702
+  s_db26a647f77029::t_32334dbc5ceeb1 703
+packages/views/common/actor-avatar.tsx
+  s_db26a647f77029::t_d87c84563b6160 24-25,126-130
+apps/mobile/lib/oauth-redirect.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1-20
+packages/views/layout/breadcrumb-header.tsx
+  s_db26a647f77029::t_d87c84563b6160 33-34,48,71
+packages/views/agents/components/agent-storage-details.tsx
+  s_db26a647f77029::t_d87c84563b6160 24-25,298,300-302,305,319,332,336
+packages/views/issues/components/issue-attachments-view.tsx
+  s_db26a647f77029::t_d87c84563b6160 36,119,125,179,181-182,227,232-238,361,486,588,598
+server/internal/service/runtime_pool_selector_test.go
+  s_db26a647f77029::t_d87c84563b6160 53-59
+server/pkg/db/generated/models.go
+  s_db26a647f77029::t_d87c84563b6160 509,571-584,1868,2638
+server/internal/antdingtalk/dingtalk/resolvers.go
+  s_db26a647f77029::t_d87c84563b6160 284-338,340,352-361,586-589,825-827,833-846
+  s_db26a647f77029::t_fd4eb5138cdf4e 847
+apps/mobile/lib/composer-attachment-ids.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1-22
+apps/mobile/react-native.config.js
+  s_db26a647f77029::t_d87c84563b6160 1-12
+apps/docs/content/docs/members-roles.mdx
+  s_db26a647f77029::t_d87c84563b6160 76-77,80-82
+apps/mobile/data/realtime/realtime-provider.tsx
+  s_db26a647f77029::t_d87c84563b6160 105
+packages/core/types/agent.ts
+  s_db26a647f77029::t_d87c84563b6160 309,492-496,577,744-747,796,850-853,1329,1355
+packages/views/agents/components/agent-detail-inspector.tsx
+  s_db26a647f77029::t_d87c84563b6160 304,532,619,621,655
+server/internal/handler/antcode_webhook_test.go
+  s_db26a647f77029::t_d87c84563b6160 13,21,421,423,425-550,552-581
+server/internal/handler/auth_buc_test.go
+  s_db26a647f77029::t_d87c84563b6160 300-320
+server/internal/poolab/workspace_template_version.go
+  s_db26a647f77029::t_d87c84563b6160 1-12
+packages/views/autopilots/components/antcode-repository-edit.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-70
+apps/docs/content/docs/autopilots.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 48-51,123-126,410-420,422
+server/internal/service/workflow_v2_execute_test.go
+  s_db26a647f77029::t_d87c84563b6160 8,299-300,303-304,949-950,953-957,1042-1090,1197,1354-1355,1705-1724,1753-1798
+apps/docs/content/docs/inbox.mdx
+  s_db26a647f77029::t_d87c84563b6160 84,86-88
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  s_db26a647f77029::t_d87c84563b6160 29-32,64,77-87
+packages/views/locales/zh-Hans/issues.json
+  s_db26a647f77029::t_d87c84563b6160 608,611,661-672,1221-1222
+packages/views/onboarding/components/use-runtime-picker.ts
+  s_db26a647f77029::t_d87c84563b6160 12-13,25-27,35-37,41,43,45,69-75
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  s_db26a647f77029::t_d87c84563b6160 187-190
+packages/views/runtime-pools/pool-template-form.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-451
+server/internal/handler/handler.go
+  s_db26a647f77029::t_d87c84563b6160 26,229-231,279,521-536,638
+server/migrations/ant_20261125_001_market_owner_acl.up.sql
+  s_db26a647f77029::t_d87c84563b6160 1
+apps/docs/content/docs/antcode-integration.mdx
+  s_db26a647f77029::t_d87c84563b6160 20-25,88-90
+  s_db26a647f77029::t_edeffcd8c7e1f8 91
+packages/views/agents/components/dynamic-execution-fields.tsx
+  s_db26a647f77029::t_d87c84563b6160 3-5,20-34,52,55,90-91,110,123-124,190-196
+packages/views/search/search-command.tsx
+  s_db26a647f77029::t_d87c84563b6160 41,53,425,461-492,523,530
+server/cmd/server/market_authorization_routes_test.go
+  s_db26a647f77029::t_d87c84563b6160 20,39-40,48-67
+  s_db26a647f77029::t_28b98b9281522a 68-71
+server/migrations/ant_20261126_001_pool_template_upload.down.sql
+  s_db26a647f77029::t_d87c84563b6160 1
+apps/mobile/lib/native-auth-error.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1-15
+apps/mobile/modules/attachment-preview/apple/AntAttachmentPreview.podspec
+  s_db26a647f77029::t_d87c84563b6160 1-14
+packages/views/onboarding/components/use-connection-summary.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-64
+apps/docs/content/docs/mobile-app.mdx
+  s_db26a647f77029::t_d87c84563b6160 13-16,19-24,61-75
+  s_db26a647f77029::t_201ac76f322a45 76
+packages/views/onboarding/steps/step-platform-fork.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 11,24-25,31,90-91,103,111-112,121,181-200,219-238,275,278,285,287-288,294,299-492,522,535-537,545,547,568-592
+  s_db26a647f77029::t_b9fbada989b0b5 593
+apps/docs/content/docs/inbox.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 84,86-88
+apps/docs/content/docs/developers/contributing.mdx
+  s_db26a647f77029::t_d87c84563b6160 223-238
+server/go.mod
+  s_db26a647f77029::t_d87c84563b6160 33
+e2e/onboarding-shell.spec.ts
+  s_db26a647f77029::t_d87c84563b6160 1-2,5-25,28-29,31-44,47,49,51-67,70-72,74,76-80,82-83,85-86
+server/internal/caselike/models_test.go
+  s_db26a647f77029::t_d87c84563b6160 1-91
+server/internal/service/workflow_v2_activation.go
+  s_db26a647f77029::t_d87c84563b6160 66,534
+apps/mobile/components/issue/comment-attachment-list.tsx
+  s_db26a647f77029::t_d87c84563b6160 24-25,30,93,97-103,126-130
+packages/core/agents/draft.test.ts
+  s_db26a647f77029::t_d87c84563b6160 7,368-392
+server/internal/handler/autopilot.go
+  s_db26a647f77029::t_d87c84563b6160 3135-3137
+packages/core/onboarding/store.ts
+  s_db26a647f77029::t_d87c84563b6160 50-51
+server/internal/service/workflow_reassignment_test.go
+  s_db26a647f77029::t_d87c84563b6160 202-205
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-400
+apps/mobile/data/native-session.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1-93
+packages/core/onboarding/step-order.ts
+  s_db26a647f77029::t_d87c84563b6160 4-29
+packages/views/locales/zh-Hans/autopilots.json
+  s_db26a647f77029::t_d87c84563b6160 230-246,276,280-306,623-626,867,877
+apps/mobile/data/secure-storage.ts
+  s_db26a647f77029::t_d87c84563b6160 48-56
+packages/views/workspace/workspace-avatar.tsx
+  s_db26a647f77029::t_d87c84563b6160 3-4,21,27-29
+docs/design-docs/active/2026-08-14-codexmuse-provider-model-catalog.md
+  s_db26a647f77029::t_d87c84563b6160 1-3
+server/internal/handler/runtime_models.go
+  s_db26a647f77029::t_d87c84563b6160 9-10,17-18,66,155-174,176-183,185-210,213-223,228-250,255-259,495-499,502,504,508-514
+server/internal/inboxmsgbroker/worker.go
+  s_db26a647f77029::t_d87c84563b6160 90-102
+server/internal/service/issue_wakeup_system.go
+  s_db26a647f77029::t_d87c84563b6160 590,874,878
+server/pkg/db/generated/ant_pool_template_snapshot.sql.go
+  s_db26a647f77029::t_d87c84563b6160 1-42
+server/cmd/server/main.go
+  s_db26a647f77029::t_d87c84563b6160 837-838
+server/internal/poolab/spec.go
+  s_db26a647f77029::t_d87c84563b6160 26-27,158,199-206,208-209
+apps/mobile/app/_layout.tsx
+  s_db26a647f77029::t_d87c84563b6160 10,16,44-47,60,69-73
+server/internal/handler/workspace_join_request_test.go
+  s_db26a647f77029::t_d87c84563b6160 154-175
+packages/views/issues/components/inline-comment-run.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 54,57,64-92
+apps/mobile/app/(auth)/login.tsx
+  s_db26a647f77029::t_d87c84563b6160 12-13,18-19,26,31-37,40-42,61,63,68,80,88,91-93
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_db26a647f77029::t_d87c84563b6160 7-9,21-22,122-125,153-154,165-168,172
+server/cmd/server/autopilot_failure_notification.go
+  s_db26a647f77029::t_d87c84563b6160 93
+packages/views/issues/components/comment-card.tsx
+  s_db26a647f77029::t_d87c84563b6160 184,745-746,1172,1192
+packages/views/onboarding/templates/install-runtime-issue.ts
+  s_db26a647f77029::t_d87c84563b6160 67,69,71-73,75
+packages/views/onboarding/components/welcome-scene.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-127
+server/internal/handler/market_publication_workspace.go
+  s_db26a647f77029::t_d87c84563b6160 7,9-12,15-33
+  s_db26a647f77029::t_1d71e5a0affb88 34
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 7,12-16,20,41-92
+apps/web/components/web-onboarding-flow.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-42
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_db26a647f77029::t_d87c84563b6160 1087
+server/internal/service/autopilot_antcode_actions_test.go
+  s_db26a647f77029::t_d87c84563b6160 45
+packages/views/issues/components/comment-runs.test.ts
+  s_db26a647f77029::t_d87c84563b6160 53-107
+packages/views/locales/zh-Hans/settings.json
+  s_db26a647f77029::t_d87c84563b6160 1489-1491,2117-2119,2224
+server/internal/migrations/dingtalk_notification_channel_migration_test.go
+  s_db26a647f77029::t_d87c84563b6160 260,376-384,386,397,406,419,448,457,460-533
+packages/views/runtime-pools/pool-settings.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 13,16,379,381-385
+apps/mobile/lib/auth-error.ts
+  s_db26a647f77029::t_d87c84563b6160 9-16
+server/internal/handler/market_category_admin.go
+  s_db26a647f77029::t_d87c84563b6160 55,158,230
+server/internal/poolab/startup_oss.go
+  s_db26a647f77029::t_d87c84563b6160 1-28
+packages/views/locales/zh-Hans/agents.json
+  s_db26a647f77029::t_d87c84563b6160 287,620-626,1159-1161
+packages/core/runtimes/models.ts
+  s_db26a647f77029::t_d87c84563b6160 7-8,70,72,80,94,117,120,123,125,140,143-144
+apps/mobile/lib/workspace-agent-availability.ts
+  s_db26a647f77029::t_d87c84563b6160 14
+server/pkg/agent/agent.go
+  s_db26a647f77029::t_d87c84563b6160 243
+server/internal/poolab/client_test.go
+  s_db26a647f77029::t_d87c84563b6160 246,248-250,258-260,262-265,296,306-308,529-555
+packages/views/agents/components/inspector/model-picker.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 82-90
+apps/desktop/scripts/anc-build-all.test.mjs
+  s_db26a647f77029::t_d87c84563b6160 68-98
+server/internal/integrations/wecom/outbound.go
+  s_db26a647f77029::t_d87c84563b6160 1015
+packages/core/api/schemas.ts
+  s_db26a647f77029::t_d87c84563b6160 2645-2648,3006-3009,3122-3127,3408,3418-3433,4602,4624
+packages/views/common/date-only-picker.tsx
+  s_db26a647f77029::t_d87c84563b6160 182
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 4,8,14,17,19,21,92-107
+  s_db26a647f77029::t_85602ebb65bd12 108-109
+packages/views/onboarding/steps/step-workspace.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 2-5,41-44,51,55-61,65,67,103-203,282-361,386-412,522,544
+packages/views/locales/en/agents.json
+  s_db26a647f77029::t_d87c84563b6160 297,634-640,1179-1181
+server/internal/antdingtalk/dingtalk/replier_test.go
+  s_db26a647f77029::t_d87c84563b6160 275-353
+server/pkg/db/generated/workspace_delete.sql.go
+  s_db26a647f77029::t_d87c84563b6160 710-712
+packages/core/api/workspace-join-schema.test.ts
+  s_db26a647f77029::t_d87c84563b6160 64-74
+packages/views/onboarding/steps/step-welcome.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 2,30-70
+  s_db26a647f77029::t_a158dd481c4f2a 71
+packages/views/runtimes/components/compact-runtime-row.tsx
+  s_db26a647f77029::t_d87c84563b6160 40,43
+server/internal/handler/market_content.go
+  s_db26a647f77029::t_d87c84563b6160 24-53,57,60-61,64,66
+server/internal/integrations/antcode/comments_test.go
+  s_db26a647f77029::t_d87c84563b6160 17-18,50-69
+  s_db26a647f77029::t_ffb22b592a5fb1 70-71
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  s_db26a647f77029::t_d87c84563b6160 259-273,1292-1301,1317-1318,1473-1478
+e2e/mobile-responsive.tsx
+  s_db26a647f77029::t_d87c84563b6160 37,51-61
+server/internal/poolab/startup_scripts_test.go
+  s_db26a647f77029::t_d87c84563b6160 81-123,285-324
+apps/mobile/data/auth-store.ts
+  s_db26a647f77029::t_d87c84563b6160 7,16-17,19-20,28-29,36-38,43,45-69,71,73,80-81,87-140,142,147,165-174
+packages/views/workspace/workspace-avatar-presets.css
+  s_db26a647f77029::t_d87c84563b6160 1-16
+server/internal/handler/runtime_pool_templates_test.go
+  s_db26a647f77029::t_d87c84563b6160 1-433
+packages/views/settings/components/repositories-tab.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 7,118-119,1126-1281
+  s_db26a647f77029::t_54c41b89e3fc3f 1282
+packages/views/onboarding/components/workspace-avatar-picker.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-58
+server/internal/handler/antcode_webhook.go
+  s_db26a647f77029::t_d87c84563b6160 53-54,56-57
+apps/docs/content/docs/members-roles.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 77-78,81-83
+server/migrations/ant_20261126_001_pool_template_upload.up.sql
+  s_db26a647f77029::t_d87c84563b6160 1-5
+server/internal/service/workflow_v2_notifications.go
+  s_db26a647f77029::t_d87c84563b6160 12,26,48,192,242,258,268,273
+apps/docs/content/docs/cloud-quickstart.mdx
+  s_db26a647f77029::t_d87c84563b6160 21-28,37-42,127-139
+  s_db26a647f77029::t_af5e224d39bbb6 140
+apps/mobile/lib/file-preview.ts
+  s_db26a647f77029::t_d87c84563b6160 1-29
+server/internal/antdingtalk/dingtalk/replier.go
+  s_db26a647f77029::t_d87c84563b6160 44-49,154,266-269,275-280,289
+packages/views/locales/en/runtimes.json
+  s_db26a647f77029::t_d87c84563b6160 735-825,1021
+server/internal/poolab/startup_scripts.go
+  s_db26a647f77029::t_d87c84563b6160 4,12-14,38-47,52-56,66-68,70-74,90-97,100-103,147-205
+  s_db26a647f77029::t_ac08f9f5ddebf8 206
+packages/views/locales/en/issues.json
+  s_db26a647f77029::t_d87c84563b6160 621,624,679-690,1264-1265
+server/internal/service/workflow_v2_control.go
+  s_db26a647f77029::t_d87c84563b6160 220-228
+packages/views/locales/zh-Hans/runtimes.json
+  s_db26a647f77029::t_d87c84563b6160 715-805,999
+apps/mobile/lib/is-agent-runtime-bound.ts
+  s_db26a647f77029::t_d87c84563b6160 1-2
+apps/mobile/README.md
+  s_db26a647f77029::t_d87c84563b6160 39-91
+apps/mobile/lib/open-file-attachment.ts
+  s_db26a647f77029::t_d87c84563b6160 1-53
+packages/core/api/workspace-join-schema.ts
+  s_db26a647f77029::t_d87c84563b6160 8,26
+apps/docs/content/docs/workspaces.mdx
+  s_db26a647f77029::t_d87c84563b6160 33-38,41-50,137
+  s_db26a647f77029::t_bb73bc1e157e61 138
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_db26a647f77029::t_d87c84563b6160 10,18,20-21,32-48,72,103-128
+packages/views/autopilots/components/pickers/agent-picker.tsx
+  s_db26a647f77029::t_d87c84563b6160 3,5,9,28-36,43,52,57,62-64,94-95,100-108,117-140,143,188,200,205-207,223
+packages/views/runtime-pools/pool-template-dialog.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-533
+server/internal/antdingtalk/dingtalk/speaker_test.go
+  s_db26a647f77029::t_d87c84563b6160 141-263
+server/internal/service/autopilot_quota.go
+  s_db26a647f77029::t_d87c84563b6160 274
+server/migrations/ant_20261126_004_pool_template_snapshot_scope.up.sql
+  s_db26a647f77029::t_d87c84563b6160 1
+server/internal/handler/runtime.go
+  s_db26a647f77029::t_d87c84563b6160 18,1094
+packages/views/locales/en/autopilots.json
+  s_db26a647f77029::t_d87c84563b6160 230-246,276,280-306,623-626,871,881
+packages/core/api/client.test.ts
+  s_db26a647f77029::t_d87c84563b6160 3483-3496
+server/internal/handler/provider_model_test.go
+  s_db26a647f77029::t_d87c84563b6160 5-6,9,12-39,44,53,69,72-73,81-82,90,93,96,99
+server/pkg/db/generated/agent.sql.go
+  s_db26a647f77029::t_d87c84563b6160 3007,3267
+apps/mobile/components/issue/mention-suggestion-bar.tsx
+  s_db26a647f77029::t_d87c84563b6160 29
+packages/views/onboarding/components/welcome-physics.test.ts
+  s_db26a647f77029::t_d87c84563b6160 1-59
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 20-25,88-90
+  s_db26a647f77029::t_532cc56b2db1c4 91
+server/internal/antdingtalk/stream_owner_test.go
+  s_db26a647f77029::t_d87c84563b6160 32,38-43,84-94
+packages/views/runtime-pools/pool-settings.tsx
+  s_db26a647f77029::t_d87c84563b6160 9,183,347
+packages/views/workspace/join-request-form.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 31,171,187,192-201
+  s_db26a647f77029::t_6b9cb5bc50158e 202
+server/internal/service/autopilot_antcode_filters.go
+  s_db26a647f77029::t_d87c84563b6160 164,166,169,172,176-190,194,198,200,207,230-231,234
+server/pkg/db/generated/market.sql.go
+  s_db26a647f77029::t_d87c84563b6160 224,558,606,618,666,982-1020,1284,1310,1316,1353,1383,1393,1426,1432,1468,1498,1508,1536,2477,2547,2600,2646,2702,3607,3638,3848,3879,3904,3935,3940-3974,3987,4035,4046,4078,4092,4132
+apps/mobile/scripts/partner-tools.sh
+  s_db26a647f77029::t_d87c84563b6160 1-40
+server/internal/poolab/client.go
+  s_db26a647f77029::t_d87c84563b6160 72-75,98-102,105,110-113,115,120,123-127,129,142,222-233,238-239,241-248,251-252,423-426,432-438,447,450-454,457-460,462-463,466-469,471-472,474,480-486
+packages/views/invite/invite-page.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-32
+server/internal/handler/market_unit_test.go
+  s_db26a647f77029::t_d87c84563b6160 1183,1186-1187,1189,1217-1224,1312,1324,1335,1808-1809,1825,1848-1850,1852-1853,1855,1863-1864
+  s_db26a647f77029::t_3d83e5fa31ee24 1865
+server/internal/service/runtime_pool_binding.go
+  s_db26a647f77029::t_d87c84563b6160 18-21,27,175-176,178
+packages/views/autopilots/components/webhook-deliveries-section.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-143
+apps/mobile/app.config.ts
+  s_db26a647f77029::t_d87c84563b6160 16-44,54,65,96-107,139
+packages/views/agents/create/use-create-agent-form.ts
+  s_db26a647f77029::t_d87c84563b6160 23,104-108,195
+e2e/mobile-responsive.spec.ts
+  s_db26a647f77029::t_d87c84563b6160 16-66
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 21,26-30,211-224
+  s_db26a647f77029::t_d51e9dc0237e51 225-226
+packages/views/onboarding/steps/onboarding-connection-dialog.css
+  s_db26a647f77029::t_d87c84563b6160 1-23
+server/cmd/server/notification_listeners.go
+  s_db26a647f77029::t_d87c84563b6160 523-525,585,696
+server/internal/service/autopilot_antcode_filters_test.go
+  s_db26a647f77029::t_d87c84563b6160 6-8,12-43,61,65-67,70,82,86,90,94,99-136,154,185,231
+packages/views/common/pagination.tsx
+  s_db26a647f77029::t_d87c84563b6160 19
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 185,190-192,194
+server/internal/handler/issue_trigger.go
+  s_db26a647f77029::t_d87c84563b6160 99
+packages/views/invitations/invitations-page.tsx
+  s_db26a647f77029::t_d87c84563b6160 16,254,278-292,295
+packages/views/locales/en/onboarding.json
+  s_db26a647f77029::t_d87c84563b6160 16-20,139-160,164,191-192,197-205,208-209,237-249,283-284
+packages/views/onboarding/components/welcome-scene.test.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-43
+packages/views/locales/zh-Hans/onboarding.json
+  s_db26a647f77029::t_d87c84563b6160 16-20,139-160,162-164,166,169,173,193-194,199-207,210-211,238-250,283-284
+server/internal/handler/autopilot_antcode_filters.go
+  s_db26a647f77029::t_d87c84563b6160 21,31,36,40,44,47,51,54,58,76,79-87,90-106,109,117,121,151,154,174,181-192,203,207,213,225,229,233,236
+apps/mobile/package.json
+  s_db26a647f77029::t_d87c84563b6160 23,48
+apps/docs/content/docs/cloud-quickstart.zh.mdx
+  s_db26a647f77029::t_d87c84563b6160 24-31,37-42,135-147
+  s_db26a647f77029::t_d65b88f74e64dd 148
+server/internal/integrations/antcode/automation_event.go
+  s_db26a647f77029::t_d87c84563b6160 25-39,90,94,105,134,143,148,162,164,170,174,177
+packages/views/onboarding/components/welcome-physics.ts
+  s_db26a647f77029::t_d87c84563b6160 1-169
+packages/views/issues/components/deliverables/use-open-attachment.tsx
+  s_db26a647f77029::t_d87c84563b6160 1-52
+server/internal/service/task.go
+  s_db26a647f77029::t_d87c84563b6160 7105,7219,8776,8880
+packages/views/onboarding/onboarding-flow.tsx
+  s_db26a647f77029::t_d87c84563b6160 5,7-8,14,29,93-94,99-101,106-108,125-127,146-148,155,170,172,174,177-180,245-254,261,269,280,283,287,305,320-346,348-349,351-352,354,359-364,367-373,375,390,451-453,490,499
+packages/views/settings/components/antcode-repositories-tab.tsx
+  s_db26a647f77029::t_d87c84563b6160 7,39,58,244-246,288,294,299-307,348,353,358,367,369,371,379,381-388,391-392,394-396,400,404,406-408,410-416,428,433-436,549,562,595-599,894-895,901-908,910-911,915-923,925,964,974,1133-1140,1142,1144
+packages/views/onboarding/components/use-connection-summary.ts
+  s_db26a647f77029::t_d87c84563b6160 1-49
+server/internal/inboxmsgbroker/event.go
+  s_db26a647f77029::t_d87c84563b6160 13-14,37-47
+pnpm-lock.yaml
+  s_db26a647f77029::t_92208b48d69ad3 140,356-358,431-433,1372-1381,7641-7645,12448-12452,19324-19327,19471,19589
+scripts/poolab-git-setup.sh
+  s_db26a647f77029::t_7bf42b3080527b 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "92eef3de81d4d001bd1d300c02e1e5817cbd3e62",
+  "prompts": {},
+  "sessions": {
+    "s_db26a647f77029": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234a7-4da9-7250-81f0-e411daf3f861",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}
