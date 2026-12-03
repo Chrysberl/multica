@@ -1,0 +1,21 @@
+server/migrations/ant_20261203_001_dima_tenant_catalog.down.sql
+  s_3e5853b4972e52::t_1260c60259777b 1-3
+server/migrations/ant_20261203_001_dima_tenant_catalog.up.sql
+  s_3e5853b4972e52::t_1260c60259777b 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f2ee19630006639a1b4c3b8771dd146cf3cb06dc",
+  "prompts": {},
+  "sessions": {
+    "s_3e5853b4972e52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239b1-9dc2-7f60-8a44-581bda57b6c7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
