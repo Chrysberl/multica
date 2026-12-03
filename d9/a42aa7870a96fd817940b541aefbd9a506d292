@@ -1,0 +1,142 @@
+e2e/workflow-board-interactions.spec.ts
+  s_d68d7b3654d5dc::t_fdf98e5503bcc5 203
+packages/views/issues/components/issue-detail.tsx
+  s_d68d7b3654d5dc::t_af43d8198a568c 212,3686-3696,5536,5870-5877
+  s_d68d7b3654d5dc::t_8784d51e892f66 5540-5544,5546-5560
+  s_d68d7b3654d5dc::t_38bc317f8604db 5539,5561
+  s_d68d7b3654d5dc::t_d401d0e20420d0 5,5538,5562
+  s_82a22c3a2791e3::t_70dd924b72e26b 2438-2452,4606-4612,4998,5001-5002
+  s_82a22c3a2791e3::t_70a4a6c723f01e 4999-5000
+  s_82a22c3a2791e3::t_31af65f7fd200b 5003
+packages/views/workflows/components/workflow-activity-help.tsx
+  s_d68d7b3654d5dc::t_d401d0e20420d0 1-16,18,20-24,26-29
+  s_d68d7b3654d5dc::t_fcca7462d37e8b 17,19,25
+packages/views/locales/zh-Hans/workflows.json
+  s_d68d7b3654d5dc::t_fcca7462d37e8b 71-76
+  s_d68d7b3654d5dc::t_d401d0e20420d0 77-78,161-169,191,215-216
+  s_d68d7b3654d5dc::t_af43d8198a568c 96-99
+  s_d68d7b3654d5dc::t_38bc317f8604db 217
+  s_d68d7b3654d5dc::t_0966df0b4d904f 201
+  s_d68d7b3654d5dc::t_6b9fc91e848c29 202
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_d68d7b3654d5dc::t_099884f4f841f5 56,188,190,192,254-261,460-467,494
+packages/views/locales/en/workflows.json
+  s_d68d7b3654d5dc::t_fcca7462d37e8b 71-76
+  s_d68d7b3654d5dc::t_d401d0e20420d0 77-78,161-169,191,215-217
+  s_d68d7b3654d5dc::t_af43d8198a568c 96-99
+  s_d68d7b3654d5dc::t_0966df0b4d904f 201
+  s_d68d7b3654d5dc::t_6b9fc91e848c29 202
+docs/ui-design-contract.md
+  s_d68d7b3654d5dc::t_ebf0adfa8d8493 167
+  s_d68d7b3654d5dc::t_e2e1dae1cc147d 164
+  s_82a22c3a2791e3::t_d4b5113b600340 165
+  s_d68d7b3654d5dc::t_906be5b26439b6 162-163
+  s_82a22c3a2791e3::t_5fcb8a8a4cbf73 168
+  s_d68d7b3654d5dc::t_3118e341bd18d9 166
+e2e/workflow-step-outputs.spec.ts
+  s_d68d7b3654d5dc::t_12e98398c97dbd 80,95-105,118-119,137
+  s_d68d7b3654d5dc::t_fb809730e3780f 34-65,194-208,210,215,225,227
+  s_d68d7b3654d5dc::t_ef8db062616b19 161-162
+  s_d68d7b3654d5dc::t_44037161b90cde 166-167
+  s_d68d7b3654d5dc::t_8f0245bd3b0e43 140-141
+  s_d68d7b3654d5dc::t_da23be0c65de54 77-79,81-82,86-90
+  s_d68d7b3654d5dc::t_509d29e0931c12 106-110,112-116
+  s_d68d7b3654d5dc::t_87caa0f9133503 83-85,111
+  s_d68d7b3654d5dc::t_e2e1dae1cc147d 74-76
+  s_d68d7b3654d5dc::t_078af309b806e2 120-134
+  s_d68d7b3654d5dc::t_fcca7462d37e8b 157-160,165
+  s_d68d7b3654d5dc::t_fcb3fba5c1e73e 1-33,66-73,91-94,117,135-136,138-139,142-156,163-164,168-193,209,211-214,216-224,226,228-229
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  s_82a22c3a2791e3::t_c13a947ba5c52d 924-933,942-947,961-963,965-967,987-989,1093
+  s_82a22c3a2791e3::t_85ac9ffdc89001 474,490,501,707,827,1142,1167
+  s_d68d7b3654d5dc::t_078af309b806e2 30,206,222-225,227-228,874-911
+  s_d68d7b3654d5dc::t_588d2322c36dc0 521
+  s_82a22c3a2791e3::t_63d51deefa73f6 1060,1068
+  s_d68d7b3654d5dc::t_bda86d83846105 514-520,522-551
+  s_82a22c3a2791e3::t_3b64e3132277b0 25,106-108,110-120,851-852,912-923,934,936-941,948-960,964,968-986,990-1000,1113
+  s_82a22c3a2791e3::t_6b246350893fe0 935
+packages/views/workflows/components/workflow-step-panel.tsx
+  s_82a22c3a2791e3::t_70dd924b72e26b 18,26,37
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  s_82a22c3a2791e3::t_7d26d8f34f57cb 621,623,629,646,655,667-670,716,735,812,820-834,859-860,877,886
+  s_82a22c3a2791e3::t_70dd924b72e26b 4,102,110,133,144,151,630,647,656,835,837-858
+  s_d68d7b3654d5dc::t_af43d8198a568c 277,635
+  s_82a22c3a2791e3::t_6f20de104a472c 836
+  s_82a22c3a2791e3::t_63d51deefa73f6 672,736-739
+  s_82a22c3a2791e3::t_38a72a3376c321 740-811,813-819
+  s_d68d7b3654d5dc::t_8accb381a92184 15,249,443,587-592,596-598
+  s_d68d7b3654d5dc::t_02ee6be2bdce5d 276
+packages/views/workflows/components/workflow-step-outputs.test.tsx
+  s_d68d7b3654d5dc::t_87caa0f9133503 2,159,163
+  s_d68d7b3654d5dc::t_bda86d83846105 13,25,147-152,154-157,182-187
+  s_d68d7b3654d5dc::t_601f3c13d4a936 136
+  s_d68d7b3654d5dc::t_f388f00649cec5 161
+  s_d68d7b3654d5dc::t_f60a52a2651d84 14-15,24,158,165-181
+  s_d68d7b3654d5dc::t_ca11260d30e4b8 140,146
+  s_d68d7b3654d5dc::t_a14d13022f50e9 123-131
+  s_d68d7b3654d5dc::t_6b9fc91e848c29 132-135,137-139,141-145,258-260
+  s_d68d7b3654d5dc::t_108b16490e6faf 160,162,164,254
+  s_d68d7b3654d5dc::t_906be5b26439b6 153
+packages/views/workflows/components/workflow-activity-help.test.tsx
+  s_d68d7b3654d5dc::t_906be5b26439b6 1-18,21-33
+  s_d68d7b3654d5dc::t_fcca7462d37e8b 19-20
+apps/docs/content/docs/squads.zh.mdx
+  s_d68d7b3654d5dc::t_10788dc01d8f3e 329
+  s_d68d7b3654d5dc::t_906be5b26439b6 301,330,335
+  s_d68d7b3654d5dc::t_3118e341bd18d9 311
+  s_d68d7b3654d5dc::t_fcca7462d37e8b 325
+  s_82a22c3a2791e3::t_5fcb8a8a4cbf73 345
+  s_d68d7b3654d5dc::t_1e207a67fef517 331
+  s_d68d7b3654d5dc::t_e2e1dae1cc147d 327,333,343
+  s_d68d7b3654d5dc::t_705159edd7badc 332,334
+packages/views/issues/components/issue-detail.test.tsx
+  s_82a22c3a2791e3::t_70a4a6c723f01e 10,280,284,288-291
+  s_82a22c3a2791e3::t_72d612e9926d08 1864-1902
+packages/views/workflows/components/workflow-run-control-dialog.tsx
+  s_d68d7b3654d5dc::t_63a7f390d3303d 1-89
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_d68d7b3654d5dc::t_eabdf9618433dd 311-314,332,360
+apps/docs/content/docs/squads.mdx
+  s_d68d7b3654d5dc::t_e2e1dae1cc147d 324,330,340
+  s_d68d7b3654d5dc::t_1e207a67fef517 328
+  s_82a22c3a2791e3::t_5fcb8a8a4cbf73 342
+  s_d68d7b3654d5dc::t_906be5b26439b6 298,326-327,332
+  s_d68d7b3654d5dc::t_fcca7462d37e8b 322
+  s_d68d7b3654d5dc::t_3118e341bd18d9 308
+  s_d68d7b3654d5dc::t_f581909d35bbe1 329,331
+packages/views/workflows/components/workflow-step-outputs.tsx
+  s_d68d7b3654d5dc::t_108b16490e6faf 126-129,132-134,136-137
+  s_d68d7b3654d5dc::t_0966df0b4d904f 5,36,54,68
+  s_d68d7b3654d5dc::t_6b9fc91e848c29 28-32,55,109
+  s_d68d7b3654d5dc::t_588d2322c36dc0 158
+  s_d68d7b3654d5dc::t_e2e1dae1cc147d 56-67,69-83,86-103,105-108
+  s_d68d7b3654d5dc::t_8accb381a92184 6,10-11,18-21,42,44-51,53,110,115-124,144-157,159-161
+  s_d68d7b3654d5dc::t_ce990d9692dd74 3,130-131,135,142
+  s_d68d7b3654d5dc::t_5adbcb3cb553bb 84-85,104,138-141,143
+  s_d68d7b3654d5dc::t_da23be0c65de54 125
+  s_d68d7b3654d5dc::t_d64661fd5ca81c 162-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d9a42aa7870a96fd817940b541aefbd9a506d292",
+  "prompts": {},
+  "sessions": {
+    "s_82a22c3a2791e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18587-f19b-71c3-8a97-e97078e457d2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_d68d7b3654d5dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18109-bec2-7b22-9326-2e79c3075da3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

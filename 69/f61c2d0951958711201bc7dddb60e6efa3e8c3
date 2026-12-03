@@ -1,0 +1,70 @@
+server/pkg/agent/resource_process_identity_linux_test.go
+  s_0b645f14c27651::t_2582fac1175a3b 107,130
+  s_0b645f14c27651::t_0ceff8e48f098d 61
+  s_0b645f14c27651::t_e56a419c31dcbc 1-19,25-60,62-106,113-129,131-133,137-156
+  s_0b645f14c27651::t_e216dc70641fe2 20-24
+  s_0b645f14c27651::t_b141b30b3af9e6 108-112,134-136
+server/pkg/protocol/messages.go
+  s_0b645f14c27651::t_c408da48ae790a 39-41
+server/pkg/agent/cursor_background_process_linux.go
+  s_0b645f14c27651::t_48045fadd29645 47-50
+server/pkg/agent/resource_process_cleanup_unix.go
+  s_0b645f14c27651::t_2582fac1175a3b 33,37,42,167-171
+  s_0b645f14c27651::t_cc81fe0e0af92d 176,178,205
+  s_0b645f14c27651::t_48045fadd29645 32,38-40,60,111
+  s_0b645f14c27651::t_0c05e27d4e8237 18-31
+server/pkg/agent/resource_process_cleanup_darwin.go
+  s_0b645f14c27651::t_2582fac1175a3b 9,14-15
+  s_0b645f14c27651::t_48045fadd29645 16-17
+server/internal/daemon/wakeup_test.go
+  s_0b645f14c27651::t_c408da48ae790a 105-109
+server/pkg/agent/resource_process_cleanup_unix_test.go
+  s_0b645f14c27651::t_e56a419c31dcbc 54-56
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_0b645f14c27651::t_3a47861c66f472 352
+  s_0b645f14c27651::t_c408da48ae790a 551
+  s_0b645f14c27651::t_ccdf9c1dd0686c 351
+server/pkg/agent/pi_cleanup_unix.go
+  s_0b645f14c27651::t_48045fadd29645 29,123-127
+server/internal/daemon/client.go
+  s_0b645f14c27651::t_c408da48ae790a 217,279
+server/internal/handler/daemon_batch_claim_deadline_test.go
+  s_0b645f14c27651::t_c408da48ae790a 29,35-45,59-156,299,302-305,307-308,318-322
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_0b645f14c27651::t_c408da48ae790a 545
+  s_0b645f14c27651::t_3a47861c66f472 352
+  s_0b645f14c27651::t_e724e6c03fad4b 351
+server/internal/daemon/client_batch_claim_test.go
+  s_0b645f14c27651::t_c408da48ae790a 11,16-33,71-73
+server/pkg/agent/resource_process_identity_linux.go
+  s_0b645f14c27651::t_48045fadd29645 1-12,14-17,19-26,29,31-61,66-89
+  s_0b645f14c27651::t_2582fac1175a3b 13,18,27-28,30
+  s_0b645f14c27651::t_0ceff8e48f098d 62-65
+server/pkg/protocol/claim.go
+  s_0b645f14c27651::t_c408da48ae790a 5,8-10
+  s_0b645f14c27651::t_660a3acd937120 11
+server/pkg/agent/codex_resource_cleanup_integration_test.go
+  s_0b645f14c27651::t_6d477e4d43c007 9,32-34,36-37,40-44,51-58
+  s_0b645f14c27651::t_7ef204c7f801d3 38-39
+  s_0b645f14c27651::t_abcb054815d900 26
+  s_0b645f14c27651::t_2582fac1175a3b 24
+  s_0b645f14c27651::t_8ba09c441dc140 1-8,10-23,25,27-31,35,45-50,59-63
+server/internal/handler/daemon.go
+  s_0b645f14c27651::t_c408da48ae790a 2112,2427-2436
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "69f61c2d0951958711201bc7dddb60e6efa3e8c3",
+  "prompts": {},
+  "sessions": {
+    "s_0b645f14c27651": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212a0-46e0-7d40-9fb4-45692f864962",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

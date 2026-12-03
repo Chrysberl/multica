@@ -1,0 +1,30 @@
+packages/views/locales/zh-Hans/squads.json
+  s_8ebb69de74a6a8::t_4691b9353ca2f5 138
+packages/views/squads/components/squad-detail-page.tsx
+  s_8ebb69de74a6a8::t_4691b9353ca2f5 8-10,145,269-273,345,1220,1243,1317,1477,1494,1559
+packages/views/squads/components/squad-detail-page.test.tsx
+  s_8ebb69de74a6a8::t_d943ff2a3a78fa 276-278,280-306,308-323,326-327,334-344
+  s_8ebb69de74a6a8::t_d8a15ae757ffe4 279,307,324-325,328-333
+apps/docs/content/docs/squads.mdx
+  s_8ebb69de74a6a8::t_4691b9353ca2f5 41
+apps/docs/content/docs/squads.zh.mdx
+  s_8ebb69de74a6a8::t_4691b9353ca2f5 41
+packages/views/locales/en/squads.json
+  s_8ebb69de74a6a8::t_4691b9353ca2f5 139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b390d2ff92c5d2854bfa16c0cd99368fa7af4f20",
+  "prompts": {},
+  "sessions": {
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+server/internal/daemon/prompt_test.go
+  s_93d42566196ed7::t_5938c8d1366c0f 2444,2447-2450,2453-2454
+  s_93d42566196ed7::t_ee78ca1acb24a1 2455
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "23569280884107e0263253e06c9955957d516501",
+  "prompts": {},
+  "sessions": {
+    "s_93d42566196ed7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1eea1-b8a9-7a92-be2a-1e4f946850a6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

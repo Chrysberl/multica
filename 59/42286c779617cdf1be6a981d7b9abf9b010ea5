@@ -1,0 +1,28 @@
+apps/docs/content/docs/agents-create.mdx
+  h_33a1bf155b9880 47
+apps/docs/content/docs/agents-create.zh.mdx
+  h_33a1bf155b9880 47
+apps/docs/content/docs/agents.zh.mdx
+  h_33a1bf155b9880 169
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_33a1bf155b9880 26,30,32
+packages/views/agents/components/agent-card.test.tsx
+  h_33a1bf155b9880 3,77,81,94-95
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 462,465
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 643
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 451-452
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5942286c779617cdf1be6a981d7b9abf9b010ea5",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

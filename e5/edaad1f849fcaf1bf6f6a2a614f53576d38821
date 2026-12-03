@@ -1,0 +1,38 @@
+packages/views/issues/components/issue-detail.test.tsx
+  s_832c6ee712a16a::t_51f417f7c9ee93 2285,2313-2317,2338
+  s_832c6ee712a16a::t_7e88f2076755f9 2296,2300-2301,2304-2308
+  s_832c6ee712a16a::t_2858f05ced7bbb 2309
+  s_832c6ee712a16a::t_ecb0ca65e7153a 2310-2312
+packages/views/issues/components/dima-work-item-link.ts
+  s_832c6ee712a16a::t_51f417f7c9ee93 13-16,19
+  s_832c6ee712a16a::t_c4f53be3a64b47 9-10,27-31,37-43,63-70,72
+packages/views/locales/zh-Hans/issues.json
+  s_832c6ee712a16a::t_51f417f7c9ee93 381,383
+packages/views/locales/en/issues.json
+  s_832c6ee712a16a::t_51f417f7c9ee93 387,389
+packages/views/issues/components/issue-detail.tsx
+  s_832c6ee712a16a::t_51f417f7c9ee93 3357
+apps/docs/content/docs/issues.zh.mdx
+  s_832c6ee712a16a::t_51f417f7c9ee93 34-36
+apps/docs/content/docs/issues.mdx
+  s_832c6ee712a16a::t_51f417f7c9ee93 33-35
+packages/views/issues/components/dima-work-item-link.test.ts
+  s_832c6ee712a16a::t_c4f53be3a64b47 12-15,27-28
+  s_832c6ee712a16a::t_51f417f7c9ee93 10-11,22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e5edaad1f849fcaf1bf6f6a2a614f53576d38821",
+  "prompts": {},
+  "sessions": {
+    "s_832c6ee712a16a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a40d-eb2e-7f81-b67d-dc5f447729ad",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

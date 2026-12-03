@@ -1,0 +1,27 @@
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  s_d26012e65262b7::t_f33f111c8bc514 62
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_d26012e65262b7::t_f33f111c8bc514 580-581
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_d26012e65262b7::t_eae6ca02c1a97c 36
+apps/docs/content/docs/skills.mdx
+  s_d26012e65262b7::t_691725dd562f18 199
+apps/docs/content/docs/skills.zh.mdx
+  s_d26012e65262b7::t_691725dd562f18 197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "be53af0111f7f9b96a7dedb0395c420ba73fe07e",
+  "prompts": {},
+  "sessions": {
+    "s_d26012e65262b7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a19f-3258-7402-8c56-8b4c05815def",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

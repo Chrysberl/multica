@@ -1,0 +1,40 @@
+server/internal/handler/runtime_pool_templates.go
+  s_0bdbb27d9ddf0b::t_75eced95a4bf03 258
+CLI_RELEASE.md
+  s_0bdbb27d9ddf0b::t_29fc35373a65de 873
+server/internal/handler/runtime_pool_templates_test.go
+  s_0bdbb27d9ddf0b::t_75eced95a4bf03 400-401
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_29fc35373a65de 80,104,106
+server/internal/service/runtime_pool_dispatcher.go
+  s_0bdbb27d9ddf0b::t_75eced95a4bf03 484
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  s_0bdbb27d9ddf0b::t_75eced95a4bf03 379,381,385-387
+  s_0bdbb27d9ddf0b::t_fdc4b88c38f841 393-401
+packages/views/runtime-pools/pool-template-form.tsx
+  s_0bdbb27d9ddf0b::t_75eced95a4bf03 26,28,192,247
+packages/views/runtime-pools/pool-template-dialog.tsx
+  s_0bdbb27d9ddf0b::t_75eced95a4bf03 160,511
+server/internal/poolab/startup_oss.go
+  s_0bdbb27d9ddf0b::t_75eced95a4bf03 19-26,34-40
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_29fc35373a65de 73,100,102
+server/internal/poolab/startup_scripts_test.go
+  s_0bdbb27d9ddf0b::t_29fc35373a65de 325-353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e3a36db80e072622ab9b23f685d1f296fc03bd0e",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+docs/workflow-skill-source-map.md
+  s_9e3ff5560de7c9::t_21460ede2b63e7 15
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_9e3ff5560de7c9::t_21460ede2b63e7 75-78
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_9e3ff5560de7c9::t_21460ede2b63e7 361-365,371
+server/cmd/multica/cmd_issue.go
+  s_9e3ff5560de7c9::t_45f591a6a40a84 709,2771
+server/internal/handler/comment_steer.go
+  s_9e3ff5560de7c9::t_45f591a6a40a84 16-18,21,25,29,36,40-41,46,48-62,65-70,73-74,76-79,82-90,92-94,96-98,100,102-103
+apps/docs/content/docs/cli.zh.mdx
+  s_9e3ff5560de7c9::t_21460ede2b63e7 176,180
+server/cmd/multica/cmd_issue_comment_steer.go
+  s_9e3ff5560de7c9::t_45f591a6a40a84 94,97-114
+server/cmd/server/comment_steer_integration_test.go
+  s_9e3ff5560de7c9::t_6269e34bd1960a 7-8,16-17,22-27
+  s_9e3ff5560de7c9::t_281224677c067f 11,15,20-21,33-34
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_9e3ff5560de7c9::t_21460ede2b63e7 19
+server/cmd/multica/cmd_issue_comment_steer_test.go
+  s_9e3ff5560de7c9::t_281224677c067f 49-51,55
+  s_9e3ff5560de7c9::t_21460ede2b63e7 45,81-91
+server/internal/handler/comment_steer_auto_test.go
+  s_9e3ff5560de7c9::t_281224677c067f 60-61,64,82-91,96-102,104-110,114-160,163
+  s_9e3ff5560de7c9::t_0038613d76e635 92-95,103,111-113
+apps/docs/content/docs/cli.mdx
+  s_9e3ff5560de7c9::t_21460ede2b63e7 180,184
+server/internal/handler/comment.go
+  s_9e3ff5560de7c9::t_45f591a6a40a84 1993,1995-1999,2117,2183-2187
+  s_9e3ff5560de7c9::t_e6b0344df54c93 2188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2ba1be1588b65ecd56467f86a566f5afdec698cb",
+  "prompts": {},
+  "sessions": {
+    "s_9e3ff5560de7c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18603-6201-78b2-a666-972c05596085",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

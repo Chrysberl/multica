@@ -1,0 +1,35 @@
+e2e/workflow-v3-input-assembly.spec.ts
+  s_3ee500b7a9d762::t_126d8a0aa75092 137
+  s_3ee500b7a9d762::t_017a6e158bc7c0 16
+  s_3ee500b7a9d762::t_5ead869a2a03cc 15,19-20,105-113,275-298
+  s_3ee500b7a9d762::t_f31cedc46945cf 1-11,13-14,17-18,21-44,46-49,51-67,69-91,93,95-100,102-104,114-127,134-135,139-144,147-153,155-161,163-194,196-213,215-229,232-237,242,267-269,299-311
+  s_3ee500b7a9d762::t_b643d44b02b9da 238-240
+  s_3ee500b7a9d762::t_9f18bbc7fb09d4 244
+  s_3ee500b7a9d762::t_9c1c9177095e8b 214
+  s_3ee500b7a9d762::t_4c324922fb22f5 68,128,154,162,195
+  s_3ee500b7a9d762::t_d8b62db3399876 241
+  s_3ee500b7a9d762::t_07d16d9ae8b05d 270-274
+  s_3ee500b7a9d762::t_788f4f0246fbae 12,50,129-133,136
+  s_3ee500b7a9d762::t_16779adf6786bd 247
+  s_3ee500b7a9d762::t_1af6eb4d4cdd58 230-231,243,245-246,248-266
+  s_3ee500b7a9d762::t_6938d9503a2e7d 92,94
+  s_3ee500b7a9d762::t_0bffa397e893e8 45,101,138,145-146
+specs/multica-ad-597/VALIDATION.md
+  s_3ee500b7a9d762::t_819a5474eaff2b 135-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8dd691a2b68951ed9043f1dc67ba40bb515c03a2",
+  "prompts": {},
+  "sessions": {
+    "s_3ee500b7a9d762": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c34d-16b5-7bf2-a633-e0c56127ccb5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

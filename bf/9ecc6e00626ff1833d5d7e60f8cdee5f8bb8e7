@@ -1,0 +1,58 @@
+apps/docs/content/docs/workflow-planning.mdx
+  h_736e25de75185c 167,178-179
+apps/docs/content/docs/workflow-planning.zh.mdx
+  h_736e25de75185c 166,177-178
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 95-101
+packages/core/workflows/planning.ts
+  h_736e25de75185c 18
+packages/views/locales/zh-Hans/workflows.json
+  h_736e25de75185c 418,441
+packages/views/workflows/components/workflow-planning.test.tsx
+  h_736e25de75185c 5,35-58
+packages/views/workflows/components/workflow-planning.tsx
+  h_736e25de75185c 69,71,74,87,207
+server/internal/daemon/workflow_planning.go
+  h_736e25de75185c 7,40-54,86,89,93,97,102-124
+server/internal/daemon/workflow_planning_test.go
+  h_736e25de75185c 28-59,110-156
+server/internal/handler/workflow_planning.go
+  h_736e25de75185c 6,9,188-197
+server/internal/handler/workflow_planning_test.go
+  h_736e25de75185c 396-428
+server/internal/service/builtin_skills/multica-workflow-planning/SKILL.md
+  h_736e25de75185c 13-18
+server/internal/service/task_workflow_v2.go
+  h_736e25de75185c 244-253,257
+server/internal/service/workflow_planning.go
+  h_736e25de75185c 192,196,337,642-643,645-649
+server/internal/service/workflow_planning_composition.go
+  h_736e25de75185c 73
+server/internal/service/workflow_planning_generation.go
+  h_736e25de75185c 90,94
+server/internal/service/workflow_planning_materials.go
+  h_736e25de75185c 32-37
+server/internal/service/workflow_planning_prepare.go
+  h_736e25de75185c 64
+server/internal/service/workflow_planning_reads_test.go
+  h_736e25de75185c 4,49-53,71-72,79-81,96,346,362-367,384-390
+server/pkg/db/generated/activity.sql.go
+  h_736e25de75185c 210-213,217-221
+server/pkg/db/queries/activity.sql
+  h_736e25de75185c 33-36,40-44
+specs/dynamic-workflow-lightweight/TECH.md
+  h_736e25de75185c 19-50
+specs/dynamic-workflow-lightweight/VALIDATION.md
+  h_736e25de75185c 424-460
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "bf9ecc6e00626ff1833d5d7e60f8cdee5f8bb8e7",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+.aci/harness/pipeline.md
+  s_d2e125c5fb7a92::t_c28b15b54c5145 10
+AGENTS.md
+  s_d2e125c5fb7a92::t_c28b15b54c5145 53-55
+.aci/pipeline.md
+  s_d2e125c5fb7a92::t_c28b15b54c5145 11-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "24a2a05ff3485c6af4cc815e49573220005d1af0",
+  "prompts": {},
+  "sessions": {
+    "s_d2e125c5fb7a92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a9-7123-7472-a915-918b4a5c04e5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+packages/views/agents/components/agent-storage-details.tsx
+  s_2328bb477f0aa2::t_c385233c73c712 46
+  s_2328bb477f0aa2::t_2aac17511b2ed3 44-45,47-53,136
+packages/views/agents/components/agent-storage-details.test.tsx
+  s_2328bb477f0aa2::t_d5dff9707f1d62 263-284
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_b8acab58357224 160-161
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_6e0299bd96511b 146-147
+docs/design-docs/active/2026-11-08-agent-storage-cleanup-ux.md
+  s_2328bb477f0aa2::t_76cd11e538e24c 46,56,58,60
+docs/engineering/agent-storage-cleanup-validation.md
+  s_2328bb477f0aa2::t_cc4f52360c1999 151-155
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_4c0454bbff16e9 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c5b2b9984d63d40548c39a061ecac9a617e0b4ae",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

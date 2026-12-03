@@ -1,0 +1,22 @@
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_33a1bf155b9880 311-319
+server/internal/daemon/execenv/execenv.go
+  h_33a1bf155b9880 13,1776-1777,1787-1790,1796-1798
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_33a1bf155b9880 310-320
+server/internal/daemon/execenv/windows_envroot_exceptions.go
+  h_33a1bf155b9880 1-26
+server/internal/daemon/execenv/windows_envroot_exceptions_test.go
+  h_33a1bf155b9880 1-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "9e848123900ff05cf3f5598784c105e33d254fb4",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

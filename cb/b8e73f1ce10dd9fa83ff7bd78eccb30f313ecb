@@ -1,0 +1,21 @@
+server/internal/daemon/gc.go
+  s_426909984384cd::t_b30a728886ada1 1624,1628,1674,1676,1680-1684,1686,1689-1690,1694,1713-1716,1721,1724-1725,1731,1735,1738
+server/internal/daemon/gc_test.go
+  s_426909984384cd::t_b30a728886ada1 2017,2029-2036,2043-2044,2061-2071,2073,2079,2086,2115-2116,2159-2163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cbb8e73f1ce10dd9fa83ff7bd78eccb30f313ecb",
+  "prompts": {},
+  "sessions": {
+    "s_426909984384cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b38-4439-7c52-807c-28ec0712b589",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+apps/docs/content/docs/autopilots.mdx
+  s_c4fcfe79d85253::t_07cc6769ac173a 382
+apps/docs/content/docs/autopilots.zh.mdx
+  s_c4fcfe79d85253::t_07cc6769ac173a 396
+packages/views/autopilots/components/webhook-deliveries-section.tsx
+  s_c4fcfe79d85253::t_07cc6769ac173a 200,217,219,285-286,375,385-386,388
+packages/views/autopilots/components/webhook-deliveries-section.test.tsx
+  s_c4fcfe79d85253::t_248e785120ac3c 68-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b546686ca98a6e31d9c76a7601a02910186660a6",
+  "prompts": {},
+  "sessions": {
+    "s_c4fcfe79d85253": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c5-5fad-7f80-9c5e-d836e0d6b39f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

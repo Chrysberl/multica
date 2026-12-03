@@ -1,0 +1,79 @@
+server/internal/daemon/daemon.go
+  s_df8edcf858894d::t_434b0d7e6f3330 3296,3308,3866,3879-3882,4276-4277,7892
+  s_df8edcf858894d::t_172734d1a63307 3363-3364
+server/internal/daemon/repocache/initialization_test.go
+  s_df8edcf858894d::t_5475ac5815bf2f 214-280,282-287,294-306
+  s_df8edcf858894d::t_93b9b21c5ce60a 1-86
+  s_df8edcf858894d::t_9197daae55ffe5 87-213
+  s_df8edcf858894d::t_fd4d0d3e15ee1c 281,288-293
+apps/docs/content/docs/cli.zh.mdx
+  s_df8edcf858894d::t_fdf3a4c262812d 392-393
+server/internal/daemon/repocache/cache.go
+  s_df8edcf858894d::t_33c92d8834e4cb 665,668-671,714-715,720-721,761-762,765,769-771,775,778,780
+  s_df8edcf858894d::t_fd4d0d3e15ee1c 695,697,702,705,708,724-746,751,755,758
+  s_df8edcf858894d::t_728ce7fc78190b 35,439-440,653-657,662,690-694,696,698-701,703-704,706-707,709-713,716-719,722-723,747-750,752-754,756-757,759-760,763-764,766-768,772-774,776-777,779,781
+  s_df8edcf858894d::t_172734d1a63307 36-37
+  s_df8edcf858894d::t_7888d2d2e51343 7,437,590-599,615,618-625,630,637,640-647,651-652,658-661,663-664,666-667,672-689
+  s_df8edcf858894d::t_c9ca80465de2ea 34,438,614,616-617
+  s_df8edcf858894d::t_ba5a6761c56696 782
+server/internal/daemon/repo_on_demand_test.go
+  s_df8edcf858894d::t_93b9b21c5ce60a 1-8,10-11,14-73,75,78-81,95-96,108,110-111,122
+  s_df8edcf858894d::t_0a54ea5aabf7e4 9,74,76-77,82-94,97-107,109,112-121
+  s_df8edcf858894d::t_0fe91c6e23f10b 12-13
+  s_df8edcf858894d::t_9197daae55ffe5 123-150
+server/internal/daemon/gc.go
+  s_df8edcf858894d::t_fd4d0d3e15ee1c 1320,1322,1324
+  s_df8edcf858894d::t_e37961fc33c9d8 79,185,196,1319,1321,1323,1325-1328
+server/internal/daemon/runtime_probe_batch_test.go
+  s_df8edcf858894d::t_0a54ea5aabf7e4 386
+  s_df8edcf858894d::t_9197daae55ffe5 36
+server/internal/daemon/gc_repo_staging_test.go
+  s_df8edcf858894d::t_673fd08e81d821 1-38,42-48
+  s_df8edcf858894d::t_fd4d0d3e15ee1c 39-41
+server/internal/daemon/repo_on_demand_integration_test.go
+  s_df8edcf858894d::t_d74d78c7ed974f 1-107,109-116,118-120,125-131,135,137-141
+  s_df8edcf858894d::t_8fbc288ba2240f 108,117,121-124,132-134,136
+apps/docs/content/docs/cli.mdx
+  s_df8edcf858894d::t_fdf3a4c262812d 413-414
+server/internal/daemon/repocache/initialization_unix_test.go
+  s_df8edcf858894d::t_da88357463c9ce 1-49
+server/internal/daemon/repocache/cache_test.go
+  s_df8edcf858894d::t_aad8f039c1a151 316,354,467,479-491
+  s_df8edcf858894d::t_c5c6e554e142e3 492-493
+server/internal/daemon/daemon_test.go
+  s_df8edcf858894d::t_0a54ea5aabf7e4 5326-5327,5381-5382
+  s_df8edcf858894d::t_33c92d8834e4cb 5251
+  s_df8edcf858894d::t_88ac1a62652ed4 5111-5112,5122-5124,5128,5159-5160
+  s_fa419a91ae0faa::t_653760cc8bd4c8 5161,5383
+server/internal/daemon/health_test.go
+  s_df8edcf858894d::t_aad8f039c1a151 403
+  s_df8edcf858894d::t_0fe91c6e23f10b 941
+  s_df8edcf858894d::t_6a6dfb3a3a8c2a 393,417-418,420
+  s_df8edcf858894d::t_a199b191013f48 397-400,402,442-445,447
+scripts/test-repo-cache-on-demand.py
+  s_df8edcf858894d::t_fb6e0dd3c52a97 1-309
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "22ddd52adb6708a24ca07c769f233124e0d41a2b",
+  "prompts": {},
+  "sessions": {
+    "s_df8edcf858894d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e365-9555-7951-b8b0-5c076ac7d3e1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    },
+    "s_fa419a91ae0faa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e343-893e-7f71-ab74-1ccbea6a5906",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

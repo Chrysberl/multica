@@ -1,0 +1,50 @@
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  s_4fd2b1157368f2::t_fa8bcbfeb9daf3 297-298,300-303
+apps/docs/content/docs/squads.mdx
+  s_4fd2b1157368f2::t_fa8bcbfeb9daf3 980,986
+server/internal/service/squad_new_session.go
+  s_4fd2b1157368f2::t_81100a2422bb4b 76-77,83-96
+  s_4fd2b1157368f2::t_62615abacce5a4 97
+server/internal/handler/runtime_pool_worker.go
+  s_4fd2b1157368f2::t_81100a2422bb4b 15,63-66
+  s_4fd2b1157368f2::t_60bc64f7356ef2 67-68
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  s_4fd2b1157368f2::t_fa8bcbfeb9daf3 162-165
+server/internal/handler/runtime_pool_execution_test.go
+  s_4fd2b1157368f2::t_0543f17153597c 356-360
+  s_4fd2b1157368f2::t_36c15e66de5173 96,100-108,123-129,287,299-303,325-330,347-355,361-377,380-381,383-384
+docs/workflow-design-philosophy.md
+  s_4fd2b1157368f2::t_58881519e9cadb 277-279
+server/internal/service/runtime_capabilities.go
+  s_4fd2b1157368f2::t_81100a2422bb4b 124
+apps/docs/content/docs/runtime-pools.mdx
+  s_4fd2b1157368f2::t_3e4e13ada2b548 35-36
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_4fd2b1157368f2::t_3e4e13ada2b548 38-39
+docs/workflow-skill-source-map.md
+  s_4fd2b1157368f2::t_fa8bcbfeb9daf3 136-137
+apps/docs/content/docs/squads.zh.mdx
+  s_4fd2b1157368f2::t_fa8bcbfeb9daf3 934,940
+server/internal/daemon/strict_session_workdir_test.go
+  s_4fd2b1157368f2::t_d906afe5bfd5b5 9,13-14,19-20,31-39,65-75,78-79,82-122
+server/internal/handler/comment_squad_new_session_pool_test.go
+  s_4fd2b1157368f2::t_06ff313745a6c8 1-147
+server/internal/handler/runtime_pool_agent_test.go
+  s_4fd2b1157368f2::t_b5b50fb0d0a336 29,231,235,244-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8f4bc3024f3a55ca601222b82213ca10c47ced3b",
+  "prompts": {},
+  "sessions": {
+    "s_4fd2b1157368f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c893-7467-74c0-bef3-d1d9cd85ae7d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

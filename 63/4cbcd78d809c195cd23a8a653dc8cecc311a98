@@ -1,0 +1,26 @@
+server/internal/handler/dima_sync_candidates_test.go
+  s_2d1ad9e8015d36::t_a868bddefd9319 1-15,20-33,45
+  s_2d1ad9e8015d36::t_a78341913ebe66 16-19,34-44
+packages/core/api/client.ts
+  s_2d1ad9e8015d36::t_4c6a3d527ad8c5 3955
+packages/core/dima-directory/sync-client.test.ts
+  s_2d1ad9e8015d36::t_a868bddefd9319 57,71-76
+server/internal/handler/dima_sync_candidates.go
+  s_2d1ad9e8015d36::t_4c6a3d527ad8c5 86-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "634cbcd78d809c195cd23a8a653dc8cecc311a98",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

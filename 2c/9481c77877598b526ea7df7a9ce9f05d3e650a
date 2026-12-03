@@ -1,0 +1,18 @@
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 661,676,678,680-681,686
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 657,659,661-662
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2c9481c77877598b526ea7df7a9ce9f05d3e650a",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

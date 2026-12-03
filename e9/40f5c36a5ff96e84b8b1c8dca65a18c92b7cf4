@@ -1,0 +1,55 @@
+apps/docs/content/docs/agents.mdx
+  s_66c9d815a55e4c::t_6d88d057cc7e6a 187-191,282-283,371
+apps/docs/content/docs/agents.zh.mdx
+  s_66c9d815a55e4c::t_83a33915b9c249 194-198,289-290,372
+packages/core/api/client.ts
+  s_66c9d815a55e4c::t_00cb4b571b4075 2427
+packages/core/types/agent.ts
+  s_66c9d815a55e4c::t_eb5fe683cc5766 899-903,911-912
+packages/views/agents/components/tabs/env-tab.test.tsx
+  s_66c9d815a55e4c::t_9ad985c50b4d4f 103-136
+packages/views/agents/components/tabs/env-tab.tsx
+  s_66c9d815a55e4c::t_1f318b9ac6a5eb 17,107-108,143,384-385,461-462,464-469,471-485,491-519,521-529
+packages/views/locales/en/agents.json
+  s_66c9d815a55e4c::t_7b3f3d6c4bc397 725-727
+packages/views/locales/en/market.json
+  s_66c9d815a55e4c::t_bf6c3a42fbddeb 317
+packages/views/locales/zh-Hans/agents.json
+  s_66c9d815a55e4c::t_a6dceffc6a64a8 708-710
+packages/views/locales/zh-Hans/market.json
+  s_66c9d815a55e4c::t_ec69c69015813c 317
+packages/views/market/personal-market-agent-version-dialog.render.test.tsx
+  s_66c9d815a55e4c::t_2ecdcb9dd426e0 52,60,77-102
+packages/views/market/personal-market-runtime-capabilities-editor.test.tsx
+  s_66c9d815a55e4c::t_d1a2ee32b1765c 50
+server/internal/handler/agent_env.go
+  s_66c9d815a55e4c::t_ebfcd5d79a14c1 5,11,45-53,156-167,192-194,198,226-239,241-253
+server/internal/handler/market_agent_environment_test.go
+  s_66c9d815a55e4c::t_20e41947ff2860 1-231
+server/internal/handler/market_agent_restore.go
+  s_66c9d815a55e4c::t_b43b40cba5ee97 88-92
+server/internal/handler/market_unit_test.go
+  s_66c9d815a55e4c::t_8874f1a92ef58e 1344-1375
+server/internal/handler/market_upgrade_worker.go
+  s_66c9d815a55e4c::t_33c7cf899ca5c8 21-24,44-46,54-55,75-80,231-246
+server/pkg/db/generated/market.sql.go
+  s_66c9d815a55e4c::t_e958b787a8d89b 1058-1093,3105-3156,3259-3332
+server/pkg/db/queries/market.sql
+  s_66c9d815a55e4c::t_b2ee97bcb69a41 874-918
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e940f5c36a5ff96e84b8b1c8dca65a18c92b7cf4",
+  "prompts": {},
+  "sessions": {
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

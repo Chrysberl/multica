@@ -1,0 +1,24 @@
+server/internal/handler/runtime_pool_concurrency_test.go
+  s_2328bb477f0aa2::t_f95eb101cb167f 19,21,32-34,36,38,45,51
+  s_2328bb477f0aa2::t_8232b61833763e 29
+server/pkg/db/queries/runtime_pool_launch.sql
+  s_2328bb477f0aa2::t_f95eb101cb167f 102-103
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  s_2328bb477f0aa2::t_96ebad2a7301f8 244-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "15047e812185022fd4f47efe2444f623922a25f2",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

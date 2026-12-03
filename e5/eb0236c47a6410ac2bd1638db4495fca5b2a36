@@ -1,0 +1,43 @@
+packages/views/workflows/components/workflow-step-retry.test.tsx
+  s_0328e71b2d606c::t_2269cd68f04851 41,43-46
+packages/views/workflows/components/workflow-step-error-tooltip.test.tsx
+  s_0328e71b2d606c::t_2269cd68f04851 12,22,24-25,36,39
+packages/views/workflows/components/workflow-step-retry.tsx
+  s_0328e71b2d606c::t_2269cd68f04851 79
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  s_0328e71b2d606c::t_2269cd68f04851 801-841,847-849,851,857,937,939-944
+packages/views/locales/en/workflows.json
+  s_0328e71b2d606c::t_2269cd68f04851 211
+packages/views/workflows/components/workflow-failure-details.tsx
+  s_0328e71b2d606c::t_2269cd68f04851 2,4,6,14-28
+apps/docs/content/docs/squads.mdx
+  s_0328e71b2d606c::t_2269cd68f04851 765,767-769
+packages/views/workflows/components/workflow-step-error-tooltip.tsx
+  s_0328e71b2d606c::t_2269cd68f04851 11,13,27
+apps/docs/content/docs/squads.zh.mdx
+  s_0328e71b2d606c::t_2269cd68f04851 716,718-720
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  s_0328e71b2d606c::t_2269cd68f04851 11,214,412-420,422,424-432
+  s_0328e71b2d606c::t_c28e676b1ad172 421,423
+docs/ui-design-contract.md
+  s_0328e71b2d606c::t_2269cd68f04851 193,278
+  s_0328e71b2d606c::t_c28e676b1ad172 277
+packages/views/locales/zh-Hans/workflows.json
+  s_0328e71b2d606c::t_2269cd68f04851 210-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e5eb0236c47a6410ac2bd1638db4495fca5b2a36",
+  "prompts": {},
+  "sessions": {
+    "s_0328e71b2d606c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17867-1614-7552-a1c5-28c4b93b0584",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    }
+  }
+}

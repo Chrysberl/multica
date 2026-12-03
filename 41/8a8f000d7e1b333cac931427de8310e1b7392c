@@ -1,0 +1,29 @@
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_8ebb69de74a6a8::t_2f0a38af3ccf28 185-187
+apps/docs/content/docs/runtime-pools.mdx
+  s_8ebb69de74a6a8::t_2f0a38af3ccf28 199-202
+server/internal/handler/daemon.go
+  s_8ebb69de74a6a8::t_186069aed357e0 1322
+server/internal/handler/runtime_pool_agent_test.go
+  s_8ebb69de74a6a8::t_a16f654b313852 221,324,327-328,336-338,340-341
+server/pkg/db/generated/runtime_pool_run.sql.go
+  s_8ebb69de74a6a8::t_58c22173aa01d9 112
+server/pkg/db/queries/runtime_pool_run.sql
+  s_8ebb69de74a6a8::t_6bcdad018c3096 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "418a8f000d7e1b333cac931427de8310e1b7392c",
+  "prompts": {},
+  "sessions": {
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

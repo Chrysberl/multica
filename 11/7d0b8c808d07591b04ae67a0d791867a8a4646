@@ -1,0 +1,23 @@
+server/internal/daemon/types.go
+  s_eea72851b15333::t_a3860376be7f61 220-221
+server/internal/handler/agent.go
+  s_eea72851b15333::t_a3860376be7f61 419-436,468-493
+  s_eea72851b15333::t_bb55be72490afd 418
+  s_eea72851b15333::t_d61ef7922117f2 494
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "117d0b8c808d07591b04ae67a0d791867a8a4646",
+  "prompts": {},
+  "sessions": {
+    "s_eea72851b15333": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c98a-5826-7f62-be99-ec138d51f5a6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+server/pkg/db/generated/issue_external_link.sql.go
+  s_0e4ab71f28a335::t_f086627540b965 30-77,151-168
+  s_0e4ab71f28a335::t_62cca4fbbc1b99 169
+packages/core/api/client.test.ts
+  s_0e4ab71f28a335::t_f086627540b965 908-922
+packages/views/issues/components/pull-requests-section.test.tsx
+  s_0e4ab71f28a335::t_f086627540b965 9,11,39-40,56,63-64,80,125-134,157,159-172,198-213,220
+apps/docs/content/docs/cli.zh.mdx
+  s_0e4ab71f28a335::t_f086627540b965 477
+server/internal/handler/pr_auto_complete.go
+  s_0e4ab71f28a335::t_f086627540b965 404,461-462,481-486,494-504,536,561-570
+server/internal/handler/github_test.go
+  s_0e4ab71f28a335::t_f086627540b965 1410
+packages/views/issues/components/pull-requests-section.tsx
+  s_0e4ab71f28a335::t_f086627540b965 7,28,54,87,93-95,99,129,133,154,161-162,164-178
+packages/core/api/client.ts
+  s_0e4ab71f28a335::t_f086627540b965 6431
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_0e4ab71f28a335::t_f086627540b965 35
+server/pkg/db/queries/issue_external_link.sql
+  s_0e4ab71f28a335::t_f086627540b965 42-55
+packages/core/api/schemas.ts
+  s_0e4ab71f28a335::t_f086627540b965 711-715
+packages/views/issues/components/pull-request-list.tsx
+  s_0e4ab71f28a335::t_f086627540b965 88,102,119-121,150-164
+  s_0e4ab71f28a335::t_aaf2e881c5e09b 165-168
+apps/docs/content/docs/cli.mdx
+  s_0e4ab71f28a335::t_f086627540b965 506
+server/cmd/multica/cmd_issue.go
+  s_0e4ab71f28a335::t_f086627540b965 255,633-635,1069-1077,1092-1102,1110-1116,1118-1125
+packages/views/issues/components/pull-request-list.test.tsx
+  s_0e4ab71f28a335::t_f086627540b965 27,59,115,120-132,508
+packages/views/locales/zh-Hans/issues.json
+  s_0e4ab71f28a335::t_f086627540b965 1653,1655,1677-1681
+server/internal/handler/github.go
+  s_0e4ab71f28a335::t_f086627540b965 969-972,1038-1048,1050-1054
+server/internal/service/issue_wakeup_condition.go
+  s_0e4ab71f28a335::t_f086627540b965 65-66
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_0e4ab71f28a335::t_f086627540b965 36-44
+apps/docs/content/docs/github-integration.mdx
+  s_0e4ab71f28a335::t_f086627540b965 18-33,77
+  s_0e4ab71f28a335::t_9c1ff94caf75c5 78
+apps/docs/content/docs/github-integration.zh.mdx
+  s_0e4ab71f28a335::t_f086627540b965 19-34,78
+  s_0e4ab71f28a335::t_9676d2183a77ce 79
+packages/core/types/github.ts
+  s_0e4ab71f28a335::t_f086627540b965 93-96
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_0e4ab71f28a335::t_f086627540b965 84-96
+packages/views/locales/en/issues.json
+  s_0e4ab71f28a335::t_f086627540b965 1707,1709,1732-1736
+server/cmd/multica/cmd_issue_pr_link_test.go
+  s_0e4ab71f28a335::t_bf9e46ca8828d0 1-63
+server/internal/handler/github_pr_link.go
+  s_0e4ab71f28a335::t_65bf0259e1e06a 1-61
+server/internal/handler/github_pr_link_test.go
+  s_0e4ab71f28a335::t_647b1e3e7258b3 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ac4de9db3b67525142ca7dbe8b9a63bf4e55b14d",
+  "prompts": {},
+  "sessions": {
+    "s_0e4ab71f28a335": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be0a-f83a-7661-821c-02d1f8da2f2a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

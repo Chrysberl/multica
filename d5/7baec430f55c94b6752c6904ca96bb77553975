@@ -1,0 +1,52 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 153,164
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 142,153
+packages/core/api/client.ts
+  h_33a1bf155b9880 5,2443-2449
+packages/core/api/pool-credential-schema.ts
+  h_33a1bf155b9880 20-32
+packages/core/api/pool-credentials.test.ts
+  h_33a1bf155b9880 3,27-37
+packages/core/runtime-pools/index.ts
+  h_33a1bf155b9880 47,74-83
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 2051,2061,2078-2086
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 5,15,32-40
+packages/views/runtime-pools/pool-credentials.test.tsx
+  h_33a1bf155b9880 8,18,20,24,28-29,47-48,110,119-146
+packages/views/runtime-pools/pool-credentials.tsx
+  h_33a1bf155b9880 5,22-24,41-51,75-77,81,84-92,134-135
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 140-141
+server/cmd/server/main.go
+  h_33a1bf155b9880 793
+server/cmd/server/router.go
+  h_33a1bf155b9880 2653
+server/cmd/server/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 110-121
+server/internal/handler/handler.go
+  h_33a1bf155b9880 495
+server/internal/handler/runtime_pool_credentials.go
+  h_33a1bf155b9880 44-53,75-115
+server/internal/handler/runtime_pool_credentials_test.go
+  h_33a1bf155b9880 76-94,116,126-149
+server/internal/handler/runtime_pool_test.go
+  h_33a1bf155b9880 100
+server/internal/poolab/credentials.go
+  h_33a1bf155b9880 12,19-95
+server/internal/poolab/credentials_test.go
+  h_33a1bf155b9880 86-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.3",
+  "base_commit_sha": "d57baec430f55c94b6752c6904ca96bb77553975",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

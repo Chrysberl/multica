@@ -1,0 +1,18 @@
+server/cmd/server/router.go
+  h_dd9f7e963c6b73 1148-1156
+server/internal/antdingtalk/stream_owner.go
+  h_dd9f7e963c6b73 18-21,100-119
+server/internal/antdingtalk/stream_owner_test.go
+  h_dd9f7e963c6b73 424-446
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "de7f4c7ddee1f30646d64c11cceeaf051b0eb442",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

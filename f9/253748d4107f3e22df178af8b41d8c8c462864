@@ -1,0 +1,20 @@
+server/internal/integrations/dingtalk/card_template_config.go
+  h_dd9f7e963c6b73 1-62
+server/internal/integrations/dingtalk/card_template_config_test.go
+  h_dd9f7e963c6b73 1-258
+server/internal/integrations/dingtalk/inbox_notifier.go
+  h_dd9f7e963c6b73 18,46,115,136-141,145,296-302,304-310,351-360,362-366,463-472,474-482
+server/internal/integrations/dingtalk/notification_client.go
+  h_dd9f7e963c6b73 17-18,54-58,63,79,103,193-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f9253748d4107f3e22df178af8b41d8c8c462864",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

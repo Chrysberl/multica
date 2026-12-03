@@ -1,0 +1,68 @@
+packages/views/workflows/components/workflow-step-retry.test.tsx
+  s_1c41dc065e2e94::t_bb37f28408326c 631,644
+server/internal/service/workflow_v2_manual_retry.go
+  s_1c41dc065e2e94::t_7f49685be61694 339
+  s_1c41dc065e2e94::t_c10f8cc4759718 94-103,106
+  s_1c41dc065e2e94::t_637b704788be08 26-27,252-253,257,260,263,320,385
+  s_1c41dc065e2e94::t_f7e001483d0327 93,104-105
+docs/workflow-design-philosophy.md
+  s_1c41dc065e2e94::t_4cae8391d03b40 196,202,395-396,401,403
+packages/core/api/workflow-schemas.test.ts
+  s_1c41dc065e2e94::t_f20dc021ef79fb 296-302
+e2e/workflow-leader-rerun.spec.ts
+  s_1c41dc065e2e94::t_5bb17321f4e3ce 1-14,16-31,34-42,44-68,70-83,85-92
+  s_1c41dc065e2e94::t_8aed45cc6cc242 43
+  s_1c41dc065e2e94::t_09af9ff83e4df9 69,84
+  s_1c41dc065e2e94::t_54f7b5b8d08fe3 15,32-33
+server/internal/service/workflow_v2_control.go
+  s_1c41dc065e2e94::t_c10f8cc4759718 679-683
+  s_1c41dc065e2e94::t_6de0e15c3519e3 524,557-560,565
+apps/docs/content/docs/workflows.mdx
+  s_1c41dc065e2e94::t_a14252ede341b7 121-127,129
+  s_1c41dc065e2e94::t_e99474d0acb6f7 128
+server/internal/service/workflow_v2_leader_retry_test.go
+  s_1c41dc065e2e94::t_665f9915f6d88f 93,184
+  s_1c41dc065e2e94::t_c10f8cc4759718 4-8,10-11,15-90,92,94-183,185-195
+  s_1c41dc065e2e94::t_d5e0ed4826255a 1-3,9,12-14,196
+  s_1c41dc065e2e94::t_5a3dc0790890f1 91,197
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_1c41dc065e2e94::t_665f9915f6d88f 159-160,163,169,177-184
+server/internal/handler/workflow_openapi.yaml
+  s_1c41dc065e2e94::t_9428173aacab66 153
+packages/views/locales/zh-Hans/workflows.json
+  s_1c41dc065e2e94::t_d64b82c204b7cf 531
+packages/views/locales/en/workflows.json
+  s_1c41dc065e2e94::t_d64b82c204b7cf 531
+server/internal/service/workflow_v2_terminate_step.go
+  s_1c41dc065e2e94::t_e999a376792ca4 149,180,197
+docs/workflow-skill-source-map.md
+  s_1c41dc065e2e94::t_9428173aacab66 100-101
+apps/docs/content/docs/workflows.zh.mdx
+  s_1c41dc065e2e94::t_e99474d0acb6f7 121
+  s_1c41dc065e2e94::t_a14252ede341b7 122
+packages/core/api/workflow-schemas.ts
+  s_1c41dc065e2e94::t_f20dc021ef79fb 300-301
+server/internal/handler/workflow_v2.go
+  s_1c41dc065e2e94::t_637b704788be08 680,721
+  s_1c41dc065e2e94::t_c10f8cc4759718 1020-1021,1024-1034,1038
+packages/views/workflows/components/workflow-retry-impact.tsx
+  s_1c41dc065e2e94::t_7c23a5ba583414 4,303-304
+server/internal/handler/workflow_v2_retry_test.go
+  s_1c41dc065e2e94::t_00bd99632673ff 136-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4f93d764190f7d9b735f7963a5b7677b1c1409ec",
+  "prompts": {},
+  "sessions": {
+    "s_1c41dc065e2e94": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f80b-e093-7b42-bb7a-d38949eeea16",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

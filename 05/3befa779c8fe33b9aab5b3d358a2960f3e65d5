@@ -1,0 +1,14 @@
+.aci/runtime-pool-cleanup.Dockerfile
+  h_33a1bf155b9880 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "053befa779c8fe33b9aab5b3d358a2960f3e65d5",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

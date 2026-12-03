@@ -1,0 +1,46 @@
+server/internal/service/workflow_dag_advance.go
+  s_ed5b31ef179cc6::t_0db523ba3ad7eb 84,122-124,417-442,444-453,455-459
+  s_ed5b31ef179cc6::t_5845a42fb68e51 223,333,399,443,454
+  s_ed5b31ef179cc6::t_86097814c28e60 460
+docs/workflow-design-philosophy.md
+  s_ed5b31ef179cc6::t_cf734224c1b1b7 150-152,177-181
+  s_ed5b31ef179cc6::t_ce49070dc7cbf7 182
+server/internal/service/workflow_dag_pending_test.go
+  s_ed5b31ef179cc6::t_a22bf2a709cf20 182
+  s_ed5b31ef179cc6::t_9a09f29ceea79f 47-49
+  s_ed5b31ef179cc6::t_2c74bba142f48a 91,153-163,166-176
+  s_ed5b31ef179cc6::t_b6d48b571ddf35 98-101,136-137,191
+  s_ed5b31ef179cc6::t_43e6ed28aaa036 83-90,92-97,102-135,138-152,177-181,183-190,192-211
+  s_ed5b31ef179cc6::t_3a7ec67636b326 32-46,50-82
+  s_ed5b31ef179cc6::t_1d8e9dfb21665e 164-165
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_ed5b31ef179cc6::t_f165595b5b04d1 141-146
+apps/docs/content/docs/squads.zh.mdx
+  s_ed5b31ef179cc6::t_f165595b5b04d1 212
+server/internal/service/workflow_v2_pending_rerun_test.go
+  s_ed5b31ef179cc6::t_f904eaebb2ef8d 1-175
+apps/docs/content/docs/squads.mdx
+  s_ed5b31ef179cc6::t_f165595b5b04d1 199
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  s_ed5b31ef179cc6::t_f165595b5b04d1 78-83
+docs/workflow-skill-source-map.md
+  s_ed5b31ef179cc6::t_f165595b5b04d1 21,56
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_ed5b31ef179cc6::t_7ba25c7dac7623 94-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f444fed5b5d7deb048d4bdbf283654c408b61c12",
+  "prompts": {},
+  "sessions": {
+    "s_ed5b31ef179cc6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15717-a57c-73f1-8976-e27117d684ab",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

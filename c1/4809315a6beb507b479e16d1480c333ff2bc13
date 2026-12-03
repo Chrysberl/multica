@@ -1,0 +1,71 @@
+server/pkg/db/generated/autopilot.sql.go
+  s_2f03cdb8db5544::t_9a7b553cd9550f 225,1802,1842
+packages/core/api/autopilot-create.test.ts
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 1-26
+packages/views/autopilots/components/autopilot-list-actions.tsx
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 3,233,301-310
+  s_2f03cdb8db5544::t_4f477758199182 389-390
+  s_2f03cdb8db5544::t_f1ca9ee2ab5f5f 311-318
+server/internal/handler/autopilot_lifecycle.go
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 15
+apps/docs/content/docs/autopilots.zh.mdx
+  s_2f03cdb8db5544::t_9a7b553cd9550f 411
+packages/views/autopilots/components/autopilot-dialog.project.test.tsx
+  s_2f03cdb8db5544::t_4f477758199182 253
+packages/core/types/autopilot.ts
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 15
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  s_2f03cdb8db5544::t_9a7b553cd9550f 84-85
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_2f03cdb8db5544::t_4f477758199182 26
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 5,444,1041,1062,1069,1220,1238,1340
+packages/views/autopilots/components/autopilot-list-toolbar.tsx
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 76,161
+packages/views/autopilots/components/autopilots-page.test.tsx
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 236,239
+  s_2f03cdb8db5544::t_53d2eae824c559 257
+packages/core/autopilots/lifecycle.test.ts
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 6,8-11
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  s_2f03cdb8db5544::t_9a7b553cd9550f 27-29
+packages/views/autopilots/components/autopilots-page.tsx
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 323,719
+packages/views/autopilots/components/autopilot-detail-page.lifecycle.test.tsx
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 164
+  s_2f03cdb8db5544::t_ed874af3c130e5 19
+server/pkg/db/queries/autopilot_lifecycle.sql
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 51-52
+packages/core/autopilots/lifecycle.ts
+  s_2f03cdb8db5544::t_4f477758199182 4
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_2f03cdb8db5544::t_9a7b553cd9550f 144-145
+server/cmd/server/main.go
+  s_2f03cdb8db5544::t_4f477758199182 304
+server/internal/handler/autopilot.go
+  s_2f03cdb8db5544::t_9a7b553cd9550f 43-47,422-425
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 597,635-636
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_2f03cdb8db5544::t_9a7b553cd9550f 18
+server/pkg/db/queries/autopilot.sql
+  s_2f03cdb8db5544::t_d86b4ed3951fd6 376
+  s_2f03cdb8db5544::t_9a7b553cd9550f 8,21
+apps/docs/content/docs/autopilots.mdx
+  s_2f03cdb8db5544::t_9a7b553cd9550f 382,396
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c14809315a6beb507b479e16d1480c333ff2bc13",
+  "prompts": {},
+  "sessions": {
+    "s_2f03cdb8db5544": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13eaa-81d5-73e1-a46b-da53378b2d09",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

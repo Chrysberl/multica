@@ -1,0 +1,51 @@
+packages/core/realtime/use-realtime-sync.test.ts
+  s_0b838203a40c52::t_039ecc2da53f2d 1293-1311
+server/cmd/multica/cmd_dingtalk_test.go
+  s_0b838203a40c52::t_039ecc2da53f2d 1-92
+packages/core/realtime/use-realtime-sync.ts
+  s_0b838203a40c52::t_039ecc2da53f2d 179-180,192,196,1452-1454
+server/cmd/multica/cmd_dingtalk.go
+  s_0b838203a40c52::t_96d267aef2afad 1-102
+server/cmd/multica/main.go
+  s_0b838203a40c52::t_615cb7146dcdcf 60,88
+server/cmd/server/router.go
+  s_0b838203a40c52::t_b27c0aef7dcec8 984,1003,2508
+server/internal/antdingtalk/send.go
+  s_0b838203a40c52::t_3778c729e3510f 1-156
+server/internal/antdingtalk/send_test.go
+  s_0b838203a40c52::t_f9d23773bf711d 1-258
+server/internal/antdingtalk/session.go
+  s_0b838203a40c52::t_9716b81c1d9d52 1-68
+server/internal/handler/dingtalk_send.go
+  s_0b838203a40c52::t_dbb9cd1d0e1bb8 1-67
+server/internal/handler/dingtalk_send_test.go
+  s_0b838203a40c52::t_eb7d55d655d527 1-74
+server/internal/handler/handler.go
+  s_0b838203a40c52::t_5585d2b99eb7b0 359-361
+server/internal/integrations/dingtalk/ant_shared.go
+  s_0b838203a40c52::t_a0fe077038b7e2 6,31-44,50-53,56-67
+server/pkg/db/generated/ant_dingtalk_runtime.sql.go
+  s_0b838203a40c52::t_6731924aeb1133 750-784,817-851
+server/pkg/db/generated/chat.sql.go
+  s_0b838203a40c52::t_1c2b8297691652 2020-2021
+server/pkg/db/queries/ant_dingtalk_runtime.sql
+  s_0b838203a40c52::t_7e633abbb6d4d9 26-31,406-413
+server/pkg/db/queries/chat.sql
+  s_0b838203a40c52::t_df4286e5006273 836-837
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c5594c441de4ed8f3b798da519e0091fa2a9cfdc",
+  "prompts": {},
+  "sessions": {
+    "s_0b838203a40c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3b3-b7a2-7f00-b738-bbed87909ece",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

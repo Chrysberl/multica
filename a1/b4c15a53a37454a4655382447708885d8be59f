@@ -1,0 +1,94 @@
+server/internal/daemon/personal_runtime.go
+  s_a309811e803e9c::t_d29184532f5b13 25,27
+  s_a309811e803e9c::t_80dca01a46c97c 63,71-73,75-76
+  s_a309811e803e9c::t_cfa9945650802f 29-30,48-54,68-70,74
+packages/views/personal/personal-assistant-settings.test.tsx
+  s_a309811e803e9c::t_129978055a461b 16,20,22,26,109
+  s_a309811e803e9c::t_ef5b6c00610b6e 113-139
+packages/views/personal/personal-avatar-crop-dialog.tsx
+  s_a309811e803e9c::t_d29184532f5b13 1-231
+packages/core/personal/index.ts
+  s_a309811e803e9c::t_d29184532f5b13 9-20,28,58
+server/cmd/server/router.go
+  s_a309811e803e9c::t_80dca01a46c97c 1930
+packages/views/personal/personal-avatar-picker.tsx
+  s_a309811e803e9c::t_129978055a461b 33
+  s_a309811e803e9c::t_d29184532f5b13 1-32,34-48
+packages/views/personal/personal-assistant-settings.tsx
+  s_a309811e803e9c::t_cfa9945650802f 136
+  s_a309811e803e9c::t_b555673897aa80 15-16,64-65,78-83,87-88,93,113-117,120,130-133,135,137,144
+packages/views/personal/personal-avatar-crop.ts
+  s_a309811e803e9c::t_d29184532f5b13 1-150
+packages/views/personal/personal-execution-fields.tsx
+  s_a309811e803e9c::t_d29184532f5b13 1-61
+server/internal/personal/service.go
+  s_a309811e803e9c::t_80dca01a46c97c 57-58,61-65,67,165,175-176,180,192,230
+  s_a309811e803e9c::t_cfa9945650802f 24,66
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_a309811e803e9c::t_cfa9945650802f 22,24,26
+server/internal/personal/worker.go
+  s_a309811e803e9c::t_80dca01a46c97c 39-46,108
+server/internal/handler/personal.go
+  s_a309811e803e9c::t_80dca01a46c97c 20,46,51-52,69-88,103,136-140,150,154-175
+  s_a309811e803e9c::t_cfa9945650802f 309-310
+server/internal/handler/personal_test.go
+  s_a309811e803e9c::t_80dca01a46c97c 22,37,59
+  s_a309811e803e9c::t_cfa9945650802f 86-97
+server/cmd/multica/cmd_personal.go
+  s_a309811e803e9c::t_80dca01a46c97c 101
+server/internal/personal/service_test.go
+  s_a309811e803e9c::t_cfa9945650802f 351
+  s_a309811e803e9c::t_b3f36fa8a7ea53 292-350,352-363
+server/internal/daemon/personal_runtime_test.go
+  s_a309811e803e9c::t_80dca01a46c97c 45,51-54,115-118
+server/internal/personal/runtime.go
+  s_a309811e803e9c::t_80dca01a46c97c 13-16,40-41,48
+server/internal/personal/catalog.go
+  s_a309811e803e9c::t_80dca01a46c97c 1-54
+apps/docs/content/docs/personal-assistant.mdx
+  s_a309811e803e9c::t_cfa9945650802f 22,24-26
+packages/views/personal/personal-avatar.tsx
+  s_a309811e803e9c::t_d29184532f5b13 3,5-6,9-15
+packages/core/personal/personal.test.ts
+  s_a309811e803e9c::t_c08638c231db2b 36-44
+packages/views/locales/en/personal.json
+  s_a309811e803e9c::t_282a7618f993f3 10,85,92,126,128-143
+packages/views/locales/zh-Hans/personal.json
+  s_a309811e803e9c::t_7e204fd3707b2d 10,85,92,126,128-143
+packages/views/personal/personal-chat.tsx
+  s_a309811e803e9c::t_e82c2e17f530a4 104,116
+packages/views/personal/personal-provider-logo.tsx
+  s_a309811e803e9c::t_0e138f256d96ab 1-23
+packages/views/personal/personal-runtime-picker.tsx
+  s_a309811e803e9c::t_54a9e59d02b04e 12,37,54,63
+server/internal/personal/worker_test.go
+  s_a309811e803e9c::t_e2bd8d011e3cd5 61-63,73
+server/pkg/db/generated/models.go
+  s_5f1c6db2022220::t_98bebddc4bf90c 1968-1969
+server/pkg/db/generated/personal.sql.go
+  s_5f1c6db2022220::t_f1c02dc9966dcc 77,94-95,101,118-119,705,748-751,761-762,774-775,790-822
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a1b4c15a53a37454a4655382447708885d8be59f",
+  "prompts": {},
+  "sessions": {
+    "s_5f1c6db2022220": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b627-6597-7890-8d80-1ccdf28dbae3",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

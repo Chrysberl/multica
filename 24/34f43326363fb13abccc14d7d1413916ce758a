@@ -1,0 +1,92 @@
+docs/workflow-design-philosophy.md
+  s_821b7934ef73f2::t_c443f4a59a046e 216-220,248-249
+  s_6525e486bab1aa::t_1f431edd669043 250
+apps/docs/content/docs/autopilots.mdx
+  s_6525e486bab1aa::t_e0678aa716868b 376-397
+apps/docs/content/docs/autopilots.zh.mdx
+  s_6525e486bab1aa::t_90a1aab84f026b 388-405
+apps/docs/content/docs/cli.mdx
+  s_6525e486bab1aa::t_9cd01b899d2418 411-412
+apps/docs/content/docs/cli.zh.mdx
+  s_6525e486bab1aa::t_c0aba6adc12ff0 399-400
+apps/docs/content/docs/squads.mdx
+  s_821b7934ef73f2::t_5084390f922897 356-357
+apps/docs/content/docs/squads.zh.mdx
+  s_821b7934ef73f2::t_a70bf745a6b004 369-370
+docs/workflow-skill-source-map.md
+  s_821b7934ef73f2::t_a0daccfd87eb6d 12
+packages/core/api/autopilot-once.test.ts
+  s_821b7934ef73f2::t_338749290ef055 32-40
+packages/core/api/schemas.ts
+  s_821b7934ef73f2::t_8cac675ec04408 3062-3072,3074
+packages/core/types/autopilot.ts
+  s_821b7934ef73f2::t_63fbd7320f4a4f 34-44,46,333
+server/cmd/multica/cmd_autopilot.go
+  s_821b7934ef73f2::t_5e29dd7785b2ba 138,515-525,531-537
+server/cmd/multica/cmd_autopilot_once_test.go
+  s_821b7934ef73f2::t_0f892616f0ad70 4-5,7-9,40-90
+server/internal/handler/autopilot.go
+  s_821b7934ef73f2::t_14d2eac0283c53 410-415,1004-1028,1063-1071,1174-1181
+server/internal/handler/autopilot_once.go
+  s_821b7934ef73f2::t_b02e3f90171638 17-24,28,152,157,165-168
+server/internal/handler/workflow_once_response_test.go
+  s_821b7934ef73f2::t_29ad082922c465 1-96
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_6525e486bab1aa::t_fee58754d2e5d6 23
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_6525e486bab1aa::t_a24f9f058c82cc 17-18
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_821b7934ef73f2::t_29618410662a60 61-70
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_821b7934ef73f2::t_5f06f3d91c07cb 73-82
+server/internal/service/workflow_once_response.go
+  s_821b7934ef73f2::t_a4faaeb0e0928d 1-134
+server/internal/service/workflow_once_response_test.go
+  s_821b7934ef73f2::t_79b83b90eaefc8 1-169
+server/internal/service/workflow_v2_confirmation.go
+  s_821b7934ef73f2::t_0a9de0984a964d 16-17,52-54,78,133-136
+server/migrations/ant_20260922_001_workflow_once_target.down.sql
+  s_821b7934ef73f2::t_2abb1923758abe 1
+server/migrations/ant_20260922_001_workflow_once_target.up.sql
+  s_821b7934ef73f2::t_8f7e7b3eaffa65 1
+server/pkg/db/generated/agent.sql.go
+  s_821b7934ef73f2::t_68c0c6d476225d 7808,7847
+server/pkg/db/generated/autopilot.sql.go
+  s_821b7934ef73f2::t_c4dad88219930c 451,519,1049,1080,1086,1132,1138,1169,1205,1231,1255-1279,1317,1534,1575,1990,2028,2169,2209,2219,2259,2794,2850
+server/pkg/db/generated/autopilot_counted.sql.go
+  s_821b7934ef73f2::t_9553d89f0969fd 48,78,144,194,250,280,287,329
+server/pkg/db/generated/autopilot_once.sql.go
+  s_821b7934ef73f2::t_2309021ba40875 35,65,71,94-107,118,133,156-169,186,208,253,266,296,311,343-385,401,437
+server/pkg/db/generated/comment.sql.go
+  s_821b7934ef73f2::t_b68381411a50b1 1502-1515
+server/pkg/db/generated/models.go
+  s_6525e486bab1aa::t_b1ea85e6c7f4f5 645-650
+server/pkg/db/queries/autopilot_once.sql
+  s_821b7934ef73f2::t_d06ea86ff35277 8,30,89-92
+server/pkg/db/queries/comment.sql
+  s_821b7934ef73f2::t_a155493fac9e7b 591-604
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2434f43326363fb13abccc14d7d1413916ce758a",
+  "prompts": {},
+  "sessions": {
+    "s_6525e486bab1aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c865-eefb-7d50-a7be-384e9035f1e6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    },
+    "s_821b7934ef73f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c82b-f4fc-7231-a361-32d4feacf217",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    }
+  }
+}

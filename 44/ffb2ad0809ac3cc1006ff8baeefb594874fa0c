@@ -1,0 +1,18 @@
+packages/views/agents/components/agent-storage-details.tsx
+  h_33a1bf155b9880 332
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 997
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 975
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "44ffb2ad0809ac3cc1006ff8baeefb594874fa0c",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

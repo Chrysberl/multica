@@ -1,0 +1,18 @@
+server/internal/service/issue_wakeup_join.go
+  h_33a1bf155b9880 398-400
+server/internal/service/runtime_saved_grant_test.go
+  h_33a1bf155b9880 1-58
+server/internal/service/runtime_selector.go
+  h_33a1bf155b9880 97,107-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.3",
+  "base_commit_sha": "4c9add1b943cc976cb3417c55a2fa04a38267d03",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

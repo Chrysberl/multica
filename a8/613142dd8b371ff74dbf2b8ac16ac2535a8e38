@@ -1,0 +1,31 @@
+server/internal/handler/dingtalk_notification_channel.go
+  s_75f7bb250c25c4::t_a2ce16fdaeb082 26-40,55,57-65,96-97,130,284,352,453
+packages/views/settings/components/dingtalk-tab.tsx
+  s_75f7bb250c25c4::t_a2ce16fdaeb082 57,60,974
+packages/views/settings/components/dingtalk-tab.test.tsx
+  s_75f7bb250c25c4::t_a2ce16fdaeb082 221
+server/internal/handler/workspace_labs.go
+  s_75f7bb250c25c4::t_a2ce16fdaeb082 17,81-82
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_75f7bb250c25c4::t_a2ce16fdaeb082 101
+packages/views/ant-dingtalk/group-configuration.tsx
+  s_75f7bb250c25c4::t_a2ce16fdaeb082 3,7,9-15
+packages/views/ant-dingtalk/installation-panel.tsx
+  s_75f7bb250c25c4::t_a2ce16fdaeb082 60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a8613142dd8b371ff74dbf2b8ac16ac2535a8e38",
+  "prompts": {},
+  "sessions": {
+    "s_75f7bb250c25c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a4af-9e41-77f2-9958-a236665267b5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
