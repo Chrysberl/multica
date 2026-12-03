@@ -1,0 +1,24 @@
+server/cmd/migrate/main.go
+  h_dd9f7e963c6b73 601-602
+server/migrations/ant_20261202_003_official_dingtalk_chat.down.sql
+  h_dd9f7e963c6b73 2,7-8
+server/migrations/ant_20261202_003_official_dingtalk_chat.up.sql
+  h_dd9f7e963c6b73 3-38
+server/migrations/ant_20261202_004_official_dingtalk_binding_uidx.down.sql
+  h_dd9f7e963c6b73 1
+server/migrations/ant_20261202_004_official_dingtalk_binding_uidx.up.sql
+  h_dd9f7e963c6b73 1
+server/migrations/ant_20261202_005_official_dingtalk_route_uidx.up.sql
+  h_dd9f7e963c6b73 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "608124d00e2ca4bcd06931ad78741591399d8106",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

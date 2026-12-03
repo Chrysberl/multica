@@ -1,0 +1,14 @@
+server/internal/handler/ant_dingtalk_group_setup.go
+  h_dd9f7e963c6b73 48,86,145,202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d379e026a8b9700cfada22995a42590e59614537",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
