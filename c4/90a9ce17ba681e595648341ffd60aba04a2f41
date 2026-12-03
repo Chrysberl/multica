@@ -1,0 +1,24 @@
+packages/views/common/actor-avatar.tsx
+  s_be499434c7cdba::t_a7534d7adf3303 26,128-130
+packages/views/common/assets/system-avatar-dark.svg
+  s_be499434c7cdba::t_dd58a2006d533f 1
+packages/views/common/actor-avatar-profile-link.test.tsx
+  s_be499434c7cdba::t_c5f22b6b6fc246 128,136,138-140
+  s_be499434c7cdba::t_36cd529dd9eec9 131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c490a9ce17ba681e595648341ffd60aba04a2f41",
+  "prompts": {},
+  "sessions": {
+    "s_be499434c7cdba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235ee-9eaf-7562-9766-51366edeabc3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
