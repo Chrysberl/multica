@@ -1,0 +1,200 @@
+.env.example
+  h_dd9f7e963c6b73 674-676
+apps/docs/content/docs/autopilots.mdx
+  h_dd9f7e963c6b73 312-318
+apps/docs/content/docs/autopilots.zh.mdx
+  h_dd9f7e963c6b73 326-332
+apps/docs/content/docs/cli.mdx
+  h_dd9f7e963c6b73 141,609-610
+apps/docs/content/docs/cli.zh.mdx
+  h_dd9f7e963c6b73 140,574-575
+apps/docs/content/docs/environment-variables.mdx
+  h_dd9f7e963c6b73 263-265
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_dd9f7e963c6b73 263-265
+apps/docs/content/docs/members-roles.mdx
+  h_dd9f7e963c6b73 50,52
+apps/docs/content/docs/members-roles.zh.mdx
+  h_dd9f7e963c6b73 51,53
+apps/docs/content/docs/runtime-pools.mdx
+  h_dd9f7e963c6b73 842-845
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_dd9f7e963c6b73 713-715
+packages/core/api/client.ts
+  h_dd9f7e963c6b73 4462-4470,4472
+packages/core/api/hrorg-search.test.ts
+  h_dd9f7e963c6b73 7-12,18,21,23-28
+packages/core/api/schemas.test.ts
+  h_dd9f7e963c6b73 2446-2449,2529
+packages/core/api/schemas.ts
+  h_dd9f7e963c6b73 3508-3509,3511,3540
+packages/core/types/autopilot.ts
+  h_dd9f7e963c6b73 137,147,170,414
+packages/views/autopilots/components/autopilot-detail-page.dima-trigger.test.tsx
+  h_dd9f7e963c6b73 5,33-38,139,151-152,162,165,175-177
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_dd9f7e963c6b73 9,635,661,712
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_dd9f7e963c6b73 269-270,426,633
+packages/views/autopilots/components/autopilot-dialog.validation.test.tsx
+  h_dd9f7e963c6b73 150,191
+packages/views/autopilots/components/dima-scope-picker.tsx
+  h_dd9f7e963c6b73 21,39,50,52,57,282,285,292,295
+packages/views/autopilots/components/dima-trigger-activity.test.tsx
+  h_dd9f7e963c6b73 3,13-15,86-94,129,139,144-153,161,164-166,169-181,184-198,365-366
+packages/views/autopilots/components/dima-trigger-section.test.ts
+  h_dd9f7e963c6b73 81-98
+packages/views/autopilots/components/dima-trigger-section.tsx
+  h_dd9f7e963c6b73 19,39,115-118,202-206,246,445,467-476,482,484,486,488,494-500,504,513
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  h_dd9f7e963c6b73 34-36,323,325,330
+packages/views/issues/components/dima-work-item-picker.tsx
+  h_dd9f7e963c6b73 10,177-178
+packages/views/issues/hooks/use-dima-issue-import.test.tsx
+  h_dd9f7e963c6b73 43-50,53
+packages/views/locales/en/autopilots.json
+  h_dd9f7e963c6b73 392
+packages/views/locales/en/settings.json
+  h_dd9f7e963c6b73 1657-1660
+packages/views/locales/zh-Hans/autopilots.json
+  h_dd9f7e963c6b73 392
+packages/views/locales/zh-Hans/settings.json
+  h_dd9f7e963c6b73 1690-1693
+packages/views/members/work-number.ts
+  h_dd9f7e963c6b73 2
+packages/views/settings/components/hr-invite-selection.test.ts
+  h_dd9f7e963c6b73 49-57
+packages/views/settings/components/members-tab.test.tsx
+  h_dd9f7e963c6b73 12,69,123-161
+packages/views/settings/components/members-tab.tsx
+  h_dd9f7e963c6b73 53-58,423-430,520-522,538,953-1000,1004
+server/cmd/multica/cmd_autopilot.go
+  h_dd9f7e963c6b73 18,1000,1162-1167,1171
+server/cmd/multica/cmd_autopilot_dima.go
+  h_dd9f7e963c6b73 25,91-96
+server/cmd/multica/cmd_autopilot_dima_test.go
+  h_dd9f7e963c6b73 8,94,110-111,159,208-216,243-244,253,290-299
+server/cmd/multica/cmd_issue_dima.go
+  h_dd9f7e963c6b73 107,115-116
+server/cmd/multica/cmd_issue_dima_tenant_test.go
+  h_dd9f7e963c6b73 62
+server/cmd/server/router.go
+  h_dd9f7e963c6b73 2215
+server/internal/antdingtalk/callback.go
+  h_dd9f7e963c6b73 11-20
+server/internal/antdingtalk/dingtalk/ant_shared.go
+  h_dd9f7e963c6b73 45,59
+server/internal/antdingtalk/dingtalk/group_card.go
+  h_dd9f7e963c6b73 81,90
+server/internal/antdingtalk/dingtalk/group_card_test.go
+  h_dd9f7e963c6b73 135,141,172
+server/internal/antdingtalk/dingtalk/outbound.go
+  h_dd9f7e963c6b73 18,44-52,64-82,236-239,241,243
+server/internal/antdingtalk/dingtalk/outbound_test.go
+  h_dd9f7e963c6b73 15,21,79,211,360,464-465,481,487-539
+server/internal/antdingtalk/dingtalk/reply_card_template_config.go
+  h_dd9f7e963c6b73 1-66
+server/internal/antdingtalk/dingtalk/reply_card_template_config_test.go
+  h_dd9f7e963c6b73 1-79
+server/internal/antdingtalk/install.go
+  h_dd9f7e963c6b73 23,43,56,398-402
+server/internal/antdingtalk/runtime_store.go
+  h_dd9f7e963c6b73 40-43
+server/internal/antdingtalk/send.go
+  h_dd9f7e963c6b73 201-206
+server/internal/antdingtalk/user_card.go
+  h_dd9f7e963c6b73 22-23,54,58-62,64
+server/internal/antdingtalk/user_card_test.go
+  h_dd9f7e963c6b73 139,146,150-155
+server/internal/daemon/pool_worker.go
+  h_dd9f7e963c6b73 90,112,155
+server/internal/daemon/types.go
+  h_dd9f7e963c6b73 100
+server/internal/handler/autopilot.go
+  h_dd9f7e963c6b73 526-528,2541-2547,2640-2644,2704-2707
+server/internal/handler/dima_directory.go
+  h_dd9f7e963c6b73 23-33,45-52,81-90,92,96,98-103,113-117,125,246-252,396-397
+server/internal/handler/dima_msgbroker.go
+  h_dd9f7e963c6b73 158-162
+server/internal/handler/dima_msgbroker_test.go
+  h_dd9f7e963c6b73 11,15,17,21,825-865,867-868,1256,1270,1307-1356,1392-1393,1490-1510
+server/internal/handler/hrorg.go
+  h_dd9f7e963c6b73 103-110,135
+server/internal/handler/hrorg_test.go
+  h_dd9f7e963c6b73 11,17,34-37,73-90
+server/internal/handler/issue_dima_parent_test.go
+  h_dd9f7e963c6b73 15,71-114
+server/internal/handler/issue_external_link.go
+  h_dd9f7e963c6b73 236,261-266
+server/internal/handler/issue_external_link_test.go
+  h_dd9f7e963c6b73 613-618,636,675-678,680,684,694,698-712,718-721
+server/internal/handler/workspace_join_request.go
+  h_dd9f7e963c6b73 11,378-405,474-478
+server/internal/handler/workspace_join_request_test.go
+  h_dd9f7e963c6b73 328,332-333
+server/internal/handler/workspace_test.go
+  h_dd9f7e963c6b73 59,64
+server/internal/hrorg/client.go
+  h_dd9f7e963c6b73 11,28-36,39-40,82,155,167-175,179-180,182-191,197,201,205,212-213,221-222,224,226-231,235,239,252,269-272,275-283,288,291,345,348,350,357,365-368,463,468-470,482-491,493-508,512
+server/internal/hrorg/client_test.go
+  h_dd9f7e963c6b73 72-192,304,315,333,410,429,437
+server/internal/hrorg/department.go
+  h_dd9f7e963c6b73 137
+server/internal/hrorg/organization.go
+  h_dd9f7e963c6b73 17
+server/internal/integrations/dima/activity.go
+  h_dd9f7e963c6b73 134
+server/internal/integrations/dima/activity_test.go
+  h_dd9f7e963c6b73 171-172,176,180
+server/internal/integrations/dima/agent_assignment.go
+  h_dd9f7e963c6b73 46
+server/internal/integrations/dima/agent_assignment_test.go
+  h_dd9f7e963c6b73 82,84,88,92,97
+server/internal/integrations/dima/tenant.go
+  h_dd9f7e963c6b73 3-13,17-59,61,79
+server/internal/integrations/dima/tenant_test.go
+  h_dd9f7e963c6b73 61-64,66,71
+server/internal/integrations/dima/types_test.go
+  h_dd9f7e963c6b73 337,342
+server/internal/integrations/dingtalk/card_template_config_test.go
+  h_dd9f7e963c6b73 46,69-71,152,157,174-176
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  h_dd9f7e963c6b73 744,876-883,903
+server/internal/integrations/dingtalk/notification_client.go
+  h_dd9f7e963c6b73 120-122,181-208,213,216-221
+server/internal/integrations/dingtalk/notification_client_test.go
+  h_dd9f7e963c6b73 63,123-126,156,341-343
+server/internal/secretstore/cache.go
+  h_dd9f7e963c6b73 56-63,88-89
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  h_dd9f7e963c6b73 35,41-43,79,81
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_dd9f7e963c6b73 55
+server/internal/service/issue.go
+  h_dd9f7e963c6b73 514
+server/internal/service/issue_dima.go
+  h_dd9f7e963c6b73 19,40-47
+server/migrations/ant_20261202_007_dingtalk_card_and_callback_config.down.sql
+  h_dd9f7e963c6b73 1-3
+server/migrations/ant_20261202_007_dingtalk_card_and_callback_config.up.sql
+  h_dd9f7e963c6b73 1-20
+server/migrations/ant_20261203_001_dima_tenant_catalog.down.sql
+  h_dd9f7e963c6b73 1-3
+server/migrations/ant_20261203_001_dima_tenant_catalog.up.sql
+  h_dd9f7e963c6b73 1-13
+server/pkg/db/generated/autopilot.sql.go
+  h_dd9f7e963c6b73 3251-3252,3257-3270,3288
+server/pkg/db/queries/autopilot.sql
+  h_dd9f7e963c6b73 324-325
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "af5e836cd00fa8983c46d025f7c313c29a33b396",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
