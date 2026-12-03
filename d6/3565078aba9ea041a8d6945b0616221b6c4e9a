@@ -1,0 +1,14 @@
+docs/webhook-capture-20261202.md
+  h_d9dee50117b31f 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d63565078aba9ea041a8d6945b0616221b6c4e9a",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

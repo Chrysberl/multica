@@ -1,0 +1,37 @@
+server/internal/handler/comment.go
+  s_0e3fb1dad7cbda::t_398d0ac9da44d3 105,2572,2576,2587,2589,2645,4802
+  s_0e3fb1dad7cbda::t_c301cf02f1a6f1 2616-2622
+server/internal/cli/errors_test.go
+  s_0e3fb1dad7cbda::t_9ccf0a927e4df6 739-757
+server/internal/handler/admission.go
+  s_0e3fb1dad7cbda::t_24785802c26e9a 56-74
+server/internal/cli/errors.go
+  s_0e3fb1dad7cbda::t_49d0012eb5e011 559-571
+  s_0e3fb1dad7cbda::t_cad90fa748b800 605-607
+  s_0e3fb1dad7cbda::t_e165e1000081f8 608
+server/internal/dispatch/reason.go
+  s_0e3fb1dad7cbda::t_fb58a49d7e5077 102-105
+server/internal/handler/daemon.go
+  s_0e3fb1dad7cbda::t_217659770b533d 5720
+  s_0e3fb1dad7cbda::t_24785802c26e9a 5719
+server/cmd/multica/cmd_issue.go
+  s_0e3fb1dad7cbda::t_01121e69db32f1 2953,2983,2991-2992,3005-3010
+server/cmd/multica/cmd_issue_comment_outcomes_test.go
+  s_0e3fb1dad7cbda::t_bd4d5744b9e743 103-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6f1ae8ba6f6012d51783d35e376dd67eeaa4e3db",
+  "prompts": {},
+  "sessions": {
+    "s_0e3fb1dad7cbda": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a22b8e-5b96-77e4-acc0-814f3acf4e3a",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

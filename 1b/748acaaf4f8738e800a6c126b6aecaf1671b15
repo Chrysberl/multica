@@ -1,0 +1,72 @@
+packages/core/ant-dingtalk/client.test.ts
+  h_dd9f7e963c6b73 31-45
+packages/core/ant-dingtalk/client.ts
+  h_dd9f7e963c6b73 9-10,14,77-91
+packages/core/ant-dingtalk/schemas.ts
+  h_dd9f7e963c6b73 32-38,91
+packages/core/ant-dingtalk/types.ts
+  h_dd9f7e963c6b73 46-53
+packages/views/ant-dingtalk/agent-tab.test.tsx
+  h_dd9f7e963c6b73 23,109,215-221
+packages/views/ant-dingtalk/agent-tab.tsx
+  h_dd9f7e963c6b73 94
+packages/views/ant-dingtalk/settings-tab.test.tsx
+  h_dd9f7e963c6b73 5,10-26,41-43,60-72
+packages/views/ant-dingtalk/settings-tab.tsx
+  h_dd9f7e963c6b73 3-5,16,19-23,27-40
+packages/views/locales/en/settings.json
+  h_dd9f7e963c6b73 2216-2226
+packages/views/locales/zh-Hans/settings.json
+  h_dd9f7e963c6b73 2201-2211
+packages/views/settings/components/global-admins-tab.test.tsx
+  h_dd9f7e963c6b73 25-26
+packages/views/settings/components/global-admins-tab.tsx
+  h_dd9f7e963c6b73 51,444
+packages/views/settings/components/official-dingtalk-rollout-section.test.tsx
+  h_dd9f7e963c6b73 1-90
+packages/views/settings/components/official-dingtalk-rollout-section.tsx
+  h_dd9f7e963c6b73 1-74
+server/cmd/server/router.go
+  h_dd9f7e963c6b73 1100-1110,1117,1145-1146,2022-2023
+server/internal/antdingtalk/official.go
+  h_dd9f7e963c6b73 36-39,66-72,139-141
+server/internal/antdingtalk/stream_owner.go
+  h_dd9f7e963c6b73 17-23,86-95
+server/internal/antdingtalk/stream_owner_test.go
+  h_dd9f7e963c6b73 104-120
+server/internal/handler/ant_dingtalk_group_setup_test.go
+  h_dd9f7e963c6b73 29-30
+server/internal/handler/ant_dingtalk_official.go
+  h_dd9f7e963c6b73 7,9,17-18,24-146,157,161,168-171,218-221
+server/internal/handler/ant_dingtalk_official_rollout_test.go
+  h_dd9f7e963c6b73 1-66
+server/internal/handler/dingtalk.go
+  h_dd9f7e963c6b73 162-165,230-233
+server/internal/handler/dingtalk_issue_notification.go
+  h_dd9f7e963c6b73 43,51-65,74-77,79,88-92,96-99,101-102,115-119,149-153,170,192-194
+server/internal/handler/dingtalk_notification_channel.go
+  h_dd9f7e963c6b73 151-155,158-160,334-336,512-514,542-544
+server/internal/handler/dingtalk_project_notification.go
+  h_dd9f7e963c6b73 138-139,142-145,166,169-172,185-187,227-229
+server/internal/handler/handler.go
+  h_dd9f7e963c6b73 438-441
+server/pkg/db/generated/dingtalk_notification_channel.sql.go
+  h_dd9f7e963c6b73 568-591
+server/pkg/db/generated/platform_secret.sql.go
+  h_dd9f7e963c6b73 43-62
+server/pkg/db/queries/dingtalk_notification_channel.sql
+  h_dd9f7e963c6b73 22-32
+server/pkg/db/queries/platform_secret.sql
+  h_dd9f7e963c6b73 6-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1b748acaaf4f8738e800a6c126b6aecaf1671b15",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
