@@ -1,0 +1,21 @@
+apps/mobile/README.md
+  s_83cd4bbb7bb394::t_0f838d6f92b62d 18
+docs/android-first-apk-review.md
+  s_83cd4bbb7bb394::t_0f838d6f92b62d 3,8-10,14-15,28,32-42,46-47,54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1e8692b2b6883197d2f46f71851105ebb1de2c13",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
