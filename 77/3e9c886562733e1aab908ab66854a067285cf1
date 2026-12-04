@@ -1,0 +1,28 @@
+apps/web/app/[workspaceSlug]/(dashboard)/layout.test.tsx
+  h_33a1bf155b9880 5-6,8-11,14,16-17,23,26-27,29,31-33
+apps/web/app/[workspaceSlug]/(dashboard)/layout.tsx
+  h_33a1bf155b9880 6
+packages/views/layout/app-rail.test.tsx
+  h_33a1bf155b9880 170
+packages/views/layout/app-rail.tsx
+  h_33a1bf155b9880 482
+packages/views/layout/bottom-bar.tsx
+  h_33a1bf155b9880 77
+packages/views/layout/compact-nav-sheet.tsx
+  h_33a1bf155b9880 3,23,55
+packages/views/layout/dashboard-layout.tsx
+  h_33a1bf155b9880 71-72,83
+packages/views/layout/global-actions.test.tsx
+  h_33a1bf155b9880 58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "773e9c886562733e1aab908ab66854a067285cf1",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
