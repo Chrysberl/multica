@@ -1,0 +1,31 @@
+apps/mobile/components/chat/chat-keyboard-viewport.android.tsx
+  s_83cd4bbb7bb394::t_fd00062981eb76 1-30
+apps/mobile/lib/android-chat-keyboard.test.ts
+  s_83cd4bbb7bb394::t_53c85ce24c5ff8 1-40
+apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
+  s_83cd4bbb7bb394::t_fd00062981eb76 85,529,562
+apps/mobile/components/chat/chat-keyboard-viewport.tsx
+  s_83cd4bbb7bb394::t_fd00062981eb76 1-10
+apps/mobile/lib/android-chat-keyboard.ts
+  s_83cd4bbb7bb394::t_fd00062981eb76 1-40
+apps/docs/content/docs/mobile-app.mdx
+  s_83cd4bbb7bb394::t_fd00062981eb76 79-80
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_83cd4bbb7bb394::t_fd00062981eb76 77-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "13e699bf152ac6c74a170895b202f6ceee8e53d7",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
