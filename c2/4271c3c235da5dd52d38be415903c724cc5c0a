@@ -1,0 +1,16 @@
+conf/docker/scripts/admin/bin/start.sh
+  h_47ba07107010da 122-123,138-139,212-219
+scripts/dev-db-pool-deploy-config.test.sh
+  h_47ba07107010da 1-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c24271c3c235da5dd52d38be415903c724cc5c0a",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

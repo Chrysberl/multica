@@ -1,0 +1,22 @@
+server/internal/handler/dingtalk_link_preview.go
+  h_dd9f7e963c6b73 36-70,86-88,92,95,98-100,106-162,260,264,268,278,281,359-360,367-372,384-543,581,583
+server/internal/handler/dingtalk_link_preview_test.go
+  h_dd9f7e963c6b73 29-61,157,161,164-187
+server/migrations/ant_20261202_006_dingtalk_link_preview_card_templates.up.sql
+  h_dd9f7e963c6b73 12-13
+server/migrations/ant_20261203_001_dingtalk_link_preview_resource_card_template.down.sql
+  h_dd9f7e963c6b73 1-2
+server/migrations/ant_20261203_001_dingtalk_link_preview_resource_card_template.up.sql
+  h_dd9f7e963c6b73 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "082e3ddec633e4253191564c0ef4e3b8f0682289",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
