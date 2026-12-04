@@ -1,0 +1,16 @@
+server/cmd/migrate/dev_bootstrap.go
+  h_33a1bf155b9880 419-423
+server/cmd/migrate/dev_bootstrap_test.go
+  h_33a1bf155b9880 267-363
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b69f31e482cbe692c7ab3223be74eaa4e5532493",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
