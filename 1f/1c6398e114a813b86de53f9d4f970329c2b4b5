@@ -1,0 +1,32 @@
+apps/mobile/app/(app)/[workspace]/(tabs)/_layout.tsx
+  s_83cd4bbb7bb394::t_7f902c7b486de1 25,86-89,99-102,114-117,127-130
+apps/mobile/components/nav/more-tab-dropdown.tsx
+  s_83cd4bbb7bb394::t_7f902c7b486de1 26,39,71-72,163,224,284
+apps/mobile/components/nav/navigation-icon.tsx
+  s_83cd4bbb7bb394::t_7f902c7b486de1 1-2,4-23,25-27,29-31
+  s_83cd4bbb7bb394::t_46f6109521919c 3,24,28
+apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
+  s_83cd4bbb7bb394::t_30b9b394f02d6d 33,99-103,536-539,573
+apps/mobile/app/(app)/[workspace]/switch-workspace.tsx
+  s_83cd4bbb7bb394::t_30b9b394f02d6d 28,137
+apps/docs/content/docs/mobile-app.mdx
+  s_83cd4bbb7bb394::t_1084e83cfa1a78 17-20
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_83cd4bbb7bb394::t_1fc074173f736f 17-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1f1c6398e114a813b86de53f9d4f970329c2b4b5",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
