@@ -1,0 +1,23 @@
+apps/mobile/patches/react-native-shiki-engine@0.3.12.patch
+  s_83cd4bbb7bb394::t_ea454ab98d23a3 1-12
+package.json
+  s_83cd4bbb7bb394::t_ea454ab98d23a3 64-65
+pnpm-lock.yaml
+  s_83cd4bbb7bb394::t_ebbccfad665154 142-144,526,23141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ca00b44c57c764c918fe3b88a9a9b0ac1635b7c8",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
