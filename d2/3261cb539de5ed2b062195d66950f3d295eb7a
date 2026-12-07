@@ -1,0 +1,21 @@
+apps/desktop/scripts/package-antcli.mjs
+  s_c469700d300d04::t_b596988f492947 6
+apps/mobile/scripts/partner-ipa.sh
+  s_c469700d300d04::t_b596988f492947 10-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d23261cb539de5ed2b062195d66950f3d295eb7a",
+  "prompts": {},
+  "sessions": {
+    "s_c469700d300d04": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ef0-4c27-75a0-98af-bb4af9a1b965",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
