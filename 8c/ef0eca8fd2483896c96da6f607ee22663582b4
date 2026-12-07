@@ -1,0 +1,37 @@
+apps/mobile/vitest.config.ts
+  s_a643084374cc80::t_ca93956330690a 36
+apps/docs/content/docs/chat.mdx
+  s_a643084374cc80::t_2e2d3dca1abfde 14
+apps/docs/content/docs/chat.zh.mdx
+  s_a643084374cc80::t_2e2d3dca1abfde 14
+apps/mobile/locales/zh-Hans/chat.json
+  s_a643084374cc80::t_8170be0b5f01c6 11
+apps/mobile/components/chat/chat-session-actions.tsx
+  s_a643084374cc80::t_8170be0b5f01c6 2,5,7,11-13,15,30,46-56
+apps/mobile/components/chat/chat-session-actions.test.ts
+  s_a643084374cc80::t_ca93956330690a 1-63
+apps/mobile/locales/en/chat.json
+  s_a643084374cc80::t_8170be0b5f01c6 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8cef0eca8fd2483896c96da6f607ee22663582b4",
+  "prompts": {},
+  "sessions": {
+    "s_a643084374cc80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f39-e189-7353-916e-1301656a3b4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2e2d3dca1abfde": 7,
+    "t_8170be0b5f01c6": 7,
+    "t_c652dba4a9d93a": 8,
+    "t_ca93956330690a": 7
+  }
+}

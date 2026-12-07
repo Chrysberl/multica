@@ -1,0 +1,19 @@
+server/internal/service/workflow_v2_reconcile.go
+  s_0e3fb1dad7cbda::t_012061afafe32d 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d095315d5142642c56293f60d1549dee49211568",
+  "prompts": {},
+  "sessions": {
+    "s_0e3fb1dad7cbda": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a22b8e-5b96-77e4-acc0-814f3acf4e3a",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

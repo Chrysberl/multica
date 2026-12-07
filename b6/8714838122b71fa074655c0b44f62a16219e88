@@ -1,0 +1,29 @@
+apps/docs/content/docs/dima-integration.mdx
+  s_2d1ad9e8015d36::t_0e74eaaba0c83c 13
+apps/docs/content/docs/dima-integration.zh.mdx
+  s_2d1ad9e8015d36::t_0e74eaaba0c83c 13
+packages/views/locales/zh-Hans/settings.json
+  s_2d1ad9e8015d36::t_0e74eaaba0c83c 33
+packages/views/settings/components/dima-sync-section.test.tsx
+  s_2d1ad9e8015d36::t_21ba935de55797 158-193
+packages/views/locales/en/settings.json
+  s_2d1ad9e8015d36::t_0e74eaaba0c83c 33
+packages/views/settings/components/dima-sync-section.tsx
+  s_2d1ad9e8015d36::t_0e74eaaba0c83c 48-51,81,111,142,219-223,229
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b68714838122b71fa074655c0b44f62a16219e88",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

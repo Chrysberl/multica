@@ -1,0 +1,21 @@
+server/internal/service/workflow_v2_agent_retry_budget_test.go
+  s_e44da4768eb093::t_ba03a9a9771d6d 359-405
+server/internal/service/workflow_v2_manual_retry.go
+  s_e44da4768eb093::t_a3296bb08b011a 288-297,462-468
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "588504bc94e128dd658a9f9f4d4d3fe4081dd902",
+  "prompts": {},
+  "sessions": {
+    "s_e44da4768eb093": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a24f0f-782c-7374-94de-fbd4f311d217",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

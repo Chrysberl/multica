@@ -1,0 +1,41 @@
+apps/mobile/lib/use-mobile-action-sheet.test.ts
+  s_83cd4bbb7bb394::t_7ce2a598e55117 1-32
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_83cd4bbb7bb394::t_7ce2a598e55117 17-18
+apps/docs/content/docs/mobile-app.mdx
+  s_83cd4bbb7bb394::t_7ce2a598e55117 17-18
+apps/mobile/app/(app)/[workspace]/(tabs)/inbox.tsx
+  s_83cd4bbb7bb394::t_0ef0f324c2bcaa 1,38,83
+apps/mobile/app/(app)/[workspace]/issue/[id].tsx
+  s_83cd4bbb7bb394::t_4a9b74395c26bd 13,52,144,172
+apps/mobile/app/(app)/[workspace]/more/settings/profile.tsx
+  s_83cd4bbb7bb394::t_07101d5c705e36 13,47,82
+apps/mobile/app/(app)/[workspace]/project/[id].tsx
+  s_83cd4bbb7bb394::t_e6ffa82a9c8539 16,50,110
+apps/mobile/app/_layout.tsx
+  s_83cd4bbb7bb394::t_9bf1ed7fabdd0b 9,94-102
+apps/mobile/components/chat/message-long-press.tsx
+  s_83cd4bbb7bb394::t_e09d3ad9daf326 18,20,30,60,82
+apps/mobile/components/issue/comment-context-menu.tsx
+  s_83cd4bbb7bb394::t_3367ba01549d90 8,10,38,103,139,201,219,227,237
+apps/mobile/package.json
+  s_83cd4bbb7bb394::t_0c0eed54a5759b 26
+pnpm-lock.yaml
+  s_83cd4bbb7bb394::t_8143f3d34b33f0 368-370,2477-2481,5662-5666,13778-13785,16805-16809
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c68829bd77dd72bbe0ecd05a108d55621072dba6",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
