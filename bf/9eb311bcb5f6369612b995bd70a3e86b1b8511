@@ -1,0 +1,21 @@
+server/internal/handler/workflow_comment_mutation_test.go
+  s_e44da4768eb093::t_dc88e7e588b515 26,124
+server/internal/handler/workflow_leader_agent_reply_db_test.go
+  s_e44da4768eb093::t_be88d77ae9261b 34-53,73,75,90,154,156,165,195,197,209,281,283,303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bf9eb311bcb5f6369612b995bd70a3e86b1b8511",
+  "prompts": {},
+  "sessions": {
+    "s_e44da4768eb093": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a24f0f-782c-7374-94de-fbd4f311d217",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}
