@@ -1,0 +1,251 @@
+.aci/harness/pipeline.md
+  s_8ac7eb2ac01ed0::t_341da23e427259 42
+apps/desktop/src/renderer/src/components/desktop-layout.test.tsx
+  s_8ac7eb2ac01ed0::t_8d78a58374c747 74-76
+apps/desktop/src/renderer/src/components/desktop-layout.tsx
+  s_8ac7eb2ac01ed0::t_6c4d0adebf864b 23,143,318-320
+apps/desktop/src/renderer/src/components/desktop-layout.workspace-gate.test.tsx
+  s_8ac7eb2ac01ed0::t_f1daecb9878470 87-89,195-199
+apps/desktop/src/renderer/src/components/issue-window.tsx
+  s_8ac7eb2ac01ed0::t_78027dfc76f295 16,74
+apps/docs/content/docs/environment-variables.mdx
+  s_8ac7eb2ac01ed0::t_1d775d9b4a25d9 298,312-320
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_8ac7eb2ac01ed0::t_86feca0c17f01d 298,312-320
+apps/docs/content/docs/issues.mdx
+  s_8ac7eb2ac01ed0::t_2529a15b87fea3 370-373
+apps/docs/content/docs/issues.zh.mdx
+  s_8ac7eb2ac01ed0::t_33170bf5889c64 336-339
+apps/docs/content/docs/members-roles.mdx
+  s_8ac7eb2ac01ed0::t_b548caeb14d4dc 58-59
+apps/docs/content/docs/members-roles.zh.mdx
+  s_8ac7eb2ac01ed0::t_355c80c51681b9 58-59
+apps/docs/content/docs/skills.mdx
+  s_8ac7eb2ac01ed0::t_83f9957237b2dd 161
+apps/docs/content/docs/skills.zh.mdx
+  s_8ac7eb2ac01ed0::t_138d2b65f9d045 159
+apps/docs/content/docs/workspaces.mdx
+  s_8ac7eb2ac01ed0::t_26c33a3f066fe5 121-122,129
+apps/docs/content/docs/workspaces.zh.mdx
+  s_8ac7eb2ac01ed0::t_088823ef1310bd 122-123,130
+apps/web/app/(auth)/login/page.tsx
+  s_8ac7eb2ac01ed0::t_5fd05e7b48de7b 33,193-205
+apps/web/app/[workspaceSlug]/(dashboard)/layout.test.tsx
+  s_8ac7eb2ac01ed0::t_1e0ceec81a37f7 8-22,24-26,46-50
+apps/web/app/[workspaceSlug]/(dashboard)/layout.tsx
+  s_8ac7eb2ac01ed0::t_e480dfeefd853f 4,22
+apps/web/app/[workspaceSlug]/layout.test.tsx
+  s_8ac7eb2ac01ed0::t_74e4937598c1ec 88-90,187-195
+apps/web/app/[workspaceSlug]/layout.tsx
+  s_8ac7eb2ac01ed0::t_e311c565099303 15,96
+apps/web/features/auth/ant-dev-auto-login.test.tsx
+  s_8ac7eb2ac01ed0::t_a8253e4b90a51d 2-3,6-9,12-18,21-23,25,27,29-35,39,42-47,50-54,57-65,67-68,71-78,81-85,87-100,102-103,106-107,110-116,118-131,133-138,141-142,144-146,148-156,158-166,168-169,172-175,177-179,181-189,191-192,195-197
+apps/web/features/auth/ant-dev-auto-login.ts
+  s_8ac7eb2ac01ed0::t_fac8bbb6b4aa7f 1-90
+apps/web/platform/board-scroll.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_c4b9b406cd4108 1-62
+apps/web/platform/scroll-restoration.tsx
+  s_8ac7eb2ac01ed0::t_6b6f4786f25a60 100-102
+conf/docker/scripts/admin/bin/start.sh
+  s_8ac7eb2ac01ed0::t_fbadb89ab508ab 120,302
+docs/antmultica-internal-features.md
+  s_8ac7eb2ac01ed0::t_22354e5fd45480 23-24,31,37-38
+docs/references/default-runtime-source-map.md
+  s_8ac7eb2ac01ed0::t_5cc5e998057ef7 19
+docs/references/multica-platform/issues-source-map.md
+  s_8ac7eb2ac01ed0::t_fac39080d3d24d 26
+docs/ui-design-contract.md
+  s_8ac7eb2ac01ed0::t_652bba065a840e 169
+packages/core/attachments/deliverables.ts
+  s_8ac7eb2ac01ed0::t_97e7a5a98d957b 166
+packages/views/agents/components/agents-page.test.tsx
+  s_8ac7eb2ac01ed0::t_b4149fbea4dd8b 421,429
+packages/views/ant-dingtalk/official-groups.tsx
+  s_8ac7eb2ac01ed0::t_11490a444fa738 68
+packages/views/ant-dingtalk/settings-tab.tsx
+  s_8ac7eb2ac01ed0::t_d0625c3ebd7edd 12,18-20,30-32,39,43
+packages/views/ant-integrations/ant-dima-visible.ts
+  s_8ac7eb2ac01ed0::t_e83149a26caa9d 1-3
+packages/views/ant-integrations/integrations-tab.tsx
+  s_8ac7eb2ac01ed0::t_bdd2346f5c1842 22,53
+packages/views/autopilots/components/ant-json-filter-section.tsx
+  s_8ac7eb2ac01ed0::t_67fe50fd6c3e55 47-91
+packages/views/autopilots/components/autopilot-detail-page.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_68a8c9f05fb6a7 6,42-47,51-58,62,125-172
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_8ac7eb2ac01ed0::t_8cc3bcca6d1ea1 613,1249-1251,1487,1497
+packages/views/autopilots/components/autopilot-dialog.project.test.tsx
+  s_8ac7eb2ac01ed0::t_a44a0efcf666c8 271-272
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_8ac7eb2ac01ed0::t_ade7af76d097ad 552-561,1580
+packages/views/autopilots/components/webhook-event-filter-section.tsx
+  s_8ac7eb2ac01ed0::t_6f56e61428ddf8 18,20,354-360,364,368,393
+packages/views/autopilots/components/webhook-event-filter-summary.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_c3e075c42022b9 1-54
+packages/views/chat/components/chat-thread-list.internal.test.tsx
+  s_8ac7eb2ac01ed0::t_a003bb4822e288 121-129
+packages/views/chat/components/chat-thread-list.tsx
+  s_8ac7eb2ac01ed0::t_28a46e219b6898 2,580
+packages/views/chat/components/native-channel.tsx
+  s_8ac7eb2ac01ed0::t_b9756ae7a23fc5 3,161
+packages/views/common/ant-unread-colors.ts
+  s_8ac7eb2ac01ed0::t_0d46abd8920149 1
+packages/views/i18n/docs-url.test.ts
+  s_8ac7eb2ac01ed0::t_0c98a24f5b61ee 22-37
+packages/views/issues/components/ant-board-landing.ts
+  s_8ac7eb2ac01ed0::t_f00d1142f80167 1-51
+packages/views/issues/components/ant-issue-scroll-buttons.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_3539bdca0aed3d 1-50
+packages/views/issues/components/ant-issue-scroll-buttons.tsx
+  s_8ac7eb2ac01ed0::t_0962f215b72859 1-5,7,10-11,15-17,24,29-31,33,35-45,47-48
+packages/views/issues/components/board-landing.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_4939fe94827a4f 1-85
+packages/views/issues/components/board-view.tsx
+  s_8ac7eb2ac01ed0::t_43e3061a9b85a4 64,267,278,594
+packages/views/issues/components/issue-detail.internal.test.tsx
+  s_8ac7eb2ac01ed0::t_3af5e5052b7958 983-992,998-1000,1002,1005-1010,1028,4635-4651,4659,4666,4681,4685,4689
+packages/views/issues/components/issue-detail.tsx
+  s_8ac7eb2ac01ed0::t_12d47b0908dfeb 98,3113,4918,4926-4938,5932-5933,5940,5942
+packages/views/issues/surface/issue-surface.tsx
+  s_8ac7eb2ac01ed0::t_f05928a2991306 405
+packages/views/layout/announcement-html.test.tsx
+  s_8ac7eb2ac01ed0::t_db3a2abea536b0 15-16,29-30,33-34
+packages/views/layout/announcement-html.tsx
+  s_8ac7eb2ac01ed0::t_17cb724edde03a 5,9,12,15-18,23,26-27,35-39,49
+packages/views/layout/ant-shell-navigation.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_22f47f105f460f 2-3,7-23,26-29,32-35,38-39,42-48
+packages/views/layout/ant-shell-navigation.tsx
+  s_8ac7eb2ac01ed0::t_fa224e92869659 3,9-12
+packages/views/layout/ant-shell-prefetch.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_362e1b9cec4544 78-79
+packages/views/layout/ant-shell-runtime.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_c1049f43e2021a 2,22-23,27,33-37,40-42
+packages/views/layout/app-rail.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_b15061750d8280 1,3,6-7,20-47,55-56,96-129
+packages/views/layout/app-rail.tsx
+  s_8ac7eb2ac01ed0::t_e0d2693f7b87d2 3,73,117-118,172,468-470,477
+packages/views/layout/global-actions.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_d7375883811ade 1-62
+packages/views/layout/global-actions.tsx
+  s_8ac7eb2ac01ed0::t_24f98bb4af7a7d 4,57
+packages/views/layout/help-launcher.test.tsx
+  s_8ac7eb2ac01ed0::t_a00991fd54faac 1-2,4-9,11-12,15,19-36,38-44
+packages/views/layout/help-launcher.tsx
+  s_8ac7eb2ac01ed0::t_02fccf3a1eda4e 96
+packages/views/layout/loading-logo.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_e0f845ea610b38 1-35
+packages/views/layout/loading-logo.tsx
+  s_8ac7eb2ac01ed0::t_5b7286a89f105d 5,9
+packages/views/layout/panels/autopilots-panel.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_92225c87f570af 10,14,53-76
+packages/views/layout/panels/autopilots-panel.tsx
+  s_8ac7eb2ac01ed0::t_cdca8f234dc526 65
+packages/views/layout/platform-announcement.test.tsx
+  s_8ac7eb2ac01ed0::t_0a3d37a591c01d 1,40-41,84-110
+packages/views/layout/platform-announcement.tsx
+  s_8ac7eb2ac01ed0::t_23e0d152bfa861 51,58-67,70-79,84-89,94-104
+packages/views/locales/en/autopilots.json
+  s_8ac7eb2ac01ed0::t_c1b8d27fa6e7f6 1065-1067
+packages/views/locales/en/layout.json
+  s_8ac7eb2ac01ed0::t_ed64a68997dd1b 43-44
+packages/views/locales/en/skills.json
+  s_8ac7eb2ac01ed0::t_cf68c8fcd7859a 642-645
+packages/views/locales/zh-Hans/autopilots.json
+  s_8ac7eb2ac01ed0::t_5a14285a8c79bc 1059-1061
+packages/views/locales/zh-Hans/layout.json
+  s_8ac7eb2ac01ed0::t_32b2a73455f4b9 135
+packages/views/locales/zh-Hans/settings.json
+  s_8ac7eb2ac01ed0::t_8884f606bb3f6d 886,899
+packages/views/locales/zh-Hans/skills.json
+  s_8ac7eb2ac01ed0::t_a12db3b51f52b7 614-617
+packages/views/platform/scroll-restoration.tsx
+  s_8ac7eb2ac01ed0::t_6ad2afc838c562 66
+packages/views/runtimes/components/connect-remote-dialog.internal.test.tsx
+  s_8ac7eb2ac01ed0::t_7fd9e1bb9a01d0 196-246
+packages/views/runtimes/components/connect-remote-dialog.tsx
+  s_8ac7eb2ac01ed0::t_c6e54c367912f5 306-307,310
+packages/views/settings/components/announcement-settings-section.tsx
+  s_8ac7eb2ac01ed0::t_a64e69cbe0b7f0 52
+packages/views/settings/components/ant-settings-search.ts
+  s_8ac7eb2ac01ed0::t_0920930b729e5f 1,3-6,8-9,11,13,15-35
+packages/views/settings/components/labs-tab.tsx
+  s_8ac7eb2ac01ed0::t_12f799f545ce52 84,93,99,108,117,131,145
+packages/views/settings/components/members-tab.internal.test.tsx
+  s_8ac7eb2ac01ed0::t_f55d7014740aed 164-173,196-216
+packages/views/settings/components/members-tab.tsx
+  s_8ac7eb2ac01ed0::t_f7208dc3b1be96 1415-1417,1423-1435,1437-1459,1462-1505
+packages/views/settings/components/model-pricing-settings-section.tsx
+  s_8ac7eb2ac01ed0::t_f836aced52c29b 15
+packages/views/settings/components/settings-page.tsx
+  s_8ac7eb2ac01ed0::t_2d4398d55c37f7 362
+packages/views/settings/components/settings-search.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_9e49dd3fa06d77 1-143
+packages/views/settings/components/use-settings-search-index.ts
+  s_8ac7eb2ac01ed0::t_d5ac5115854e85 10,42-43,47,58,401
+packages/views/skills/components/ant-skill-create-menu.tsx
+  s_8ac7eb2ac01ed0::t_0359b188387b02 3,5-21,23-34,36-39,41,43-98,100,102-108,111-133,135-136,138-147,150-151
+packages/views/skills/components/create-skill-dialog.internal.test.tsx
+  s_8ac7eb2ac01ed0::t_5ff5a84f89dfb4 3,5-6,122-138,166,191-240,255,275-278
+packages/views/skills/components/create-skill-dialog.tsx
+  s_8ac7eb2ac01ed0::t_ff223b6459d07b 137,145-146,156
+packages/views/skills/components/skills-intro.tsx
+  s_8ac7eb2ac01ed0::t_1eaecf7509f3fb 19,35,38,41-46,63-76,84-90
+packages/views/skills/components/skills-page.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_5b8dde9b5f414c 1-4,6,8-11,13-18,22-56,60,63-67,70-74,77-78,81-167,171-187,189-196,198-212,214-231,234,236,238-245,247-248,250-254,257-335,338,340-341,343-347,349-371,374,376,378-403,405-410
+packages/views/skills/components/skills-page.test.tsx
+  s_8ac7eb2ac01ed0::t_8b389cc08e5846 188-198
+packages/views/skills/components/skills-page.tsx
+  s_8ac7eb2ac01ed0::t_43382646b4db25 7,54,103,583,651
+packages/views/workflows/components/workflow-canvas.test.tsx
+  s_8ac7eb2ac01ed0::t_950ebd41745253 69,77,79
+packages/views/workflows/components/workflow-dag-board.test.tsx
+  s_8ac7eb2ac01ed0::t_59c0ef257a74cb 394,476
+packages/views/workflows/components/workflow-step-error-tooltip.test.tsx
+  s_8ac7eb2ac01ed0::t_fe42a255f10b5e 24
+packages/views/workflows/components/workflow-step-retry.test.tsx
+  s_8ac7eb2ac01ed0::t_38778a28be6f49 168
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_8ac7eb2ac01ed0::t_468f00d0e787cc 467-468,497,533,687-688,693-694,843
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  s_8ac7eb2ac01ed0::t_6dd85ab28e849a 304,326,746-747
+packages/views/workflows/project-workflow-sheet.test.tsx
+  s_8ac7eb2ac01ed0::t_98f84a8174a361 61,63,72,81
+scripts/check-docs-contract.mjs
+  s_8ac7eb2ac01ed0::t_881d07b97980d8 10-11
+scripts/check-docs-contract.test.mjs
+  s_8ac7eb2ac01ed0::t_62f026b92bb16b 13-15,33
+scripts/project-workflows-deploy-config.test.sh
+  s_8ac7eb2ac01ed0::t_3879749569a31b 32-33
+server/cmd/migrate/dev_bootstrap.go
+  s_8ac7eb2ac01ed0::t_42955ba586324d 193,290-302,316-354
+server/cmd/migrate/dev_bootstrap_test.go
+  s_8ac7eb2ac01ed0::t_fb32dc389facad 5,13,366-412
+server/cmd/multica/cmd_autopilot.go
+  s_8ac7eb2ac01ed0::t_e05bcede3d93c5 481
+server/cmd/multica/cmd_autopilot_script_ant_test.go
+  s_8ac7eb2ac01ed0::t_76619fd439481b 1-35
+server/internal/devseed/workspace_seed.go
+  s_8ac7eb2ac01ed0::t_6341021ec1f4de 1-853
+server/internal/devseed/workspace_seed_test.go
+  s_8ac7eb2ac01ed0::t_9ac556be7108f1 1-598
+server/internal/handler/autopilot.go
+  s_8ac7eb2ac01ed0::t_0ecf661dada402 1013,1368,1370
+server/internal/handler/autopilot_script_ant_test.go
+  s_8ac7eb2ac01ed0::t_ea4b990264aae7 1-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "646c17844968c24a18340a1d57f4f1b52ed08ae2",
+  "prompts": {},
+  "sessions": {
+    "s_8ac7eb2ac01ed0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa7-c698-7472-9319-b01ce5479ecb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
