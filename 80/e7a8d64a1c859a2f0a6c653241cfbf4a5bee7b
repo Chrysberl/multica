@@ -1,0 +1,123 @@
+apps/docs/content/docs/agent-memory.mdx
+  s_8ac7eb2ac01ed0::t_b91e5a4e60423e 173,220,228,232,234,236-238,248,254
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_8ac7eb2ac01ed0::t_e2a2592a11b339 173,218,228,232,234,236-238,248,256
+apps/docs/content/docs/agents.mdx
+  s_8ac7eb2ac01ed0::t_af911d9f59d20c 20,26-27
+apps/docs/content/docs/agents.zh.mdx
+  s_8ac7eb2ac01ed0::t_9dbc471b6ea8f0 20,36-37
+apps/docs/content/docs/skills.mdx
+  s_8ac7eb2ac01ed0::t_19b9d699e8348a 11-14,27-29,194-195
+apps/docs/content/docs/skills.zh.mdx
+  s_8ac7eb2ac01ed0::t_cc9ab994fee028 11-14,27-29,192-193
+packages/views/agents/components/agent-advanced-settings.tsx
+  s_66c9d815a55e4c::t_11af9f36fd6eca 43-49,53,67,101,208-211,239,388-390
+packages/views/agents/components/agent-detail-page.internal.test.tsx
+  s_60958d97f2f9da::t_d3751169216425 57,272,275-276
+packages/views/agents/components/agent-detail-page.tsx
+  s_8ac7eb2ac01ed0::t_bb841ccdb4d436 92,491,735-742,747-755,757-768
+packages/views/agents/components/ant-agent-memory-settings.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_52122c07054e38 1-168
+packages/views/agents/components/ant-agent-memory-settings.tsx
+  s_66c9d815a55e4c::t_0b4e32d3bcfd9f 1-50
+packages/views/agents/components/tabs/memory-tab.test.tsx
+  s_66c9d815a55e4c::t_9a83c7a3ee01cf 92,99,335-353
+packages/views/agents/components/tabs/memory-tab.tsx
+  s_66c9d815a55e4c::t_f1b83490f425c3 81,86,125-139,162-167,305,314
+packages/views/layout/ant_market_icon.tsx
+  s_8ac7eb2ac01ed0::t_200997526ffad2 1-9
+packages/views/layout/ant_market_navigation.test.tsx
+  s_8ac7eb2ac01ed0::t_d08b107e38eab5 1-31
+packages/views/layout/ant_market_navigation.tsx
+  s_8ac7eb2ac01ed0::t_dcf448a239d844 1-28
+packages/views/layout/ant_market_routes.ts
+  s_8ac7eb2ac01ed0::t_cc3347a66655fe 1-11
+packages/views/layout/ant_market_shell.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_47cfee78d61f3e 1-66
+packages/views/layout/app-rail.ant.test.tsx
+  s_66c9d815a55e4c::t_73e0e9ead93c3d 1-3,6-15,21-26,33-62
+packages/views/layout/app-rail.tsx
+  s_8ac7eb2ac01ed0::t_7bd29cbd90b0d6 69,513
+packages/views/layout/app-shell-context.tsx
+  s_8ac7eb2ac01ed0::t_844ab86786325d 4-5
+packages/views/layout/breadcrumb-header.tsx
+  s_66c9d815a55e4c::t_bf49dfc6b1dbc5 52-53
+packages/views/locales/ant_market_types.ts
+  s_66c9d815a55e4c::t_593b542e4e2a43 1-7
+packages/views/locales/en.ts
+  s_66c9d815a55e4c::t_7bdbeff9150019 4,38
+packages/views/locales/en/agents.json
+  s_8ac7eb2ac01ed0::t_8c5981f6b6d63c 371
+packages/views/locales/en/ant_market.json
+  s_8ac7eb2ac01ed0::t_4694577d7859aa 1-5
+packages/views/locales/en/skills.json
+  s_8ac7eb2ac01ed0::t_ff9ae83529c71c 359
+packages/views/locales/zh-Hans.ts
+  s_66c9d815a55e4c::t_059c0b4ece2946 4,38
+packages/views/locales/zh-Hans/agents.json
+  s_8ac7eb2ac01ed0::t_3c8ae0073083e6 361
+packages/views/locales/zh-Hans/ant_market.json
+  s_8ac7eb2ac01ed0::t_d3a16dd3c907f5 1-5
+packages/views/locales/zh-Hans/skills.json
+  s_8ac7eb2ac01ed0::t_f4216137c1430e 340
+packages/views/market/ant_market_header.test.tsx
+  s_66c9d815a55e4c::t_d5d12786f3db68 1-64
+packages/views/market/ant_market_header.tsx
+  s_8ac7eb2ac01ed0::t_ebc27ccab5d4dc 1-55
+packages/views/market/market-detail-page.render.test.tsx
+  s_66c9d815a55e4c::t_d32945868ef319 329,338,540,734-735,737
+packages/views/market/market-detail-page.tsx
+  s_66c9d815a55e4c::t_a419a7e3ecc647 112
+packages/views/market/market-page.render.test.tsx
+  s_66c9d815a55e4c::t_5117186174720f 57,388
+packages/views/market/market-page.tsx
+  s_66c9d815a55e4c::t_65221d1df4bcbd 7,30-31,318
+packages/views/market/market-squad-agent-page.tsx
+  s_66c9d815a55e4c::t_ff51e2b579e9ce 10
+packages/views/skills/components/ant_skill_avatar.test.tsx
+  s_8ac7eb2ac01ed0::t_f226c748dd4fa5 1-59
+packages/views/skills/components/ant_skill_avatar_editor.ant.test.tsx
+  s_8ac7eb2ac01ed0::t_4af91909556f6f 1-97
+packages/views/skills/components/ant_skill_avatar_editor.tsx
+  s_8ac7eb2ac01ed0::t_a3c44b369adf39 1-91
+packages/views/skills/components/skill-avatar.tsx
+  s_8ac7eb2ac01ed0::t_3df749f4c6cbd2 10,17,34-43
+packages/views/skills/components/skill-detail-page.internal.test.tsx
+  s_8ac7eb2ac01ed0::t_b4c080ec6162a0 4,176,178,183,185-186,202-230,540
+packages/views/skills/components/skill-detail-page.tsx
+  s_8ac7eb2ac01ed0::t_25d2b14623de3f 3,24,551,982-1006
+packages/views/skills/components/skill-list-actions.tsx
+  s_66c9d815a55e4c::t_07203992abbe5a 147,150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "80e7a8d64a1c859a2f0a6c653241cfbf4a5bee7b",
+  "prompts": {},
+  "sessions": {
+    "s_60958d97f2f9da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24ddc-f25b-7e53-8b67-98dbcd21c01a",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_8ac7eb2ac01ed0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa7-c698-7472-9319-b01ce5479ecb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
