@@ -1,0 +1,25 @@
+server/internal/cli/workflow_refusal.go
+  s_8ad6fe5de7b502::t_38673aa52cc0dd 1-54
+server/internal/cli/workflow_refusal_test.go
+  s_8ad6fe5de7b502::t_28ceb7c37e2a99 1-106
+server/internal/handler/comment.go
+  s_8ad6fe5de7b502::t_a394195e67dffa 2247
+server/internal/handler/workflow_leader_agent_reply.go
+  s_8ad6fe5de7b502::t_16a07f93a53940 1-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2e0b434f7ab42afce4a7f43027ed5d4ac451e518",
+  "prompts": {},
+  "sessions": {
+    "s_8ad6fe5de7b502": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2406b-9fe2-70c4-82dd-602662d0db79",
+        "model": "glm-5.4"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}
