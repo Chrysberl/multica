@@ -1,0 +1,22 @@
+packages/views/issues/components/issue-detail.test.tsx
+  s_bba2a0a128bd77::t_9fbe47087e3835 553-554,802,824-825,982,1267,1647,1654-1655,1865,1869,1963,2006,2021,2141-2142,2145,2251-2253,2975,2978,2982-2987,3038,3205-3206,3286,3600,3637,4705
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a97f23c205535c55ddd0fae217e09d546472e11f",
+  "prompts": {},
+  "sessions": {
+    "s_bba2a0a128bd77": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f48-81bd-70f3-abda-e3274e0a51b6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "lss396312 <lss396312@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9fbe47087e3835": 19
+  }
+}
