@@ -1,0 +1,19 @@
+server/migrations/ant_20261201_000_pr749_dev_trial_reset.up.sql
+  s_2d1ad9e8015d36::t_e71928300daedd 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4b1ab02e4ad919da83abe3211e16a702bc6f2bfd",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

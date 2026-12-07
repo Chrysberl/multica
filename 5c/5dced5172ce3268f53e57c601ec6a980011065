@@ -1,0 +1,16 @@
+server/internal/antdingtalk/card_template_config_test.go
+  h_dd9f7e963c6b73 5,7-8,11,13,51-130
+server/internal/antdingtalk/install.go
+  h_dd9f7e963c6b73 388-391,394,397
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5c5dced5172ce3268f53e57c601ec6a980011065",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+server/internal/service/workflow_v2_manual_retry.go
+  s_8ad6fe5de7b502::t_72940d683a219d 38,56-58,63-64,77-98
+  s_8ad6fe5de7b502::t_c3a973db6a0e0a 32-37,39-51,55,59-62
+  s_8ad6fe5de7b502::t_e3a51559e0ebec 99-100,456-458
+server/internal/service/workflow_v2_agent_retry_budget_test.go
+  s_8ad6fe5de7b502::t_956b859085beaa 194-227
+  s_8ad6fe5de7b502::t_bbf512ae97d566 229-233,237-238,240-241,243-246,248-249,251
+server/internal/service/workflow_v2_control.go
+  s_8ad6fe5de7b502::t_48e344f3737be1 300-301,308
+  s_8ad6fe5de7b502::t_44da431bbc6513 760-761,768,776
+  s_8ad6fe5de7b502::t_3f524115440500 600-615,623,629,631,633-648,651
+  s_8ad6fe5de7b502::t_437cfd7b07a71c 762-767
+server/pkg/db/queries/workflow_run.sql
+  s_8ad6fe5de7b502::t_33865e0bf33c39 503-505,511
+server/internal/service/workflow_v2_leader_wake_test.go
+  s_8ad6fe5de7b502::t_8a4d7187caf781 25,27
+docs/workflow-design-philosophy.md
+  s_8ad6fe5de7b502::t_a6c7e51a94ef43 381-385
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_8ad6fe5de7b502::t_89a1f407a6702e 175-178
+server/internal/handler/workflow_snapshot_test.go
+  s_8ad6fe5de7b502::t_3af3efe5b3e4e1 125
+server/internal/handler/workflow_v2.go
+  s_8ad6fe5de7b502::t_148f3ae96cda8c 826-827
+server/internal/service/workflow_v2_leader.go
+  s_8ad6fe5de7b502::t_60a48398d8b41c 299
+server/pkg/db/generated/workflow_run.sql.go
+  s_8ad6fe5de7b502::t_492abf939da35b 313,326-328
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8eaed9777200b6ec0125c45cde9c858d75d7a33c",
+  "prompts": {},
+  "sessions": {
+    "s_8ad6fe5de7b502": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2406b-9fe2-70c4-82dd-602662d0db79",
+        "model": "glm-5.4"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

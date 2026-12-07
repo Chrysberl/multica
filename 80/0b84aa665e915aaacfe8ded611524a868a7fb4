@@ -1,0 +1,21 @@
+docs/android-first-apk-review.md
+  s_83cd4bbb7bb394::t_5d7abc530a22cb 59
+  s_83cd4bbb7bb394::t_53a05b60fe920e 3,38-47,65
+  s_83cd4bbb7bb394::t_88ce9bfedfbeac 30-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "800b84aa665e915aaacfe8ded611524a868a7fb4",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
