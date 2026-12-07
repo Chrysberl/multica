@@ -1,0 +1,22 @@
+docs/upstream-sync/records/AD-906/compatibility.en.md
+  h_33a1bf155b9880 11,19
+docs/upstream-sync/records/AD-906/compatibility.zh-CN.md
+  h_33a1bf155b9880 11,19
+server/cmd/migrate/main.go
+  h_33a1bf155b9880 1498,1515
+server/cmd/migrate/upstream013_schema_test.go
+  h_33a1bf155b9880 61-100
+server/internal/handler/issue_blocker.go
+  h_33a1bf155b9880 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0657e6b64e351a131a5dd07b5d80c071e6084ea3",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

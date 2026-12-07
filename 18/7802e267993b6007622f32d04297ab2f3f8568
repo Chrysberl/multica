@@ -1,0 +1,14 @@
+conf/docker/scripts/admin/bin/start.sh
+  h_dd9f7e963c6b73 147-150,161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "187802e267993b6007622f32d04297ab2f3f8568",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
