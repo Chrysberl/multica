@@ -1,0 +1,34 @@
+packages/core/attachments/deliverables.ts
+  h_cd64ed651130b8 166
+packages/views/agents/components/agents-page.test.tsx
+  h_cd64ed651130b8 421,429
+packages/views/autopilots/components/autopilot-dialog.project.test.tsx
+  h_cd64ed651130b8 271-272
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_cd64ed651130b8 552-561
+packages/views/workflows/components/workflow-canvas.test.tsx
+  h_cd64ed651130b8 69,77,79
+packages/views/workflows/components/workflow-dag-board.test.tsx
+  h_cd64ed651130b8 394,476
+packages/views/workflows/components/workflow-step-error-tooltip.test.tsx
+  h_cd64ed651130b8 24
+packages/views/workflows/components/workflow-step-retry.test.tsx
+  h_cd64ed651130b8 168
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  h_cd64ed651130b8 467-468,497,533,687-688,693-694,843
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  h_cd64ed651130b8 304,326,746-747
+packages/views/workflows/project-workflow-sheet.test.tsx
+  h_cd64ed651130b8 61,63,72,81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e345a7c61bb0751767fa2b84ba69519b8bf4aac6",
+  "prompts": {},
+  "humans": {
+    "h_cd64ed651130b8": {
+      "author": "lss396312 <lss396312@digital-engine.com>"
+    }
+  }
+}
