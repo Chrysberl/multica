@@ -1,0 +1,24 @@
+package.json
+  s_c469700d300d04::t_c5678f90c3a72e 70-71
+pnpm-lock.yaml
+  s_c469700d300d04::t_fe091350884b15 233,8524-8525,20802,20809
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d528fb5b5b8d37e2c05d297f477d4685dc198b50",
+  "prompts": {},
+  "sessions": {
+    "s_c469700d300d04": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ef0-4c27-75a0-98af-bb4af9a1b965",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c5678f90c3a72e": 68
+  }
+}
