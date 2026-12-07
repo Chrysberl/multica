@@ -1,0 +1,29 @@
+apps/docs/content/docs/cli.mdx
+  s_e44da4768eb093::t_6019cd388da992 595
+apps/docs/content/docs/cli.zh.mdx
+  s_e44da4768eb093::t_af4362922caf6d 560
+packages/views/issues/hooks/use-issue-timeline.ts
+  s_e44da4768eb093::t_2d675ab8956171 338-339
+server/cmd/multica/cmd_issue.go
+  s_e44da4768eb093::t_dbdb3db74bf366 2894-2896,2899
+server/cmd/multica/cmd_issue_test.go
+  s_e44da4768eb093::t_4fa0af9c24d0b3 929-978
+server/cmd/multica/workflow_request_comment_test.go
+  s_e44da4768eb093::t_ccc7372398f51e 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8450d89b3057e9311cf9e75e90ba1604ba1c1b53",
+  "prompts": {},
+  "sessions": {
+    "s_e44da4768eb093": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a24f0f-782c-7374-94de-fbd4f311d217",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+packages/views/issues/components/comment-card.tsx
+  s_bba2a0a128bd77::t_c57ec215f1e5b0 163,1307,1777
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_bba2a0a128bd77::t_0d1d181271fe14 152-153
+packages/views/issues/components/issue-detail.internal.test.tsx
+  s_bba2a0a128bd77::t_77528f337a1706 648,650,658,1324,3291,4420-4421,4423,4716
+  s_bba2a0a128bd77::t_27783dae31404b 660,668
+  s_bba2a0a128bd77::t_c57ec215f1e5b0 2126,2701,3659-3661
+  s_bba2a0a128bd77::t_297dcbba09928f 644,661-666,2581
+packages/views/issues/components/inline-comment-run.internal.test.tsx
+  s_bba2a0a128bd77::t_1d4a8c0950557f 9
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_bba2a0a128bd77::t_73cd88dad8171b 152-153
+packages/views/agents/components/agents-page.internal.test.tsx
+  s_bba2a0a128bd77::t_9c61dcb6fef870 3
+packages/views/skills/components/skill-properties-panel.tsx
+  s_bba2a0a128bd77::t_c57ec215f1e5b0 56-60
+packages/views/skills/components/skill-detail-page.internal.test.tsx
+  s_bba2a0a128bd77::t_f997b0ede49d59 387-393
+  s_bba2a0a128bd77::t_73a18832daf1db 332
+  s_bba2a0a128bd77::t_8ad3ec5d10a890 188,194-195,203,205,212,326,328-331,333,403,421,430
+  s_bba2a0a128bd77::t_8335dfee3293bb 402,420,429
+packages/views/editor/content-editor-quick-actions.internal.test.tsx
+  s_bba2a0a128bd77::t_09103004499ba6 6
+apps/docs/content/docs/comments.mdx
+  s_bba2a0a128bd77::t_e29922d7bf94ba 85-86
+packages/views/issues/components/issue-detail.tsx
+  s_bba2a0a128bd77::t_b64a812e31b64e 2031,2033-2034,2166
+  s_bba2a0a128bd77::t_c57ec215f1e5b0 4714
+packages/views/editor/extensions/code-block-view.internal.test.tsx
+  s_bba2a0a128bd77::t_b64a812e31b64e 1
+  s_bba2a0a128bd77::t_fba4be4e61880f 57
+  s_bba2a0a128bd77::t_c57ec215f1e5b0 81-82
+  s_bba2a0a128bd77::t_aca041abfa5952 2,30-32,68,73,120
+apps/docs/content/docs/comments.zh.mdx
+  s_bba2a0a128bd77::t_a5651f12d1efdf 85-86
+packages/views/issues/components/issue-detail.test.tsx
+  s_bba2a0a128bd77::t_0ae078b650f826 2108-2110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "20cd473b95c59fc3cd6da1016605e7f089dd6ce9",
+  "prompts": {},
+  "sessions": {
+    "s_bba2a0a128bd77": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f48-81bd-70f3-abda-e3274e0a51b6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "lss396312 <lss396312@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_09103004499ba6": 14,
+    "t_0ae078b650f826": 14,
+    "t_0c8cee5d3a9c4c": 14,
+    "t_0d1d181271fe14": 14,
+    "t_1d4a8c0950557f": 14,
+    "t_27783dae31404b": 14,
+    "t_297dcbba09928f": 14,
+    "t_4a550d4da45500": 14,
+    "t_73a18832daf1db": 14,
+    "t_73cd88dad8171b": 14,
+    "t_74d9df45003be0": 14,
+    "t_77528f337a1706": 14,
+    "t_8335dfee3293bb": 14,
+    "t_8ad3ec5d10a890": 14,
+    "t_9366b194646b6b": 14,
+    "t_96677448e46bc5": 14,
+    "t_9c61dcb6fef870": 14,
+    "t_a5651f12d1efdf": 14,
+    "t_aca041abfa5952": 14,
+    "t_b64a812e31b64e": 14,
+    "t_c57ec215f1e5b0": 14,
+    "t_cc43c427effc38": 13,
+    "t_e29922d7bf94ba": 14,
+    "t_f997b0ede49d59": 14,
+    "t_fba4be4e61880f": 14
+  }
+}
