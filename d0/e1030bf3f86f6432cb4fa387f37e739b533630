@@ -1,0 +1,32 @@
+apps/docs/content/docs/projects.zh.mdx
+  s_c469700d300d04::t_f7badeecdd5bec 47-48
+packages/views/projects/components/project-overview.tsx
+  s_c469700d300d04::t_dd8dfa95e42dcf 75,100
+  s_c469700d300d04::t_a1ccfae9bdc2cb 76
+  s_c469700d300d04::t_754d250014b064 89
+apps/docs/content/docs/projects.mdx
+  s_c469700d300d04::t_f7badeecdd5bec 49-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d0e1030bf3f86f6432cb4fa387f37e739b533630",
+  "prompts": {},
+  "sessions": {
+    "s_c469700d300d04": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ef0-4c27-75a0-98af-bb4af9a1b965",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_45ae1b27829ae8": 96,
+    "t_5caa91458a71d0": 96,
+    "t_a1ccfae9bdc2cb": 95,
+    "t_dd8dfa95e42dcf": 95,
+    "t_f7badeecdd5bec": 98
+  }
+}

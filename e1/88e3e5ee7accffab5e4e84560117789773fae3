@@ -1,0 +1,19 @@
+LEGAL.md
+  s_e44da4768eb093::t_94330364fe768c 1-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e188e3e5ee7accffab5e4e84560117789773fae3",
+  "prompts": {},
+  "sessions": {
+    "s_e44da4768eb093": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a24f0f-782c-7374-94de-fbd4f311d217",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

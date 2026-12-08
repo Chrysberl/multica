@@ -1,0 +1,19 @@
+apps/mobile/app/(app)/[workspace]/(tabs)/_layout.tsx
+  s_83cd4bbb7bb394::t_37c25ede014215 25,27,78-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cad520bdca98df66224ee9a18ede0afce3a280b4",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

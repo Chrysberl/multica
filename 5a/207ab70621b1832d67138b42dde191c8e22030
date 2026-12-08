@@ -1,0 +1,21 @@
+server/internal/service/workflow_v2_control.go
+  s_8ad6fe5de7b502::t_3bafa96b959910 595-599
+server/internal/service/task.go
+  s_8ad6fe5de7b502::t_02d42fcff3d781 8349-8350
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5a207ab70621b1832d67138b42dde191c8e22030",
+  "prompts": {},
+  "sessions": {
+    "s_8ad6fe5de7b502": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2406b-9fe2-70c4-82dd-602662d0db79",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

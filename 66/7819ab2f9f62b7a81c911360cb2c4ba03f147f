@@ -1,0 +1,23 @@
+docs/android-first-apk-review.md
+  s_83cd4bbb7bb394::t_31d5c5de9bdb2a 124-129
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_83cd4bbb7bb394::t_80a0b5ac5a681d 17
+apps/docs/content/docs/mobile-app.mdx
+  s_83cd4bbb7bb394::t_80a0b5ac5a681d 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "667819ab2f9f62b7a81c911360cb2c4ba03f147f",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
