@@ -1,0 +1,21 @@
+docs/skill-atc-publishing.md
+  s_8ac7eb2ac01ed0::t_e48c1add19e906 18
+server/cmd/migrate/main.go
+  s_8ac7eb2ac01ed0::t_b8df91c9ad0a4b 212-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5568f04e7ad2c6a6ca42700ed1e0f17253e9bd3c",
+  "prompts": {},
+  "sessions": {
+    "s_8ac7eb2ac01ed0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa7-c698-7472-9319-b01ce5479ecb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

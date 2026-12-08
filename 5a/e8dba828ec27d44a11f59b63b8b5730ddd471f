@@ -1,0 +1,29 @@
+packages/core/realtime/provider-reconnect.ant.test.tsx
+  s_0b645f14c27651::t_f18e91afc26cb6 1-299
+packages/core/realtime/provider.tsx
+  s_0b645f14c27651::t_f18e91afc26cb6 15-18,140-141,187
+packages/core/api/ant-ws-reconnect-policy.ts
+  s_0b645f14c27651::t_f18e91afc26cb6 1-58
+packages/core/api/ws-client.ant.test.ts
+  s_0b645f14c27651::t_f18e91afc26cb6 1-409
+docs/antmultica-internal-features.md
+  s_0b645f14c27651::t_f18e91afc26cb6 41-42
+packages/core/api/ws-client.ts
+  s_0b645f14c27651::t_f18e91afc26cb6 4-7,93-98,107-108,116-117,129-133,239-260,267-270,304-318,328-335,358-359,413,417,425,434-471
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5ae8dba828ec27d44a11f59b63b8b5730ddd471f",
+  "prompts": {},
+  "sessions": {
+    "s_0b645f14c27651": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212a0-46e0-7d40-9fb4-45692f864962",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,165 @@
+server/internal/handler/codefuse_authorization_test.go
+  s_75784536083c85::t_0ec1753962f9af 133
+server/internal/service/runtime_pool_dispatcher_test.go
+  s_75784536083c85::t_0ec1753962f9af 72,285,329
+server/internal/handler/runtime_pool_capacity_test.go
+  s_75784536083c85::t_0ec1753962f9af 54,126,141
+server/cmd/server/runtime_pool_config.go
+  s_75784536083c85::t_0ec1753962f9af 5-6,8-9,12,52-103,107-173
+server/cmd/server/router.go
+  s_75784536083c85::t_0ec1753962f9af 2240
+server/internal/handler/runtime_pool_storage.go
+  s_75784536083c85::t_0ec1753962f9af 9,42,51-56
+server/cmd/server/runtime_pool_storage.go
+  s_75784536083c85::t_0ec1753962f9af 13,31-32,54,88-89,101-103,107,115,118-127,131-147,155,162-163
+server/internal/service/runtime_pool_binding.go
+  s_75784536083c85::t_0ec1753962f9af 39,44,50,52-53,55-66,70-75,81,92-94,127-130,133-135,145,158,168,178
+packages/core/api/runtime-pool-schema.ts
+  s_75784536083c85::t_0ec1753962f9af 36,65,76-83,109
+server/internal/handler/runtime_pool_concurrency_test.go
+  s_75784536083c85::t_0ec1753962f9af 16,90-92,113,140,168
+server/cmd/server/runtime_pool_dispatcher.go
+  s_75784536083c85::t_0ec1753962f9af 6,30-35,37-39,41,73-77,79,89,96-97,105
+server/internal/handler/runtime_pool_dispatch_test.go
+  s_75784536083c85::t_0ec1753962f9af 185,335,588,613,638-772
+server/internal/handler/runtime_pool_execution_test.go
+  s_75784536083c85::t_0ec1753962f9af 284
+server/internal/handler/runtime_pool_workspace_quota_test.go
+  s_75784536083c85::t_0ec1753962f9af 35,66-67,82,102,156,196,241,264,268
+server/internal/poolab/workspace_templates.go
+  s_75784536083c85::t_0ec1753962f9af 718-722
+server/internal/service/runtime_pool_git_binding_test.go
+  s_75784536083c85::t_0ec1753962f9af 154,167,172,184,204,222,249,267,281,299,304
+server/pkg/db/queries/runtime_pool_run.sql
+  s_75784536083c85::t_0ec1753962f9af 22,24-25
+server/internal/service/runtime_pool_storage.go
+  s_75784536083c85::t_0ec1753962f9af 31,85,105,265
+server/internal/service/runtime_pool_workflow_test.go
+  s_75784536083c85::t_0ec1753962f9af 193
+server/internal/handler/handler.go
+  s_75784536083c85::t_0ec1753962f9af 565-568,570-572,574-575,577,580
+server/internal/handler/runtime_pool.go
+  s_75784536083c85::t_0ec1753962f9af 61,239-241,258,261,268-326,432,435,439-450,456-461,510-526
+  s_75784536083c85::t_e0c8c695500f5c 527-528
+packages/views/runtime-pools/pool-settings.test.tsx
+  s_75784536083c85::t_0ec1753962f9af 11,50,55-74
+server/internal/service/runtime_pool_binding_test.go
+  s_75784536083c85::t_0ec1753962f9af 72,82,86,111,117,122,150,161
+server/internal/service/runtime_pool_storage_test.go
+  s_75784536083c85::t_0ec1753962f9af 69,249,277,334,488,501
+server/internal/handler/runtime_pool_quota_test.go
+  s_75784536083c85::t_0ec1753962f9af 91,98,135,146,164,194,217,219,229,251,257,283,286,290-291,310,313,327,331,350,353,357-359,394-395,418,466
+server/migrations/ant_20261207_001_pool_storage_tenant.up.sql
+  s_75784536083c85::t_0ec1753962f9af 1-2
+server/internal/handler/runtime_pool_templates.go
+  s_75784536083c85::t_0ec1753962f9af 55-58,69-75,185-190,197,208,214,340,378,395-400,416
+server/internal/poolab/config.go
+  s_75784536083c85::t_0ec1753962f9af 9-10,14-21,92,116-117
+server/internal/handler/runtime_pool_storage_lifecycle_test.go
+  s_75784536083c85::t_0ec1753962f9af 166,169
+server/internal/service/runtime_pool_storage_cleanup.go
+  s_75784536083c85::t_0ec1753962f9af 13,101,115-118,124-134,159-161,194-202,264,312,379,505-514
+  s_75784536083c85::t_7b915fd4aec67d 515
+server/pkg/db/generated/runtime_pool_storage.sql.go
+  s_75784536083c85::t_0ec1753962f9af 54-56,69,83,101,107,134,140,167,173,200,213,246,313,347,360,396,433,452-453,455,459,470,482,505,511,516-521,572-594
+  s_75784536083c85::t_dd4dba3eeada95 595
+server/internal/service/runtime_pool_identity_test.go
+  s_75784536083c85::t_0ec1753962f9af 167
+server/internal/handler/runtime_pool_spec.go
+  s_75784536083c85::t_0ec1753962f9af 77-83,87-89,96,107,115,193-199,231,237
+server/migrations/ant_20261207_001_pool_storage_tenant.down.sql
+  s_75784536083c85::t_0ec1753962f9af 1-2
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_75784536083c85::t_0ec1753962f9af 86-89
+server/internal/handler/runtime_pool_templates_test.go
+  s_75784536083c85::t_0ec1753962f9af 47,156,255,349,462
+server/internal/handler/runtime_pool_quota.go
+  s_75784536083c85::t_0ec1753962f9af 61,133-139,177,195,291-297,324,352,398,445,491,497
+server/pkg/db/generated/models.go
+  s_75784536083c85::t_0ec1753962f9af 2922,2939
+server/internal/handler/runtime_pool_claim_behavior_test.go
+  s_75784536083c85::t_0ec1753962f9af 23
+server/internal/service/runtime_pool_dispatcher.go
+  s_75784536083c85::t_0ec1753962f9af 46-58,390,420-435,535,537,540-541
+packages/views/locales/en/settings.json
+  s_75784536083c85::t_0ec1753962f9af 2284-2285
+server/internal/handler/runtime_pool_capacity.go
+  s_75784536083c85::t_0ec1753962f9af 11,45,55-60,77
+server/cmd/server/runtime_pool_dispatcher_test.go
+  s_75784536083c85::t_0ec1753962f9af 46,57,64,116,125,135
+apps/docs/content/docs/runtime-pools.mdx
+  s_75784536083c85::t_0ec1753962f9af 94-100
+server/internal/handler/runtime_pool_agent.go
+  s_75784536083c85::t_0ec1753962f9af 21-25,35
+server/internal/handler/daemon.go
+  s_75784536083c85::t_0ec1753962f9af 5503,5506
+server/internal/poolab/spec.go
+  s_75784536083c85::t_0ec1753962f9af 108
+server/internal/service/runtime_pool_workspace.go
+  s_75784536083c85::t_0ec1753962f9af 19-20,37,39-40,42,48,90-92,100,127,140,222,227
+packages/views/runtime-pools/pool-settings.tsx
+  s_75784536083c85::t_0ec1753962f9af 9,14,117-121,322,328-340,359
+packages/core/api/runtime-pools.test.ts
+  s_75784536083c85::t_0ec1753962f9af 38
+server/internal/aaf/client.go
+  s_75784536083c85::t_0ec1753962f9af 22-23
+server/internal/handler/runtime_pool_workspace_quota.go
+  s_75784536083c85::t_0ec1753962f9af 46-50,71,98,121-122
+server/internal/handler/runtime_pool_requesting_user_test.go
+  s_75784536083c85::t_0ec1753962f9af 67
+packages/views/locales/zh-Hans/settings.json
+  s_75784536083c85::t_0ec1753962f9af 2269-2270
+server/cmd/server/runtime_pool_spec.go
+  s_75784536083c85::t_0ec1753962f9af 9,11-15,17,24-25
+server/internal/handler/runtime_pool_storage_test.go
+  s_75784536083c85::t_0ec1753962f9af 32,62,92
+server/internal/handler/runtime_pool_test.go
+  s_75784536083c85::t_0ec1753962f9af 382,429-460
+  s_75784536083c85::t_60cf4c9e3b3589 461
+server/internal/poolab/tenant.go
+  s_75784536083c85::t_0ec1753962f9af 1-59
+server/internal/handler/runtime_pool_shared_binding_test.go
+  s_75784536083c85::t_0ec1753962f9af 45
+server/internal/handler/runtime_pool_workspace_test.go
+  s_75784536083c85::t_0ec1753962f9af 82,193
+packages/core/runtime-pools/index.ts
+  s_75784536083c85::t_0ec1753962f9af 6,29-34
+  s_75784536083c85::t_bae49c85e860ab 35-36
+server/internal/handler/runtime_pool_dispatch_safety_test.go
+  s_75784536083c85::t_0ec1753962f9af 111,140,224,289,356,372,392,423,467,513,544,567,580,607,651,701,803,846,891
+server/pkg/db/generated/runtime_pool_run.sql.go
+  s_75784536083c85::t_0ec1753962f9af 161,163-164,187,207
+server/cmd/server/main.go
+  s_75784536083c85::t_0ec1753962f9af 842-843,849-850
+server/cmd/server/runtime_pool_storage_test.go
+  s_75784536083c85::t_0ec1753962f9af 50,61,63,65,76
+packages/core/api/client.ts
+  s_75784536083c85::t_0ec1753962f9af 12,3208-3209
+  s_75784536083c85::t_121b829ff7a43d 3210-3211
+packages/core/api/runtime-pool-schema.test.ts
+  s_75784536083c85::t_0ec1753962f9af 47
+server/cmd/server/runtime_pool_quota.go
+  s_75784536083c85::t_0ec1753962f9af 12-13,20-21,28-29,38,42-48,50-51,55-63,67-68
+server/cmd/server/runtime_pool_tenant_test.go
+  s_75784536083c85::t_0ec1753962f9af 1-83
+server/internal/handler/runtime_pool_spec_test.go
+  s_75784536083c85::t_0ec1753962f9af 66,72,104,118,139,153,180,212,232,243,246,290,315,362,402
+server/pkg/db/queries/runtime_pool_storage.sql
+  s_75784536083c85::t_0ec1753962f9af 2-3,5,9,85-86,108,143-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "372eb2443d7c019e9b464e853840b7b1f8a144b5",
+  "prompts": {},
+  "sessions": {
+    "s_75784536083c85": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b75-bbd5-73c2-b94e-d246e67d7bd6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}
