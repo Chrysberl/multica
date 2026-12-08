@@ -1,0 +1,23 @@
+apps/docs/content/docs/providers.mdx
+  s_4c5ba332d4d33f::t_df6248d72b5311 103-104
+apps/docs/content/docs/providers.zh.mdx
+  s_4c5ba332d4d33f::t_4adbf1f791eb2e 101-102
+apps/docs/lib/runtime-facts-coverage.test.ts
+  s_4c5ba332d4d33f::t_a28fc77fa32e9f 161-177,321,340,351,378-379,383,414-417
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7b4b9df75735ef09d7b604bc77bd2a2afb796047",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  }
+}
