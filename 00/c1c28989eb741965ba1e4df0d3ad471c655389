@@ -1,0 +1,24 @@
+apps/docs/content/docs/issues.mdx
+  s_be499434c7cdba::t_71e3e5a9e76622 281
+apps/docs/content/docs/issues.zh.mdx
+  s_be499434c7cdba::t_71e3e5a9e76622 224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "00c1c28989eb741965ba1e4df0d3ad471c655389",
+  "prompts": {},
+  "sessions": {
+    "s_be499434c7cdba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235ee-9eaf-7562-9766-51366edeabc3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_71e3e5a9e76622": 29
+  }
+}
