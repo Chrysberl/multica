@@ -1,0 +1,38 @@
+server/internal/daemon/agents_refresh.go
+  s_4c5ba332d4d33f::t_00cf7eb8c4158d 500
+apps/docs/content/docs/providers.zh.mdx
+  s_4c5ba332d4d33f::t_e858f4b76ff8d5 77
+server/internal/daemon/muse_admission_ant_test.go
+  s_4c5ba332d4d33f::t_00cf7eb8c4158d 125-130,144,158-163
+  s_4c5ba332d4d33f::t_e858f4b76ff8d5 179-198
+server/internal/daemon/ant_muse_admission.go
+  s_4c5ba332d4d33f::t_00cf7eb8c4158d 82-84,86,89,92-93,95-96,98-107,109-111,113-115
+apps/docs/content/docs/providers.mdx
+  s_4c5ba332d4d33f::t_e858f4b76ff8d5 79
+server/internal/daemon/muse_desktop_probe_ant_test.go
+  s_4c5ba332d4d33f::t_00cf7eb8c4158d 116-117
+  s_4c5ba332d4d33f::t_e858f4b76ff8d5 13,65-66,76-80,135-185
+  s_4c5ba332d4d33f::t_f7ff4006d180ec 186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a6e0117f2cd0531cb0409f2b2fccaf9b67632747",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00cf7eb8c4158d": 191,
+    "t_0aa3cac5d5885d": 191,
+    "t_4ac14a1d13609d": 191,
+    "t_e858f4b76ff8d5": 191
+  }
+}
