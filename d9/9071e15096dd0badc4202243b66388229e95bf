@@ -1,0 +1,30 @@
+apps/mobile/scripts/partner-hermes.test.sh
+  s_83cd4bbb7bb394::t_7bca9e35708240 26-43
+apps/mobile/scripts/partner-hermes-linux.sha256
+  s_83cd4bbb7bb394::t_7976f4b35453cb 1-41
+apps/mobile/scripts/partner-hermes-toolchain.py
+  s_83cd4bbb7bb394::t_fca4b484e2c4f7 1-52
+apps/mobile/scripts/partner-hermes.sh
+  s_83cd4bbb7bb394::t_518a71bb32bde7 15-21
+  s_83cd4bbb7bb394::t_9331267993525b 22
+apps/mobile/README.md
+  s_83cd4bbb7bb394::t_a0ff7a65599144 20
+apps/mobile/scripts/partner-hermes-source.sh
+  s_83cd4bbb7bb394::t_b88bfb2d0084f8 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d99071e15096dd0badc4202243b66388229e95bf",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

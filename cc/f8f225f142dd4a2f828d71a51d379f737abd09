@@ -1,0 +1,24 @@
+server/cmd/multica/cmd_issue.go
+  h_33a1bf155b9880 3310-3311,3316-3326
+server/cmd/multica/cmd_issue_comment_steer_test.go
+  h_33a1bf155b9880 212-262
+server/internal/daemon/daemon.go
+  h_33a1bf155b9880 4193
+server/internal/daemon/execenv/hermes_home.go
+  h_33a1bf155b9880 725-726
+server/internal/daemon/execenv/hermes_home_test.go
+  h_33a1bf155b9880 840
+server/internal/daemon/local_skills.go
+  h_33a1bf155b9880 215-220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ccf8f225f142dd4a2f828d71a51d379f737abd09",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

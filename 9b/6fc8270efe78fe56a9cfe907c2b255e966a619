@@ -1,0 +1,64 @@
+apps/docs/content/docs/mobile-app.mdx
+  s_a643084374cc80::t_ca4438bd1a3507 29-30
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_a643084374cc80::t_f8e64d604a0cc1 29
+  s_a643084374cc80::t_ca4438bd1a3507 30
+apps/mobile/lib/markdown/image-sequence.test.ts
+  s_a643084374cc80::t_f80776e53c6a64 304-323
+  s_a643084374cc80::t_97208e1948b24c 250-255,258-260,262-267,302
+  s_a643084374cc80::t_681d9446f63f8d 256-257
+  s_a643084374cc80::t_3170dec9d030bc 268,277-282,284,287,290-292,298-301
+  s_a643084374cc80::t_6bc8e09c562d4b 261,283
+  s_a643084374cc80::t_a1035a9006d64a 303
+apps/mobile/lib/markdown/use-attachment-image.ts
+  s_a643084374cc80::t_f212e6584a165d 3,5-9,11,13-14
+apps/mobile/lib/markdown/attachment-image.test.ts
+  s_a643084374cc80::t_8fb0a7f4ed5563 3-5,7-11,13,38,49,58-84
+  s_a643084374cc80::t_c2a36c0f8a6d27 23-24,40,42,55,87-94,100
+apps/mobile/lib/markdown/markdown-image.tsx
+  s_a643084374cc80::t_5927b04b39909a 99,121-122,128-131,134-145,151-152,157-159,167,177-185
+  s_a643084374cc80::t_462b80cde7600d 98,132,153-156,160-166,168-176
+apps/mobile/lib/markdown/attachment-image.ts
+  s_a643084374cc80::t_f212e6584a165d 26,34-37
+  s_a643084374cc80::t_9c30410e9091e2 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9b6fc8270efe78fe56a9cfe907c2b255e966a619",
+  "prompts": {},
+  "sessions": {
+    "s_a643084374cc80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f39-e189-7353-916e-1301656a3b4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_06bea7c93d2676": 71,
+    "t_139c25fd314f1c": 54,
+    "t_246050b7294990": 55,
+    "t_3170dec9d030bc": 71,
+    "t_42fea7ed88fde2": 55,
+    "t_462b80cde7600d": 71,
+    "t_506b8348d80588": 65,
+    "t_5927b04b39909a": 71,
+    "t_681d9446f63f8d": 71,
+    "t_6bc8e09c562d4b": 71,
+    "t_8fb0a7f4ed5563": 6,
+    "t_97208e1948b24c": 71,
+    "t_9b3c4ea5b1d989": 55,
+    "t_9c30410e9091e2": 6,
+    "t_ba44fbe63ed920": 58,
+    "t_c2a36c0f8a6d27": 6,
+    "t_ca4438bd1a3507": 6,
+    "t_f095ae758632dc": 59,
+    "t_f212e6584a165d": 6,
+    "t_f80776e53c6a64": 71,
+    "t_f8e64d604a0cc1": 6,
+    "t_fa724943747304": 60
+  }
+}

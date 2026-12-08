@@ -1,0 +1,14 @@
+conf/docker/Dockerfile
+  h_33a1bf155b9880 23,91,97-98,103,111-112,117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "db0297214f2f99749575540b237e8eb5bfa03796",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
