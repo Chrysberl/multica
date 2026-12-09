@@ -1,0 +1,64 @@
+README.md
+  h_302ffad9615063 86,153,200,203,223,287
+README.zh.md
+  h_302ffad9615063 199,219
+apps/docs/content/docs/compare/linear-jira.mdx
+  h_302ffad9615063 21
+apps/docs/content/docs/compare/linear-jira.zh.mdx
+  h_302ffad9615063 21
+apps/docs/content/docs/compare/openhands-devin-factory.mdx
+  h_302ffad9615063 6,22
+apps/docs/content/docs/compare/openhands-devin-factory.zh.mdx
+  h_302ffad9615063 6,22
+apps/docs/content/docs/compare/worktree-managers.mdx
+  h_302ffad9615063 27
+apps/docs/content/docs/compare/worktree-managers.zh.mdx
+  h_302ffad9615063 27
+apps/docs/content/docs/providers.mdx
+  h_302ffad9615063 3,9,40
+apps/docs/content/docs/providers.zh.mdx
+  h_302ffad9615063 3,9,40
+apps/docs/lib/ant-internal-tool-names.ts
+  h_302ffad9615063 3-5,9
+apps/docs/lib/env-var-coverage.test.ts
+  h_302ffad9615063 117-119
+apps/docs/lib/runtime-facts-coverage.test.ts
+  h_302ffad9615063 315-317
+apps/web/features/landing/i18n/en.ts
+  h_302ffad9615063 19
+apps/web/features/landing/i18n/site-en.ts
+  h_302ffad9615063 167
+apps/web/features/landing/i18n/site-zh.ts
+  h_302ffad9615063 163
+apps/web/features/landing/i18n/zh.ts
+  h_302ffad9615063 19
+apps/web/features/landing/site/cloud-page.tsx
+  h_302ffad9615063 210
+docs/antmultica-internal-features.md
+  h_302ffad9615063 3,27,77-101
+packages/views/runtimes/components/runtime-profile-catalog.ts
+  h_302ffad9615063 49-59
+packages/views/runtimes/components/runtime-profiles-dialog.tsx
+  h_302ffad9615063 46,785
+server/internal/daemon/ant_muse_admission.go
+  h_302ffad9615063 3-6,30-35,48-71
+server/internal/daemon/ant_muse_desktop_probe.go
+  h_302ffad9615063 44-54
+server/internal/daemon/daemon.go
+  h_302ffad9615063 1295,1967,5792,5808,5862,5867,5874
+server/pkg/agent/mcode.go
+  h_302ffad9615063 402-405
+server/pkg/agent/mcode_test.go
+  h_302ffad9615063 357
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b0b475368b2d994b9efd709098c40012097e9092",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

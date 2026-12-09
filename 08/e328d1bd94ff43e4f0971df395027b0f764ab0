@@ -1,0 +1,115 @@
+packages/views/runtime-pools/pool-settings.tsx
+  s_a33b7409c9fda1::t_7c14fac406c5cf 4,10,122,137-140,153-154,237,308-309,424-461,475,495,583,598-652
+docs/upstream-sync.md
+  s_a33b7409c9fda1::t_7c14fac406c5cf 112-129,170
+packages/core/runtime-pools/index.ts
+  s_a33b7409c9fda1::t_7c14fac406c5cf 40-45
+  s_a33b7409c9fda1::t_fcd65bb8f721dc 37-39
+scripts/check-ant-jwt-boot-compat.test.mjs
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-108
+server/pkg/db/generated/models.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 2992
+server/internal/poolab/capacity_test.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 69-71,92-396,399
+  s_a33b7409c9fda1::t_1904743d557344 397-398
+server/cmd/server/jwt_compatibility_test.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 27-28,73-83,85,89,91-93,95-101,114-115,143-162
+server/internal/handler/runtime_pool_workspace_quota.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 23-27,35,41,49-51,55,59-64,67-68,73,78-83,86-88,96,104,108,113,117,122,126,129-135,137-150,152-161,165,168,171-172,175-193,200-205,209,214,218-221,225-228,231-232,236,238-248,253-256,258-273
+apps/docs/content/docs/runtime-pools.mdx
+  s_a33b7409c9fda1::t_7c14fac406c5cf 124,220
+packages/views/locales/zh-Hans/settings.json
+  s_a33b7409c9fda1::t_7c14fac406c5cf 2237,2241,2245-2249
+packages/views/runtime-pools/pool-settings.test.tsx
+  s_a33b7409c9fda1::t_7c14fac406c5cf 16,375
+server/internal/service/runtime_pool_workspace.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 10,36-156,175-188,206,223-225,250-252,260,286,289-296,301-303,351-356,359,361
+  s_a33b7409c9fda1::t_deb9fbae8e1f99 357-358,360
+scripts/check-ant-jwt-boot-compat.mjs
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-202
+server/migrations/ant_20261209_001_runtime_pool_workspace_quota_stage.up.sql
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-59
+server/internal/handler/runtime_pool_workspace_quota_test.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 7-8,279-507
+  s_a33b7409c9fda1::t_b9a5b0da6e0d0c 508
+server/pkg/db/generated/ant_runtime_pool_workspace_quota.sql.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-267
+server/pkg/db/generated/runtime_pool_workspace.sql.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 91,109,115,133
+server/internal/handler/runtime_pool.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 403
+packages/views/runtime-pools/pool-settings-quota-sync.ant.test.tsx
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-150
+server/internal/handler/ant_runtime_pool_workspace_quota.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-414
+.aci/docs-contract.yml
+  s_a33b7409c9fda1::t_7c14fac406c5cf 27-28
+server/cmd/server/main.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 411-412,414,1112-1117
+docs/antmultica-internal-features.md
+  s_a33b7409c9fda1::t_7c14fac406c5cf 12,28
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  s_a33b7409c9fda1::t_7c14fac406c5cf 304
+server/internal/poolab/capacity.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 10-11,14-39,76,88,91-97,100-178,185,188,191-218
+packages/core/api/client.ts
+  s_a33b7409c9fda1::t_7c14fac406c5cf 3351-3358
+packages/views/runtime-pools/pool-capacity.tsx
+  s_a33b7409c9fda1::t_7c14fac406c5cf 10-14,30,47
+server/cmd/server/router.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 2295
+packages/views/layout/app-rail.ant.test.tsx
+  s_a33b7409c9fda1::t_7c14fac406c5cf 27,71,95,477-584
+  s_a33b7409c9fda1::t_a1d303d227a7bd 585
+packages/views/runtime-pools/pool-scheduling.tsx
+  s_a33b7409c9fda1::t_7c14fac406c5cf 7,10,17,77-78,83-124
+  s_a33b7409c9fda1::t_65bcdf5fe4e492 125-126
+server/cmd/server/runtime_pool_quota.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 12-16
+server/internal/handler/runtime_pool_quota.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 435
+server/cmd/server/ant_jwt_boot_policy.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-38
+server/internal/scheduler/jobs_ant_runtime_pool_quota.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-45
+server/migrations/ant_20261209_001_runtime_pool_workspace_quota_stage.down.sql
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-53
+server/internal/handler/runtime_pool_capacity.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 6,11,13,15,77,83-108
+  s_a33b7409c9fda1::t_113181d601b60b 109
+server/internal/handler/runtime_pool_capacity_test.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 4,8-10,17,195-325
+  s_a33b7409c9fda1::t_32d852bc091ab1 326
+packages/views/layout/app-rail.tsx
+  s_a33b7409c9fda1::t_7c14fac406c5cf 167,173
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  s_a33b7409c9fda1::t_7c14fac406c5cf 6,60-102,105,107-117,119-200
+packages/views/locales/en/settings.json
+  s_a33b7409c9fda1::t_7c14fac406c5cf 2249,2253,2257-2261
+server/internal/handler/runtime_pool_workspace_quota_ant_test.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-514
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_a33b7409c9fda1::t_7c14fac406c5cf 88,220
+server/internal/service/runtime_pool_workspace_quota_ant_test.go
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-326
+package.json
+  s_a33b7409c9fda1::t_7c14fac406c5cf 29
+server/pkg/db/queries/ant_runtime_pool_workspace_quota.sql
+  s_a33b7409c9fda1::t_7c14fac406c5cf 1-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "08e328d1bd94ff43e4f0971df395027b0f764ab0",
+  "prompts": {},
+  "sessions": {
+    "s_a33b7409c9fda1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ab1-a2ff-7572-ac6c-a18cf4eb5052",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}
