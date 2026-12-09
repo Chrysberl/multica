@@ -1,0 +1,25 @@
+apps/docs/content/docs/providers.mdx
+  s_4c5ba332d4d33f::t_205aaba2523b07 78
+  s_4c5ba332d4d33f::t_2512edfe31d666 40,79-80
+apps/docs/content/docs/providers.zh.mdx
+  s_4c5ba332d4d33f::t_205aaba2523b07 76
+  s_4c5ba332d4d33f::t_897dce509fda58 40,77-78
+apps/docs/components/demos/provider-picker-tools.ts
+  s_4c5ba332d4d33f::t_674461e82fa6a2 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1ac4604d743032679c0173d0cd136b7716e4d076",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  }
+}

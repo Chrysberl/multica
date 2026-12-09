@@ -1,0 +1,32 @@
+apps/mobile/scripts/android-sign-apk.sh
+  s_83cd4bbb7bb394::t_6651d7f382986d 1-27,29-68
+  s_83cd4bbb7bb394::t_9237efd81f6785 28
+apps/mobile/scripts/android-test-apk.sh
+  s_83cd4bbb7bb394::t_6651d7f382986d 11,68
+apps/mobile/scripts/android-test-apk.test.sh
+  s_83cd4bbb7bb394::t_6651d7f382986d 12
+  s_83cd4bbb7bb394::t_11fac0d202abdd 90-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0d512e25b53a047b1ebd2a5404f33f77173f2e40",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11fac0d202abdd": 137,
+    "t_6651d7f382986d": 137,
+    "t_9237efd81f6785": 137,
+    "t_ab45c99d6636bf": 135,
+    "t_ab6ddcfc9ef8d3": 135
+  }
+}
