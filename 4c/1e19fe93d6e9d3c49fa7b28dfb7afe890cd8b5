@@ -1,0 +1,19 @@
+scripts/dev-host-deploy-config.test.sh
+  s_c8968df083ac23::t_664f9568ee3679 1-304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4c1e19fe93d6e9d3c49fa7b28dfb7afe890cd8b5",
+  "prompts": {},
+  "sessions": {
+    "s_c8968df083ac23": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a72-b42c-73c1-90b6-0e169f95d86d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}
