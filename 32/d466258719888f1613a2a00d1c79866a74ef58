@@ -1,0 +1,22 @@
+server/cmd/multica/cmd_workflow_runs.go
+  s_c109efec28b27f::t_0305c1f0c58991 261-263,267-274
+  s_c109efec28b27f::t_13c4a0b6b3fa6b 275-276
+server/cmd/multica/cmd_workflow_run_yes_ant_test.go
+  s_c109efec28b27f::t_9b6a35acd6e6e3 1-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "32d466258719888f1613a2a00d1c79866a74ef58",
+  "prompts": {},
+  "sessions": {
+    "s_c109efec28b27f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a25960-e898-73d6-8891-5da17e8897ee",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@antgroup.com>"
+    }
+  }
+}
