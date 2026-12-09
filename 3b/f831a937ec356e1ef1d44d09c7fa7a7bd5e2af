@@ -1,0 +1,35 @@
+docs/antmultica-internal-features.md
+  s_a33b7409c9fda1::t_7db2c01bdb548a 28
+docs/upstream-sync.md
+  s_a33b7409c9fda1::t_7db2c01bdb548a 112-129,170
+scripts/check-ant-jwt-boot-compat.mjs
+  s_a33b7409c9fda1::t_7db2c01bdb548a 1-202
+.aci/docs-contract.yml
+  s_a33b7409c9fda1::t_7db2c01bdb548a 27-28
+package.json
+  s_a33b7409c9fda1::t_7db2c01bdb548a 29
+scripts/check-ant-jwt-boot-compat.test.mjs
+  s_a33b7409c9fda1::t_7db2c01bdb548a 1-108
+server/cmd/server/ant_jwt_boot_policy.go
+  s_a33b7409c9fda1::t_7db2c01bdb548a 1-38
+server/cmd/server/jwt_compatibility_test.go
+  s_a33b7409c9fda1::t_7db2c01bdb548a 27-28,73-83,85,89,91-93,95-101,114-115,143-162
+server/cmd/server/main.go
+  s_a33b7409c9fda1::t_7db2c01bdb548a 411-412,414
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3bf831a937ec356e1ef1d44d09c7fa7a7bd5e2af",
+  "prompts": {},
+  "sessions": {
+    "s_a33b7409c9fda1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ab1-a2ff-7572-ac6c-a18cf4eb5052",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}
