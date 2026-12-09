@@ -1,0 +1,36 @@
+packages/views/chat/components/new-channel-button.test.tsx
+  s_c109efec28b27f::t_04bd62b0d9f249 6,22,50-69
+  s_c109efec28b27f::t_457089798bd7e3 70
+packages/views/locales/zh-Hans/chat.json
+  s_c109efec28b27f::t_f574a7ffec3d46 310-315
+packages/views/chat/components/native-channel.tsx
+  s_c109efec28b27f::t_c691d76bbb4f06 79,106,181,260
+packages/views/chat/components/new-channel-button.tsx
+  s_c109efec28b27f::t_1d34fe79348f14 17,21,45
+packages/views/chat/components/native-channel.test.tsx
+  s_c109efec28b27f::t_e510616cdaef1e 5,18,74-91
+  s_c109efec28b27f::t_060a8d003975d0 92-93
+packages/views/chat/components/ant-channel-agent-error.ant.test.ts
+  s_c109efec28b27f::t_50ed0523b1810f 1-43
+packages/views/chat/components/ant-channel-agent-error.ts
+  s_c109efec28b27f::t_1051309f5161b2 1-72,91-92,94-96
+  s_c109efec28b27f::t_6d0ad0c24b2d56 73-90,93
+packages/views/locales/en/chat.json
+  s_c109efec28b27f::t_fd60d2ab01477d 314-319
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0f9a7548cc3093a0115b26c95330cedce3b6b3ab",
+  "prompts": {},
+  "sessions": {
+    "s_c109efec28b27f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a25960-e898-73d6-8891-5da17e8897ee",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@antgroup.com>"
+    }
+  }
+}
