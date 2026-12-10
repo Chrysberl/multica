@@ -1,0 +1,19 @@
+.agents/memory/feedback-restore-historical-navigation.md
+  s_546ae3daa94f25::t_fc5e4800235fce 19-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "64ea69e6d6dd4e15ff8c595ab07ac5a601d3bc53",
+  "prompts": {},
+  "sessions": {
+    "s_546ae3daa94f25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e46-7543-79e3-9aaf-59308faee9fe",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

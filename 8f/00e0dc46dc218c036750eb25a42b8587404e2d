@@ -1,0 +1,22 @@
+apps/desktop/src/renderer/src/components/desktop-layout.test.tsx
+  s_546ae3daa94f25::t_eeafe712360cc5 3,163,170,186,188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8f00e0dc46dc218c036750eb25a42b8587404e2d",
+  "prompts": {},
+  "sessions": {
+    "s_546ae3daa94f25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e46-7543-79e3-9aaf-59308faee9fe",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_eeafe712360cc5": 15
+  }
+}

@@ -1,0 +1,28 @@
+scripts/publish-android-oss.test.py
+  s_83cd4bbb7bb394::t_a324818b56832b 20-21,36,72,74-77,98-99,114,119-127
+  s_83cd4bbb7bb394::t_3c5e0c685d5d15 128
+scripts/publish-android-oss.py
+  s_83cd4bbb7bb394::t_a324818b56832b 1,15-16,49-63,90-92,101,104,138-139
+.aci/android-oss-publish.yml
+  s_83cd4bbb7bb394::t_a324818b56832b 4-6,8,28-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "14e4d37992e3dae05e516da8bafe71c0b6e1f614",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a324818b56832b": 187,
+    "t_af1091db97505c": 187
+  }
+}
