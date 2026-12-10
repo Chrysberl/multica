@@ -1,0 +1,40 @@
+packages/views/layout/global-actions.tsx
+  s_96c4f904d7c85f::t_efe0d89e31d495 35,39,59
+packages/views/layout/app-rail.tsx
+  s_96c4f904d7c85f::t_efe0d89e31d495 475-481
+apps/docs/content/docs/issues.mdx
+  s_96c4f904d7c85f::t_812d77406def63 70
+packages/views/layout/app-rail.ant.test.tsx
+  s_96c4f904d7c85f::t_6e1c412b9d7d92 20,243,245-248
+packages/views/layout/assets/rail/compose.svg
+  s_96c4f904d7c85f::t_1595d904ff343b 1
+apps/docs/content/docs/issues.zh.mdx
+  s_96c4f904d7c85f::t_812d77406def63 79
+packages/views/layout/ant_rail_artwork.tsx
+  s_96c4f904d7c85f::t_6e1c412b9d7d92 18,36,98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6d0fdd1e0a400707f146450a6528ed089256d388",
+  "prompts": {},
+  "sessions": {
+    "s_96c4f904d7c85f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b01-35fe-7d53-94fa-292dea909527",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1595d904ff343b": 17,
+    "t_49d780a5784442": 17,
+    "t_6e1c412b9d7d92": 17,
+    "t_6fc958f4785b94": 17,
+    "t_812d77406def63": 17,
+    "t_aafd2613270240": 17,
+    "t_efe0d89e31d495": 17
+  }
+}

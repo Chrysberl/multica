@@ -1,0 +1,26 @@
+server/internal/handler/agent_runtime_routing_ant_test.go
+  s_bde3ef60697568::t_12e8d69fe73813 7-57
+  s_bde3ef60697568::t_7292b412c9e202 1-6,58-64
+apps/docs/content/docs/agents.mdx
+  s_bde3ef60697568::t_685ed9a1b9dc6a 56-57
+apps/docs/content/docs/agents.zh.mdx
+  s_bde3ef60697568::t_80948bc41b46c8 66-67
+server/internal/handler/agent.go
+  s_bde3ef60697568::t_cefd7aba9c248d 2533-2534,2552,2590
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "950a70adf52330f564abc2041f0ce5acb0eeec85",
+  "prompts": {},
+  "sessions": {
+    "s_bde3ef60697568": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a7d-3a1a-78a2-ac32-97487e7fa19a",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+server/internal/handler/handler.go
+  s_c109efec28b27f::t_b30ad6473c1b05 791-806,809,811-815,817
+server/internal/handler/native_channel.go
+  s_c109efec28b27f::t_ed722cf3e6c955 118-119,157-161
+server/internal/handler/native_channel_agent_error_ant_test.go
+  s_c109efec28b27f::t_9d940403c0f012 251-272
+  s_c109efec28b27f::t_b64451d745621d 1-250,273-286
+server/internal/handler/ant_native_channel_agent_error.go
+  s_c109efec28b27f::t_070c1e6e732ac7 1-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e472afe33e166c2dbc482b8a647d8c449b69263f",
+  "prompts": {},
+  "sessions": {
+    "s_c109efec28b27f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a25960-e898-73d6-8891-5da17e8897ee",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@antgroup.com>"
+    }
+  }
+}

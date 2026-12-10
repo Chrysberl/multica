@@ -1,0 +1,304 @@
+.aci/docs-contract.yml
+  h_302ffad9615063 27-28
+LEGAL.md
+  h_302ffad9615063 1-73
+apps/docs/content/docs/aci-pipeline-integration.mdx
+  h_302ffad9615063 78,90,92,94,107,123
+apps/docs/content/docs/aci-pipeline-integration.zh.mdx
+  h_302ffad9615063 78,90,92,94,107,123
+apps/docs/content/docs/agents-create.mdx
+  h_302ffad9615063 128-131
+apps/docs/content/docs/agents-create.zh.mdx
+  h_302ffad9615063 128-130
+apps/docs/content/docs/issues.mdx
+  h_302ffad9615063 386-387
+apps/docs/content/docs/issues.zh.mdx
+  h_302ffad9615063 332-333
+apps/docs/content/docs/runtime-pools.mdx
+  h_302ffad9615063 131,227
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_302ffad9615063 92,224
+apps/docs/content/docs/workspaces.mdx
+  h_302ffad9615063 121
+apps/docs/content/docs/workspaces.zh.mdx
+  h_302ffad9615063 122
+apps/ui-lab/src/product-fixtures.ts
+  h_302ffad9615063 2-46,295
+apps/web/app/[workspaceSlug]/layout.tsx
+  h_302ffad9615063 95
+apps/web/app/legacy-color-fallback.test.ts
+  h_302ffad9615063 117-124,215-374
+apps/web/instrumentation-client.ts
+  h_302ffad9615063 1
+apps/web/platform/use-issue-view-url-sync.ant.test.tsx
+  h_302ffad9615063 1-163
+apps/web/platform/use-issue-view-url-sync.ts
+  h_302ffad9615063 26,31-32,34-35,37-42,44,47-56,58-60,62-66
+docs/antmultica-internal-features.md
+  h_302ffad9615063 12,26-27,39-40,61-62
+docs/theming.md
+  h_302ffad9615063 759-760
+docs/upstream-sync.md
+  h_302ffad9615063 112-129,170
+e2e/legacy-overlay-positioning.spec.ts
+  h_302ffad9615063 9-10,17,23,28-29,31,34,36-38,40-41,100-217
+e2e/mobile-responsive.css
+  h_302ffad9615063 1-34
+e2e/mobile-responsive.spec.ts
+  h_302ffad9615063 1,4-5,32,57-59,77-80,83-99,105-108,110-121,132-148,202-203,218-223,226,228,231-236,239,241,300-814
+e2e/mobile-responsive.tsconfig.json
+  h_302ffad9615063 2
+e2e/mobile-responsive.tsx
+  h_302ffad9615063 2,13-14,17,30-32,36,42,55-138,154,160-177,195-204,215-237,244-288
+e2e/mobile-responsive.vite.config.ts
+  h_302ffad9615063 1-7
+package.json
+  h_302ffad9615063 29
+packages/core/agents/clone.test.ts
+  h_302ffad9615063 275-309
+packages/core/agents/clone.ts
+  h_302ffad9615063 3,130
+packages/core/api/client.ts
+  h_302ffad9615063 3355-3362
+packages/core/appearance/theme-variables.ts
+  h_302ffad9615063 247-248
+packages/core/issues/stores/my-issues-view-store.ant.test.ts
+  h_302ffad9615063 1-82
+packages/core/issues/stores/my-issues-view-store.ts
+  h_302ffad9615063 47-50,71,76-92
+packages/core/issues/stores/surface-view-store-rehydration.ant.test.tsx
+  h_302ffad9615063 1-260
+packages/core/issues/stores/surface-view-store.ts
+  h_302ffad9615063 6-10,42,44,143,145-146,155-159,163-173,192-219,224,227-228,236,242-243,249,259-265,282,286-296,307,314,323
+packages/core/polyfills.test.ts
+  h_302ffad9615063 4,9,11-12,14-15,18-19,22-24,26,28,30,35,39-42,44-45,47-50,52-60,62-65,67-68,70-74,76-78,80-84,86-88,90-100,102-107,109-116,118-124,126-127,129-130,132-139,141-147,149-181,183-212,214-219,221-302
+packages/core/polyfills.ts
+  h_302ffad9615063 2,5,8-11,13-14,21-23,62-81,101-131,143-256
+packages/core/runtime-pools/index.ts
+  h_302ffad9615063 44-52
+packages/ui/styles/appearance.css
+  h_302ffad9615063 105-116
+packages/ui/styles/base.css
+  h_302ffad9615063 87,100,116,129,189-193,207-208,224-225,256-259,271-278,283-287,296-329,348-353,373-374,380-390,393-463
+packages/ui/styles/theme-variables.css
+  h_302ffad9615063 22,25
+packages/views/agents/components/agents-page.internal.test.tsx
+  h_302ffad9615063 354-394
+packages/views/agents/components/agents-page.tsx
+  h_302ffad9615063 435-439,445-447,1012
+packages/views/agents/components/ant-model-custom-entry.ant.test.tsx
+  h_302ffad9615063 1-501
+packages/views/agents/components/ant-model-custom-entry.tsx
+  h_302ffad9615063 1-236
+packages/views/agents/components/inspector/model-picker.tsx
+  h_302ffad9615063 3,5,19-26,63,96,101-110,127-131,176-177,191,194-195,210,246,265,268-282,284-290,311-319,329-336
+packages/views/agents/components/model-dropdown.tsx
+  h_302ffad9615063 3,5,20-27,72,109-110,124,129-143,167-177,227,241,243,245,264,267-274,303-306,362-375,398-404,406-407
+packages/views/agents/components/model-search-header.tsx
+  h_302ffad9615063 3,16,24,34
+packages/views/ant-integrations/ant-integrations-visibility.tsx
+  h_302ffad9615063 3-5,7-10,12,14,16,18-24,26-38,40-44,46-50,52-55,57-70,72-76,79-83,85
+packages/views/ant-integrations/integrations-tab.test.tsx
+  h_302ffad9615063 28,33-39,45,67,75,84,95,98-99,102,109-110,112-122,124,128,131,135,138-147,149-157
+packages/views/ant-integrations/integrations-tab.tsx
+  h_302ffad9615063 29,43-45,48-69,71-77,111,129-135,137-141,143-156,158-165
+packages/views/chat/chat-page.internal.test.tsx
+  h_302ffad9615063 53-58,96,173,292,425-474
+packages/views/chat/chat-page.tsx
+  h_302ffad9615063 386,630,653
+packages/views/chat/components/chat-list-row.tsx
+  h_302ffad9615063 27-32,35,48
+packages/views/chat/components/chat-thread-list.internal.test.tsx
+  h_302ffad9615063 215-216,222-235
+packages/views/chat/components/chat-thread-list.tsx
+  h_302ffad9615063 474,511,548-554,557,567,575,650
+packages/views/chat/components/native-channel.tsx
+  h_302ffad9615063 155
+packages/views/common/pagination.test.tsx
+  h_302ffad9615063 37-44
+packages/views/common/pagination.tsx
+  h_302ffad9615063 6,9,14,25,28,33
+packages/views/issue-views/view-header-my-relation.ant.test.tsx
+  h_302ffad9615063 1-14,16,19-23,26-34,37-45,48-55,58-65,67-70,73-91,93-96
+packages/views/issue-views/view-header.tsx
+  h_302ffad9615063 254-258
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  h_302ffad9615063 287,696-712
+packages/views/issues/components/dima-work-item-picker.tsx
+  h_302ffad9615063 337,524,681-682,693
+packages/views/issues/components/issue-agent-header-chip.tsx
+  h_302ffad9615063 231,247
+packages/views/issues/components/issue-detail.tsx
+  h_302ffad9615063 5054-5055,5080
+packages/views/issues/components/issue-wakeup-header-chip.tsx
+  h_302ffad9615063 74-75,80
+packages/views/issues/surface/issue-surface-persistence.ant.test.tsx
+  h_302ffad9615063 1-271
+packages/views/issues/surface/issue-surface.tsx
+  h_302ffad9615063 23,172-174,183-190
+packages/views/layout/app-rail.ant.test.tsx
+  h_302ffad9615063 27,71,95,477-585
+packages/views/layout/app-rail.tsx
+  h_302ffad9615063 167,173
+packages/views/layout/collection-list/collection-cells.ant.test.tsx
+  h_302ffad9615063 1-134
+packages/views/layout/collection-list/collection-cells.tsx
+  h_302ffad9615063 5-10,23-24,34-37,52-55,57,64-104
+packages/views/layout/collection-list/collection-list.ant.test.tsx
+  h_302ffad9615063 1-3,5-7,9-38,40-78,81-103
+packages/views/layout/collection-list/collection-list.tsx
+  h_302ffad9615063 149-157,263,607,658,687,718,825,930
+packages/views/layout/workspace-loader.tsx
+  h_302ffad9615063 20
+packages/views/locales/en/agents.json
+  h_302ffad9615063 1590-1598
+packages/views/locales/en/runtimes.json
+  h_302ffad9615063 727,788-793,851,855,865
+packages/views/locales/en/settings.json
+  h_302ffad9615063 2233-2250,2253,2256-2261,2265,2270-2271,2290,2333-2335,2338-2341,2343,2350,2360,2385-2389
+packages/views/locales/zh-Hans/agents.json
+  h_302ffad9615063 1553-1561
+packages/views/locales/zh-Hans/runtimes.json
+  h_302ffad9615063 710,771-776,833,837,847,871-872
+packages/views/locales/zh-Hans/settings.json
+  h_302ffad9615063 2221-2238,2241,2244-2249,2253,2258-2259,2276,2318-2320,2323-2328,2334-2335,2345,2370-2374
+packages/views/runtime-pools/agentpass-notice.tsx
+  h_302ffad9615063 9,13,19
+packages/views/runtime-pools/pool-capacity.tsx
+  h_302ffad9615063 10-14,30-42,44-57
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  h_302ffad9615063 48
+packages/views/runtime-pools/pool-execution-config.tsx
+  h_302ffad9615063 58,62-70,95-174,183,185,187,189-199,203-207
+packages/views/runtime-pools/pool-quota-fields.tsx
+  h_302ffad9615063 4,19-27,30,34,40-59,83-84,90-92,110-113,115-152
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_302ffad9615063 6,60-102,105,107-117,119-200,510-528
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_302ffad9615063 5,7,10,17,19,67-72,74,77-78,83-126,166-167,169-179,181-200,202,205,225,304
+packages/views/runtime-pools/pool-settings-quota-sync.ant.test.tsx
+  h_302ffad9615063 1-152
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_302ffad9615063 9,12-24,30,32-37,40,45,52-53,57,59,66,69-71,93-95,102,105-117,124-125,132-135,141-146,149-178,180,182-189,191,199,206,213-216,220,234,243,249,259-262,264,266-267,284-331,337-338,341,348-349,366,373-378,380-392,394-401,404-409,411-414,416-417,419-426,429-468,471,473-480,483-496,513,523-700
+packages/views/runtime-pools/pool-settings.tsx
+  h_302ffad9615063 3-5,10-11,21,23-24,50-61,63-81,83-96,107-112,120,127,129,136-137,139,147-151,154,158,160,162-185,187-194,196,198,202,204,207,209-211,214-220,222-226,236-241,245-253,255,263,268-270,274-276,278,282-283,289-290,292,295-297,301-302,304-309,311-476,483-510,512-521,523-686,688
+packages/views/runtime-pools/pool-spec-fields.tsx
+  h_302ffad9615063 23-26,28-32,34,36,40-41,43-44,46
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  h_302ffad9615063 482-508
+packages/views/runtime-pools/pool-template-dialog.tsx
+  h_302ffad9615063 102-109,268,288,305,315,318-319,334,367,375,379-390,392,413-424,426-473,538-539,555
+packages/views/runtime-pools/pool-template-form.tsx
+  h_302ffad9615063 13,51,53,77,83,87,89,119,128,224-241,243-271,273-286,288-291,294-301,303-305,319-320,335-336,347,356-370,381,391-395,399-400,410,413,446-460,462,464,469
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  h_302ffad9615063 9,13,16-21,23,25-26,28,30-33,35-70,72-122,125-159,162-183,186-227,230-255,258-281,284-309,313-340,343-383,385-395
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  h_302ffad9615063 9,11,17,23-35,37-52,56-95,99-106,108,111-117,120-142,144,156-168,171-277,279-313,315,317-333,338-365,367-397,401,407,409-433,435-446,450,452,454-460,463-464,466-480,482-488,490,496,498,504,506-513,520-521,525-528,531,536,538-546,551-589
+packages/views/runtime-pools/template-ports.tsx
+  h_302ffad9615063 34
+packages/views/runtimes/components/runtimes-page.qoder-error.ant.test.tsx
+  h_302ffad9615063 1-115
+packages/views/runtimes/components/runtimes-page.tsx
+  h_302ffad9615063 752
+packages/views/settings/components/settings-navigation.internal.test.ts
+  h_302ffad9615063 20-31
+packages/views/settings/components/settings-navigation.ts
+  h_302ffad9615063 101-104
+packages/views/settings/components/settings-page.internal.test.tsx
+  h_302ffad9615063 27,44,47-48,55,61,98-100,108,121-136,140,143,147,154,157-170,183,186-187,195-201,206,212,215-405,599,602
+packages/views/settings/components/settings-page.tsx
+  h_302ffad9615063 38-42,145-146,215,275,339-340,345-346,405-407,418,445,450,540,543,644,654-655,689-690
+packages/views/settings/components/settings-search.ant.test.tsx
+  h_302ffad9615063 49-55,94,105-106
+packages/views/skills/components/skill-name.test.tsx
+  h_302ffad9615063 83-93
+packages/views/skills/components/skill-name.tsx
+  h_302ffad9615063 26,29,32,40-48,51-58
+packages/views/skills/components/skills-page.tsx
+  h_302ffad9615063 104,111,637
+packages/views/squads/components/squads-page.tsx
+  h_302ffad9615063 723-724,784
+packages/views/workspace/workspace-avatar.internal.test.tsx
+  h_302ffad9615063 1,28-47
+packages/views/workspace/workspace-avatar.tsx
+  h_302ffad9615063 1-3,36-41,43,46,53
+scripts/check-ant-jwt-boot-compat.mjs
+  h_302ffad9615063 1-202
+scripts/check-ant-jwt-boot-compat.test.mjs
+  h_302ffad9615063 1-108
+server/cmd/server/ant_jwt_boot_policy.go
+  h_302ffad9615063 1-38
+server/cmd/server/jwt_compatibility_test.go
+  h_302ffad9615063 27-28,73-83,85,89,91-93,95-101,114-115,143-162
+server/cmd/server/main.go
+  h_302ffad9615063 411-412,414,1113-1118
+server/cmd/server/router.go
+  h_302ffad9615063 2296
+server/cmd/server/runtime_pool_quota.go
+  h_302ffad9615063 12-16
+server/internal/handler/aci_pipeline_retry_test.go
+  h_302ffad9615063 90-92,167,180-189
+server/internal/handler/aci_pipeline_test.go
+  h_302ffad9615063 215,220-225,228,231-236,239,242-243,247-262,265-271,273,275,278-284,286-289,292-294,296-297,299-301,303-304,307-310,312-313,315-316
+server/internal/handler/aci_pipeline_wakeup.go
+  h_302ffad9615063 11-25
+server/internal/handler/ant_avatar_proxy.go
+  h_302ffad9615063 1-34
+server/internal/handler/ant_runtime_pool_workspace_quota.go
+  h_302ffad9615063 5,8-10,12,16-17,21-25,27-62,65-67,70-77,79,82-85,87-90,92-105,107-108,110,113-117,119-120,122,124,126-142,144-155,157-160,162-178,180-191,194-195,197-215,217-223,225-227,229-233,235-237,239-244,247-264,266,269-276,278-279,281-282,284-286,288-293,295-296,298-335,337-338,340-341,343-348,350-365,368-370,372-414,419-421,423,425-426,428-431,433
+server/internal/handler/avatar.go
+  h_302ffad9615063 413
+server/internal/handler/avatar_ant_test.go
+  h_302ffad9615063 1-99
+server/internal/handler/runtime_pool.go
+  h_302ffad9615063 274-282,494
+server/internal/handler/runtime_pool_capacity.go
+  h_302ffad9615063 6,11,15,82,88-114
+server/internal/handler/runtime_pool_capacity_test.go
+  h_302ffad9615063 4,8-10,17,195-363
+server/internal/handler/runtime_pool_quota.go
+  h_302ffad9615063 448
+server/internal/handler/runtime_pool_workspace_quota.go
+  h_302ffad9615063 23-27,35,41,49-51,57-58,60,64-69,72-73,78,83-88,91-93,101,109,113,118,122,127,131,134-140,142-155,157-166,170,173,176-177,180-198,205-210,214,219,223-226,230-233,236-237,241,243-253,258-261,263-279
+server/internal/handler/runtime_pool_workspace_quota_ant_test.go
+  h_302ffad9615063 1-644
+server/internal/handler/runtime_pool_workspace_quota_test.go
+  h_302ffad9615063 7-8,279-514
+server/internal/poolab/capacity.go
+  h_302ffad9615063 10-11,14-39,76,88,91-97,100-178,185,188,191-218
+server/internal/poolab/capacity_test.go
+  h_302ffad9615063 69-71,92-399
+server/internal/scheduler/jobs_ant_runtime_pool_quota.go
+  h_302ffad9615063 1-45
+server/internal/service/runtime_pool_workspace.go
+  h_302ffad9615063 10,36-157,177-190,208,225-227,255-257,265,291,294-301,306-308,356-370
+server/internal/service/runtime_pool_workspace_quota_ant_test.go
+  h_302ffad9615063 1-396
+server/migrations/ant_20261209_001_runtime_pool_workspace_quota_stage.down.sql
+  h_302ffad9615063 1-53
+server/migrations/ant_20261209_001_runtime_pool_workspace_quota_stage.up.sql
+  h_302ffad9615063 1-59
+server/migrations/ant_20261209_002_runtime_pool_tenant_quota_fence.down.sql
+  h_302ffad9615063 1-43
+server/migrations/ant_20261209_002_runtime_pool_tenant_quota_fence.up.sql
+  h_302ffad9615063 1-65
+server/pkg/db/generated/ant_runtime_pool_workspace_quota.sql.go
+  h_302ffad9615063 1-267
+server/pkg/db/generated/models.go
+  h_302ffad9615063 2994
+server/pkg/db/generated/runtime_pool_workspace.sql.go
+  h_302ffad9615063 91,109,115,133
+server/pkg/db/queries/ant_runtime_pool_workspace_quota.sql
+  h_302ffad9615063 1-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4c67c683274f5d4677349e53c3909b9d9d085c1d",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

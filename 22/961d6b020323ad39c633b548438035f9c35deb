@@ -1,0 +1,28 @@
+apps/mobile/app.config.ts
+  s_83cd4bbb7bb394::t_9f15ad258bcdc3 23-35,86-88
+apps/mobile/scripts/android-test-apk.sh
+  s_83cd4bbb7bb394::t_9f15ad258bcdc3 14
+apps/mobile/app.config.test.ts
+  s_83cd4bbb7bb394::t_dfa97a582841de 47-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "22961d6b020323ad39c633b548438035f9c35deb",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_57dcd309d6841d": 179,
+    "t_9f15ad258bcdc3": 179,
+    "t_dfa97a582841de": 179
+  }
+}

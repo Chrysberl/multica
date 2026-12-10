@@ -1,0 +1,58 @@
+README.md
+  s_4c5ba332d4d33f::t_44f2ed808f796d 86,153,200,203,223,287
+README.zh.md
+  s_4c5ba332d4d33f::t_433c60df401f09 199,219
+apps/docs/content/docs/compare/linear-jira.mdx
+  s_4c5ba332d4d33f::t_d80ab89a3a6bc9 21
+apps/docs/content/docs/compare/linear-jira.zh.mdx
+  s_4c5ba332d4d33f::t_5fcd4ef9456ff0 21
+apps/docs/content/docs/compare/openhands-devin-factory.mdx
+  s_4c5ba332d4d33f::t_493cc2341f1bd4 6,22
+apps/docs/content/docs/compare/openhands-devin-factory.zh.mdx
+  s_4c5ba332d4d33f::t_7f139f10087f5b 6,22
+apps/docs/content/docs/compare/worktree-managers.mdx
+  s_4c5ba332d4d33f::t_97cf7ac072294c 27
+apps/docs/content/docs/compare/worktree-managers.zh.mdx
+  s_4c5ba332d4d33f::t_63da68d317211a 27
+apps/docs/content/docs/environment-variables.mdx
+  s_4c5ba332d4d33f::t_854103743709d4 461,476-477
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_4c5ba332d4d33f::t_6e1bc54a41a36f 455,470-471
+apps/docs/lib/env-var-coverage.test.ts
+  s_4c5ba332d4d33f::t_b613f68f1bd343 27,45-48,52,56,117-118,174,206-211
+apps/docs/lib/runtime-facts-coverage.test.ts
+  s_4c5ba332d4d33f::t_3eb880a0d01c31 99,106,116,262-266
+  s_4c5ba332d4d33f::t_674461e82fa6a2 5
+server/internal/daemon/muse_admission_ant_test.go
+  s_4c5ba332d4d33f::t_515c76553ca733 7,12,16,189-241
+server/internal/daemon/muse_desktop_probe_ant_test.go
+  s_4c5ba332d4d33f::t_205aaba2523b07 9,11,75,85-86,90,93,98-118,124-134
+apps/docs/components/demos/provider-picker-tools.test.ts
+  s_4c5ba332d4d33f::t_674461e82fa6a2 5,16,26
+apps/docs/lib/ant-internal-tool-names.ts
+  s_4c5ba332d4d33f::t_674461e82fa6a2 1-8
+apps/docs/content/docs/providers.mdx
+  s_4c5ba332d4d33f::t_205aaba2523b07 78
+  s_4c5ba332d4d33f::t_2512edfe31d666 40,79-80
+apps/docs/content/docs/providers.zh.mdx
+  s_4c5ba332d4d33f::t_205aaba2523b07 76
+  s_4c5ba332d4d33f::t_897dce509fda58 40,77-78
+apps/docs/components/demos/provider-picker-tools.ts
+  s_4c5ba332d4d33f::t_674461e82fa6a2 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "fccd4dee1a5d2a52ea7d3ce076fb545c23e8b0f2",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  }
+}

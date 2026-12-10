@@ -1,0 +1,20 @@
+server/internal/daemon/pool_worker.go
+  h_302ffad9615063 38-39,232
+server/internal/daemon/pool_worker_test.go
+  h_302ffad9615063 362-370,372,378-392
+server/internal/poolab/worker_command.go
+  h_302ffad9615063 49-50
+server/internal/poolab/worker_command_test.go
+  h_302ffad9615063 59-99,107,111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4e765f82ce4e613c0ce905c671e6501554ca5f6f",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

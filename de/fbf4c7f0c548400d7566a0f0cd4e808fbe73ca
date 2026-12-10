@@ -1,0 +1,22 @@
+server/cmd/multica/cmd_autopilot_update_json_ant_test.go
+  s_acc7ec0f36febe::t_c9550af3216cdc 27,35,80,87,113,120,126-151,159,165,168,211,214,217,221,224,227,267,270,273,276
+  s_acc7ec0f36febe::t_36f0b41f78b7fd 1-26,28-34,36-79,81-86,88-112,114-119,121-125,152-158,160-164,166-167,169-210,212-213,215-216,218-220,222-223,225-226,228-266,268-269,271-272,274-275,277-351
+server/cmd/multica/cmd_project_archive_test.go
+  s_acc7ec0f36febe::t_3a94e29ecd7493 164-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "defbf4c7f0c548400d7566a0f0cd4e808fbe73ca",
+  "prompts": {},
+  "sessions": {
+    "s_acc7ec0f36febe": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a25526-7349-758b-b5cf-561f0522fa6f",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@antgroup.com>"
+    }
+  }
+}
