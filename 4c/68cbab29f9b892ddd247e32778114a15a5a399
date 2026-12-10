@@ -1,0 +1,24 @@
+apps/mobile/app/_layout.tsx
+  s_83cd4bbb7bb394::t_1c7dc45ae96b89 8,87-93,96
+  s_83cd4bbb7bb394::t_b4d3603d81e73b 4,6,22,86,95,97,108-109
+apps/mobile/app.config.test.ts
+  s_83cd4bbb7bb394::t_93b8320123790b 11-16
+apps/mobile/app.config.ts
+  s_83cd4bbb7bb394::t_b4d3603d81e73b 2,47,66,120,151-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4c68cbab29f9b892ddd247e32778114a15a5a399",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

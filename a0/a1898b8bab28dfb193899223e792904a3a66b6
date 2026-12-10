@@ -1,0 +1,28 @@
+packages/core/polyfills.ts
+  s_ccd11cc6fd69cf::t_035d446ad5346d 222,226
+  s_ccd11cc6fd69cf::t_463ecc612cbd50 192-196,200,216-221,223-224,227-229,241,244
+packages/core/polyfills.test.ts
+  s_ccd11cc6fd69cf::t_ff1a8c39996336 204-212
+  s_ccd11cc6fd69cf::t_463ecc612cbd50 175,240-243,249
+  s_ccd11cc6fd69cf::t_e6385bce0785a3 141-174,176-182
+  s_ccd11cc6fd69cf::t_554749d77ebdbd 213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a0a1898b8bab28dfb193899223e792904a3a66b6",
+  "prompts": {},
+  "sessions": {
+    "s_ccd11cc6fd69cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259ea-7009-7b90-8e58-ee953b5ba068",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_035d446ad5346d": 7
+  }
+}

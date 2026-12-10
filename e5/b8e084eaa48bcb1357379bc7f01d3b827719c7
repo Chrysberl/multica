@@ -1,0 +1,19 @@
+packages/core/appearance/built-in-themes.ts
+  s_ccd11cc6fd69cf::t_3022d6dace2e0e 647-650,713-715,866-868,930-931
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e5b8e084eaa48bcb1357379bc7f01d3b827719c7",
+  "prompts": {},
+  "sessions": {
+    "s_ccd11cc6fd69cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259ea-7009-7b90-8e58-ee953b5ba068",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

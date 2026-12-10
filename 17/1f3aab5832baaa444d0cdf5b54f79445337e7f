@@ -1,0 +1,18 @@
+server/internal/service/runtime_pool_dispatcher.go
+  h_302ffad9615063 46-51,55-57
+server/internal/service/runtime_pool_storage.go
+  h_302ffad9615063 178
+server/internal/service/runtime_pool_storage_test.go
+  h_302ffad9615063 11,514-657
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "171f3aab5832baaa444d0cdf5b54f79445337e7f",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}
