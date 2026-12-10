@@ -1,0 +1,85 @@
+apps/docs/content/docs/skills.mdx
+  s_d186f276508559::t_94df039e19a5fb 33,35-37,49-50,59,61,67,69,83,91-93,97-98
+apps/docs/content/docs/skills.zh.mdx
+  s_d186f276508559::t_ebb31c47975f8e 25,27-29,41-43,55,69,75,77,81-83,87-88
+docs/skill-atc-publishing.md
+  s_d186f276508559::t_abf0db9f0a6a3b 10,16,18,20,28-31,34-36,38,42,44,46,58-62
+packages/core/types/skill-atc.ts
+  s_0940b0fa091eb5::t_4b636e3becbebb 75
+packages/views/locales/en/skills.json
+  s_d186f276508559::t_b6130d5dffb6b8 32,58,61,91-92,131-141,155-157,159-169
+packages/views/locales/zh-Hans/skills.json
+  s_d186f276508559::t_36c0eb0f74bbdd 32,58,61,91-92,131-141,155-157,159-169
+packages/views/skills/components/ant_atc_editing_guidance.ant.test.tsx
+  s_d186f276508559::t_3d8a2f528903d5 1-138
+packages/views/skills/components/ant_atc_editing_guidance.tsx
+  s_0495824cafb978::t_b5df177acb298f 1-23
+packages/views/skills/components/ant_atc_publish_confirmation.test.tsx
+  s_d186f276508559::t_abf562d2b64052 1-212
+packages/views/skills/components/skill-atc-dialog-recovery.ant.test.tsx
+  s_0940b0fa091eb5::t_fcf990a25a92ae 1-329
+packages/views/skills/components/skill-atc-dialog.test.tsx
+  s_d186f276508559::t_f3d18565a57f6d 77-83,89,91-96,359,385,619,631-632,634,646,1100-1134
+packages/views/skills/components/skill-atc-dialog.tsx
+  s_d186f276508559::t_3b076ef8a1bade 13,31-35,49,62,89-90,99-100,163-165,169-176,179,181,183,207-208,225-227,282-283,285,291,294-301,311,314,344-345,360-361,408,412,415-416
+packages/views/skills/lib/ant-atc-publish-error.ts
+  s_d186f276508559::t_9fcd1cda585772 1-14
+packages/views/skills/lib/ant_atc_publish_risk.test.ts
+  s_d186f276508559::t_26324ba8e1bb25 1-57
+packages/views/skills/lib/ant_atc_publish_risk.ts
+  s_d186f276508559::t_aab37d9fe692ff 1-41
+packages/views/skills/lib/ant_publication_entry.test.ts
+  s_e3c675c835927b::t_6fb37df1692ed9 1-29
+server/internal/handler/skill_atc.go
+  s_d186f276508559::t_84be94315c5b04 610-620,815-819,1021-1022,1033-1041,1054,1081,1097,1123-1134
+server/internal/handler/skill_atc_publish_ant_test.go
+  s_d186f276508559::t_de436fbd113274 1-153
+server/internal/handler/skill_atc_test.go
+  s_0940b0fa091eb5::t_704239edc8edac 306,316-317,320-321,1070
+server/internal/skillatc/ant_publish_version.go
+  s_d186f276508559::t_8aebe9f700e6c7 1-31
+server/internal/skillatc/ant_publish_version_test.go
+  s_d186f276508559::t_e4d5fcdbe77a5a 1-49
+server/internal/skillatc/snapshot_test.go
+  s_e3c675c835927b::t_9c95e365b1d40c 6,17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "67201ac9256f232758a111a845496be96f9a3605",
+  "prompts": {},
+  "sessions": {
+    "s_0495824cafb978": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258bc-16e5-7382-9450-fd592272c2ff",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_0940b0fa091eb5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25853-e29e-72b3-b6ec-0e78f8cb83a7",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_d186f276508559": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25afe-446a-7632-873d-192e06aad155",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_e3c675c835927b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e888-7b40-79f3-a217-41ae61b2d100",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
