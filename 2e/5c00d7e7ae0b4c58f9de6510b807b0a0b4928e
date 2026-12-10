@@ -1,0 +1,21 @@
+apps/mobile/package.json
+  s_83cd4bbb7bb394::t_f932140d5cd290 60
+pnpm-lock.yaml
+  s_83cd4bbb7bb394::t_eea4391994907c 654-656,8556-8562,20867-20875
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2e5c00d7e7ae0b4c58f9de6510b807b0a0b4928e",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
