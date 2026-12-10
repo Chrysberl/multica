@@ -1,0 +1,19 @@
+conf/docker/Dockerfile.collab
+  s_f26cbd8c336dcc::t_a229f27f87a007 45,47,53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b0646409c1fca8723da38530c1a09a88bcf43fe1",
+  "prompts": {},
+  "sessions": {
+    "s_f26cbd8c336dcc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc8-9276-71d1-adf4-b3426851eb1e",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
