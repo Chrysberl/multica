@@ -1,0 +1,47 @@
+conf/docker/nginx.conf
+  s_f26cbd8c336dcc::t_277ddd6255c1c8 29-32,106-130
+conf/docker/Dockerfile.collab
+  s_f26cbd8c336dcc::t_4d986c6ddb71e7 1-53
+conf/docker/nginx-collab.conf
+  s_f26cbd8c336dcc::t_a7eee6d55ed697 1-58
+.aci/prod-release.yml
+  s_f26cbd8c336dcc::t_e1bf5f8975950f 97-98,115,140
+.aci/pre-release.yml
+  s_f26cbd8c336dcc::t_76947f865fee78 62,93-94,107,151
+conf/docker/scripts/admin/bin/collab-entrypoint.sh
+  s_bc4f55b264f54b::t_b6ec6224da36ae 1-50,77-103
+  s_bc4f55b264f54b::t_d97f68fd8f46af 51-76
+server/cmd/server/router.go
+  s_f26cbd8c336dcc::t_1b0fd1ec1b4b6e 649-660
+.aci/metadata/antcollab.aci-metadata.yml
+  s_f26cbd8c336dcc::t_f88425f31862bd 1-8
+conf/docker/scripts/admin/bin/start.sh
+  s_f26cbd8c336dcc::t_f2ef52abe974b9 126,334,350,361,374,383-384
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "086d46acb58e8be076587f5fb991fb2d8fcf08e5",
+  "prompts": {},
+  "sessions": {
+    "s_bc4f55b264f54b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ef0-f06e-7e30-883c-23125a61a8d6",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_f26cbd8c336dcc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25dc8-9276-71d1-adf4-b3426851eb1e",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d97f68fd8f46af": 15
+  }
+}
