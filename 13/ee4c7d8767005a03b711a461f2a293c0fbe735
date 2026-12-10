@@ -1,0 +1,33 @@
+apps/mobile/app/(app)/[workspace]/(tabs)/_layout.tsx
+  s_83cd4bbb7bb394::t_c3a992b36b6239 80
+apps/mobile/components/composer/message-composer.test.ts
+  s_83cd4bbb7bb394::t_70b912a48f8069 2,9-16,23-25,27-28,33-35,47,49,51-54,57-61,66,69,75-105,107
+  s_83cd4bbb7bb394::t_966868382c878f 106
+apps/mobile/components/composer/message-composer.tsx
+  s_83cd4bbb7bb394::t_c3a992b36b6239 50-51,201,374-385,387,390,414,420,423,426,449,455,491,493
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "13ee4c7d8767005a03b711a461f2a293c0fbe735",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1c7dc45ae96b89": 160,
+    "t_70b912a48f8069": 160,
+    "t_93b8320123790b": 160,
+    "t_b4d3603d81e73b": 160,
+    "t_b75670f37c5756": 160,
+    "t_c3a992b36b6239": 160,
+    "t_f932140d5cd290": 160
+  }
+}
