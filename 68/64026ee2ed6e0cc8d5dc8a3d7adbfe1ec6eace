@@ -1,0 +1,26 @@
+apps/mobile/lib/markdown/markdown-image.tsx
+  s_83cd4bbb7bb394::t_a06fb81e9c6cd4 9,28,51,70-75,112-120,122,124-128
+apps/mobile/lib/markdown/image-sequence.test.ts
+  s_83cd4bbb7bb394::t_01463f0665cd24 4,18,35,59-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6864026ee2ed6e0cc8d5dc8a3d7adbfe1ec6eace",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01463f0665cd24": 162,
+    "t_2ddd456ceff22a": 162,
+    "t_a06fb81e9c6cd4": 162
+  }
+}
