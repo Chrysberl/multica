@@ -1,0 +1,32 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 119-121,126,130
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 158-160,165,169
+server/internal/daemon/prompt.go
+  h_d9dee50117b31f 423-427,755-756,886-890,969-974,980-982,994-1038
+server/internal/daemon/prompt_test.go
+  h_d9dee50117b31f 10,2556-2595
+server/internal/handler/autopilot_antcode_pr_test.go
+  h_d9dee50117b31f 9,17,326-452
+server/internal/integrations/antcode/comment_marker.go
+  h_d9dee50117b31f 22-33
+server/internal/service/antcode_task_result.go
+  h_d9dee50117b31f 84,92
+server/internal/service/autopilot_antcode_pr.go
+  h_d9dee50117b31f 494-496,505
+server/pkg/db/generated/autopilot_antcode.sql.go
+  h_d9dee50117b31f 238-239,251-252,265-266,705-708,721,725-730,738
+server/pkg/db/queries/autopilot_antcode.sql
+  h_d9dee50117b31f 48-53,62-64,140-141,145-146,158-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ec0017b2e3a2222c143688efc08683d7cf9b484b",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
