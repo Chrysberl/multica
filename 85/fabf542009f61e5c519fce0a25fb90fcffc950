@@ -1,0 +1,24 @@
+packages/ui/styles/base.css
+  s_ccd11cc6fd69cf::t_78c0c7f391b1c3 84,89,98,116,121,130,186-274,289-292,318-321,327-328,337-340,344
+apps/web/app/legacy-color-fallback.test.ts
+  s_ccd11cc6fd69cf::t_78c0c7f391b1c3 2,173-178,180,190-192,203-208,213,218-234
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "85fabf542009f61e5c519fce0a25fb90fcffc950",
+  "prompts": {},
+  "sessions": {
+    "s_ccd11cc6fd69cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259ea-7009-7b90-8e58-ee953b5ba068",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_78c0c7f391b1c3": 22
+  }
+}

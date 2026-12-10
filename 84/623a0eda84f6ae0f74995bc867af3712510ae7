@@ -1,0 +1,120 @@
+packages/views/issue-views/view-header.tsx
+  s_a643084374cc80::t_f693b18039ea97 9,11,575-582
+  s_a643084374cc80::t_8acece81f8aa3c 583
+packages/views/layout/app-rail.ant.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 1-16
+apps/docs/content/docs/project-resources.mdx
+  s_a643084374cc80::t_f693b18039ea97 31
+packages/views/locales/en/projects.json
+  s_a643084374cc80::t_f693b18039ea97 215,230
+packages/views/layout/ant-shell-membership.ts
+  s_a643084374cc80::t_f693b18039ea97 1-15
+docs/antmultica-internal-features.md
+  s_a643084374cc80::t_f693b18039ea97 28-33
+packages/views/locales/en/settings.json
+  s_a643084374cc80::t_f693b18039ea97 294,410
+packages/views/layout/space-panel.tsx
+  s_a643084374cc80::t_f693b18039ea97 8,23-25
+packages/views/layout/app-rail.tsx
+  s_a643084374cc80::t_f693b18039ea97 36,81,83,391,395,403-404,483,486,514
+packages/views/layout/ant-shell-prefetch.ant.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 1-87
+packages/views/chat/components/chat-bar.ant.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 1-19
+packages/views/layout/ant-shell-navigation.ant.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 1-53
+apps/docs/content/docs/issues.mdx
+  s_a643084374cc80::t_f693b18039ea97 14
+apps/docs/content/docs/issues.zh.mdx
+  s_a643084374cc80::t_f693b18039ea97 15
+packages/views/layout/ant-shell-navigation.tsx
+  s_a643084374cc80::t_f693b18039ea97 1-35
+apps/docs/content/docs/chat.zh.mdx
+  s_a643084374cc80::t_f693b18039ea97 14-15
+packages/views/issue-views/view-header.ant.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 1-25
+apps/desktop/src/renderer/src/components/desktop-layout.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 70
+packages/views/layout/ant-shell-runtime.ant.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 1-100
+packages/views/layout/index.ts
+  s_a643084374cc80::t_f693b18039ea97 2
+packages/views/layout/dashboard-layout.tsx
+  s_a643084374cc80::t_f693b18039ea97 10,70
+packages/views/layout/global-shortcuts.tsx
+  s_a643084374cc80::t_f693b18039ea97 17,57,86,104,153
+packages/views/layout/panels/guest-work-panel.tsx
+  s_a643084374cc80::t_f693b18039ea97 47
+packages/views/layout/route-data-prefetch.tsx
+  s_a643084374cc80::t_f693b18039ea97 15,138,200,202
+packages/views/layout/workspace-presence-prefetch.tsx
+  s_a643084374cc80::t_f693b18039ea97 5,14
+apps/desktop/src/renderer/src/components/desktop-layout.tsx
+  s_a643084374cc80::t_f693b18039ea97 20,316
+packages/views/projects/components/project-resources-github-ref.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 109-110,266,292,309,324,328,350,381,402,418,498
+packages/views/runtimes/components/runtime-footer-entry.tsx
+  s_a643084374cc80::t_f693b18039ea97 8,24-25,52,89-91
+packages/views/chat/components/chat-bar.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 141,187,192,200,205
+packages/views/runtimes/components/runtime-alert.updates.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 13,18,54-56,85,91,93,322,330
+apps/desktop/src/renderer/src/components/desktop-layout.workspace-gate.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 83
+packages/views/layout/compact-nav-sheet.tsx
+  s_a643084374cc80::t_f693b18039ea97 23,55
+packages/views/layout/global-shortcuts.history.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 16
+packages/views/chat/components/chat-bar.tsx
+  s_a643084374cc80::t_f693b18039ea97 20-21,288
+packages/views/layout/bottom-bar.tsx
+  s_a643084374cc80::t_f693b18039ea97 9,86,103-104,106
+packages/views/layout/global-shortcuts.chat.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 39
+apps/docs/content/docs/chat.mdx
+  s_a643084374cc80::t_f693b18039ea97 14-15
+packages/views/chat/floating-chat.tsx
+  s_a643084374cc80::t_f693b18039ea97 5,28,30
+packages/views/locales/zh-Hans/chat.json
+  s_a643084374cc80::t_f693b18039ea97 18,20
+packages/views/layout/app-rail.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 33
+packages/views/locales/zh-Hans/settings.json
+  s_a643084374cc80::t_f693b18039ea97 292,408
+packages/views/settings/components/quick-chat-agent-row.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 106,121,134,141
+packages/views/locales/en/chat.json
+  s_a643084374cc80::t_f693b18039ea97 18,21
+packages/views/layout/bottom-bar.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 20
+packages/views/layout/panels/inbox-section.tsx
+  s_a643084374cc80::t_f693b18039ea97 107-108,124,181,393,908,921,970
+packages/views/layout/space-panel.test.tsx
+  s_a643084374cc80::t_f693b18039ea97 14
+packages/views/locales/zh-Hans/projects.json
+  s_a643084374cc80::t_f693b18039ea97 210,225
+packages/views/inbox/components/use-filtered-inbox-rows.ts
+  s_a643084374cc80::t_f693b18039ea97 57,71,73-74,77
+apps/docs/content/docs/project-resources.zh.mdx
+  s_a643084374cc80::t_f693b18039ea97 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "84623a0eda84f6ae0f74995bc867af3712510ae7",
+  "prompts": {},
+  "sessions": {
+    "s_a643084374cc80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f39-e189-7353-916e-1301656a3b4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f32a14b56a18ad": 12,
+    "t_f693b18039ea97": 12
+  }
+}

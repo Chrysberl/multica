@@ -1,0 +1,21 @@
+apps/mobile/docs/markdown-rendering-adr.md
+  s_83cd4bbb7bb394::t_2ddd456ceff22a 75
+docs/android-first-apk-review.md
+  s_83cd4bbb7bb394::t_2ddd456ceff22a 137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4662b029ea51eec1dabf3a43b065bbf4fa042a77",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+apps/docs/content/docs/cli.mdx
+  s_e44da4768eb093::t_bc191493912919 595
+apps/docs/content/docs/cli.zh.mdx
+  s_e44da4768eb093::t_554ec245914988 560
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "01e2208464cffd32339ac9c3115b9eda71e68746",
+  "prompts": {},
+  "sessions": {
+    "s_e44da4768eb093": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a24f0f-782c-7374-94de-fbd4f311d217",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

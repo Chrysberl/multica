@@ -1,0 +1,54 @@
+apps/mobile/scripts/android-test-apk.sh
+  s_83cd4bbb7bb394::t_be2de7fef74b78 6,8-30,56,65,72-102
+apps/mobile/scripts/android-test-apk.test.sh
+  s_83cd4bbb7bb394::t_ae81c8f03d4a0f 1-31,35-56,62-89
+  s_83cd4bbb7bb394::t_0128f492cd79f5 32-34,57-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b5ecb44f0971801285b451a8de46d5467e356ec0",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0128f492cd79f5": 134,
+    "t_03abcb91dacd55": 90,
+    "t_1313d9e9ca838b": 101,
+    "t_15f6acbad5a96b": 115,
+    "t_2cbecd2870a243": 115,
+    "t_3b481dd13ccc3b": 125,
+    "t_47191b9c0d5ca1": 121,
+    "t_49abb93878f788": 94,
+    "t_4bf3b3cf2abd18": 131,
+    "t_5463195ae0a3d8": 121,
+    "t_5f5d82d2d2d735": 131,
+    "t_70f922e038a849": 92,
+    "t_71d090f15aaff9": 121,
+    "t_742960fe464f04": 113,
+    "t_7aac3c6cfa887d": 117,
+    "t_88b8cb1b0d6108": 92,
+    "t_8ebde01bebb130": 125,
+    "t_977944b96d7dbb": 128,
+    "t_9c334a8b70196e": 127,
+    "t_ae81c8f03d4a0f": 134,
+    "t_b37e15513145c7": 134,
+    "t_b3bc131ad4c7ba": 125,
+    "t_b8ed6de5b6bafb": 118,
+    "t_be2de7fef74b78": 134,
+    "t_cd60361e7356e4": 93,
+    "t_da5d32cb52eabd": 90,
+    "t_db0fe0c42073b4": 98,
+    "t_db2e8f539e97ff": 94,
+    "t_dbad2220c88341": 129,
+    "t_f7f02825984f40": 127
+  }
+}

@@ -1,0 +1,25 @@
+packages/views/runtimes/components/runtime-profiles-dialog.test.tsx
+  s_4c5ba332d4d33f::t_0aa3cac5d5885d 4,6,8-10,12-112
+packages/views/runtimes/components/runtime-profiles-dialog.ant.test.tsx
+  s_4c5ba332d4d33f::t_bebaf9ac64f8b2 23-32
+  s_4c5ba332d4d33f::t_0aa3cac5d5885d 2-9,11-17,20-22,33-35,43-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e7355fea2ce9a1cc5339a7e7a76b277d01f91449",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bebaf9ac64f8b2": 191
+  }
+}
