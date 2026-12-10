@@ -1,0 +1,22 @@
+apps/docs/content/docs/environment-variables.mdx
+  h_33a1bf155b9880 259,261,272-284
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_33a1bf155b9880 259,261,272-284
+server/cmd/server/router_pat_payload_limit_test.go
+  h_33a1bf155b9880 294,317-325,329-350,353-354,357
+server/migrations/ant_20261210_001_pat_skill_route_budgets.down.sql
+  h_33a1bf155b9880 1-2
+server/migrations/ant_20261210_001_pat_skill_route_budgets.up.sql
+  h_33a1bf155b9880 1-4,6-7,9-15,17-34,36-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ea01631ba3a309285141b34be88b14c5476f6449",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
