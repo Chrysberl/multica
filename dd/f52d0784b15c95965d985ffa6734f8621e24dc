@@ -1,0 +1,59 @@
+apps/docs/content/docs/members-roles.mdx
+  s_2328bb477f0aa2::t_46a0d79bf13987 41-42
+apps/docs/content/docs/members-roles.zh.mdx
+  s_2328bb477f0aa2::t_ea0b8d9099caf6 42-43
+packages/core/api/client.ts
+  s_2328bb477f0aa2::t_2a7c4fc3537258 590-591,1389-1410
+packages/core/api/global-admins.test.ts
+  s_2328bb477f0aa2::t_9be99fdd1f6a12 1-47
+packages/core/api/schemas.ts
+  s_776e9336df1b6e::t_e8aecfca2f8fc6 3888-3891,3923-3928
+packages/core/global-admins/index.ts
+  s_2328bb477f0aa2::t_dd2595eba69fb5 3-5
+packages/core/global-admins/queries.ts
+  s_2328bb477f0aa2::t_634e2d16edd825 9-10,13-34
+packages/views/locales/en/settings.json
+  s_2328bb477f0aa2::t_e41fc2603eba40 1691-1698
+packages/views/locales/zh-Hans/settings.json
+  s_2328bb477f0aa2::t_a9826949e7c7c6 1724-1731
+packages/views/settings/components/global-admins-tab.test.tsx
+  s_2328bb477f0aa2::t_414c9845239297 1-2,4,14-22,31-32,62-63,71-85,88,91,127-128,138,152-293
+packages/views/settings/components/global-admins-tab.tsx
+  s_2328bb477f0aa2::t_c9766691435d89 3,5-13,17-19,52-197,342-344,351-354,356,375-376,394-395,434,445,453-456,462-464,474,479,483,489-497,501,503-505,524,529-537,548-551,558-598
+server/internal/handler/global_admin.go
+  s_2328bb477f0aa2::t_68a88bb96327b7 108-111,161-165,179-263
+server/internal/handler/global_admin_test.go
+  s_776e9336df1b6e::t_a8788b75528c08 462-604
+server/pkg/db/generated/user.sql.go
+  s_776e9336df1b6e::t_15c3af1affb603 14-30,392-446
+server/pkg/db/generated/workspace.sql.go
+  s_776e9336df1b6e::t_07f7e5c927d233 32-45,519-570
+server/pkg/db/queries/user.sql
+  s_2328bb477f0aa2::t_a642aa0f76b955 212-232
+server/pkg/db/queries/workspace.sql
+  s_2328bb477f0aa2::t_dd306a61973b63 436-452
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ddf52d0784b15c95965d985ffa6734f8621e24dc",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_776e9336df1b6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c33f-462d-7430-8132-637d324ec86f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

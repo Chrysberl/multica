@@ -1,0 +1,137 @@
+server/internal/service/workflow_v2_control.go
+  s_b6174660a4f4c8::t_a3e370868058ea 30,231-234,240,244-247,355,361
+  s_b6174660a4f4c8::t_5c4f2507d1e1de 23-29,31-33,237-239,241-243,279-281,356-358
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  s_b6174660a4f4c8::t_6fcccc346ba084 51,77-80
+server/internal/handler/workflow_openapi.yaml
+  s_b6174660a4f4c8::t_6fcccc346ba084 381,405,465-466
+specs/workflow-step-retry/TECH.md
+  s_b6174660a4f4c8::t_a362e12d130a0d 7
+  s_b6174660a4f4c8::t_1f04a744dc5326 1-6,8-27
+  s_b6174660a4f4c8::t_fe1fd1e9eed023 28-30
+server/internal/service/workflow_v2_api.go
+  s_b6174660a4f4c8::t_5c4f2507d1e1de 42-48,50-51
+  s_b6174660a4f4c8::t_1bfd02e63c889c 257-259
+  s_b6174660a4f4c8::t_13572d892a5c76 252,256,260
+  s_b6174660a4f4c8::t_a3e370868058ea 49,267
+packages/views/locales/zh-Hans/workflows.json
+  s_b6174660a4f4c8::t_21e56337dd2f4c 101-108,279-281
+docs/workflow-design-philosophy.md
+  s_b6174660a4f4c8::t_ab5c9a1804a375 152-159,290-293
+packages/core/api/workflow-schemas.ts
+  s_b6174660a4f4c8::t_21e56337dd2f4c 73,217,306
+packages/views/workflows/components/editor-step-inspector.tsx
+  s_b6174660a4f4c8::t_21e56337dd2f4c 332-343
+server/internal/service/workflow_v2_completed_retry_integration_test.go
+  s_b6174660a4f4c8::t_1434a521fd143f 148-149,152-155,168-172,174
+  s_b6174660a4f4c8::t_dd51bc112b8536 113-114,121-136,226,239,243,247,251,259,262,273,276,280,285,288-289
+  s_b6174660a4f4c8::t_41ffc06cf2b443 1-9,11-22,26-27,31,35,39-44,48-53,60,64,71,75,79,86-87,91,95,99,103,112,229,232-234,240,244
+  s_b6174660a4f4c8::t_b4a17e02f81a81 23-25,28-30,32-34,36-38,45-47,54-59,61-63,65-70,72-74,76-78,80-85,88-90,92-94,96-98,100-102,104-111,236-238,241-242,245-246,249,254,256,261,278-279
+  s_b6174660a4f4c8::t_8546dcd953238e 115-120,137-147,150-151,156-167,173,175-224
+  s_b6174660a4f4c8::t_1e3588c9dc1d73 10,225,227-228,230-231,235,248,250,252-253,255,257-258,260,263-272,274-275,277,281-284,286-287
+packages/views/locales/en/workflows.json
+  s_b6174660a4f4c8::t_21e56337dd2f4c 101-108,279-281
+packages/views/workflows/components/workflow-dag-board.tsx
+  s_b6174660a4f4c8::t_17c5c9499d5843 400-406
+  s_b6174660a4f4c8::t_21e56337dd2f4c 157,169,275,369,374,385,399,407
+server/internal/service/workflow_v2_completed_retry_test.go
+  s_b6174660a4f4c8::t_d4a94e56f7972e 1-15,18-19,21-33,40-42
+  s_b6174660a4f4c8::t_5c4f2507d1e1de 16-17,20,34-39
+  s_b6174660a4f4c8::t_11c7e1b9f7450b 73-91
+  s_b6174660a4f4c8::t_f3ef92302bec1c 43-72
+docs/workflow-skill-source-map.md
+  s_b6174660a4f4c8::t_6fcccc346ba084 69-70
+server/internal/service/workflow_source_convert.go
+  s_b6174660a4f4c8::t_43752281616be5 45
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_b6174660a4f4c8::t_17c5c9499d5843 169-175,307-324
+  s_b6174660a4f4c8::t_21e56337dd2f4c 10,112-114,162-168,176-183,304-306,325,328-345
+  s_b6174660a4f4c8::t_6daab89626d57b 346
+server/internal/service/workflow_v2_context.go
+  s_b6174660a4f4c8::t_b4a17e02f81a81 215-219
+  s_b6174660a4f4c8::t_5c4f2507d1e1de 28,220,222-224,227-229,231-233,235-238,241-243,334,344
+  s_b6174660a4f4c8::t_43752281616be5 133,221,225-226,230,234,239-240,357
+apps/docs/content/docs/squads.mdx
+  s_b6174660a4f4c8::t_1803f3cbe5d1fa 214-215
+  s_b6174660a4f4c8::t_6fcccc346ba084 211,324-325
+  s_b6174660a4f4c8::t_d83f776f5c7d98 323
+specs/workflow-step-retry/VALIDATION.md
+  s_b6174660a4f4c8::t_507a5342e8cb27 1-53,55-56,58-62
+  s_b6174660a4f4c8::t_9c4b8ecaa6f9c9 54,57
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_b6174660a4f4c8::t_1bfd02e63c889c 166-167,171-209
+  s_b6174660a4f4c8::t_c0cb6473eca70b 210
+server/internal/handler/workflow_v2_retry_test.go
+  s_b6174660a4f4c8::t_1bfd02e63c889c 21-41,49-136,139-167,170-184
+specs/workflow-step-retry/PRODUCT.md
+  s_b6174660a4f4c8::t_a3e370868058ea 5,9,14
+  s_b6174660a4f4c8::t_1f04a744dc5326 1-4,6-8,10-13
+packages/core/workflows/mutations.ts
+  s_b6174660a4f4c8::t_21e56337dd2f4c 19,25,31
+packages/core/workflows/source.test.ts
+  s_b6174660a4f4c8::t_1bfd02e63c889c 29,39,47
+e2e/fixtures.ts
+  s_b6174660a4f4c8::t_b4a17e02f81a81 9,118-139,142
+  s_b6174660a4f4c8::t_f272407ac3238e 140-141,143-144
+specs/workflow-step-retry/screenshots/results.json
+  s_b6174660a4f4c8::t_6864e7ab6c6448 1-31
+server/internal/service/workflow_execution_source.go
+  s_b6174660a4f4c8::t_5c4f2507d1e1de 65-69
+packages/core/api/workflow-schemas.test.ts
+  s_b6174660a4f4c8::t_1bfd02e63c889c 58-66
+server/internal/handler/workflow_v2.go
+  s_b6174660a4f4c8::t_a3e370868058ea 286,292,537,569-570
+  s_b6174660a4f4c8::t_5c4f2507d1e1de 76,293,538-540,571-573
+  s_b6174660a4f4c8::t_66909bfd990983 574
+server/internal/service/workflow_def.go
+  s_b6174660a4f4c8::t_5c4f2507d1e1de 183-187
+e2e/workflow-step-retry.spec.ts
+  s_b6174660a4f4c8::t_6c829ae39bfe42 1-7,9-11,14-50,52-83,85-100,102-108,110-149,151-202,205-240
+  s_b6174660a4f4c8::t_cded0e7c87937d 12-13
+  s_b6174660a4f4c8::t_07986f482eb0e5 8,101,150
+  s_b6174660a4f4c8::t_1803f3cbe5d1fa 84
+  s_b6174660a4f4c8::t_5cfb2d8e7ca208 203
+  s_b6174660a4f4c8::t_3a6e66ee4970df 51,109,204
+server/internal/service/workflow_v2_retry_context.go
+  s_b6174660a4f4c8::t_981b92fbea3edf 1-5,7,10-16,18-22,26-28,32-34,38,42-50,54-55,59,69-71
+  s_b6174660a4f4c8::t_5c4f2507d1e1de 17,23-25,29-31,35-37,39-41,51-53,56-58,66-68
+  s_b6174660a4f4c8::t_1bfd02e63c889c 6,9,60-65
+  s_b6174660a4f4c8::t_ba65fd7893245a 8
+apps/docs/content/docs/squads.zh.mdx
+  s_b6174660a4f4c8::t_1803f3cbe5d1fa 227-228
+  s_b6174660a4f4c8::t_6fcccc346ba084 224,326-328
+server/internal/service/workflow_v2_execute.go
+  s_b6174660a4f4c8::t_5c4f2507d1e1de 40
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_b6174660a4f4c8::t_6fcccc346ba084 15
+server/internal/service/workflow_v2_completed_retry.go
+  s_b6174660a4f4c8::t_0bbb34984fa15f 45,47-55
+  s_b6174660a4f4c8::t_3a88c5e3aff90b 1-11,15-21,25-27,31-32,36,40,44,57-59,69,73-76
+  s_b6174660a4f4c8::t_5c4f2507d1e1de 12-14,22-24,28-30,33-35,37-39,41-43,46,56,60-68,70-72
+server/internal/service/workflow_v2_activation.go
+  s_b6174660a4f4c8::t_5c4f2507d1e1de 314-326,368,385-390
+packages/core/workflows/source.ts
+  s_b6174660a4f4c8::t_17c5c9499d5843 271-275
+server/internal/service/workflow_v2_context_test.go
+  s_b6174660a4f4c8::t_b4a17e02f81a81 260,305
+server/internal/service/workflow_v2_source_test.go
+  s_b6174660a4f4c8::t_00ba690fc896c5 93,149
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_b6174660a4f4c8::t_a416c98ffc0cde 127-133,153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "c35df64bbe3c2587082ba6695dd1eed89c820b9e",
+  "prompts": {},
+  "sessions": {
+    "s_b6174660a4f4c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13ec1-7b7f-7323-92b9-de97973484a2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

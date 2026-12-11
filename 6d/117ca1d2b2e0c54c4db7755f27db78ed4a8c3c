@@ -1,0 +1,23 @@
+apps/mobile/lib/open-file-attachment.test.ts
+  s_83cd4bbb7bb394::t_6891781d023027 5-6,12,47,49-82,84
+apps/mobile/lib/open-android-pdf.ts
+  s_83cd4bbb7bb394::t_7612a1ae2ba033 1-67
+apps/mobile/lib/open-file-attachment.ts
+  s_83cd4bbb7bb394::t_7612a1ae2ba033 9-10,15-17,22-25,30,36,39-45,47,49,51,57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6d117ca1d2b2e0c54c4db7755f27db78ed4a8c3c",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

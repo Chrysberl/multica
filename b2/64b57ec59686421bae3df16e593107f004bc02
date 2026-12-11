@@ -1,0 +1,31 @@
+.aci/base-images.yml
+  s_c5697ccf70d79a::t_b82fee24c37843 35
+conf/docker/Dockerfile.cli-release-runner
+  s_c5697ccf70d79a::t_b82fee24c37843 7,22
+scripts/bootstrap-cli-release-tools.sh
+  s_c5697ccf70d79a::t_b82fee24c37843 5-6
+.aci/cli-release-test.yml
+  s_c5697ccf70d79a::t_b82fee24c37843 21
+CLI_RELEASE.md
+  s_c5697ccf70d79a::t_b82fee24c37843 408
+scripts/release-cli-aci.test.sh
+  s_c5697ccf70d79a::t_b82fee24c37843 30-50
+.aci/cli-release-formal.yml
+  s_c5697ccf70d79a::t_b82fee24c37843 24,142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b264b57ec59686421bae3df16e593107f004bc02",
+  "prompts": {},
+  "sessions": {
+    "s_c5697ccf70d79a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18577-8260-74b0-a7b9-07f2bdf1c904",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

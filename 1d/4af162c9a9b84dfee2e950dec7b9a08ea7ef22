@@ -1,0 +1,27 @@
+conf/docker/Dockerfile.cli-release-runner
+  s_158807af2b6563::t_b3acba1a802dad 11,14,25,28
+.aci/base-images.yml
+  s_158807af2b6563::t_97d6705cbf14f1 35
+scripts/release-pipelines.test.sh
+  s_158807af2b6563::t_97d6705cbf14f1 53,55
+.aci/cli-release-runner.yml
+  s_158807af2b6563::t_97d6705cbf14f1 15
+CLI_RELEASE.md
+  s_158807af2b6563::t_f890b576b898ed 439-441
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1d4af162c9a9b84dfee2e950dec7b9a08ea7ef22",
+  "prompts": {},
+  "sessions": {
+    "s_158807af2b6563": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1a9-5713-78e1-b179-a81348c7025e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+apps/mobile/scripts/android-test-apk.sh
+  h_1c1b5bd8cd69f3 68-74,79-83
+apps/mobile/scripts/android-test-apk.test.sh
+  h_1c1b5bd8cd69f3 25,32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3d16e6577b2d89bffaf3d8478b42785a0f98f027",
+  "prompts": {},
+  "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

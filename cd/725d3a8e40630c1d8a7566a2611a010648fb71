@@ -1,0 +1,58 @@
+server/internal/handler/autopilot_usage.go
+  s_aafbf3b32f2694::t_ea081c72b5ebe4 30
+server/internal/handler/model_pricing.go
+  s_aafbf3b32f2694::t_ea081c72b5ebe4 30
+server/internal/modelpricing/pricing_test.go
+  s_aafbf3b32f2694::t_09206b821f3974 29,39-40,92
+  s_aafbf3b32f2694::t_8145b64b7ef27c 65,85
+  s_aafbf3b32f2694::t_ea081c72b5ebe4 46,51-52,54,58,84,88,91,94
+server/internal/metrics/business_test.go
+  s_aafbf3b32f2694::t_b192ecf5230fc1 441-450
+e2e/codefuse-pricing.spec.ts
+  s_aafbf3b32f2694::t_09206b821f3974 58,63
+server/internal/handler/runtime.go
+  s_aafbf3b32f2694::t_ea081c72b5ebe4 151,254,330
+packages/views/issues/components/issue-runs-dialog.test.tsx
+  s_aafbf3b32f2694::t_ea081c72b5ebe4 90
+  s_aafbf3b32f2694::t_09206b821f3974 93,96
+packages/views/runtimes/utils.test.ts
+  s_aafbf3b32f2694::t_ea081c72b5ebe4 2077-2081
+  s_aafbf3b32f2694::t_09206b821f3974 2070,2074,2087
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_aafbf3b32f2694::t_3409f77c4851b3 263,265
+docs/codefuse-pricing.md
+  s_aafbf3b32f2694::t_3409f77c4851b3 7
+packages/core/api/schemas.ts
+  s_aafbf3b32f2694::t_09206b821f3974 2419,2426-2427
+server/internal/service/task.go
+  s_aafbf3b32f2694::t_3409f77c4851b3 961
+  s_aafbf3b32f2694::t_ea081c72b5ebe4 951-956,958-960
+server/internal/handler/dashboard.go
+  s_aafbf3b32f2694::t_ea081c72b5ebe4 218,351
+server/internal/modelpricing/pricing.go
+  s_aafbf3b32f2694::t_ea081c72b5ebe4 63
+  s_aafbf3b32f2694::t_f846b8d47a8092 29-35
+  s_aafbf3b32f2694::t_86ee49c53a4c78 70,72,113
+packages/core/api/model-pricing.test.ts
+  s_aafbf3b32f2694::t_09206b821f3974 8,10,17,25,29,32
+packages/views/runtimes/utils.ts
+  s_aafbf3b32f2694::t_ea081c72b5ebe4 791
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_aafbf3b32f2694::t_3409f77c4851b3 262,264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cd725d3a8e40630c1d8a7566a2611a010648fb71",
+  "prompts": {},
+  "sessions": {
+    "s_aafbf3b32f2694": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be16-19c6-74d3-b5d6-bbabb1103d27",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

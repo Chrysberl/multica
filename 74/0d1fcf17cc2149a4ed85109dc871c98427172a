@@ -1,0 +1,52 @@
+server/internal/poolab/startup_scripts.go
+  s_0bdbb27d9ddf0b::t_2224cea5bff8d0 50,65,68-70,74,84-85,97,99-102,114,117,160,168-169,171,174-175,177
+server/pkg/db/queries/runtime_pool_run.sql
+  s_0bdbb27d9ddf0b::t_2b12852e5e392d 59-85
+  s_0bdbb27d9ddf0b::t_12085fcac270c7 58
+server/internal/service/runtime_pool_workspace.go
+  s_0bdbb27d9ddf0b::t_2224cea5bff8d0 29-56,70-71,90,119,125
+server/pkg/db/generated/runtime_pool_run.sql.go
+  s_0bdbb27d9ddf0b::t_002454060c732f 17-60
+  s_0bdbb27d9ddf0b::t_cae9dbba15984d 14-16
+  s_0bdbb27d9ddf0b::t_ecf1a22b4c3244 61-62
+server/internal/poolab/client.go
+  s_0bdbb27d9ddf0b::t_6f81c906bc95aa 300-303,334-335,337-338,340-352,360-364
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_54b1749f575442 354,368,502,747,817,881,890
+server/internal/service/runtime_pool_dispatcher.go
+  s_0bdbb27d9ddf0b::t_2b12852e5e392d 19,751-757,779-786
+  s_0bdbb27d9ddf0b::t_6f81c906bc95aa 635,639,704-710,787,801,808-812,817-819,823-834
+  s_0bdbb27d9ddf0b::t_18ebe06e4546e4 630-634,636-638,640-641,725-728,736-737,835-836
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_54b1749f575442 317,326,426,634,686,732,739
+server/internal/poolab/postinit_test.go
+  s_0bdbb27d9ddf0b::t_148e3060647551 1-48
+server/internal/handler/runtime_pool_dispatch_safety_test.go
+  s_0bdbb27d9ddf0b::t_2b12852e5e392d 490-492
+  s_0bdbb27d9ddf0b::t_1ffc9e5088e2ba 8,14,458-489,493-498,502
+  s_0bdbb27d9ddf0b::t_9d77ef2479d518 499-501,503-504,716-751
+server/internal/handler/runtime_pool_dispatch_test.go
+  s_0bdbb27d9ddf0b::t_1722935b485a39 33-34,96-100
+server/internal/poolab/postinit.go
+  s_0bdbb27d9ddf0b::t_7b8758661102f4 1-58
+server/internal/service/runtime_pool_git_binding_test.go
+  s_0bdbb27d9ddf0b::t_66fb070062d615 259-273,275-278,281-284,286,288-289
+server/pkg/db/queries/runtime_pool_launch.sql
+  s_0bdbb27d9ddf0b::t_fea6d2f8990521 118-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "740d1fcf17cc2149a4ed85109dc871c98427172a",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

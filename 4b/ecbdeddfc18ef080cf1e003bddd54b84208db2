@@ -1,0 +1,66 @@
+docs/design-docs/active/2026-09-16-antcode-pr-webhook-task-continuity.md
+  h_d9dee50117b31f 317
+docs/plans/2026-10-13-autopilot-event-continuity.md
+  h_d9dee50117b31f 3-14
+server/cmd/server/main.go
+  h_d9dee50117b31f 980
+server/internal/handler/workspace_delete_continuity_test.go
+  h_d9dee50117b31f 30,37
+server/internal/service/autopilot_input_pagination_test.go
+  h_d9dee50117b31f 62
+server/internal/service/autopilot_persistent_lifecycle_test.go
+  h_d9dee50117b31f 179
+server/internal/service/issue_wakeup.go
+  h_d9dee50117b31f 106
+server/pkg/db/generated/agent.sql.go
+  h_d9dee50117b31f 16,35,319,322,400,455,547,556,645,648,742,745,839,842,936,941,1034,1037,1128,1132,1242,1247,1344,1351,1460,1465,1558,1573,1684,1751,1849,1851,2120,2129,2485,2659,2824,2980,3095,3247,3569,3593,3749,3754,3840,3852,3983,4005,4107,4148,4567,4643,4723,4835,5307,5420,6072,6305,6565,7059,7292,7382,7498,7677,7864,7873,7875,8311,8398,8402,8493,8495,8573,8708,8729,8823,8856,8967,8995,9160,9162,9276,9278,9423,9425,9599,9630,9723,9754,9864,9871,10025,10099,10117,10208,10224,10312,10321,10453,10481,10501,10527,10561,10608,10706,10711,11068
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 256,351,641,644,677,779,891,925,963,1008,1042,1090,1124,1557,2139,2664,2666,2706,2709,2750,2752,2790,2792,2830,2833,2880,2885,2927,2949,2980
+server/pkg/db/generated/autopilot_continuity.sql.go
+  h_d9dee50117b31f 200,582,772,1026,1041
+server/pkg/db/generated/autopilot_counted.sql.go
+  h_d9dee50117b31f 208
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  h_d9dee50117b31f 294
+server/pkg/db/generated/chat.sql.go
+  h_d9dee50117b31f 397,591,3009,3524
+server/pkg/db/generated/native_channel.sql.go
+  h_d9dee50117b31f 385,671,759,1250
+server/pkg/db/generated/runtime.sql.go
+  h_d9dee50117b31f 16,20,219,225,1137,1343
+server/pkg/db/generated/supplement.sql.go
+  h_d9dee50117b31f 772,781
+server/pkg/db/generated/task_context.sql.go
+  h_d9dee50117b31f 16,54
+server/pkg/db/generated/wakeup.sql.go
+  h_d9dee50117b31f 39-40,128-129,419,630,1386,1610,1707-1708
+server/pkg/db/generated/workflow_run.sql.go
+  h_d9dee50117b31f 783,901,1672
+server/pkg/db/generated/workspace_delete.sql.go
+  h_d9dee50117b31f 144,762,766
+server/pkg/db/queries/agent.sql
+  h_d9dee50117b31f 377,499,546,616,648,713,722,808,982,1005,1015,1024,1038,1049,1063,1121,1197,1224,1238,1256,1298,1337,1353,1379,1398,1796,1825,1841,1884,2015,2068,2096,2107,2178,2187,2200,2213,2228,2260,2271,2279,2446,2520,2549,2610,2873,2943,3061
+server/pkg/db/queries/autopilot.sql
+  h_d9dee50117b31f 442,501,507,515,523,538,554,613,748
+server/pkg/db/queries/autopilot_continuity.sql
+  h_d9dee50117b31f 111,115,120
+server/pkg/db/queries/runtime.sql
+  h_d9dee50117b31f 299,348,377,492
+server/pkg/db/queries/supplement.sql
+  h_d9dee50117b31f 24
+server/pkg/db/queries/wakeup.sql
+  h_d9dee50117b31f 63,71,177,271
+server/pkg/db/queries/workspace_delete.sql
+  h_d9dee50117b31f 190,194,703
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "4becbdeddfc18ef080cf1e003bddd54b84208db2",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

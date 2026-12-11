@@ -1,0 +1,21 @@
+apps/desktop/src/main/index.ts
+  s_81be8933754fdb::t_eacec38cecb3b5 2,402-425,434-443,446-478
+apps/desktop/src/renderer/src/components/tab-bar.tsx
+  s_81be8933754fdb::t_eacec38cecb3b5 583-592,594-601,604-621,634,636
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3fd62103f813cb691756fb73df6c0f171da8b01e",
+  "prompts": {},
+  "sessions": {
+    "s_81be8933754fdb": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-2ba2f6e8-b495-45f4-8085-030dcceb593c",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

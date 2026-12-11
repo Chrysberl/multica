@@ -1,0 +1,23 @@
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  s_0bdbb27d9ddf0b::t_2a67c78bc93698 89,98,180
+packages/views/runtime-pools/pool-template-dialog.tsx
+  s_0bdbb27d9ddf0b::t_b6d5fa51724e03 40,227,231-233,236-240,243-247
+packages/views/runtime-pools/pool-template-form.tsx
+  s_0bdbb27d9ddf0b::t_0b3de9f9e2c28a 18,192,353,379
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "988a54c0403684e52a065b60de52f2b692457415",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

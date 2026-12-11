@@ -1,0 +1,84 @@
+server/pkg/db/queries/inbox.sql
+  s_3590c57316e0cd::t_736c26ec72be33 2,76,94,96-98,100-105
+server/internal/issuecompletion/worker_test.go
+  s_3590c57316e0cd::t_9c144aa454bcc2 81,131,187,210
+server/internal/inboxmsgbroker/config_test.go
+  s_3590c57316e0cd::t_1c32536b316e89 38-55
+server/cmd/server/inbox_msgbroker.go
+  s_3590c57316e0cd::t_736c26ec72be33 9,21,32-34
+server/internal/integrations/msgbroker/queue.go
+  s_3590c57316e0cd::t_9c144aa454bcc2 1-141
+specs/codefuse-one/PRODUCT.md
+  s_3590c57316e0cd::t_21fb4ebd374d84 1,16-20
+server/cmd/server/main.go
+  s_3590c57316e0cd::t_1c32536b316e89 784
+server/internal/handler/workspace_test.go
+  s_3590c57316e0cd::t_736c26ec72be33 1525,1527
+server/internal/handler/inbox.go
+  s_3590c57316e0cd::t_736c26ec72be33 147-148
+server/internal/inboxmsgbroker/config.go
+  s_3590c57316e0cd::t_1c32536b316e89 13-15,21-26,31-38
+server/internal/service/workflow_v2_notifications.go
+  s_3590c57316e0cd::t_736c26ec72be33 116,243
+server/internal/handler/runtime.go
+  s_3590c57316e0cd::t_736c26ec72be33 1082
+specs/codefuse-one/TECH.md
+  s_3590c57316e0cd::t_c020b6a4473ddd 19-20,112-115
+  s_3590c57316e0cd::t_21fb4ebd374d84 1,17-18,21-28,54,65,67-75,79,81-87,99,101-104,107,109-111,117-125
+  s_3590c57316e0cd::t_a8acbb8c183375 5,105,127,129-130,132,134-164
+server/internal/inbox/create.go
+  s_3590c57316e0cd::t_736c26ec72be33 15
+.env.example
+  s_3590c57316e0cd::t_736c26ec72be33 716-717
+server/internal/inboxmsgbroker/worker.go
+  s_3590c57316e0cd::t_493f8d574af0f9 100,103-104,106
+  s_3590c57316e0cd::t_1c32536b316e89 6,11-12,14,25-26,34,37,40-43,45,48-51,53-57,59,61-62,64-66,68-69,71-83,85,87-88,90-93
+  s_3590c57316e0cd::t_9c144aa454bcc2 17-18,23,31,35,38,95-96,98-99,101-102,108
+server/pkg/db/queries/inbox_archive.sql
+  s_3590c57316e0cd::t_736c26ec72be33 47
+server/internal/inboxmsgbroker/worker_test.go
+  s_3590c57316e0cd::t_1c32536b316e89 7-9,17,19-20,22-24,26,29-30,32-62,65-66,68-69,71-73,77-110,113-120,122-127,130,132,134-135,137-138,140-144,146,148
+  s_3590c57316e0cd::t_9c144aa454bcc2 28
+scripts/inbox-msgbroker-deploy-config.test.sh
+  s_3590c57316e0cd::t_736c26ec72be33 12
+server/internal/integrations/msgbroker/queue_test.go
+  s_3590c57316e0cd::t_c020b6a4473ddd 1-12,14,16-35,37-57,59-92,94-113,115-130
+  s_3590c57316e0cd::t_905361f808c879 13,15,36,58,93,114
+conf/docker/scripts/admin/bin/start.sh
+  s_3590c57316e0cd::t_736c26ec72be33 290-291
+specs/codefuse-one/dev-verification-20261117.md
+  s_3590c57316e0cd::t_21fb4ebd374d84 9-11
+  s_3590c57316e0cd::t_a8acbb8c183375 53
+apps/docs/content/docs/inbox.mdx
+  s_3590c57316e0cd::t_c2310ba11db62d 84-91
+server/cmd/server/inbox_msgbroker_test.go
+  s_3590c57316e0cd::t_c2310ba11db62d 6,10-11,15,18-20,23,25-26,28-30,32,34-52,54-70,72-97,103-104,108
+  s_3590c57316e0cd::t_36b0cd0e3ea129 112
+server/internal/issuecompletion/worker.go
+  s_3590c57316e0cd::t_493f8d574af0f9 128,139-140,142
+  s_3590c57316e0cd::t_9c144aa454bcc2 14,21-22,40,50,54,57,126-127,129-138,196-197
+apps/docs/content/docs/inbox.zh.mdx
+  s_3590c57316e0cd::t_c2310ba11db62d 84-87
+server/pkg/db/generated/inbox.sql.go
+  s_3590c57316e0cd::t_7b2f79ec5e04da 164,261-263,265-271,275-286,290,304,328,356,433,528,622,651,714
+server/pkg/db/generated/inbox_archive.sql.go
+  s_3590c57316e0cd::t_33363595ccea4f 148,151
+server/pkg/db/generated/models.go
+  s_3590c57316e0cd::t_1e85cc76f0a96f 1336-1350
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9586fc95b74099071f7dc72d1f6fd3ac1f41d40d",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

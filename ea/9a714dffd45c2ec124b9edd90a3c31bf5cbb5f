@@ -1,0 +1,37 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_0da131c5ff08fe 68-69
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_eabac75dee9b90 61-62
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_0bdbb27d9ddf0b::t_bd92a91f011e32 135
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_0bdbb27d9ddf0b::t_7253ba6004fb3e 30,50,59,67,69,71-72,78,80,86,110,117
+packages/views/runtime-pools/pool-quota-fields.test.tsx
+  s_0bdbb27d9ddf0b::t_6810bec0962d8a 64-75
+packages/views/runtime-pools/pool-quota-fields.tsx
+  s_0bdbb27d9ddf0b::t_b9c5695f171b4e 76,89-90,104-108,112
+packages/views/runtime-pools/pool-settings.tsx
+  s_0bdbb27d9ddf0b::t_febd7f08370608 295,303,328,337,362,370
+packages/views/runtime-pools/pool-spec-fields.tsx
+  s_0bdbb27d9ddf0b::t_7071c1449845ba 38
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  s_0bdbb27d9ddf0b::t_7af588c3da658b 1,108-110
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_0bdbb27d9ddf0b::t_7f564768c0dc5b 10,63,71,73-74,89-95,130-136,141,155,161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ea9a714dffd45c2ec124b9edd90a3c31bf5cbb5f",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

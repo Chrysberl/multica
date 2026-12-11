@@ -1,0 +1,21 @@
+conf/docker/Dockerfile.base-go
+  s_5dddad604a096f::t_a99146febd7ca1 4-5
+conf/docker/Dockerfile
+  s_5dddad604a096f::t_a99146febd7ca1 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "791ae7fa81d49867e98862767d921b4a548490b6",
+  "prompts": {},
+  "sessions": {
+    "s_5dddad604a096f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f40-3f31-7981-abda-5cb00b60a8eb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

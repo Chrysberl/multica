@@ -1,0 +1,34 @@
+apps/mobile/components/inbox/inbox-screen.test.ts
+  s_a643084374cc80::t_4f18cf6746b104 13,30-35,70,115-128
+  s_a643084374cc80::t_191b53abc4d197 8-12,14-16,19,27,65-69,71-73,84-95,97-107,112-114,129-130
+  s_a643084374cc80::t_b1fe54e0d4d735 96,108-111
+  s_a643084374cc80::t_f95554f1865231 131
+apps/mobile/app/(app)/[workspace]/(tabs)/inbox.tsx
+  s_a643084374cc80::t_69be7bad483d1a 1,10,44-46,62-70,178-179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b850e0df0c843c701ea38c0df2d85524bbe9b134",
+  "prompts": {},
+  "sessions": {
+    "s_a643084374cc80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f39-e189-7353-916e-1301656a3b4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_191b53abc4d197": 44,
+    "t_4f18cf6746b104": 44,
+    "t_69be7bad483d1a": 44,
+    "t_84789e600ade2a": 46,
+    "t_a1a69a7eff781d": 44,
+    "t_b1fe54e0d4d735": 44,
+    "t_dd31762e99cf69": 47,
+    "t_ea183e7bd5ee50": 44
+  }
+}

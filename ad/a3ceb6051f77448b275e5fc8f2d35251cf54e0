@@ -1,0 +1,64 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 140,148,210,214-223
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 49-50,186-195
+apps/web/app/[workspaceSlug]/layout.tsx
+  h_33a1bf155b9880 51-52
+packages/core/api/client.test.ts
+  h_33a1bf155b9880 4548-4568
+packages/core/api/client.ts
+  h_33a1bf155b9880 80-81,565,1315-1317,1323-1332
+packages/core/api/schemas.ts
+  h_33a1bf155b9880 3704-3707
+packages/core/global-admins/index.ts
+  h_33a1bf155b9880 5-6
+packages/core/global-admins/queries.test.ts
+  h_33a1bf155b9880 1-36
+packages/core/global-admins/queries.ts
+  h_33a1bf155b9880 3,28-57
+packages/core/paths/hooks.tsx
+  h_33a1bf155b9880 7,55-56,64-66,71
+packages/core/paths/workspace-resolution.test.tsx
+  h_33a1bf155b9880 1-35
+packages/core/types/index.ts
+  h_33a1bf155b9880 107-109
+packages/core/types/workspace.ts
+  h_33a1bf155b9880 191-202
+packages/views/layout/use-dashboard-guard.ts
+  h_33a1bf155b9880 11,15,49,56-57,61
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 11,50,67-69,72,76-78,82,99,247-249,256,258
+packages/views/runtime-pools/pool-settings.tsx
+  h_33a1bf155b9880 7,35,109
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  h_33a1bf155b9880 1-5,11-30,38,61,69,71-72,78,81,87,89-90,93,97-98,101,104,106,109,115,117-118,120-121,125,128,134,138-140,144,146,150-179
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  h_33a1bf155b9880 3-5,13,42-52,69,78-81,85,89
+server/cmd/server/router.go
+  h_33a1bf155b9880 1906
+server/internal/handler/global_admin.go
+  h_33a1bf155b9880 7,12,144-156,287-350
+server/internal/handler/global_admin_test.go
+  h_33a1bf155b9880 6,9-10,381-461
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 20-22
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 209-226
+server/internal/service/builtin_skills/multica-platform/references/workspace-directory-source-map.md
+  h_33a1bf155b9880 1-9
+server/pkg/db/generated/workspace.sql.go
+  h_33a1bf155b9880 14-31,443-489
+server/pkg/db/queries/workspace.sql
+  h_33a1bf155b9880 420-432
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ada3ceb6051f77448b275e5fc8f2d35251cf54e0",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

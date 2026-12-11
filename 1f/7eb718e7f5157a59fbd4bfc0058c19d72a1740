@@ -1,0 +1,30 @@
+server/internal/service/runtime_pool_dispatcher.go
+  s_31d3eafe87c83c::t_44786993dbc68c 363-365
+server/internal/poolab/create_diagnostic.go
+  s_31d3eafe87c83c::t_09ef187e0ab071 16,29,40,47,49,63,74,83
+server/internal/poolab/client.go
+  s_31d3eafe87c83c::t_b21701e5b5fa8c 418,422,438-439,442-443,450-457,462-464,472-480,482
+  s_31d3eafe87c83c::t_09ef187e0ab071 79,425-428,431-434,441,449,458-461
+server/internal/handler/runtime_pool_templates_test.go
+  s_31d3eafe87c83c::t_02bc9358b50b70 342,344
+  s_31d3eafe87c83c::t_4f9c9496031e81 4,10,18,335-341,343,345-394
+  s_31d3eafe87c83c::t_51e3bb6c0dda25 395-396
+server/internal/handler/runtime_pool_templates.go
+  s_31d3eafe87c83c::t_fabb23b39a1dd1 9,16,22,51-73,322,331,334,339,369-373
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1f7eb718e7f5157a59fbd4bfc0058c19d72a1740",
+  "prompts": {},
+  "sessions": {
+    "s_31d3eafe87c83c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234b7-eefd-7db0-9f02-7b0952d14f6b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

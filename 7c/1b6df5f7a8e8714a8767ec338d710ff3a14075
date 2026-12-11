@@ -1,0 +1,19 @@
+packages/views/editor/extensions/code-block-view.test.tsx
+  s_b718f33bf7b8fc::t_dda445dd382ac0 23-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7c1b6df5f7a8e8714a8767ec338d710ff3a14075",
+  "prompts": {},
+  "sessions": {
+    "s_b718f33bf7b8fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a185b9-34cf-7071-aeca-e5f2a83a02d3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

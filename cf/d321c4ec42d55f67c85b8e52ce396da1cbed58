@@ -1,0 +1,44 @@
+server/internal/integrations/dingtalk/inbox_notifier.go
+  s_333925286eecf3::t_dfada2eef6f35e 214-216
+packages/views/inbox/components/inbox-page.tsx
+  s_333925286eecf3::t_dfada2eef6f35e 64,855-862
+packages/views/locales/en/inbox.json
+  s_333925286eecf3::t_dfada2eef6f35e 59
+server/cmd/server/autopilot_failure_notification.go
+  s_333925286eecf3::t_dfada2eef6f35e 1-42,45-101
+  s_333925286eecf3::t_159505c8908486 43-44
+packages/views/inbox/components/inbox-page.test.tsx
+  s_333925286eecf3::t_dfada2eef6f35e 61,140-142,819-834
+  s_333925286eecf3::t_bb2b3028fc8058 835-836
+apps/docs/content/docs/inbox.zh.mdx
+  s_333925286eecf3::t_dfada2eef6f35e 22,82
+  s_333925286eecf3::t_64dfc64af8f23e 83
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  s_333925286eecf3::t_dfada2eef6f35e 176-218
+server/cmd/server/notification_listeners.go
+  s_333925286eecf3::t_dfada2eef6f35e 1101-1107
+server/cmd/server/autopilot_failure_notification_test.go
+  s_333925286eecf3::t_72b28665f4dc05 15,62-64,79
+  s_333925286eecf3::t_dfada2eef6f35e 1-14,16-61,65-78,80-111
+packages/views/locales/zh-Hans/inbox.json
+  s_333925286eecf3::t_dfada2eef6f35e 57
+apps/docs/content/docs/inbox.mdx
+  s_333925286eecf3::t_bd6138b8fc3ed8 83
+  s_333925286eecf3::t_dfada2eef6f35e 22,82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cfd321c4ec42d55f67c85b8e52ce396da1cbed58",
+  "prompts": {},
+  "sessions": {
+    "s_333925286eecf3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c323-4ff1-7372-aed9-2b32208f7e0b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

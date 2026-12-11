@@ -1,0 +1,28 @@
+apps/docs/content/docs/agents.mdx
+  s_d68b2c97880c2f::t_4b28a6bdf7b3b7 54-55
+apps/mobile/lib/agent-schema.test.ts
+  s_d68b2c97880c2f::t_6b0ea2ce02351c 1,4,73-81
+  s_d68b2c97880c2f::t_bc58657f989908 82-83
+packages/core/package.json
+  s_d68b2c97880c2f::t_13d3ded0515fc5 101
+apps/mobile/lib/is-agent-runtime-bound.ts
+  s_d68b2c97880c2f::t_13d3ded0515fc5 1-2
+apps/docs/content/docs/agents.zh.mdx
+  s_d68b2c97880c2f::t_4b28a6bdf7b3b7 62-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e9b4a029e0a25e27a6315b076077d84a99a11e9c",
+  "prompts": {},
+  "sessions": {
+    "s_d68b2c97880c2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8b7-fcb3-7893-a8cc-8e470f9c0dd6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

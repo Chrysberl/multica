@@ -1,0 +1,16 @@
+conf/docker/Dockerfile.collab
+  h_e75ef2383ef522 53
+conf/docker/scripts/admin/bin/collab-entrypoint.sh
+  h_e75ef2383ef522 9,36,99,110-119,121-122,132-133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e6137b6c84c80258cdbb630ada2ad9c5f1b9abe5",
+  "prompts": {},
+  "humans": {
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

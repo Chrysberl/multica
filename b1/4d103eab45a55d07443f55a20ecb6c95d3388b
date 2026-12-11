@@ -1,0 +1,53 @@
+packages/views/personal/personal-runtime-picker.tsx
+  s_6bf544f7fd21a2::t_34d0cbeb520682 1-61
+packages/core/permissions/use-current-member.ts
+  s_6bf544f7fd21a2::t_33cc0f998d02f2 24
+packages/views/layout/app-sidebar.tsx
+  s_6bf544f7fd21a2::t_9ffc4596c4b6dd 28,685-698
+  s_6bf544f7fd21a2::t_c9a4d487e31e4b 442-443,450,488,829,835,1085,1097,1099
+packages/views/settings/components/settings-page.tsx
+  s_6bf544f7fd21a2::t_9ffc4596c4b6dd 21,79,123-124,170
+  s_6bf544f7fd21a2::t_c9a4d487e31e4b 92-93,121
+  s_6bf544f7fd21a2::t_33cc0f998d02f2 309
+  s_6bf544f7fd21a2::t_6961d6c0150648 304-305,312-313
+docs/ui-design-contract.md
+  s_6bf544f7fd21a2::t_33cc0f998d02f2 42-49
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_6bf544f7fd21a2::t_33cc0f998d02f2 6,12,16,20
+packages/core/personal/index.ts
+  s_6bf544f7fd21a2::t_9ffc4596c4b6dd 15
+packages/views/personal/personal-assistant-settings.tsx
+  s_6bf544f7fd21a2::t_34d0cbeb520682 1-59
+apps/docs/content/docs/personal-assistant.mdx
+  s_6bf544f7fd21a2::t_33cc0f998d02f2 6,12,16,20
+packages/views/layout/app-sidebar.test.tsx
+  s_6bf544f7fd21a2::t_c6e0f50fd0d298 10,833-850
+packages/views/locales/en/personal.json
+  s_6bf544f7fd21a2::t_9005580736ab91 8,52-69
+packages/views/locales/zh-Hans/personal.json
+  s_6bf544f7fd21a2::t_f4c29f633b07cc 2,8,52-69
+packages/views/personal/personal-assistant-page.test.tsx
+  s_6bf544f7fd21a2::t_695941e63c2d60 1-64
+packages/views/personal/personal-assistant-page.tsx
+  s_6bf544f7fd21a2::t_a3ea4081782d4e 3-5,8-10,14-19,21,30-39,42-48,51,53-70,73,80,82-88,101-116,119-149,151-152
+packages/views/personal/personal-assistant-settings.test.tsx
+  s_6bf544f7fd21a2::t_468fa933e441b8 1-28
+packages/views/settings/components/settings-page.test.tsx
+  s_6bf544f7fd21a2::t_e1ffde7fc71e34 21,541-560
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b14d103eab45a55d07443f55a20ecb6c95d3388b",
+  "prompts": {},
+  "sessions": {
+    "s_6bf544f7fd21a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a217-f31f-7021-b4ea-9caf3417bfd1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_8ac7eb2ac01ed0::t_1844d35fb968cb 46,85
+packages/views/agents/components/tabs/memory-tab.test.tsx
+  s_8ac7eb2ac01ed0::t_f2bd3988a86e9d 354-380
+packages/views/agents/components/tabs/memory-tab.tsx
+  s_8ac7eb2ac01ed0::t_c740b1083f4d43 139,306-315
+packages/views/layout/page-header.test.tsx
+  s_8ac7eb2ac01ed0::t_255fec5ca552ec 179,185,187-193,219-227
+packages/views/layout/page-header.tsx
+  s_8ac7eb2ac01ed0::t_c2eb6215b5dfe9 49-51
+packages/views/locales/en/agents.json
+  s_8ac7eb2ac01ed0::t_0df8fa41e36f9f 1153
+packages/views/locales/zh-Hans/agents.json
+  s_8ac7eb2ac01ed0::t_a07a15ebd45004 1132
+packages/views/skills/components/skill-detail-page.internal.test.tsx
+  s_8ac7eb2ac01ed0::t_5e898f13c02378 229-251
+packages/views/skills/components/skill-detail-page.tsx
+  s_8ac7eb2ac01ed0::t_f1efec047fd7f1 988-993
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "7b5a4b880476782a144b44db6bb839422d846fd7",
+  "prompts": {},
+  "sessions": {
+    "s_8ac7eb2ac01ed0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa7-c698-7472-9319-b01ce5479ecb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

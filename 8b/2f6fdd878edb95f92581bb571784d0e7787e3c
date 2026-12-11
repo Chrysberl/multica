@@ -1,0 +1,22 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 319-322
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 293
+server/internal/integrations/channel/engine/supervisor.go
+  h_dd9f7e963c6b73 639-641,662-681,683-694,696-699,703,706,708-715,718-729,732-735
+server/internal/integrations/channel/engine/supervisor_retry_lease_test.go
+  h_dd9f7e963c6b73 1-130
+server/internal/integrations/channel/engine/supervisor_test.go
+  h_dd9f7e963c6b73 711-712
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "8b2f6fdd878edb95f92581bb571784d0e7787e3c",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

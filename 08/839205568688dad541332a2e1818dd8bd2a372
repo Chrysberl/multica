@@ -1,0 +1,572 @@
+packages/views/agents/components/agents-page.tsx
+  s_3b20dcf06a5977::t_f1cd77e245d82e 73,1444
+  s_3b20dcf06a5977::t_dc5c9de3add96d 81,402,404-407,1243
+  s_716f37a1083e6b::t_443988e5e2c337 311
+  s_3b20dcf06a5977::t_d590b7c0f00694 80,82-83,1441-1443,1445-1453,1470-1476
+server/pkg/db/generated/market.sql.go
+  s_f8fd0d1b7604d8::t_df52844ae1ead0 1665-1669
+  s_ca644e3c0da203::t_1c3929e822bd09 1288-1298,1301-1315,1318,1324,1326,1339
+apps/docs/content/docs/agents-create.mdx
+  s_41f08e88d46428::t_c66675fb45be3a 32
+  s_41f08e88d46428::t_1d0a8a089d7cef 33
+packages/views/market/market-detail-page.test.ts
+  s_b7a33348dc96bd::t_8f665013fc8d60 29,31-37,42-53
+  s_70d0bea0b4675c::t_ef2b44612d789c 229-231,257-259
+  s_70d0bea0b4675c::t_be4eebb2334834 233,235-237,244-245,247-248,250,261,263-264
+  s_70d0bea0b4675c::t_4fca14e2331233 234,246,249,262
+  s_8877a4e1cc14f9::t_cea994247f4dac 12,149-154
+  s_70d0bea0b4675c::t_888e4b496aa6d4 54,155,225,227-228,238-240,242-243,251-256,260,265-266,268-269
+  s_70d0bea0b4675c::t_20f235a30b2d2c 156-157
+packages/views/locales/en/agents.json
+  s_41f08e88d46428::t_a71df09c5baa5a 434-435
+  s_3b20dcf06a5977::t_39783f3c11347b 27
+  s_3b20dcf06a5977::t_4c53036668e825 29
+packages/core/api/client.test.ts
+  s_96d4338bcfd17c::t_cfb6b3693afb2a 2722-2725,2732,2736
+  s_f8fd0d1b7604d8::t_8d2163bd92c6b5 2726-2731,2733-2735,2737-2741,2765-2766
+  s_e5a49647d4afb0::t_7c88d5d71948df 2742-2764
+packages/views/locales/zh-Hans/agents.json
+  s_3b20dcf06a5977::t_4c53036668e825 29
+  s_41f08e88d46428::t_a71df09c5baa5a 425-426
+  s_3b20dcf06a5977::t_39783f3c11347b 27
+packages/views/agents/create/builder-conversation.tsx
+  s_41f08e88d46428::t_a71df09c5baa5a 91-92
+packages/core/api/schemas.test.ts
+  s_f8fd0d1b7604d8::t_26325714c97e5b 181-188
+  s_ca644e3c0da203::t_a0bc2df5379b51 145-159
+  s_ca644e3c0da203::t_8ebcaeed260c03 160-168
+  s_96d4338bcfd17c::t_cfb6b3693afb2a 189
+packages/ui/styles/tokens.css
+  s_38af70fbb901b4::t_a0a7ce83008b07 213,343
+  s_8280ba2e329ca8::t_55f7a8dab71a69 36,284,395
+packages/views/agents/components/agent-scope-tabs.tsx
+  s_391eb627adb0a4::t_dee34b781cd8f9 154
+  s_3b20dcf06a5977::t_dc5c9de3add96d 3,16-17,43,98-102,104-107,110-123,126-133,135,137-144,146,149-150,160-170
+  s_3b20dcf06a5977::t_abb4e92c6ad717 134,136,151
+  s_391eb627adb0a4::t_76e24155b145fa 145,147,152-153,155-159
+  s_3b20dcf06a5977::t_dae84a6bbd4f38 48
+  s_3b20dcf06a5977::t_11df8dfccdff26 148
+  s_941cac4209584a::t_5c8a38508d7f44 4
+  s_3b20dcf06a5977::t_d590b7c0f00694 97,103,108-109,124-125
+  s_8877a4e1cc14f9::t_2f58bdb0f655b1 171-172
+packages/views/market/market-install-dialog.tsx
+  s_947000015dea9d::t_6e2010b2407b9c 609,916
+packages/views/locales/en/market.json
+  s_48dc8b9d867f55::t_4d6c814a3cdc17 18
+  s_70d0bea0b4675c::t_888e4b496aa6d4 47
+  s_e5a49647d4afb0::t_3d279a4c2334d9 165,167-169,171-174
+  s_b7a33348dc96bd::t_8f665013fc8d60 70-75
+  s_e5a49647d4afb0::t_787b60fb7ad2f2 170,175
+  s_62eb7d9f667e65::t_39344bb444c09d 43-44
+  s_469fe8038ba3e4::t_b8b0d0cc34fcf0 78
+  s_6b3721ea0742a5::t_e48788241be2a2 177
+  s_70d0bea0b4675c::t_d7d7a620d0e9d2 48
+  s_38af70fbb901b4::t_fd4d94f91982d0 66
+  s_70d0bea0b4675c::t_be4eebb2334834 49-51
+  s_4334f0ae68748b::t_31a054e49c74a2 37
+  s_70d0bea0b4675c::t_0666bdc78c66d5 146
+packages/core/api/client.ts
+  s_e5a49647d4afb0::t_3d279a4c2334d9 5088-5097
+packages/views/agents/components/agents-page-filter-predicate.test.ts
+  s_3b20dcf06a5977::t_71477b762d1c88 10
+packages/ui/components/ui/alert-dialog.tsx
+  s_6063bdbf74be07::t_deeda07b60f045 88
+apps/docs/content/docs/squads.mdx
+  s_96d4338bcfd17c::t_568382b1348b5c 42
+  s_8877a4e1cc14f9::t_ef03ad3d01aac7 46
+  s_b23e0ac92d1fee::t_05a460b207a340 40
+  s_b23e0ac92d1fee::t_7f25e2717f8849 32-33
+  s_3b20dcf06a5977::t_cfe2d535f5069e 41
+packages/views/agents/components/required-field-indicator.tsx
+  s_41f08e88d46428::t_1d0a8a089d7cef 1-7,9-11
+  s_41f08e88d46428::t_c4f1595a902100 8
+packages/views/agents/components/runtime-picker.test.tsx
+  s_41f08e88d46428::t_51f6213f5cd3f6 7-10,32-40,74-83,96-99,116-131
+  s_41f08e88d46428::t_8eaec727b56f73 108,111,115
+  s_41f08e88d46428::t_1d0a8a089d7cef 109-110,112-114,132-133
+packages/core/api/schemas.ts
+  s_ca644e3c0da203::t_a0bc2df5379b51 142
+packages/views/editor/bubble-menu.test.tsx
+  s_6b3721ea0742a5::t_68b46df7312115 51,146-156
+  s_6b3721ea0742a5::t_79f5d4ea9a51ac 157-159
+  s_6b3721ea0742a5::t_083dc74a5fcabb 160-161
+packages/views/market/market-comment-row.test.tsx
+  s_f8fd0d1b7604d8::t_7aee7978d7ee5d 138-143
+  s_f8fd0d1b7604d8::t_7677cfa0d6a628 132-137
+  s_e5a49647d4afb0::t_d4c9d1c58a8609 3,72
+  s_e5a49647d4afb0::t_75e0c3028231fa 6-49,52-71,73-106,109-123,126-130,144,149-153,155,157,160-161
+  s_e5a49647d4afb0::t_96cf8d0b0ec13e 4-5,50-51,107-108,124-125,131,145-148,154,156,158-159
+  s_e5a49647d4afb0::t_b0738579ad2b15 1-2
+packages/views/editor/bubble-menu.tsx
+  s_6b3721ea0742a5::t_e0e920882f4178 706-823
+server/pkg/db/queries/market.sql
+  s_ca644e3c0da203::t_a0bc2df5379b51 5-15
+packages/views/agents/components/create-agent-dialog.tsx
+  s_41f08e88d46428::t_a71df09c5baa5a 14,48,86,336-339,343,434-435
+server/internal/handler/market.go
+  s_ca644e3c0da203::t_a0bc2df5379b51 81,101,105
+  s_e5a49647d4afb0::t_3d279a4c2334d9 1417-1422
+packages/views/agents/components/agents-page.test.tsx
+  s_3b20dcf06a5977::t_69d2c44fbb3dbd 432-434
+  s_fc859c8f3167ff::t_9b04e44593311f 429-431
+  s_3b20dcf06a5977::t_d590b7c0f00694 424,436-437,439,455-462
+  s_3b20dcf06a5977::t_abb4e92c6ad717 435
+  s_716f37a1083e6b::t_e8bb1ba12a4024 449
+  s_3b20dcf06a5977::t_4c53036668e825 443
+  s_3b20dcf06a5977::t_dc5c9de3add96d 113,415,422-423,425-427
+  s_3b20dcf06a5977::t_11df8dfccdff26 428
+  s_3b20dcf06a5977::t_6c58a508ca42a8 438
+  s_fc859c8f3167ff::t_bb4dc14146e22f 3
+  s_3b20dcf06a5977::t_01d5f5324b88ac 131
+  s_3b20dcf06a5977::t_6a0904619214dc 463-464
+apps/docs/content/docs/agents-create.zh.mdx
+  s_41f08e88d46428::t_c66675fb45be3a 32
+  s_41f08e88d46428::t_1d0a8a089d7cef 33
+packages/views/agents/create/agent-configuration-panel.tsx
+  s_41f08e88d46428::t_a71df09c5baa5a 11,71,203
+  s_41f08e88d46428::t_1d0a8a089d7cef 28,351,359,430,437,439-441,443-445,457-461,464-466
+  s_41f08e88d46428::t_b306e239651ad8 202
+  s_41f08e88d46428::t_8eaec727b56f73 442
+packages/views/editor/content-editor.tsx
+  s_6b3721ea0742a5::t_e0e920882f4178 71,174-175,374,1005-1014
+packages/views/locales/en/editor.json
+  s_6b3721ea0742a5::t_e0e920882f4178 3
+packages/core/agents/stores/view-store.ts
+  s_3b20dcf06a5977::t_dc5c9de3add96d 17-18,20,22,108,173,185,187-188,192-193
+  s_3b20dcf06a5977::t_6c58a508ca42a8 191
+packages/core/types/market.ts
+  s_ca644e3c0da203::t_a0bc2df5379b51 14
+packages/views/agents/components/agent-scope-tabs.test.tsx
+  s_3b20dcf06a5977::t_39783f3c11347b 27,35,46,49,55
+  s_3b20dcf06a5977::t_c53a114cf609fa 6-10,20,42,64-68,70-72,75-88,100-101
+  s_391eb627adb0a4::t_9be0fbe9bfaa34 1,95-97
+  s_fb3884c5b41697::t_f3c39b61bdef79 63,69
+  s_3b20dcf06a5977::t_8e328b57f3f459 56
+  s_3b20dcf06a5977::t_69d2c44fbb3dbd 90-93,98
+  s_941cac4209584a::t_5c8a38508d7f44 57
+  s_3b20dcf06a5977::t_11df8dfccdff26 89
+  s_391eb627adb0a4::t_76e24155b145fa 94
+  s_3b20dcf06a5977::t_abb4e92c6ad717 99
+  s_3b20dcf06a5977::t_d590b7c0f00694 5,11-12,52,62,73-74
+  s_8877a4e1cc14f9::t_851ce0ad8721a3 102
+apps/docs/content/docs/agents.mdx
+  s_6b3721ea0742a5::t_a0c1f93060791c 39
+  s_391eb627adb0a4::t_4ea747051d3527 30
+  s_6b3721ea0742a5::t_bcbc8e1071e114 37
+  s_96d4338bcfd17c::t_22928d3acb688f 38,40
+  s_3b20dcf06a5977::t_cfe2d535f5069e 43
+  s_b23e0ac92d1fee::t_7f25e2717f8849 28-29
+  s_4334f0ae68748b::t_a120b4e8eb075b 35
+  s_4334f0ae68748b::t_31a054e49c74a2 34
+  s_469fe8038ba3e4::t_b4441a93422309 42
+  s_e5a49647d4afb0::t_ef8639270ee589 36
+  s_b23e0ac92d1fee::t_ff2f6f902b8073 44
+  s_e5a49647d4afb0::t_9aa6f39fd6734c 41
+packages/views/market/market-detail-page.tsx
+  s_b7a33348dc96bd::t_79c8cdbe84a1a0 411,418,441,444,536-538
+  s_469fe8038ba3e4::t_b4441a93422309 1137,1147-1148,1161
+  s_733fbe706ee893::t_1602ee38e258be 58
+  s_38af70fbb901b4::t_31aba9a83b6f67 87,1471,1577
+  s_b7a33348dc96bd::t_68cc605bdc2cbe 456-457,460-461
+  s_3b20dcf06a5977::t_cfe2d535f5069e 1201-1202,1257-1259
+  s_f8fd0d1b7604d8::t_7677cfa0d6a628 260-261,263-264,269
+  s_849f65a840adfb::t_d23dcfb9d758f8 1262,1266,1270
+  s_f8fd0d1b7604d8::t_3253ea177a65f3 150-152,157-161,167-168,173-176,203,213,221-229,257-258,307,331-334
+  s_e5a49647d4afb0::t_d6552c1bd393be 17,45,68-77,89,149,154-156,163-166,169-172,177-195,202,204,211-212,216,230,232-256,259,265-268,270-277,282-306,308-330,848,1753-1759
+  s_f92ede14dfa2b0::t_46cca998c8fd9c 1263-1264,1267-1268,1271-1272,1274,1276-1277
+  s_f92ede14dfa2b0::t_28c7d7c5f53a6a 1249
+  s_8280ba2e329ca8::t_89efb8b9d0e377 1685
+  s_b7a33348dc96bd::t_fa0aa37a3b866b 442-443,445-446
+  s_fb3884c5b41697::t_f3c39b61bdef79 88,1133-1136,1138-1139,1141-1146,1150-1160,1162-1163,1165-1170,1173-1188
+  s_f8fd0d1b7604d8::t_188a293c174b93 939
+  s_70d0bea0b4675c::t_4fca14e2331233 571,578-582
+  s_733fbe706ee893::t_ecc19da5155946 1331-1336,1733-1734,1764-1766,1768-1769,1807,1809-1810
+  s_f4ab5d24ea7a48::t_f409b2e134e76c 1275
+  s_b23e0ac92d1fee::t_ff2f6f902b8073 494
+  s_b23e0ac92d1fee::t_9e6f36040fa766 1287,1291,1293,1305-1306,1325-1327,1447,1553,1658,1735,1770
+  s_f92ede14dfa2b0::t_4ab8d068e71b03 1190,1203,1205
+  s_f92ede14dfa2b0::t_e6ab12468e7a93 25
+  s_96d4338bcfd17c::t_1386feee49b758 220
+  s_4334f0ae68748b::t_31a054e49c74a2 9,1192-1200
+  s_b7a33348dc96bd::t_8f665013fc8d60 1439
+  s_733fbe706ee893::t_4456dc76a8bacb 1767
+  s_8280ba2e329ca8::t_e3da37ab502fde 127-128,133-137,1435,1443,1549,1654,1729
+  s_469fe8038ba3e4::t_dcacb7fe5b8393 1661,1724
+  s_62eb7d9f667e65::t_39344bb444c09d 1218-1221,1227-1229,1232-1245,1247-1248,1254,1256
+  s_96d4338bcfd17c::t_a237ef27d8fd6a 1740,1746,1748-1749,1752
+  s_b7a33348dc96bd::t_2f59316d173fb0 120-126,130-132,337-353,366,382-410,412,414-417,419,430,462,465-482,485-493,495-505,507-521,523-527,529-535,539-545,547,1441
+  s_0d60efa4ee7cba::t_e1f5ac9afb659a 1217,1222
+  s_8280ba2e329ca8::t_55f7a8dab71a69 1231,1246
+  s_f8fd0d1b7604d8::t_8402543136d4e1 1747,1750-1751,1760
+  s_f8fd0d1b7604d8::t_7aee7978d7ee5d 262,278-281
+  s_96d4338bcfd17c::t_32c0c9174f0f03 24
+  s_8877a4e1cc14f9::t_ef03ad3d01aac7 1454-1462,1469,1560-1568,1575
+  s_b7a33348dc96bd::t_8ac945645e4c05 433-435,455,458-459
+  s_8280ba2e329ca8::t_37f79faa484e11 1670,1672-1673,1676-1679,1682-1684,1686-1688,1690-1701,1707-1710,1715,1719,1722
+  s_f8fd0d1b7604d8::t_a2e3fd3116db74 797
+  s_8877a4e1cc14f9::t_cea994247f4dac 773-780,1449-1453,1555-1559
+  s_b23e0ac92d1fee::t_05a460b207a340 1338
+  s_f8fd0d1b7604d8::t_d89b45638af689 1736-1739,1741,1743-1745,1761,1806
+  s_6b3721ea0742a5::t_25dd9946b23dc3 1773-1781
+  s_b23e0ac92d1fee::t_e2ad9b82a2c076 1294-1304,1307-1312,1314-1324
+  s_19d33201ee159a::t_6978818744e14e 1140,1149,1164,1191,1279-1280
+  s_70d0bea0b4675c::t_be4eebb2334834 570,572-574,586-590
+  s_96d4338bcfd17c::t_22928d3acb688f 1783-1805
+  s_6b3721ea0742a5::t_e48788241be2a2 3,90-93,798,931-938,940-942,1771-1772,1782
+  s_70d0bea0b4675c::t_888e4b496aa6d4 556,565,577,1436-1438,1440,1442
+  s_62eb7d9f667e65::t_cd563a8ce32bfc 1215-1216,1223-1226,1230,1250-1253,1255
+  s_38af70fbb901b4::t_bc01c65e40b741 506
+  s_4743b67f87fa4f::t_ba5c6ec6783ce7 129,153,162,214-215,217-219,1292,1313
+  s_b7a33348dc96bd::t_6917e4fe8045c4 483-484,522
+  s_25f3cbfb0db2f3::t_a49af5594f54b8 23,1260-1261,1265,1269
+  s_e5a49647d4afb0::t_787b60fb7ad2f2 196-201,205-210
+  s_b7a33348dc96bd::t_b192ba3e66a510 421-422,424-429,431-432,436-440,447-454,463,528
+  s_e5a49647d4afb0::t_79eb4f89ee6feb 231
+  s_6063bdbf74be07::t_c7e660fed97661 585,591,943,1189
+packages/views/locales/zh-Hans/market.json
+  s_469fe8038ba3e4::t_b8b0d0cc34fcf0 78
+  s_6b3721ea0742a5::t_e48788241be2a2 177
+  s_70d0bea0b4675c::t_be4eebb2334834 49-51
+  s_70d0bea0b4675c::t_888e4b496aa6d4 47
+  s_48dc8b9d867f55::t_4d6c814a3cdc17 18
+  s_4334f0ae68748b::t_31a054e49c74a2 37
+  s_b7a33348dc96bd::t_8f665013fc8d60 70-75
+  s_70d0bea0b4675c::t_0666bdc78c66d5 146
+  s_e5a49647d4afb0::t_3d279a4c2334d9 165,167-169,171-174
+  s_e5a49647d4afb0::t_787b60fb7ad2f2 170,175
+  s_62eb7d9f667e65::t_39344bb444c09d 43-44
+  s_70d0bea0b4675c::t_d7d7a620d0e9d2 48
+packages/views/market/market-capabilities-panel.test.tsx
+  s_b7a33348dc96bd::t_2a76b855a1d938 1-2
+  s_b7a33348dc96bd::t_2007883b3b237a 3-4,14-21,23,36-39,43-44,50,54-56,82,86-87
+  s_38af70fbb901b4::t_fd4d94f91982d0 46,49
+  s_b23e0ac92d1fee::t_0c854fcef1f8d3 51-53
+  s_b7a33348dc96bd::t_6917e4fe8045c4 5-12,22,24-29,31-35,40-42,45,47-48,75-81,83-85,88-89
+  s_b7a33348dc96bd::t_b192ba3e66a510 59-64
+  s_b7a33348dc96bd::t_68cc605bdc2cbe 57-58
+  s_b7a33348dc96bd::t_fa0aa37a3b866b 13,30,65-74
+packages/views/agents/create/create-agent-ui.test.ts
+  s_41f08e88d46428::t_1d0a8a089d7cef 133-143,145-147,149-150
+  s_41f08e88d46428::t_8eaec727b56f73 132,144,148
+packages/core/market/mutations.ts
+  s_96d4338bcfd17c::t_bdcbc8d5b42e24 42
+  s_e5a49647d4afb0::t_3d279a4c2334d9 55-63
+apps/docs/content/docs/agents.zh.mdx
+  s_b23e0ac92d1fee::t_ff2f6f902b8073 44
+  s_4334f0ae68748b::t_31a054e49c74a2 34
+  s_6b3721ea0742a5::t_a0c1f93060791c 39
+  s_e5a49647d4afb0::t_ef8639270ee589 36
+  s_4334f0ae68748b::t_a120b4e8eb075b 35
+  s_3b20dcf06a5977::t_cfe2d535f5069e 43
+  s_96d4338bcfd17c::t_22928d3acb688f 38,40
+  s_391eb627adb0a4::t_4ea747051d3527 30
+  s_6b3721ea0742a5::t_bcbc8e1071e114 37
+  s_469fe8038ba3e4::t_b4441a93422309 42
+  s_b23e0ac92d1fee::t_7f25e2717f8849 28-29
+  s_e5a49647d4afb0::t_ba3d412f23d340 41
+packages/core/agents/stores/view-store.test.ts
+  s_3b20dcf06a5977::t_dc5c9de3add96d 38,71,83-94,135
+server/internal/handler/market_unit_test.go
+  s_ca644e3c0da203::t_8ebcaeed260c03 107-116
+docs/market/agent-market-data-model2.md
+  s_b7a33348dc96bd::t_c43e891ed0d687 380-382,397
+packages/views/market/market-page.tsx
+  s_716f37a1083e6b::t_6a62c68deeb2d8 30,590-597,609-616
+  s_716f37a1083e6b::t_e4d994166d417a 195,203,658
+  s_aaae4c02da3fa3::t_e474c57935b2cf 587
+  s_ca644e3c0da203::t_a0bc2df5379b51 19,73-76,336-337,600-603,605,619-622
+  s_48dc8b9d867f55::t_4d6c814a3cdc17 6,69,262-266,268,270,272
+  s_3b20dcf06a5977::t_c53a114cf609fa 37,550-565,568-582
+packages/views/market/market-page.test.ts
+  s_ca644e3c0da203::t_a0bc2df5379b51 2-3,32-39
+  s_48dc8b9d867f55::t_4d6c814a3cdc17 10,19,28
+  s_ca644e3c0da203::t_7d76a4370cc3d6 40-41
+apps/docs/content/docs/squads.zh.mdx
+  s_96d4338bcfd17c::t_568382b1348b5c 42
+  s_8877a4e1cc14f9::t_ef03ad3d01aac7 46
+  s_b23e0ac92d1fee::t_7f25e2717f8849 32-33
+  s_b23e0ac92d1fee::t_05a460b207a340 40
+  s_3b20dcf06a5977::t_cfe2d535f5069e 41
+packages/views/agents/components/runtime-picker.tsx
+  s_41f08e88d46428::t_a71df09c5baa5a 19,45,60-61,168-178,180-194,360-361
+  s_41f08e88d46428::t_8eaec727b56f73 132
+  s_41f08e88d46428::t_1d0a8a089d7cef 20,44,58-59,130
+  s_41f08e88d46428::t_c66675fb45be3a 97-98,167,179
+packages/views/editor/content-editor.test.tsx
+  s_6b3721ea0742a5::t_e0e920882f4178 68,198-210
+  s_849f65a840adfb::t_1456b09cd62e1d 211-212
+packages/views/locales/zh-Hans/editor.json
+  s_6b3721ea0742a5::t_e0e920882f4178 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.25",
+  "base_commit_sha": "08839205568688dad541332a2e1818dd8bd2a372",
+  "prompts": {},
+  "sessions": {
+    "s_0d60efa4ee7cba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08161-4992-7b92-a14a-1465f7a3ad8b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_19d33201ee159a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08114-091c-77b3-a6eb-9a1be0241bf2",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_25f3cbfb0db2f3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08112-18ae-7a01-b39d-f47a1cf1c86b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_38af70fbb901b4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0812f-2107-7511-96c5-d0a4756c6b32",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_391eb627adb0a4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08120-c361-7631-872c-7726fb898c9c",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_3b20dcf06a5977": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a080af-6706-7251-9ea3-256ca3409b98",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_41f08e88d46428": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a080d2-2ada-7813-b743-aa356206aed0",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_4334f0ae68748b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a080fb-e55a-78d3-ae4f-19d7708cb531",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_469fe8038ba3e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0815a-5403-7383-9116-2a5372fd3b5e",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_4743b67f87fa4f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a081a6-0c1c-7811-bd2d-739dc2a54ed6",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_48dc8b9d867f55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0811d-f350-76e2-98df-cd02a1c5f3c1",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_6063bdbf74be07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a083fa-d1c4-7170-8ee5-326bfe6625d8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_62eb7d9f667e65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08118-a7cd-7ac0-8d95-dfcbaac7f943",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_6b3721ea0742a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08189-b337-75c2-bf48-ac8103c57a95",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_70d0bea0b4675c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08102-2684-7430-ac10-927acf87f5f8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_716f37a1083e6b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0811d-25f4-7520-928d-0c22f45eb865",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_733fbe706ee893": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0815f-bfda-7483-b43c-c8dd7cdb5080",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_8280ba2e329ca8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08126-42b4-7251-83dd-bb353c3402a3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_849f65a840adfb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08191-2d47-7612-a1c6-96acf5cba680",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_8877a4e1cc14f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0818d-6453-7fe3-a3cc-386ba78e92d4",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_941cac4209584a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08190-0999-7c10-95ba-e15c290da479",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_947000015dea9d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08119-d724-7603-b9ab-e73f457fbbaa",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_96d4338bcfd17c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a081b5-bb93-7e33-92b8-e8ae079a6ae9",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_aaae4c02da3fa3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08190-77d2-7930-9296-fc8020a02162",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_b23e0ac92d1fee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08187-e8bb-7583-834b-77b44cfa6239",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_b7a33348dc96bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08156-5689-7422-a01f-b4e95fe74d68",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_ca644e3c0da203": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08124-526c-7c22-ada7-ee4716e4f97e",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_e5a49647d4afb0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a081d4-107d-75e0-a8c0-31705c4b1161",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_f4ab5d24ea7a48": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0818b-79cf-7d91-817e-9581741ed4b6",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_f8fd0d1b7604d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0819d-5ae2-7291-8037-2ce1b776b6ec",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_f92ede14dfa2b0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a080fc-4d43-7723-b7d2-52521b126846",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_fb3884c5b41697": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a080fb-1c02-7e12-ba98-d760d3389f12",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_fc859c8f3167ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08510-fba7-78b2-bbe0-f1db65a74b2a",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

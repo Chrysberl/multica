@@ -1,0 +1,31 @@
+server/internal/handler/runtime_pool_dispatch_safety_test.go
+  s_2328bb477f0aa2::t_e4409a01cea663 411-415,421-424
+  s_2328bb477f0aa2::t_a3046b302b8896 416,420
+  s_2328bb477f0aa2::t_1f7739b92f2c38 417-419
+server/internal/handler/runtime_default_test.go
+  s_2328bb477f0aa2::t_b750a2cfe795fb 204,237
+server/internal/handler/agent.go
+  s_2328bb477f0aa2::t_a89783c391687f 2467
+server/pkg/db/queries/agent.sql
+  s_2328bb477f0aa2::t_e4409a01cea663 1273-1276
+server/internal/handler/runtime_labs_test.go
+  s_2328bb477f0aa2::t_e4409a01cea663 154
+server/pkg/db/generated/agent.sql.go
+  s_2328bb477f0aa2::t_472457136464fa 9841-9844
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "aeb613d4d5db3cfba00e9b553ee88f20d3dffcf5",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

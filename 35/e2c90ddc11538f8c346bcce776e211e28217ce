@@ -1,0 +1,59 @@
+apps/docs/content/docs/cli.zh.mdx
+  s_c109efec28b27f::t_d309987bd24faf 718
+docs/workflow-ops-runbook.md
+  s_c109efec28b27f::t_0c39f0c2fa54a2 38-39
+apps/docs/content/docs/squads.mdx
+  s_c109efec28b27f::t_8d83f1463230d8 654-655
+packages/views/locales/zh-Hans/chat.json
+  s_c109efec28b27f::t_99d18637c2e07d 315-317
+  s_c109efec28b27f::t_805dd4556998e1 311-314
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_c109efec28b27f::t_b6f550785cc318 158-159
+server/cmd/multica/cmd_workflow_runs.go
+  s_c109efec28b27f::t_8ccd04c84b89b3 262-263
+apps/docs/content/docs/squads.zh.mdx
+  s_c109efec28b27f::t_9f790724a2d4a0 645
+packages/views/locales/en/chat.json
+  s_c109efec28b27f::t_6ff8fba120bc3f 319-321
+  s_c109efec28b27f::t_024c4464b1aa7d 315-318
+packages/views/chat/components/native-channel.test.tsx
+  s_c109efec28b27f::t_d4c5cdf8f0a65d 90,94-110
+  s_c109efec28b27f::t_3b553dfb4a5eb4 91-93
+server/internal/handler/ant_native_channel_agent_error.go
+  s_c109efec28b27f::t_62615221a1e0cd 7,12,35-38
+  s_c109efec28b27f::t_9465d887d9a661 98-108,113-120,122-128,144-146,149-150
+  s_c109efec28b27f::t_66d73680abe3d2 45-49,53-69,73,75,77,79,81,83,94,172-174
+  s_c109efec28b27f::t_2cc37025b02896 151
+server/internal/handler/native_channel_agent_error_ant_test.go
+  s_c109efec28b27f::t_51709101f5c8a1 119-126,130-138
+  s_c109efec28b27f::t_6b8596b00b5a7a 171-174,176-179,185,199-208,304,307-325,330,335,337-347
+  s_c109efec28b27f::t_ef614acac7c66c 385-389
+  s_c109efec28b27f::t_75f41b2ef100e0 46,60-64,110,180-182
+  s_c109efec28b27f::t_a595c526bbf3a9 243-289,336
+  s_c109efec28b27f::t_c3cfb48cb878ba 13,15
+  s_c109efec28b27f::t_c60be689b707fa 35-45,47,57-59,65-66,70-76,89-96,99-109,111
+  s_c109efec28b27f::t_359b848624adf0 348
+packages/views/chat/components/ant-channel-agent-error.ts
+  s_c109efec28b27f::t_f718606ba54ca2 81,93
+  s_c109efec28b27f::t_253fa59f7740c1 76,83-87,89-91
+apps/docs/content/docs/cli.mdx
+  s_c109efec28b27f::t_026226c954a3fc 747
+packages/views/chat/components/new-channel-button.test.tsx
+  s_c109efec28b27f::t_22ecebb089904e 68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "35e2c90ddc11538f8c346bcce776e211e28217ce",
+  "prompts": {},
+  "sessions": {
+    "s_c109efec28b27f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a25960-e898-73d6-8891-5da17e8897ee",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@antgroup.com>"
+    }
+  }
+}

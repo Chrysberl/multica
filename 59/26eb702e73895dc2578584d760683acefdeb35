@@ -1,0 +1,94 @@
+packages/views/issues/components/comment-card.tsx
+  s_3c24876f48d549::t_21e551d0b5f3cb 773
+  s_3c24876f48d549::t_3e56e1bb34fdf6 162
+  s_023267fb02f6d1::t_3115087b866898 1194
+  s_3c24876f48d549::t_a8f4d42cfbb165 1204-1218
+  s_023267fb02f6d1::t_d40641b0c532b5 828,1355
+  s_3c24876f48d549::t_f432479a27cf7b 1299
+  s_023267fb02f6d1::t_e7cfd498443800 1365-1374
+  s_3c24876f48d549::t_b090b9613aa157 440
+  s_3c24876f48d549::t_8c6567ed1ece38 1457
+  s_023267fb02f6d1::t_256c38e0b5779f 1184,1321,1582,1593
+  s_3c24876f48d549::t_02fea71ac1b89c 1400
+  s_3c24876f48d549::t_3e908c0feb6cd1 1602
+  s_3c24876f48d549::t_3cad363ee72d1c 1263
+  s_023267fb02f6d1::t_7033b6dd917ea4 1093
+  s_3c24876f48d549::t_762ebea008eaf0 800,808
+  s_3c24876f48d549::t_b86ba281bba4b5 867
+  s_023267fb02f6d1::t_bef94b85cabe23 1455,1458,1460,1494
+  s_3c24876f48d549::t_dbb03b514bc70b 620-624
+  s_3c24876f48d549::t_69cf9d1b78e4ce 1219-1220
+  s_3c24876f48d549::t_d0b86e4ad1ce61 161
+  s_3c24876f48d549::t_a3b867f77d5dd9 771-772
+  s_3c24876f48d549::t_234799ee5fcf1a 798-799
+  s_3c24876f48d549::t_d0a983b554365b 865-866
+  s_3c24876f48d549::t_b775b08338075e 868
+  s_3c24876f48d549::t_0b612683f196e9 1298
+  s_023267fb02f6d1::t_683cf967c2d550 1353-1354
+  s_023267fb02f6d1::t_09ae94dd541aa8 1356-1358,1362-1364
+  s_023267fb02f6d1::t_2509db15de0b0d 1375-1377
+  s_3c24876f48d549::t_07451e8e0c7448 1397-1399
+  s_3c24876f48d549::t_1d46e6b456d6bb 1600-1601
+  s_3c24876f48d549::t_cf6aadadb4c1a7 1603
+  s_482a7b7e87402a::t_c62156940952bd 857,1029,1053,1125,1359-1361,1380,1396
+packages/views/issues/components/comment-card-boundaries.test.tsx
+  s_023267fb02f6d1::t_256c38e0b5779f 181
+  s_023267fb02f6d1::t_90a5c08facdab5 164-172
+  s_023267fb02f6d1::t_8a536f1deb7e7d 173-174,177,185-187,189-193
+apps/docs/content/docs/comments.mdx
+  s_023267fb02f6d1::t_90a5c08facdab5 150-151
+  s_023267fb02f6d1::t_c5a4c91cbc7288 21
+  s_023267fb02f6d1::t_bef94b85cabe23 25
+  s_023267fb02f6d1::t_94a6d838df6638 148-149
+apps/docs/content/docs/comments.zh.mdx
+  s_023267fb02f6d1::t_94a6d838df6638 148-149
+  s_023267fb02f6d1::t_90a5c08facdab5 150-151
+  s_023267fb02f6d1::t_c5a4c91cbc7288 23
+  s_023267fb02f6d1::t_bef94b85cabe23 27
+packages/views/issues/components/comment-card-deleted.test.tsx
+  s_023267fb02f6d1::t_94a6d838df6638 154,207,211,213,215,217
+packages/views/issues/components/use-comment-annotations.tsx
+  s_023267fb02f6d1::t_3115087b866898 242
+  s_023267fb02f6d1::t_ccb6c0021f219c 6,12,200,237-241,243-244
+packages/views/issues/components/inline-comment-run.tsx
+  s_023267fb02f6d1::t_7033b6dd917ea4 49-50
+packages/views/issues/components/use-comment-annotations.test.tsx
+  s_023267fb02f6d1::t_17ac88dcbfadc1 15,22,79
+  s_023267fb02f6d1::t_94a6d838df6638 21,75-78,80-95
+packages/views/locales/en/issues.json
+  s_023267fb02f6d1::t_cef78091cd4665 784
+packages/views/locales/zh-Hans/issues.json
+  s_023267fb02f6d1::t_6c925d4b3b72fb 759
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5926eb702e73895dc2578584d760683acefdeb35",
+  "prompts": {},
+  "sessions": {
+    "s_023267fb02f6d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ecc6-c104-7431-9c6f-97adcd5ba7a4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    },
+    "s_3c24876f48d549": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "86bda4ac-fa3a-4c7f-9161-ae520807965c",
+        "model": "glink/GLM-5.2:glink_domestic"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    },
+    "s_482a7b7e87402a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_482a7b7e87402a",
+        "model": "unknown"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    }
+  }
+}

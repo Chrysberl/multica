@@ -1,0 +1,82 @@
+.env.example
+  h_47ba07107010da 234-236
+apps/desktop/src/renderer/src/components/desktop-runtimes-page.tsx
+  h_47ba07107010da 3,21,25
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_47ba07107010da 135-151
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_47ba07107010da 140-156
+docs/design-docs/active/2026-10-08-poolab-container-upgrade.md
+  h_47ba07107010da 1-64
+packages/core/runtimes/index.ts
+  h_47ba07107010da 17
+packages/core/runtimes/poolab-polling.test.tsx
+  h_47ba07107010da 1-88
+packages/core/runtimes/poolab-upgrade-observation.test.tsx
+  h_47ba07107010da 1-78
+packages/core/runtimes/poolab-upgrade.test.ts
+  h_47ba07107010da 1-51
+packages/core/runtimes/poolab-upgrade.ts
+  h_47ba07107010da 1-101
+packages/core/runtimes/poolab.test.ts
+  h_47ba07107010da 1,8-9,13,16-58
+packages/core/runtimes/poolab.ts
+  h_47ba07107010da 7,55-109,242-243
+packages/views/locales/en/runtimes.json
+  h_47ba07107010da 526-568
+packages/views/locales/zh-Hans/runtimes.json
+  h_47ba07107010da 510-552
+packages/views/runtimes/components/connect-remote-dialog.test.tsx
+  h_47ba07107010da 41-55,91-92,96,102,108,125-141
+packages/views/runtimes/components/connect-remote-dialog.tsx
+  h_47ba07107010da 122-123,138,146,167,169,216,230-231,235-236,254
+packages/views/runtimes/components/poolab-runtime-step.test.tsx
+  h_47ba07107010da 2,8-9,12-14,25-30,74-77,83-147
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  h_47ba07107010da 13-16,21,38-40,53-54,59-60,64-66,68-80,138,142,152,222-225,292-293,299-301,344-350,375-376,382-383,386-387,393-394,397-398,402-413,415-425,427-437,439-460
+packages/views/runtimes/components/poolab-upgrade-dialog.test.tsx
+  h_47ba07107010da 1-108
+packages/views/runtimes/components/poolab-upgrade-dialog.tsx
+  h_47ba07107010da 1-96
+packages/views/runtimes/components/poolab-upgrade-progress.tsx
+  h_47ba07107010da 1-27
+server/cmd/server/router.go
+  h_47ba07107010da 2282-2287
+server/internal/featureflags/keys.go
+  h_47ba07107010da 14-15,109
+server/internal/featureflags/keys_test.go
+  h_47ba07107010da 8-14
+server/internal/handler/handler.go
+  h_47ba07107010da 484
+server/internal/handler/poolab.go
+  h_47ba07107010da 1-171
+server/internal/handler/poolab_test.go
+  h_47ba07107010da 1-167
+server/internal/integrations/poolab/client.go
+  h_47ba07107010da 1-246
+server/internal/integrations/poolab/client_test.go
+  h_47ba07107010da 1-250
+server/internal/integrations/poolab/config.go
+  h_47ba07107010da 1-19
+server/internal/integrations/poolab/config_test.go
+  h_47ba07107010da 1-45
+server/internal/integrations/poolab/confirmation.go
+  h_47ba07107010da 1-52
+server/internal/integrations/poolab/confirmation_test.go
+  h_47ba07107010da 1-31
+server/internal/integrations/poolab/ownership.go
+  h_47ba07107010da 1-68
+server/internal/integrations/poolab/ownership_test.go
+  h_47ba07107010da 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "65e7c552abf49aa2f9ca966d1341f8ca74844be8",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

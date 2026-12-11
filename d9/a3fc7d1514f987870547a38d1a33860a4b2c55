@@ -1,0 +1,95 @@
+apps/mobile/lib/markdown/lightbox-provider.tsx
+  s_a643084374cc80::t_177c52f8dc410e 102-103
+  s_a643084374cc80::t_2a9ee7ed64b237 29,39,54,66,71-72,76-78,114-115,120-122,131
+  s_a643084374cc80::t_c655d65796052b 69-70,126-127
+  s_a643084374cc80::t_09611e581e6765 145,147-152
+  s_a643084374cc80::t_d9abff6d81fce0 144,146,153-155
+apps/mobile/lib/markdown/attachment-image.ts
+  s_a643084374cc80::t_8c107a3cc181c4 2,8-9,39-44,54-63,72,75
+  s_a643084374cc80::t_f7c3f31b7f5938 45-53,64-71,73-74
+apps/docs/content/docs/mobile-app.mdx
+  s_a643084374cc80::t_7d125b6e628074 27,29
+apps/mobile/lib/markdown/gallery-dimensions.test.ts
+  s_a643084374cc80::t_1ace8b700dccc5 41-42
+  s_a643084374cc80::t_376970793fa9a9 50-52,112-122
+  s_a643084374cc80::t_1505f5edb3807c 58
+  s_a643084374cc80::t_b50cbb520d5fa0 1-2,12-20,25,27,35,55-57,59-95,111
+  s_a643084374cc80::t_13db8bbb6a1ee4 3-11,36-40,43-49,53-54,101,106
+  s_a643084374cc80::t_2850a65de2d19f 21-24,26,28-34,96-100,102-105,107-110
+apps/mobile/lib/markdown/attachment-image.test.ts
+  s_a643084374cc80::t_faca3cd48efdcc 92-116
+  s_a643084374cc80::t_993fe7af32e7f1 7-10,22-23,117-186
+  s_a643084374cc80::t_9176eff5a063e3 187
+apps/mobile/patches/react-native-image-viewing@0.2.2.patch
+  s_a643084374cc80::t_72ad60194a864a 67,72,84
+  s_a643084374cc80::t_9b90ccedaf7400 87-89,91-123
+  s_a643084374cc80::t_7a8f6829d8164f 90
+apps/mobile/lib/markdown/use-attachment-image.ts
+  s_a643084374cc80::t_456408c2bd3508 3,9,12-17
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_a643084374cc80::t_7d125b6e628074 27
+  s_a643084374cc80::t_4f1909c985fb83 29
+apps/mobile/lib/markdown/image-sequence.test.ts
+  s_a643084374cc80::t_248f707a684838 255,277,317,320,337-338,391
+  s_a643084374cc80::t_89718269802e10 254,387,422,424,429
+  s_a643084374cc80::t_4f437189501c18 393-421,423,425-428,430
+  s_a643084374cc80::t_7b5fb850c02507 191-216
+  s_a643084374cc80::t_50c32ed2358add 217-234,392
+apps/mobile/lib/markdown/markdown-image.tsx
+  s_a643084374cc80::t_c88b500eb2418c 35,103,126,131,139-140,143,153,156,175
+pnpm-lock.yaml
+  s_a643084374cc80::t_54fde0e142c528 242,692,24644
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d9a3fc7d1514f987870547a38d1a33860a4b2c55",
+  "prompts": {},
+  "sessions": {
+    "s_a643084374cc80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f39-e189-7353-916e-1301656a3b4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00deba84afdba7": 72,
+    "t_04a407073a453d": 75,
+    "t_09611e581e6765": 75,
+    "t_13db8bbb6a1ee4": 13,
+    "t_1505f5edb3807c": 13,
+    "t_177c52f8dc410e": 75,
+    "t_1ace8b700dccc5": 13,
+    "t_248f707a684838": 73,
+    "t_2850a65de2d19f": 13,
+    "t_2a9ee7ed64b237": 73,
+    "t_376970793fa9a9": 13,
+    "t_456408c2bd3508": 13,
+    "t_4b0cd83c94d73c": 72,
+    "t_4d7a0118204876": 75,
+    "t_4f1909c985fb83": 13,
+    "t_4f437189501c18": 13,
+    "t_50c32ed2358add": 73,
+    "t_50f784329f56e3": 73,
+    "t_72ad60194a864a": 75,
+    "t_7b5fb850c02507": 73,
+    "t_7ce6f4c62e9a87": 73,
+    "t_7d125b6e628074": 13,
+    "t_81f2c7863af268": 71,
+    "t_89718269802e10": 75,
+    "t_8c107a3cc181c4": 13,
+    "t_993fe7af32e7f1": 13,
+    "t_9b90ccedaf7400": 13,
+    "t_b50cbb520d5fa0": 13,
+    "t_c655d65796052b": 73,
+    "t_c88b500eb2418c": 73,
+    "t_d44251706aa13f": 75,
+    "t_d9abff6d81fce0": 75,
+    "t_efd1d6ae30e0ea": 72,
+    "t_f7c3f31b7f5938": 13,
+    "t_faca3cd48efdcc": 13
+  }
+}

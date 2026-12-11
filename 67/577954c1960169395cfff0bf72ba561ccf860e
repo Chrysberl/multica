@@ -1,0 +1,41 @@
+server/cmd/multica/cmd_workflow.go
+  s_e44da4768eb093::t_5397bd39bcdc38 259-260,297-299,659-670
+server/internal/daemon/daemon.go
+  s_e44da4768eb093::t_f6b7b660071ac5 187-204
+server/internal/daemon/daemon_test.go
+  s_e44da4768eb093::t_fc31332f1764bc 757
+server/internal/daemon/workflow_trigger_env_test.go
+  s_e44da4768eb093::t_97432aadcf6459 1-16
+server/internal/handler/workflow_v2.go
+  s_e44da4768eb093::t_cdd68b0da27825 686,745-750
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_e44da4768eb093::t_95db9113045ef2 145,179-189
+server/internal/service/workflow_v2_agent_retry_budget_test.go
+  s_e44da4768eb093::t_4c730e67e28157 87-94,99,108-122,135,140-151,153,174-175,179-185,194,211,219,241,246,264,277,285,295-358
+server/internal/service/workflow_v2_api.go
+  s_e44da4768eb093::t_c65475d099e910 59,330-332,344,398
+server/internal/service/workflow_v2_control.go
+  s_e44da4768eb093::t_5d3aa742b2a36a 44,583,589-596,601-603,607-608,732,875-929
+server/internal/service/workflow_v2_eject.go
+  s_e44da4768eb093::t_df73c803e18722 35,155-156
+server/internal/service/workflow_v2_leader_control_scope_test.go
+  s_e44da4768eb093::t_2ce9e1be9212d6 21,33,41-44,46-49,55-66,69-71,73-78,84-124
+server/internal/service/workflow_v2_manual_retry.go
+  s_e44da4768eb093::t_94594afc7b8d65 77-84,95,99-102,104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "67577954c1960169395cfff0bf72ba561ccf860e",
+  "prompts": {},
+  "sessions": {
+    "s_e44da4768eb093": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a24f0f-782c-7374-94de-fbd4f311d217",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

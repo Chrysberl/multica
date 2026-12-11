@@ -1,0 +1,27 @@
+apps/docs/content/docs/squads.zh.mdx
+  s_de4af68daf04fb::t_4d666c54d00573 721
+docs/ui-design-contract.md
+  s_de4af68daf04fb::t_bfbc6e7ae1ac52 184
+apps/docs/content/docs/squads.mdx
+  s_de4af68daf04fb::t_4d666c54d00573 763
+packages/views/workflows/components/workflow-step-retry.tsx
+  s_de4af68daf04fb::t_bfbc6e7ae1ac52 73
+packages/views/workflows/components/workflow-step-retry.test.tsx
+  s_de4af68daf04fb::t_8d57f30dd60f5c 31-33,35,53-55,80,133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f111afe2b1b3c8b5f2b582e1043010f7a8f2ef18",
+  "prompts": {},
+  "sessions": {
+    "s_de4af68daf04fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a13-392c-7123-9a7e-3a939a6c234b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+server/internal/service/workflow_v2_context.go
+  s_c8c0268d5833d8::t_7d6472943f7a64 298-301,322-325,339,344-347,357-360,536-554
+server/internal/service/workflow_v2_context_test.go
+  s_c8c0268d5833d8::t_a67cc353ef78dc 316-347
+  s_c0de8421d49164::t_3c2d83f6111023 348-349
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9fe297998924f76caa4f1f561588cbefec0d474c",
+  "prompts": {},
+  "sessions": {
+    "s_c0de8421d49164": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec52-ec74-7702-b7d2-b41ad8eaed84",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "s_c8c0268d5833d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20637-a5b1-73d2-ad80-adc46ec9ebac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

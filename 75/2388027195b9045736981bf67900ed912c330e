@@ -1,0 +1,20 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 140
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 49,127
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  h_33a1bf155b9880 63-121
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  h_33a1bf155b9880 3,29-30,36-45,61,63,68-69,71-72,76-80,88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "752388027195b9045736981bf67900ed912c330e",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

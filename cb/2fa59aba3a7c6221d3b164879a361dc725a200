@@ -1,0 +1,28 @@
+server/internal/daemon/pool_worker.go
+  s_0bdbb27d9ddf0b::t_717d7f71c80e8f 90,112,155
+server/internal/daemon/types.go
+  s_0bdbb27d9ddf0b::t_717d7f71c80e8f 100
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_717d7f71c80e8f 842-845
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_717d7f71c80e8f 713-715
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cb2fa59aba3a7c6221d3b164879a361dc725a200",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_717d7f71c80e8f": 47
+  }
+}

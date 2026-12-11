@@ -1,0 +1,115 @@
+apps/web/features/landing/llms-txt.ts
+  s_bba2a0a128bd77::t_7d2fd5e535db02 1,9
+packages/views/layout/feature-intro.test.tsx
+  s_bba2a0a128bd77::t_de6b299e7a5ec6 43,51
+packages/views/agents/components/agent-channels-section.tsx
+  s_bba2a0a128bd77::t_b0f7553c49e4dd 18,316
+scripts/check-docs-contract.mjs
+  s_bba2a0a128bd77::t_13fa6df8409089 9,18
+  s_bba2a0a128bd77::t_15a7b5cfa53171 38
+  s_bba2a0a128bd77::t_ad8530085260c8 1-8,10-17,19-37,39-46
+packages/views/runtimes/components/runtime-docs.test.ts
+  s_bba2a0a128bd77::t_8eea3b78d8ce7e 23
+server/cmd/multica/cmd_agent_test.go
+  s_bba2a0a128bd77::t_15a7b5cfa53171 633
+packages/views/settings/components/dingtalk-tab.tsx
+  s_bba2a0a128bd77::t_9d9999f9748aad 63,1679
+packages/views/settings/components/appearance-tab.tsx
+  s_bba2a0a128bd77::t_eb2ab4412012bd 80,340
+packages/views/i18n/docs-url.test.ts
+  s_bba2a0a128bd77::t_ad8530085260c8 1,9-10
+packages/views/settings/components/messaging-channels.test.tsx
+  s_bba2a0a128bd77::t_2512229eb66d74 171,440
+  s_bba2a0a128bd77::t_ad8530085260c8 500-501
+packages/views/autopilots/components/webhook-event-filter-section.test.tsx
+  s_bba2a0a128bd77::t_ff0797c53b5954 188
+packages/views/runtimes/components/runtime-docs.ts
+  s_bba2a0a128bd77::t_cd5ab1e1c3af94 1,8-11
+docs/upstream-sync.md
+  s_bba2a0a128bd77::t_13fa6df8409089 114,152-160
+  s_bba2a0a128bd77::t_2150d5176fda95 161
+server/cmd/multica/cmd_agent.go
+  s_bba2a0a128bd77::t_e85a5490cc2161 445
+packages/views/layout/help-launcher.test.tsx
+  s_bba2a0a128bd77::t_42ee1be575cf4f 133,136-137,139
+packages/views/package.json
+  s_bba2a0a128bd77::t_7d2fd5e535db02 91
+packages/views/i18n/docs-url.ts
+  s_bba2a0a128bd77::t_7d2fd5e535db02 12,15-17
+packages/views/autopilots/components/workspace-wakeups.test.tsx
+  s_bba2a0a128bd77::t_64982150aa5c1c 415
+package.json
+  s_bba2a0a128bd77::t_ad8530085260c8 27
+packages/views/agents/components/agents-page.test.tsx
+  s_bba2a0a128bd77::t_07c76096010006 367
+packages/views/settings/components/channel-connect-dialog.tsx
+  s_bba2a0a128bd77::t_619c8eddadf24b 20,111-114
+packages/views/layout/feature-intro.tsx
+  s_bba2a0a128bd77::t_167614e1d9daa5 12,25
+packages/views/onboarding/templates/install-runtime-issue.ts
+  s_bba2a0a128bd77::t_7d2fd5e535db02 1-2,44
+apps/web/app/robots.test.ts
+  s_bba2a0a128bd77::t_7d2fd5e535db02 21
+docs/antmultica-internal-features.md
+  s_bba2a0a128bd77::t_13fa6df8409089 9
+.aci/docs-contract.yml
+  s_bba2a0a128bd77::t_13fa6df8409089 1-23
+apps/docs/content/docs/index.mdx
+  s_bba2a0a128bd77::t_13fa6df8409089 16-17
+packages/views/autopilots/components/ant-json-filter-section.tsx
+  s_bba2a0a128bd77::t_e4c0aaaa11ef9a 59-62
+packages/views/squads/components/squads-page.test.tsx
+  s_bba2a0a128bd77::t_ad8530085260c8 18,100,138
+  s_bba2a0a128bd77::t_caf94f1b543b71 165
+apps/web/app/robots.ts
+  s_bba2a0a128bd77::t_7d2fd5e535db02 2,51
+scripts/check-docs-contract.test.mjs
+  s_bba2a0a128bd77::t_13fa6df8409089 1-24
+packages/views/autopilots/components/webhook-event-filter-section.tsx
+  s_bba2a0a128bd77::t_3c64f30cc0c3e3 38,66-69
+apps/web/features/landing/llms-txt.test.ts
+  s_bba2a0a128bd77::t_506eef533696ca 26-28
+apps/docs/content/docs/index.zh.mdx
+  s_bba2a0a128bd77::t_13fa6df8409089 16-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7f1e72b447ac78f47ce9d77411240c06bd720582",
+  "prompts": {},
+  "sessions": {
+    "s_bba2a0a128bd77": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f48-81bd-70f3-abda-e3274e0a51b6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "lss396312 <lss396312@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_07c76096010006": 5,
+    "t_13fa6df8409089": 5,
+    "t_15a7b5cfa53171": 5,
+    "t_167614e1d9daa5": 5,
+    "t_2512229eb66d74": 5,
+    "t_3c64f30cc0c3e3": 5,
+    "t_42ee1be575cf4f": 5,
+    "t_506eef533696ca": 5,
+    "t_619c8eddadf24b": 5,
+    "t_64982150aa5c1c": 5,
+    "t_7d2fd5e535db02": 5,
+    "t_8eea3b78d8ce7e": 5,
+    "t_9d9999f9748aad": 5,
+    "t_ad8530085260c8": 5,
+    "t_b0f7553c49e4dd": 5,
+    "t_c6fb62a063a827": 5,
+    "t_caf94f1b543b71": 5,
+    "t_cd5ab1e1c3af94": 5,
+    "t_de6b299e7a5ec6": 5,
+    "t_e4c0aaaa11ef9a": 5,
+    "t_e85a5490cc2161": 5,
+    "t_eb2ab4412012bd": 5,
+    "t_ff0797c53b5954": 5
+  }
+}

@@ -1,0 +1,23 @@
+docs/android-first-apk-review.md
+  s_83cd4bbb7bb394::t_1c5e609cda8a54 90-93
+  s_83cd4bbb7bb394::t_61a46772dd774e 94-95
+  s_83cd4bbb7bb394::t_8b7b5dfcc788e9 82-89
+.agents/memory/project-partner-mobile-package.md
+  s_83cd4bbb7bb394::t_2c88bf89eea601 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "10bf28f91415bb26e06434e5055e6e1fc3a0ca37",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_c2345180b1f9b3::t_f85e47a276f773 318-320
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_c2345180b1f9b3::t_f85e47a276f773 323-325
+server/internal/integrations/dingtalk/notification_client.go
+  s_c2345180b1f9b3::t_c785460ca91801 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "da4d550ec45c9fbb996cdcbea19be1b1d3655f63",
+  "prompts": {},
+  "sessions": {
+    "s_c2345180b1f9b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18135-cd75-7780-afaf-877a24ec03db",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+server/internal/handler/runtime_pool_capacity_test.go
+  s_0bdbb27d9ddf0b::t_0ebd2627df0ba2 159-169
+server/pkg/db/queries/runtime_pool_workspace.sql
+  s_0bdbb27d9ddf0b::t_0ebd2627df0ba2 49
+server/pkg/db/generated/runtime_pool_workspace.sql.go
+  s_0bdbb27d9ddf0b::t_5e665ef2ccf0f7 209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a4b61ae8724390eebe748d67c5874de2cac2ad1b",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

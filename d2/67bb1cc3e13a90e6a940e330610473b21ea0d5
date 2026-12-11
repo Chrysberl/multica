@@ -1,0 +1,76 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 647-658,660-661,667-672,699,701-704,706-708,716-734
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 615-618,621-622,633-642,644-646,648-652
+docs/dynamic-workflow-external-planner-philosophy-review.md
+  h_736e25de75185c 1-53
+docs/dynamic-workflow-lightweight.md
+  h_736e25de75185c 5-7,17-19,30,49,51,58-157
+docs/workflow-design-philosophy.md
+  h_736e25de75185c 60,92,325
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 97-107
+packages/core/api/client.ts
+  h_736e25de75185c 1,5611-5614
+packages/core/workflows/planning-schema.test.ts
+  h_736e25de75185c 3,17-43
+packages/core/workflows/planning-schema.ts
+  h_736e25de75185c 6,12,27,41-54
+packages/core/workflows/planning.ts
+  h_736e25de75185c 34-37
+packages/views/locales/en/workflows.json
+  h_736e25de75185c 386-394,421-432
+packages/views/locales/zh-Hans/workflows.json
+  h_736e25de75185c 386-394,421-432
+packages/views/workflows/components/workflow-planning.test.tsx
+  h_736e25de75185c 2,8,15,34-47,64-130,134
+packages/views/workflows/components/workflow-planning.tsx
+  h_736e25de75185c 6,11,15,43-46,54,64,91-126,130-131,170,176-186,189,191-192,194-195,205-215
+server/cmd/server/router.go
+  h_736e25de75185c 2564
+server/internal/handler/workflow_planning.go
+  h_736e25de75185c 80-108
+server/internal/handler/workflow_planning_test.go
+  h_736e25de75185c 4,7,17-107,117,119-138
+server/internal/service/builtin_skills/multica-workflow-planning/SKILL.md
+  h_736e25de75185c 3,6-54
+server/internal/service/builtin_skills/multica-workflow-planning/references/authoring.md
+  h_736e25de75185c 1-167
+server/internal/service/builtin_skills/multica-workflow-planning/references/candidate.md
+  h_736e25de75185c 1-81
+server/internal/service/builtin_skills/multica-workflow-planning/references/composition.json
+  h_736e25de75185c 1-35
+server/internal/service/builtin_skills/multica-workflow-planning/references/hooks-example.yaml
+  h_736e25de75185c 1-42
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_736e25de75185c 248-252
+server/internal/service/builtin_skills_test.go
+  h_736e25de75185c 99-100
+server/internal/service/workflow_planning.go
+  h_736e25de75185c 62-69,88,117,268-274,289,293,328,456,461-467,512-514,557-560,604,610,637,644,688-702
+server/internal/service/workflow_planning_composition.go
+  h_736e25de75185c 1-180
+server/internal/service/workflow_planning_composition_test.go
+  h_736e25de75185c 1-303
+server/internal/service/workflow_planning_prepare.go
+  h_736e25de75185c 1-77
+server/internal/service/workflow_planning_prepare_test.go
+  h_736e25de75185c 1-116
+specs/dynamic-workflow-lightweight/PRODUCT.md
+  h_736e25de75185c 22,35-41
+specs/dynamic-workflow-lightweight/TECH.md
+  h_736e25de75185c 5,7,11,31,38,47-102
+specs/dynamic-workflow-lightweight/VALIDATION.md
+  h_736e25de75185c 1-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "d267bb1cc3e13a90e6a940e330610473b21ea0d5",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

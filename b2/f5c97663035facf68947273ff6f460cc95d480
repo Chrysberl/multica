@@ -1,0 +1,44 @@
+server/internal/daemon/repo_initialization_test.go
+  s_0bdbb27d9ddf0b::t_3ec22789126e29 6,8-11,18-86
+  s_0bdbb27d9ddf0b::t_50f757926c2b5c 87
+server/internal/daemon/repocache/legacy_test.go
+  s_0bdbb27d9ddf0b::t_bb275c33775968 33
+  s_0bdbb27d9ddf0b::t_b30e2b207bfe30 32,43-68
+  s_0bdbb27d9ddf0b::t_5444d76584131c 5,10-31,34-42,69-70
+  s_0bdbb27d9ddf0b::t_44238d4b77cee9 71
+server/internal/daemon/daemon.go
+  s_0bdbb27d9ddf0b::t_879c8aaa56f1a9 784-787,796,3366-3370,3372-3373,3376-3378,3381-3384,3388-3390,3393-3394
+  s_0bdbb27d9ddf0b::t_1726ce49a7cb26 3395
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_94a7d476d580b8 368
+server/internal/daemon/repocache/process_lock_test.go
+  s_0bdbb27d9ddf0b::t_06b66312c87874 65-69,86
+  s_0bdbb27d9ddf0b::t_942075200152e6 6,35-64,70-85,87-119
+  s_0bdbb27d9ddf0b::t_41eee94e1861b4 120
+server/internal/daemon/repocache/cache.go
+  s_0bdbb27d9ddf0b::t_942075200152e6 182,192-193,199-201,341-346,550-553,558
+server/internal/daemon/repocache/ensure_test.go
+  s_0bdbb27d9ddf0b::t_942075200152e6 30
+server/internal/daemon/pool_worker.go
+  s_0bdbb27d9ddf0b::t_bb275c33775968 106
+server/internal/daemon/repocache/legacy.go
+  s_0bdbb27d9ddf0b::t_bb275c33775968 49-51,53-66,69-91
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_94a7d476d580b8 424
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b2f5c97663035facf68947273ff6f460cc95d480",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 548-549,559-565
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 443-444,451-456
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_33a1bf155b9880 313,317,431,433-436,443-453,487-490,524
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 28
+server/internal/service/builtin_skills/multica-platform/references/runtime-pools-source-map.md
+  h_33a1bf155b9880 34
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 203-207
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 303-304,306,313,503,572,583-584
+server/internal/service/runtime_pool_dispatcher_closure_test.go
+  h_33a1bf155b9880 11,19,22-28,32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "8670b69c170f229e763e46ac067022f2dcd241b9",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

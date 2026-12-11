@@ -1,0 +1,20 @@
+packages/views/common/ant-prop-row-interaction.ts
+  h_33a1bf155b9880 1-289
+packages/views/common/prop-row.ant.test.tsx
+  h_33a1bf155b9880 1-407
+packages/views/common/prop-row.tsx
+  h_33a1bf155b9880 1-2,5-8,55-57,60-62,65,69-72,75-78
+packages/views/issues/components/issue-detail.tsx
+  h_33a1bf155b9880 152,4550,6136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "69ce04c519c00f69123fedea8633d8a3703fa81f",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

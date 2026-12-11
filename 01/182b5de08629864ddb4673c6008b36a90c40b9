@@ -1,0 +1,74 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_e518496afb725a 214
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_e518496afb725a 214
+server/internal/poolab/config.go
+  s_0bdbb27d9ddf0b::t_376c8466724ec0 73-75,123-126
+  s_0bdbb27d9ddf0b::t_b9c9e4375b178a 127
+server/migrations/ant_20261202_001_pool_quota_workspace_delete.up.sql
+  s_0bdbb27d9ddf0b::t_33cb65174b6529 1-7,9-18,20-26,28-34,36-39,41-42
+  s_0bdbb27d9ddf0b::t_e518496afb725a 8,19,27,40
+  s_0bdbb27d9ddf0b::t_1b4e229d68a8de 35
+server/internal/handler/runtime_pool_legacy_workspace_delete_test.go
+  s_0bdbb27d9ddf0b::t_9f0072b308d03c 5-41,54-59,61-71,74,77,80,84,88,91
+  s_0bdbb27d9ddf0b::t_f5a174c0aee0ee 1-4,42-53,60,72-73,75-76,78-79,81-83,85-87,89-90,92-94
+server/migrations/ant_20261202_002_runtime_pool_global_quota.down.sql
+  s_0bdbb27d9ddf0b::t_bea6fc2dcfd186 1-4
+packages/views/runtime-pools/pool-quota-fields.tsx
+  s_0bdbb27d9ddf0b::t_b8123d083fead7 14,40,89
+  s_0bdbb27d9ddf0b::t_65f0d77b72498a 106
+server/migrations/ant_20261202_002_runtime_pool_global_quota.up.sql
+  s_0bdbb27d9ddf0b::t_bea6fc2dcfd186 1-6
+server/internal/handler/runtime_pool.go
+  s_0bdbb27d9ddf0b::t_bc44db2d75abee 359
+  s_0bdbb27d9ddf0b::t_7adec265b1a93f 229-232
+  s_0bdbb27d9ddf0b::t_8c8dd7390c6e85 356-357,362
+packages/views/runtime-pools/pool-template-form.tsx
+  s_0bdbb27d9ddf0b::t_a62427e084cb51 121,123-124,132
+server/internal/handler/runtime_pool_quota.go
+  s_0bdbb27d9ddf0b::t_2c7e3153be7775 45,52-53,57-58,63,73,153,173,177-178,190,192-194,198-201
+  s_0bdbb27d9ddf0b::t_9274ec76519a36 81-83,85-143
+  s_0bdbb27d9ddf0b::t_1d1bc48681f64a 276,385,391-392,394-400,402-405
+  s_0bdbb27d9ddf0b::t_0a8186a711df3c 386,393,401,447,484,490,498,502-507,516-521
+  s_0bdbb27d9ddf0b::t_c46c60deb1d18e 383,513-515
+  s_0bdbb27d9ddf0b::t_9e179f6179a55d 14,54-56,59-62,64-72,74-77,172,174,179-189,202-220,226-230,233-237,240-246,482-483,485-489,491-494
+  s_0bdbb27d9ddf0b::t_29d8d1246da06d 366-372,387,407,445
+  s_0bdbb27d9ddf0b::t_841f8622aa00b2 46-51,78-80,84,191,221-224
+  s_0bdbb27d9ddf0b::t_c80f32a5ad1894 373-382,388-390,446
+server/internal/poolab/spec.go
+  s_0bdbb27d9ddf0b::t_bcc67f8d0652af 108
+server/migrations/ant_20261202_001_pool_quota_workspace_delete.down.sql
+  s_0bdbb27d9ddf0b::t_33cb65174b6529 5-9
+  s_0bdbb27d9ddf0b::t_9f0072b308d03c 1-4
+packages/core/api/runtime-pool-schema.ts
+  s_0bdbb27d9ddf0b::t_81ce54f041a183 12,41,69,101
+server/internal/handler/runtime_pool_quota_test.go
+  s_0bdbb27d9ddf0b::t_9c663bcc75ab86 120,130,137-138,163,166-175
+server/internal/handler/runtime_pool_workspace_quota_test.go
+  s_0bdbb27d9ddf0b::t_1435c14f009e91 268
+  s_0bdbb27d9ddf0b::t_488f164a8c0bb8 11,252-267,269-276
+packages/core/api/pool-quota-schema.test.ts
+  s_0bdbb27d9ddf0b::t_02f95b34a8329b 14,16-18
+packages/core/api/pool-quota-schema.ts
+  s_0bdbb27d9ddf0b::t_09f146f52319c1 9,12-13
+packages/core/api/runtime-pool-schema.test.ts
+  s_0bdbb27d9ddf0b::t_ea93788f42c5da 104-113
+packages/views/runtime-pools/pool-quota-fields.test.tsx
+  s_0bdbb27d9ddf0b::t_a5ec9c7ebbaa9d 38-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "01182b5de08629864ddb4673c6008b36a90c40b9",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

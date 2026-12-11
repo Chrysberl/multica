@@ -1,0 +1,33 @@
+server/internal/qoderruntime/prompt.go
+  s_f0887fb3b9942c::t_ff1d07819a835f 73,76-77,79,82
+  s_f0887fb3b9942c::t_fc102d2102e6dc 11-12,54-56,63,74-75,123-128
+server/internal/integrations/antcode/comment_marker.go
+  s_f0887fb3b9942c::t_969b7f2f6f8748 12-21
+apps/docs/content/docs/autopilots.mdx
+  s_f0887fb3b9942c::t_ff1d07819a835f 78-79
+server/internal/qoderruntime/prompt_antcode_test.go
+  s_f0887fb3b9942c::t_cb7e65cd3585e8 1-28,30-93
+  s_f0887fb3b9942c::t_6b6631176dd742 29
+server/internal/qoderruntime/claim.go
+  s_f0887fb3b9942c::t_fc102d2102e6dc 21-23,29
+server/internal/daemon/prompt.go
+  s_f0887fb3b9942c::t_969b7f2f6f8748 331,338
+apps/docs/content/docs/autopilots.zh.mdx
+  s_f0887fb3b9942c::t_ff1d07819a835f 117-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "16d8054c3dad623cf55e26304de586729a7dc09c",
+  "prompts": {},
+  "sessions": {
+    "s_f0887fb3b9942c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5e-e47d-74f2-aff5-e936521eb479",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

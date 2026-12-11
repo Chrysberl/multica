@@ -1,0 +1,31 @@
+apps/docs/content/docs/cli.zh.mdx
+  s_7e669e27f73be0::t_a7b71c037a22a2 116-121
+server/internal/service/builtin_skills/multica-platform/references/mentions.md
+  s_7e669e27f73be0::t_a7b71c037a22a2 54-62,125-133
+apps/docs/content/docs/cli.mdx
+  s_7e669e27f73be0::t_a7b71c037a22a2 115-123
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_7e669e27f73be0::t_a7b71c037a22a2 23
+server/cmd/multica/cmd_issue.go
+  s_7e669e27f73be0::t_3fb72843b15991 2145-2148,2171,2181-2183,2194-2317
+  s_7e669e27f73be0::t_29666bbc6dea2a 2318
+server/cmd/multica/cmd_issue_test.go
+  s_7e669e27f73be0::t_cac65c799dbefb 529
+  s_7e669e27f73be0::t_fd64ff22effc6a 427-528,530-607
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6c92377a300e08ba55d65ef440b043cc10192b5c",
+  "prompts": {},
+  "sessions": {
+    "s_7e669e27f73be0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a3ab-875d-7b30-890f-d23a9dde8d9a",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

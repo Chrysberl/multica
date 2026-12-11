@@ -1,0 +1,28 @@
+apps/mobile/scripts/partner-hermes.sh
+  s_83cd4bbb7bb394::t_80feefa13f8304 1-29
+apps/mobile/scripts/partner-unsigned.gradle
+  s_83cd4bbb7bb394::t_90daaf38b6f8b3 5-7
+apps/mobile/scripts/android-test-apk.sh
+  s_83cd4bbb7bb394::t_90daaf38b6f8b3 20-21
+apps/mobile/scripts/partner-hermes.test.sh
+  s_83cd4bbb7bb394::t_67cc8666ec7bb1 1-15
+  s_83cd4bbb7bb394::t_94169081f28787 16-25
+apps/mobile/README.md
+  s_83cd4bbb7bb394::t_2375751dd1ef4c 20-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "da99972b6a8d2d89dd3a4f3d46409095c98eb81f",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+scripts/project-workflows-deploy-config.test.sh
+  s_ba185cbb8146d9::t_315145228e88e2 1-42
+conf/docker/scripts/admin/bin/start.sh
+  s_ba185cbb8146d9::t_82c1af06831074 136,147,251-252
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_ba185cbb8146d9::t_82c1af06831074 273
+.aci/harness/pipeline.md
+  s_ba185cbb8146d9::t_82c1af06831074 42-43
+apps/docs/content/docs/environment-variables.mdx
+  s_ba185cbb8146d9::t_82c1af06831074 273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ed8e64c383b38937b6811bf15753d5450c92b3f9",
+  "prompts": {},
+  "sessions": {
+    "s_ba185cbb8146d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2117f-4436-75b3-9f21-738a88c33e10",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

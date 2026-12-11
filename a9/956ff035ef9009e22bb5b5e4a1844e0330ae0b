@@ -1,0 +1,21 @@
+server/migrations/ant_20261201_000_pr749_dev_trial_reset.down.sql
+  s_2d1ad9e8015d36::t_2bd3fa20053a80 1-2
+server/migrations/ant_20261201_000_pr749_dev_trial_reset.up.sql
+  s_2d1ad9e8015d36::t_2bd3fa20053a80 1-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a9956ff035ef9009e22bb5b5e4a1844e0330ae0b",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
