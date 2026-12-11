@@ -12,5 +12,15 @@ server/cmd/migrate/dev_bootstrap_test.go
     "h_33a1bf155b9880": {
       "author": "游一 <youyi.cby@antgroup.com>"
     }
+  },
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
   }
 }

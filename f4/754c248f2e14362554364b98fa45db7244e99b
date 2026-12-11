@@ -2,13 +2,49 @@ docs/android-first-apk-review.md
   s_83cd4bbb7bb394::t_b89d48a7a4972f 3,52-53
   s_83cd4bbb7bb394::t_2020c43cce84dc 47-51,54
   s_83cd4bbb7bb394::t_bce64f4f16722d 55-56
+server/internal/handler/dingtalk_project_notification_test.go
+  h_dd9f7e963c6b73 258-259,263-264
+packages/views/ant-dingtalk/agent-tab.test.tsx
+  h_dd9f7e963c6b73 210-212,211-212
+packages/views/settings/components/global-admins-tab.test.tsx
+  h_dd9f7e963c6b73 26
+server/internal/integrations/dingtalk/card_template_config_test.go
+  h_dd9f7e963c6b73 149
+server/internal/integrations/dingtalk/inbox_notifier.go
+  h_dd9f7e963c6b73 351,470
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  h_dd9f7e963c6b73 866
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "f4754c248f2e14362554364b98fa45db7244e99b",
   "prompts": {},
+  "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
   "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_3e5853b4972e52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239b1-9dc2-7f60-8a44-581bda57b6c7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
     "s_83cd4bbb7bb394": {
       "agent_id": {
         "tool": "codex",

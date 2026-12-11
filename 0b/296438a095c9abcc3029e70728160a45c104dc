@@ -1,0 +1,23 @@
+apps/mobile/app.config.ts
+  s_83cd4bbb7bb394::t_bde1479bcee7b1 96
+apps/mobile/scripts/partner-ipa.sh
+  s_83cd4bbb7bb394::t_bde1479bcee7b1 7-8
+apps/mobile/app.config.test.ts
+  s_83cd4bbb7bb394::t_688aa0ff3dcb12 52,58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0b296438a095c9abcc3029e70728160a45c104dc",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

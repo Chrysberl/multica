@@ -8,13 +8,18 @@ apps/mobile/scripts/partner-hermes.test.sh
   s_83cd4bbb7bb394::t_67cc8666ec7bb1 1-15
   s_83cd4bbb7bb394::t_94169081f28787 16-25
 apps/mobile/README.md
-  s_83cd4bbb7bb394::t_2375751dd1ef4c 20-21
+  s_83cd4bbb7bb394::t_2375751dd1ef4c 20-21,21
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "da99972b6a8d2d89dd3a4f3d46409095c98eb81f",
   "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_83cd4bbb7bb394": {
       "agent_id": {

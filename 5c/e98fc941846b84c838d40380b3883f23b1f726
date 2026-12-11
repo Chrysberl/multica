@@ -1,0 +1,14 @@
+.cr-smoke-test.md
+  h_323d352bb0b2e0 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5ce98fc941846b84c838d40380b3883f23b1f726",
+  "prompts": {},
+  "humans": {
+    "h_323d352bb0b2e0": {
+      "author": "柏珊分身 <ce526377-dcdc-4e78-b250-5ed9bfaa6537@multica.agent>"
+    }
+  }
+}
