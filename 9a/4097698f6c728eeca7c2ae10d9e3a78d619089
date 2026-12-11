@@ -10,9 +10,9 @@ apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
 apps/mobile/app/(app)/[workspace]/switch-workspace.tsx
   s_83cd4bbb7bb394::t_30b9b394f02d6d 28,137
 apps/docs/content/docs/mobile-app.mdx
-  s_83cd4bbb7bb394::t_1084e83cfa1a78 21-24
+  s_83cd4bbb7bb394::t_1084e83cfa1a78 21-24,22,24
 apps/docs/content/docs/mobile-app.zh.mdx
-  s_83cd4bbb7bb394::t_1fc074173f736f 21-24
+  s_83cd4bbb7bb394::t_1fc074173f736f 21-24,22,24
 ---
 {
   "schema_version": "authorship/3.0.0",
