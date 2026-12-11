@@ -8,6 +8,11 @@ server/migrations/ant_20261203_001_dima_tenant_catalog.up.sql
   "git_ai_version": "1.7.5",
   "base_commit_sha": "f2ee19630006639a1b4c3b8771dd146cf3cb06dc",
   "prompts": {},
+  "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
   "sessions": {
     "s_3e5853b4972e52": {
       "agent_id": {
