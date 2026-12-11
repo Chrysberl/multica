@@ -12,5 +12,15 @@ scripts/dev-db-pool-deploy-config.test.sh
     "h_47ba07107010da": {
       "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
     }
+  },
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
   }
 }

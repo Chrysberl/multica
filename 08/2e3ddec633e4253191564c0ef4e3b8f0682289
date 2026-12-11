@@ -8,6 +8,8 @@ server/migrations/ant_20261203_001_dingtalk_link_preview_resource_card_template.
   h_dd9f7e963c6b73 1-2
 server/migrations/ant_20261203_001_dingtalk_link_preview_resource_card_template.up.sql
   h_dd9f7e963c6b73 1-17
+apps/mobile/README.md
+  s_83cd4bbb7bb394::t_2375751dd1ef4c 4
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -17,6 +19,16 @@ server/migrations/ant_20261203_001_dingtalk_link_preview_resource_card_template.
   "humans": {
     "h_dd9f7e963c6b73": {
       "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
     }
   }
 }
