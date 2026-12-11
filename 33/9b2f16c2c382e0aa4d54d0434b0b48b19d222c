@@ -1,23 +1,21 @@
-apps/mobile/app/(app)/[workspace]/new-issue-picker/due-date.tsx
-  s_83cd4bbb7bb394::t_20fa3acaa92b17 9,11,26-28
-  s_83cd4bbb7bb394::t_a8e0b3b40a06c6 29
-apps/mobile/lib/android-due-date-dialog.test.ts
-  s_83cd4bbb7bb394::t_d1a69674bd48ca 1-28
-apps/mobile/lib/android-due-date-dialog.ts
-  s_83cd4bbb7bb394::t_20fa3acaa92b17 1-35
-apps/mobile/components/issue/pickers/android-due-date-dialog.tsx
-  s_83cd4bbb7bb394::t_20fa3acaa92b17 1-15
-apps/mobile/app/(app)/[workspace]/issue/[id]/picker/due-date.tsx
-  s_83cd4bbb7bb394::t_20fa3acaa92b17 12,15,29,35-38
-  s_83cd4bbb7bb394::t_bf59d4dad93208 39
 apps/docs/content/docs/mobile-app.mdx
-  s_83cd4bbb7bb394::t_db1499e508cc37 17-18
+  s_83cd4bbb7bb394::t_7ff585e0c2a518 17-18
 apps/docs/content/docs/mobile-app.zh.mdx
-  s_83cd4bbb7bb394::t_efd8ca63915d52 17-18
+  s_83cd4bbb7bb394::t_77596dcc10517f 17-18
+apps/mobile/app/(app)/[workspace]/issue/[id]/picker/due-date.tsx
+  s_83cd4bbb7bb394::t_2eedd1bbaf4932 12,15,29,35-39
+apps/mobile/app/(app)/[workspace]/new-issue-picker/due-date.tsx
+  s_83cd4bbb7bb394::t_51dc08ed9fca6e 9,11,26-29
+apps/mobile/components/issue/pickers/android-due-date-dialog.tsx
+  s_83cd4bbb7bb394::t_70d7f71a7d3735 1-15
+apps/mobile/lib/android-due-date-dialog.test.ts
+  s_83cd4bbb7bb394::t_5da6b37c9aa9fd 1-28
+apps/mobile/lib/android-due-date-dialog.ts
+  s_83cd4bbb7bb394::t_73e7a9a4c4cef6 1-35
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "339b2f16c2c382e0aa4d54d0434b0b48b19d222c",
   "prompts": {},
   "sessions": {
