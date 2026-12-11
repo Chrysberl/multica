@@ -17,7 +17,7 @@ server/pkg/db/queries/workspace.sql
 server/pkg/db/queries/dingtalk_issue_notification.sql
   h_dd9f7e963c6b73 36,94-95,112
 packages/core/ant-dingtalk/client.test.ts
-  h_dd9f7e963c6b73 73
+  h_dd9f7e963c6b73 51,55,57,73,77-78
   h_dd9f7e963c6b73 51,55,57,77-78
 packages/views/settings/components/dingtalk-tab.test.tsx
   h_dd9f7e963c6b73 69-70,75,78-79,89,133,154-157,186-187,198,235-236,270,297,378,379,993-997,1017,1023-1024,1030-1031,1035-1036,1040-1041,1127-1128,1273,1274
@@ -513,6 +513,14 @@ apps/desktop/src/main/index.ts
       },
       "human_author": "wangjince <wangjince.wjc@antgroup.com>"
     },
+    "s_333925286eecf3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c323-4ff1-7372-aed9-2b32208f7e0b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
     "s_357c3f91b2fb92": {
       "agent_id": {
         "tool": "codex",
@@ -608,6 +616,14 @@ apps/desktop/src/main/index.ts
         "model": "gpt-6-astra"
       },
       "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_4fd2b1157368f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c893-7467-74c0-bef3-d1d9cd85ae7d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
     },
     "s_4fd687774a0ae0": {
       "agent_id": {
@@ -713,6 +729,14 @@ apps/desktop/src/main/index.ts
       },
       "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
     },
+    "s_8e52b30e1c0381": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c471-373e-7ee3-9840-523004b107c6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
     "s_94d712c2087b59": {
       "agent_id": {
         "tool": "codex",
@@ -752,6 +776,14 @@ apps/desktop/src/main/index.ts
         "model": "gpt-6.1-sol"
       },
       "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_9fe9c924ae0424": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c860-d9dc-72b3-ae27-9026e14ba54c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
     },
     "s_a02546b71abb37": {
       "agent_id": {
@@ -880,6 +912,14 @@ apps/desktop/src/main/index.ts
         "model": "gpt-6.1-sol"
       },
       "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_cbcef95d33e635": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a045-5331-7a61-b069-38947aa0daab",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
     },
     "s_d26012e65262b7": {
       "agent_id": {
