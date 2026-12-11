@@ -1,0 +1,34 @@
+apps/collab/src/ant_callback_router.test.ts
+  h_e75ef2383ef522 1-245
+apps/collab/src/ant_callback_router.ts
+  h_e75ef2383ef522 1-90
+apps/collab/src/api.ts
+  h_e75ef2383ef522 54-55,57,59-61,64
+apps/collab/src/config.ts
+  h_e75ef2383ef522 12-13,44,53
+apps/collab/src/server.ts
+  h_e75ef2383ef522 7-12,46-47,158-159,262,268,298,301-303,305,374-375,380,489,491-499
+apps/collab/src/ticket.ts
+  h_e75ef2383ef522 18-19,31,61,77
+conf/docker/scripts/admin/bin/collab-entrypoint.sh
+  h_e75ef2383ef522 61,76-78
+server/internal/collab/ant_env.go
+  h_e75ef2383ef522 1-41
+server/internal/collab/ant_env_test.go
+  h_e75ef2383ef522 1-93
+server/internal/collab/client.go
+  h_e75ef2383ef522 31,45,184
+server/internal/collab/ticket.go
+  h_e75ef2383ef522 33-35,48-49,60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e7fed3015acb8c6a79746fa725a886ea880f3fd4",
+  "prompts": {},
+  "humans": {
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
