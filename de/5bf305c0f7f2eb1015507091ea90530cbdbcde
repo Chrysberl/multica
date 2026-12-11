@@ -1,0 +1,18 @@
+.aci/harness/pipeline.md
+  h_e75ef2383ef522 27-28
+.aci/pipeline.md
+  h_e75ef2383ef522 20-21
+docs/release-policy.md
+  h_e75ef2383ef522 170-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "de5bf305c0f7f2eb1015507091ea90530cbdbcde",
+  "prompts": {},
+  "humans": {
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
