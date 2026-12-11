@@ -1,0 +1,24 @@
+server/internal/daemon/ant_prompt_antcode.go
+  h_d9dee50117b31f 1-78
+server/internal/daemon/prompt.go
+  h_d9dee50117b31f 423,752,882
+server/internal/daemon/prompt_ant_test.go
+  h_d9dee50117b31f 8,129-168
+server/internal/handler/autopilot_antcode_pr_test.go
+  h_d9dee50117b31f 419-426
+server/pkg/db/generated/autopilot_antcode.sql.go
+  h_d9dee50117b31f 707-713,734-737
+server/pkg/db/queries/autopilot_antcode.sql
+  h_d9dee50117b31f 51-54,65-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "55195af8717933da3c91fcce8caa6dd2c63b6ce0",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
