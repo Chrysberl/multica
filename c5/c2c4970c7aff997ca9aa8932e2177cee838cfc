@@ -1,0 +1,24 @@
+.env.example
+  h_d9dee50117b31f 824-825,831
+apps/docs/content/docs/developers/issue-events.mdx
+  h_d9dee50117b31f 112
+apps/docs/content/docs/developers/issue-events.zh.mdx
+  h_d9dee50117b31f 102
+conf/docker/scripts/admin/bin/start.sh
+  h_d9dee50117b31f 357,553
+docs/antmultica-internal-features.md
+  h_d9dee50117b31f 30
+server/cmd/server/issue_business_msgbroker_test.go
+  h_d9dee50117b31f 92-93,97-98,105-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c5c2c4970c7aff997ca9aa8932e2177cee838cfc",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
