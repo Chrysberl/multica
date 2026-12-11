@@ -21,6 +21,9 @@ server/internal/integrations/dingtalk/inbox_notifier_test.go
   "base_commit_sha": "f4754c248f2e14362554364b98fa45db7244e99b",
   "prompts": {},
   "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "h_dd9f7e963c6b73": {
       "author": "wangjince <wangjince.wjc@antgroup.com>"
     }
