@@ -11,15 +11,20 @@ apps/mobile/app/(app)/[workspace]/issue/[id]/picker/due-date.tsx
   s_83cd4bbb7bb394::t_20fa3acaa92b17 12,15,29,35-38
   s_83cd4bbb7bb394::t_bf59d4dad93208 39
 apps/docs/content/docs/mobile-app.mdx
-  s_83cd4bbb7bb394::t_db1499e508cc37 33-34
+  s_83cd4bbb7bb394::t_db1499e508cc37 33-34,34
 apps/docs/content/docs/mobile-app.zh.mdx
-  s_83cd4bbb7bb394::t_efd8ca63915d52 33-34
+  s_83cd4bbb7bb394::t_efd8ca63915d52 33-34,34
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "bee5e3c8abf655a8a5a0ae762157e4dc63f2d40f",
   "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_83cd4bbb7bb394": {
       "agent_id": {

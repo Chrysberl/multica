@@ -10,6 +10,11 @@ pnpm-lock.yaml
   "git_ai_version": "1.7.4",
   "base_commit_sha": "ca00b44c57c764c918fe3b88a9a9b0ac1635b7c8",
   "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_83cd4bbb7bb394": {
       "agent_id": {

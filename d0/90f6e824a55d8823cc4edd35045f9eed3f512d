@@ -24,12 +24,39 @@ apps/mobile/data/native-session.ts
   s_83cd4bbb7bb394::t_2f2945d067161a 4,25-26,48
 apps/mobile/react-native.config.js
   s_83cd4bbb7bb394::t_b60ce670c35f7f 3,8
+server/pkg/db/generated/models.go
+  s_e3ef01bef198b8::t_ce8508da8ae411 510-511
+server/cmd/server/router.go
+  s_e3ef01bef198b8::t_c8d3ca457ed144 1107,1111-1112
+server/internal/antdingtalk/runtime_store.go
+  s_e3ef01bef198b8::t_9136336c9d1fd4 25,55,234,238,240-241,243-245,254-255,264-266,292-293
+  s_e3ef01bef198b8::t_9f1ff7ed246714 254
+server/internal/integrations/dingtalk/notification_client.go
+  s_e3ef01bef198b8::t_079601bcbf0216 205,223
+packages/views/settings/components/settings-page.test.tsx
+  s_e3ef01bef198b8::t_f2522a4adc7125 319
+packages/views/settings/components/settings-page.tsx
+  s_e3ef01bef198b8::t_76dee9668e2ad8 267
+server/internal/integrations/dingtalk/platform_robot_config.go
+  s_90dde0fc9be5ec::t_adb2714357c6ba 73
+  h_dd9f7e963c6b73 25-28,84-87
+server/internal/antdingtalk/stream_lock.go
+  h_dd9f7e963c6b73 1-145
+server/internal/antdingtalk/stream_owner.go
+  h_dd9f7e963c6b73 1-78
+server/internal/integrations/dingtalk/platform_robot_config_test.go
+  h_dd9f7e963c6b73 53-55,67-69
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "d090f6e824a55d8823cc4edd35045f9eed3f512d",
   "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_83cd4bbb7bb394": {
       "agent_id": {
@@ -38,6 +65,22 @@ apps/mobile/react-native.config.js
         "model": "gpt-6.2-astra"
       },
       "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_90dde0fc9be5ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f7e9-27ec-7a63-8619-d529931e0993",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_e3ef01bef198b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e826-f92b-7a92-8621-49605110d7c1",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
     }
   }
 }

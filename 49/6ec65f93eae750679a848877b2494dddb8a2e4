@@ -19,6 +19,14 @@ server/internal/service/builtin_skills/multica-antinternal/references/autopilots
   "base_commit_sha": "496ec65f93eae750679a848877b2494dddb8a2e4",
   "prompts": {},
   "sessions": {
+    "s_3c58846764e3f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c32f-ab8d-71f3-8d52-42acfca912d5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "s_63bb9f31957b39": {
       "agent_id": {
         "tool": "codex",

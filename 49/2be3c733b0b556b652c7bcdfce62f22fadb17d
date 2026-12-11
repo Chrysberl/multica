@@ -4,19 +4,64 @@ apps/mobile/components/nav/more-tab-dropdown.tsx
   s_83cd4bbb7bb394::t_b35d1cbeb9c885 26,71,78-80,174,224,232,284
 apps/docs/content/docs/mobile-app.mdx
   s_83cd4bbb7bb394::t_b35d1cbeb9c885 25
+  s_83cd4bbb7bb394::t_1084e83cfa1a78 26,26
 apps/docs/content/docs/mobile-app.zh.mdx
   s_83cd4bbb7bb394::t_b35d1cbeb9c885 25
+  s_83cd4bbb7bb394::t_1fc074173f736f 26,26
 apps/mobile/assets/navigation/lucide-LICENSE.txt
   s_83cd4bbb7bb394::t_b35d1cbeb9c885 1-43
 apps/mobile/components/nav/navigation-icon.tsx
   s_83cd4bbb7bb394::t_b35d1cbeb9c885 2,4-16,18,25
+server/internal/antdingtalk/stream_lock.go
+  h_dd9f7e963c6b73 1-145
+server/internal/antdingtalk/stream_owner.go
+  h_dd9f7e963c6b73 1-78
+server/internal/integrations/dingtalk/platform_robot_config.go
+  h_dd9f7e963c6b73 25-28,84-87
+server/internal/integrations/dingtalk/platform_robot_config_test.go
+  h_dd9f7e963c6b73 53-55,67-69
+server/internal/handler/dingtalk_project_notification_test.go
+  h_dd9f7e963c6b73 248,255,258-259,263-264
+server/internal/integrations/dingtalk/inbox_notifier.go
+  h_dd9f7e963c6b73 319-321,351,470
+packages/views/ant-dingtalk/agent-tab.test.tsx
+  h_dd9f7e963c6b73 210-212,211-212
+packages/views/settings/components/global-admins-tab.test.tsx
+  h_dd9f7e963c6b73 26
+server/internal/integrations/dingtalk/card_template_config_test.go
+  h_dd9f7e963c6b73 149
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  h_dd9f7e963c6b73 866
+apps/mobile/README.md
+  s_83cd4bbb7bb394::t_2375751dd1ef4c 21,21
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "492be3c733b0b556b652c7bcdfce62f22fadb17d",
   "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
   "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_3e5853b4972e52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239b1-9dc2-7f60-8a44-581bda57b6c7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
     "s_83cd4bbb7bb394": {
       "agent_id": {
         "tool": "codex",

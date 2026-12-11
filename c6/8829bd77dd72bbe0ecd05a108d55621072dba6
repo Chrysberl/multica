@@ -1,9 +1,9 @@
 apps/mobile/lib/use-mobile-action-sheet.test.ts
   s_83cd4bbb7bb394::t_7ce2a598e55117 1-32
 apps/docs/content/docs/mobile-app.zh.mdx
-  s_83cd4bbb7bb394::t_7ce2a598e55117 17-18
+  s_83cd4bbb7bb394::t_7ce2a598e55117 17-18,18
 apps/docs/content/docs/mobile-app.mdx
-  s_83cd4bbb7bb394::t_7ce2a598e55117 17-18
+  s_83cd4bbb7bb394::t_7ce2a598e55117 17-18,18
 apps/mobile/app/(app)/[workspace]/(tabs)/inbox.tsx
   s_83cd4bbb7bb394::t_0ef0f324c2bcaa 1,38,83
 apps/mobile/app/(app)/[workspace]/issue/[id].tsx

@@ -1,0 +1,201 @@
+packages/views/market/market-page.tsx
+  s_86dabd9366c93e::t_51ca5e963da33d 213
+  s_f1f6416922d924::t_e77e127c336844 17,318-325,721-731
+  s_f1f6416922d924::t_7f4e5802790614 733
+packages/views/skills/components/skill-detail-page.tsx
+  s_ae60e835b05d4b::t_adabea33bb2aad 562
+  s_ae60e835b05d4b::t_4a8f817ebe8e7a 534
+packages/views/market/market-page.render.test.tsx
+  s_ea06af048d0601::t_0221e3325bdc55 71
+  s_f1f6416922d924::t_7399bacbe32085 4,6,9,19-20,79,87-88
+apps/docs/content/docs/agents.zh.mdx
+  s_ea06af048d0601::t_0221e3325bdc55 132
+  s_febab4613fe0a1::t_f81d5d70fc4f19 156
+  s_f1f6416922d924::t_7399bacbe32085 134
+apps/docs/content/docs/agents.mdx
+  s_febab4613fe0a1::t_6751030872f8b4 152
+  s_f1f6416922d924::t_7399bacbe32085 128
+  s_ea06af048d0601::t_0221e3325bdc55 130
+apps/docs/content/docs/skills.mdx
+  s_febab4613fe0a1::t_c612aca04dad72 54
+packages/views/skills/components/skills-page.tsx
+  s_f1f6416922d924::t_d5a15095b962e7 66
+apps/docs/content/docs/skills.zh.mdx
+  s_febab4613fe0a1::t_a04c8a997be8d8 52
+packages/views/locales/en/settings.json
+  h_dd9f7e963c6b73 1125,1312
+packages/core/dingtalk/index.ts
+  h_dd9f7e963c6b73 11
+server/pkg/db/queries/workspace_delete.sql
+  h_dd9f7e963c6b73 520
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  h_dd9f7e963c6b73 74
+packages/views/locales/zh-Hans/settings.json
+  h_dd9f7e963c6b73 1164,1350
+packages/views/ant-dingtalk/group-configuration.tsx
+  h_dd9f7e963c6b73 1-2,5-6,8,16-18,20,24-25,33,43-46,48,69,76-77
+packages/core/dingtalk/mutations.ts
+  h_dd9f7e963c6b73 1-2,5-6,20
+server/pkg/db/queries/workspace.sql
+  h_dd9f7e963c6b73 238
+server/pkg/db/queries/dingtalk_issue_notification.sql
+  h_dd9f7e963c6b73 36,94-95,112
+packages/core/ant-dingtalk/client.test.ts
+  h_dd9f7e963c6b73 73
+  h_dd9f7e963c6b73 51,55,57,77-78
+packages/views/settings/components/dingtalk-tab.test.tsx
+  h_dd9f7e963c6b73 69-70,75,78-79,89,133,154-157,186-187,198,235-236,270,297,378,379,993-997,1017,1023-1024,1030-1031,1035-1036,1040-1041,1127-1128,1273,1274
+server/pkg/db/generated/dingtalk_issue_notification.sql.go
+  h_dd9f7e963c6b73 1-13,30,68,251,252-253,277-278,352-378,380-383,390-391,395-396,533-538
+server/pkg/db/generated/workspace.sql.go
+  h_dd9f7e963c6b73 115
+packages/views/settings/components/dingtalk-tab.tsx
+  h_dd9f7e963c6b73 963,1152,1159
+packages/views/settings/components/dingtalk-group-configuration.tsx
+  h_dd9f7e963c6b73 1-2,5,8,15-16,18,20,24-25,43-45
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 102,104,106,108
+server/internal/service/task_ant_dingtalk_test.go
+  h_dd9f7e963c6b73 8,160
+server/pkg/db/generated/workspace_delete.sql.go
+  h_dd9f7e963c6b73 529
+server/internal/migrations/dingtalk_notification_channel_migration_test.go
+  h_dd9f7e963c6b73 5,8,13,15-16,206-252,260-278,281-285,292-308,310-324,327-331,333,360-361,372-373,386,389,393,410-412,418,421,426,429,431-432,439-441,449-460
+packages/views/ant-dingtalk/installation-panel.test.tsx
+  h_dd9f7e963c6b73 6,42-45,71,89,115,156,158-159,185-186,203,758-760,892-895,898,899,915-916,919,939-940,950-951,957-958,969-970,974-978,989-992,993,1043,1054-1055,1058,1060,1062-1063,1073,1079,1083,1096-1097
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 9
+packages/views/ant-dingtalk/installation-panel.tsx
+  h_dd9f7e963c6b73 683,874,881
+packages/views/locales/en/ant-dingtalk.json
+  h_dd9f7e963c6b73 74
+docs/review/pr348-split/A/README.md
+  h_dd9f7e963c6b73 2-4,6,8-9
+docs/review/pr348-split/verification.md
+  h_dd9f7e963c6b73 1-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6724ff4910e1f220f87fbfbe6f29d9e4a39dcfbb",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_0e59c8aac295d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e5e1-5f5d-73d3-a787-1a12868d8f78",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_10ce1a286ca39d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e69a-cea5-7e71-bb2d-d0cd730e9a45",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_163d7e2383247e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e611-7dd0-75e1-b8a1-8bf2a058e976",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_3052629ee4174f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6a2-5902-7de3-84d0-59b2f55b7799",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_446fc5eee2940b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6f1-f9d7-7190-8482-36f39b539d52",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_516d64a584d996": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e69e-f673-7b71-bf7c-091df485a8c5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_598079438b2cc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6ea-5b9e-71c1-9460-31b3fa4f2445",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_86dabd9366c93e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6e8-d069-7f80-aca8-1565627992b2",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_ae60e835b05d4b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6ae-2a51-7e40-9ddd-12f9af791d3a",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_d2e125c5fb7a92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a9-7123-7472-a915-918b4a5c04e5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_ea06af048d0601": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6b4-9124-7363-a96f-4bb4cdc078fd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_f1f6416922d924": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e6a6-6651-7af1-af64-af71fddfb554",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_fb951889c56cd0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e706-d9fa-7c41-a0e4-1344a85ebd37",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_febab4613fe0a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e71e-9c4d-7e23-ba2a-eb6756492006",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    }
+  }
+}

@@ -10,6 +10,11 @@ apps/mobile/scripts/partner-gradle.py
   "git_ai_version": "1.7.4",
   "base_commit_sha": "820c606214b6b1bcf20297777d34d3eff185c921",
   "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_83cd4bbb7bb394": {
       "agent_id": {

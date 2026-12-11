@@ -12,6 +12,11 @@ apps/mobile/scripts/android-test-apk.sh
   "git_ai_version": "1.7.4",
   "base_commit_sha": "7c8cd7cd6c895fa40467fff9c147c9ba0a7489ab",
   "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_83cd4bbb7bb394": {
       "agent_id": {

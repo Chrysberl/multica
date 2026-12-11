@@ -7,6 +7,14 @@ packages/views/ant-dingtalk/official-direct.test.tsx
   "base_commit_sha": "791f5b99dcb465c123ac8cbdfcabf1182b1ea2be",
   "prompts": {},
   "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "s_e3ef01bef198b8": {
       "agent_id": {
         "tool": "codex",

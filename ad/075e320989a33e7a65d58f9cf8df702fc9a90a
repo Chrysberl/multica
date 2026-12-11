@@ -12,6 +12,16 @@ server/internal/integrations/dingtalk/platform_robot_config.go
   h_dd9f7e963c6b73 25-28,84-87
 server/internal/integrations/dingtalk/platform_robot_config_test.go
   h_dd9f7e963c6b73 53-55,67-69
+packages/views/ant-dingtalk/agent-tab.test.tsx
+  h_dd9f7e963c6b73 205-206
+packages/views/settings/components/global-admins-tab.test.tsx
+  h_dd9f7e963c6b73 24
+apps/docs/content/docs/mobile-app.mdx
+  s_83cd4bbb7bb394::t_1084e83cfa1a78 12,12
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_83cd4bbb7bb394::t_1fc074173f736f 12,12
+apps/mobile/README.md
+  s_83cd4bbb7bb394::t_2375751dd1ef4c 4,4
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -21,6 +31,32 @@ server/internal/integrations/dingtalk/platform_robot_config_test.go
   "humans": {
     "h_dd9f7e963c6b73": {
       "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_3e5853b4972e52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239b1-9dc2-7f60-8a44-581bda57b6c7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
     }
   }
 }

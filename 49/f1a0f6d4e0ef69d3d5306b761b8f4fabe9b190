@@ -14,6 +14,10 @@ server/pkg/db/generated/ant_dingtalk_official.sql.go
   h_dd9f7e963c6b73 170-188
 server/pkg/db/queries/ant_dingtalk_official.sql
   h_dd9f7e963c6b73 12-17
+apps/docs/content/docs/mobile-app.mdx
+  s_83cd4bbb7bb394::t_1084e83cfa1a78 12,12
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_83cd4bbb7bb394::t_1fc074173f736f 12,12
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -23,6 +27,16 @@ server/pkg/db/queries/ant_dingtalk_official.sql
   "humans": {
     "h_dd9f7e963c6b73": {
       "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
     }
   }
 }
