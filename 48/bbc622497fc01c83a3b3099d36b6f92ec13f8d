@@ -375,6 +375,10 @@ packages/views/workspace/no-access-page.tsx
 packages/views/workspace/no-access-page.test.tsx
   s_e69756f3c1cbfe::t_04a542ba66fae1 34
   s_e69756f3c1cbfe::t_c9a4869f51f64d 67
+.aci/stable-deploy.yml
+  s_d2e125c5fb7a92::t_6464b81f820e8b 4
+apps/desktop/src/main/index.ts
+  s_bd5a5dfb6b88c3::t_f0f36868bf2bf0 332
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -382,6 +386,9 @@ packages/views/workspace/no-access-page.test.tsx
   "base_commit_sha": "48bbc622497fc01c83a3b3099d36b6f92ec13f8d",
   "prompts": {},
   "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "h_33a1bf155b9880": {
       "author": "游一 <youyi.cby@antgroup.com>"
     },
@@ -425,6 +432,14 @@ packages/views/workspace/no-access-page.test.tsx
         "model": "gpt-6.1-sol"
       },
       "human_author": null
+    },
+    "s_127b9de8f0d92d": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-6f23afcd-acfb-42d4-8ffa-d0dc5935b059",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
     },
     "s_1576c286fc974a": {
       "agent_id": {
@@ -666,6 +681,14 @@ packages/views/workspace/no-access-page.test.tsx
       },
       "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
     },
+    "s_81be8933754fdb": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-2ba2f6e8-b495-45f4-8085-030dcceb593c",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "s_82a22c3a2791e3": {
       "agent_id": {
         "tool": "codex",
@@ -810,6 +833,14 @@ packages/views/workspace/no-access-page.test.tsx
       },
       "human_author": "云弋 <rubi.wr@antgroup.com>"
     },
+    "s_bd5a5dfb6b88c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8e7-424f-77b2-a8e5-e0a709c8c7dc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "s_be806f1519e3cf": {
       "agent_id": {
         "tool": "codex",
@@ -865,6 +896,14 @@ packages/views/workspace/no-access-page.test.tsx
         "model": "gpt-6-astra"
       },
       "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_d2e125c5fb7a92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a9-7123-7472-a915-918b4a5c04e5",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
     },
     "s_d380c7b2242ded": {
       "agent_id": {

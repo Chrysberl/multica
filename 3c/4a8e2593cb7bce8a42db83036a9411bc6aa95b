@@ -1,0 +1,1459 @@
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_1bf01250087218::t_9972f902362ac3 36
+  h_33a1bf155b9880 14,42-74,94-109,117-122,126-127,131-133,141-186
+packages/views/autopilots/components/add-trigger-dialog-state.test.ts
+  h_d9dee50117b31f 15
+conf/docker/Dockerfile
+  h_d9dee50117b31f 114,122
+server/internal/handler/antcode_checks.go
+  h_d9dee50117b31f 33,47
+server/internal/antdingtalk/dingtalk/group_card.go
+  h_dd9f7e963c6b73 151
+server/internal/daemon/execenv/antcc_home.go
+  h_33a1bf155b9880 39
+server/internal/daemon/execenv/task_home.go
+  h_33a1bf155b9880 45-47,68-70,97,230,231-236
+server/internal/handler/autopilot_webhook.go
+  h_d9dee50117b31f 502
+server/internal/handler/autopilot_webhook_handler_test.go
+  h_d9dee50117b31f 742
+server/internal/handler/webhook_delivery.go
+  h_d9dee50117b31f 72,113
+server/pkg/db/generated/webhook_delivery.sql.go
+  h_d9dee50117b31f 20,73,119,127,131,187,188,256,339,344,345,393,434,490,537,691,699,700,762,827
+server/pkg/db/queries/webhook_delivery.sql
+  h_d9dee50117b31f 80,88,98,103,111,119,134
+.aci/dev-deploy.yml
+  h_d9dee50117b31f 28
+packages/views/market/market-page.render.test.tsx
+  s_8093d302556105::t_72a680997fb45a 22
+packages/views/market/market-install-dialog.tsx
+  s_4dbade46321df1::t_9883d86c3dc1ab 121
+  h_cee4b617ddf76c 559,702,868
+server/internal/handler/webhook_delivery_worker.go
+  h_d9dee50117b31f 141-143,144,145-147
+packages/views/locales/en/issues.json
+  h_d9dee50117b31f 339-348,624
+  h_33a1bf155b9880 1562,1586
+packages/views/locales/zh-Hans/issues.json
+  h_d9dee50117b31f 336-345,607
+  h_33a1bf155b9880 1513,1536
+server/cmd/server/autopilot_failure_monitor.go
+  h_d9dee50117b31f 73,99,109,116,137,152-161
+server/cmd/server/autopilot_failure_monitor_test.go
+  h_d9dee50117b31f 120,189,216,257,294
+server/cmd/server/main.go
+  h_d9dee50117b31f 857
+  s_aafbf3b32f2694::t_afae166b83e174 967
+server/internal/service/autopilot.go
+  h_d9dee50117b31f 72-75,87-90,215,402,405,414,417,860-861,863,1069,1084-1088,1089-1097,1795,1807
+  s_c5697ccf70d79a::t_d049e73568950f 1462
+  s_2328bb477f0aa2::t_dad2f943e9918f 726
+  s_2328bb477f0aa2::t_90cd7489b249db 678
+  s_f0887fb3b9942c::t_d61b4d5662b162 1459-1460
+  s_f0887fb3b9942c::t_c06aebd9b88a8a 1461-1464
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 100,105,106,168,172,218,221,224-225,226,608,641,645-662,711,739,779,810,846,878,879,913,955,987,1033,1492,1687,1857,1965,2019,2409-2412,2413,2420-2422,2477-2480,2483,2554,2595,2636,2674,2713,2763,2825,2856,2870-2887
+server/pkg/db/queries/autopilot.sql
+  h_d9dee50117b31f 65,70,153,157,167,365,368,371-372,680,788,793-796
+docs/engineering/issue-wakeups.md
+  h_33a1bf155b9880 473,631
+packages/views/autopilots/components/workspace-wakeups.test.tsx
+  h_33a1bf155b9880 340
+server/cmd/multica/cmd_issue_wakeup.go
+  h_33a1bf155b9880 24
+server/internal/service/issue_wakeup_activity.go
+  h_33a1bf155b9880 16-17,19
+server/internal/service/issue_wakeup_safety_test.go
+  h_33a1bf155b9880 55
+packages/core/api/client.test.ts
+  h_cee4b617ddf76c 57,64,65
+packages/core/api/client.ts
+  h_d9dee50117b31f 3
+  s_c705677de3556b::t_5e8724ce03692c 5403
+  s_d7e185a2be6a50::t_987d27fcf4a257 2015,2017
+server/internal/daemon/types.go
+  h_d9dee50117b31f 172
+server/internal/handler/agent.go
+  h_d9dee50117b31f 543
+  h_33a1bf155b9880 2123-2124
+  s_eea72851b15333::t_a3860376be7f61 381-393,394-395
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 43-49,413-417,433-439
+  s_c705677de3556b::t_381c062ea7d9ac 207-210
+server/internal/handler/dima_msgbroker.go
+  h_d9dee50117b31f 670
+server/internal/service/autopilot_quota.go
+  h_d9dee50117b31f 109-110,122,132,230
+server/internal/service/task.go
+  h_d9dee50117b31f 4386-4389
+server/internal/service/autopilot_issue_recovery_test.go
+  h_d9dee50117b31f 94,107
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  h_d9dee50117b31f 293,362
+server/pkg/db/generated/autopilot_counted.sql.go
+  h_d9dee50117b31f 206
+server/pkg/db/generated/models.go
+  h_d9dee50117b31f 650-667
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 232,404,406,408,410
+packages/views/autopilots/components/autopilot-detail-page.lifecycle.test.tsx
+  h_d9dee50117b31f 19,25
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 392,394,396,398
+server/pkg/db/generated/workflow_run.sql.go
+  h_736e25de75185c 1429-1439
+.agents/skills/antcode-pr/SKILL.md
+  h_d9dee50117b31f 3
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  s_d860ac0b32959b::t_cc12b80ba0bbb3 180
+  s_d860ac0b32959b::t_cbea10e42f1b35 258
+  s_d860ac0b32959b::t_3a52a4562526ce 83,87,138
+  s_d860ac0b32959b::t_b6fd85d0f0e395 311
+  s_d860ac0b32959b::t_03ffb036965b88 177
+  s_d860ac0b32959b::t_62b90b4443ce6c 180
+  s_82a22c3a2791e3::t_c13a947ba5c52d 287
+  s_82a22c3a2791e3::t_3b64e3132277b0 274-276,288
+  s_5261ecf0aaee65::t_d60ec3782942a9 275,281-286
+  s_5261ecf0aaee65::t_d23cc9d0a07169 274,276
+  s_0328e71b2d606c::t_8e428482f63d75 291
+packages/views/issues/components/issue-detail.tsx
+  s_d860ac0b32959b::t_488506e475fb0c 1649-1650,3813,3820,3866,3873,4167,4395,4397,4426,4452,4533,4534,4683
+  s_0328e71b2d606c::t_7039c7e75dcc4a 4296
+  s_82a22c3a2791e3::t_70dd924b72e26b 3989
+  h_9bd5a639df3eb2 1716,3262,3971
+  s_5261ecf0aaee65::t_d60ec3782942a9 4420,4540
+  s_5261ecf0aaee65::t_6d77c28df5d1b4 277,281-282,301-302,373,382,384-386,388,625,627,638,653-654,779,783,819,878,885-890,946,954,1140,1149-1157,1159-1160,1283,1422,1572-1574,1614,1637,1668,1714,1769-1773,1780,1799-1823,1860,1932-1933,1936-1940,1945,1994,2043,2046,2050-2052,2120,2152-2158,2160,2223,2227,2268-2272,2324,2418,2438-2439,2449-2452,2524,2529,2552,2563,2691-2693,2910,2925,2931,2936,3077-3079,3085,3184,3333-3342,3440-3442,3464-3466,3481-3483,3503,3506-3532,3535,3538-3542,3544,3546,3549-3553,3555,3558-3576,3578,3584-3587,3589-3604,3606,3612-3615,3617-3620,3624,3626-3656,3658-3688,3702,3718,3721-3732,3735-3745,3754,3760,3771,3790,3793-3794,3796-3797,3799-3800,3802-3833,3835-3848,3852-3865,3867-3872,3874-3877,3925,3927-3937,3979,4023,4041,4046,4064,4087-4088,4122,4136,4142,4145-4147,4152-4157,4158-4178,4180-4184,4186-4188,4195-4196,4198,4204-4207,4212,4214,4219-4248,4250-4251,4275,4279-4281,4283-4284,4286,4292-4294,4297,4306-4311,4313-4318,4320-4326,4328-4331,4333-4334,4336-4344,4348-4373,4375-4384,4386-4400,4403-4419,4421-4422,4424-4425,4427-4431,4433-4439,4441-4443,4446-4451,4453-4456,4458-4467,4469-4472,4476,4479-4484,4486-4517,4519-4526,4528,4530-4536,4538-4539,4541-4562,4565-4580,4582-4584,4585-4601,4603-4615,4618-4624,4627-4628,4630-4636,4638-4653,4655-4657,4660-4666,4669-4670,4673,4675-4676,4678-4680,4682,4684-4686,4688,4690-4696,4699-4704,4706-4712,4715-4718,4720,4722-4723,4727-4742,4745-4747,4749-4757,4760-4762,4764-4776,4783-4785,4796-4802,4805-4814,4820-4849,4852-4871,4873,4875,4881,4883,4893-4894,4910-4915,4918-4932,4934-4942,4946,4948,4961-4965,4967-4968,4970-4972,4998,5002-5009,5064,5072
+  s_5261ecf0aaee65::t_d23cc9d0a07169 21,23,25-26,46,53,56-57,64-65,102,109,114,127-128,138,157,174,231,247,251,254,272,292,393,398,415,436,438,440,442,444,446,476,546,605,664,754,882-884,891,902,1237,1414,1481,1565,1590-1591,1615,1648,1651-1654,1658,1700,1746-1747,1749,1779,1781,1790-1791,1797-1798,1824,1902-1906,1926,1931,1934-1935,1941-1944,1946,2011-2013,2028-2030,2195,2211,2229,2231,2242,2437,2440,2530,2564,2733,2800,2834,3041-3042,3054,3155,3159,3164,3229,3273,3331-3332,3343-3345,3438-3439,3443-3444,3479-3480,3484-3485,3610,3625,3701,4065-4066,4089-4091,4093,4106,4211,4282,4312,4327,4332,4335,4345,4444-4445,4473,4475,4529,4537,4617,4654,4671,4687,4689,4705,5042
+  s_5261ecf0aaee65::t_a706a01cb62bf4 1748
+  s_d7e185a2be6a50::t_987d27fcf4a257 76,1766,2284-2292,2911,2926,2929-2940,3936
+  s_f0887fb3b9942c::t_49024f52dffa14 2107
+packages/views/issues/components/issue-detail.test.tsx
+  s_d860ac0b32959b::t_b5d8918bbdb165 1302-1304,4517
+  s_d860ac0b32959b::t_9e63d5342307ea 1305-1306
+  s_d860ac0b32959b::t_65b0227840d4c5 1320
+  s_d380c7b2242ded::t_92cf00b86a1efd 4571
+  s_d860ac0b32959b::t_517ef1bcabdf54 185
+  s_5261ecf0aaee65::t_d23cc9d0a07169 3,5,40,67,72,77,91,123,211-212,431,495,544,548,572,628,635,650-651,774,776,864,896,898-899,910-911,923-926,932,934,937,941,944,948-949,952,957-958,962,977,981,1004,1103,1127,1141,1145,1147-1148,1150-1151,1157,1161-1164,1170,1172-1176,1180,1187-1190,1194,1196-1197,1201,1219-1220,1225,1230-1231,1238,1242,1244,1252-1253,1255-1256,1262,1266,1275,1278,1280,1290-1291,1316,1318,1323,1328,1332,1334-1335,1376,1381,1385-1387,1390,1395-1396,1603-1606,1608-1609,1627-1628,1633,1650,1666,1713-1715,1719,1728,1730,1732,1738,1740,1751,1753,1755,1758,1760,1779,1784-1785,1801-1831,1834,1854,1856,1871-1872,1874-1875,1880,1887-1888,1892,1902-1904,1935,1937-1938,1940,1953,2005,2009,2016,2018,2086,2091-2094,2100,2102,2104-2105,2107-2111,2113-2116,2118,2123-2125,2130,2158-2161,2187,2194,2205-2206,2249,2295,2297,2299,2303,2338,2340,2344,2351,2353,2355,2409-2412,2426,2441,2516,2548,2556,2564,2575,2582-2584,2593,2597,2600-2601,2606,2612,2620,2625-2626,2632,2640,2644,2651,2729,2740-2741,2743,2759,2793-2795,2799-2800,2804,2827,2855,2945,2953,2956,2985,2987,3034,3041-3042,3062,3106,3116,3120-3121,3123,3132,3165,3172,3178,3181-3182,3189,3206,3210,3214,3221,3232,3238,3243,3254,3260,3265-3267,3283-3285,3292-3294,3308,3325,3335-3336,3341-3342,3345-3348,3351,3354-3355,3361,3369-3370,3373,3376,3378-3381,3384-3386,3393-3396,3420-3423,3441-3442,3444-3445,3448,3454-3456,3458,3461,3472,3483-3486,3488,3490,3493,3497-3501,3503-3505,3507,3509-3517,3532-3533,3537-3538,3540-3543,3552,3554,3556-3557,3563-3564,3569-3574,3579,3581-3582,3589-3592,3601-3604,3606,3611-3616,3621,3623,3634,3636,3639-3641,3650,3656-3657,3669-3671,3675-3676,3680,3685,3689-3690,3695-3697,3702-3703,3746,4006,4040,4063,4086,4119,4145,4234,4243,4251-4253,4269,4286,4288,4309,4373,4394,4417,4429-4438,4454,4456,4462-4516,4523,4548,4554,4558-4566,4569-4571,4578-4583,4588-4590,4603-4605,4627,4631,4638,4653,4751,4772,4774-4776,4783-4785,4789,4842-4844,4857-4858,4864,4868,4870,4875,4883,4886,4895,4920,4922,4956,4958,4961,4963,4969,5005-5006,5008,5011,5013,5053-5055,5058,5061,5066,5084,5086,5089,5091,5098,5204,5211,5214-5215,5231,5278,5281,5286,5290,5321,5332,5337,5340,5345,5353,5367,5382,5394,5400,5404,5408,5413,5924-5925,5938,5941-5942,5944-5945,5965,5971,5977-5978,5989-5990,6008,6014,6020-6023
+  s_5261ecf0aaee65::t_9958470fe4f813 68-71,73-76,78-83,139,184,199-200,202-204,206-209,213-219,222-226,228-230,231-238,240-249,251-261,264-372,510,527,588,775,819-821,824,935-936,942-943,950-951,971,982-990,992-1000,1002-1003,1110,1113,1116,1146,1152-1156,1168-1169,1171,1178-1179,1181-1186,1192-1193,1195,1198-1200,1221-1224,1243,1245-1251,1257-1261,1279,1281-1289,1321,1333,1388-1389,1517-1518,1634-1649,1729,1752,1786-1800,1855,1897,1936,1939,2017,2292,2298,2339,2354,2549-2555,2613-2619,2633-2639,3117-3119,3122,3166-3171,3233-3237,3255-3259,3316-3319,3358,3398-3401,3425-3428,3433-3434,3462-3466,3468-3471,3473-3482,3487,3489,3491,3494-3496,3502,3506,3508,3519-3522,3580,3594-3597,3622,3624-3633,3635,3637-3638,3645-3649,3651-3652,3735,3779-3780,3855,3928-3929,4346-4347,4517-4520,4567-4568,5124-5125,5136-5137,5145-5146,5193-5194,5909-5912,5927-5928,5931-5932,5955-5957,5960-5962,5966-5970,5991-6007,6009-6013,6016-6018
+  s_5261ecf0aaee65::t_def138f7210697 6019
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  s_d860ac0b32959b::t_6b39fa943c8fe4 42,221,226
+  s_d860ac0b32959b::t_27a3bba17718a0 49
+  s_d860ac0b32959b::t_20474c2e335f57 28
+  s_82a22c3a2791e3::t_7d26d8f34f57cb 110
+  s_82a22c3a2791e3::t_70dd924b72e26b 193,214
+  s_82a22c3a2791e3::t_38a72a3376c321 171,192
+  h_9bd5a639df3eb2 53,64
+  s_5261ecf0aaee65::t_d23cc9d0a07169 9
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_d860ac0b32959b::t_aeeeab5d6b393e 372
+  s_d860ac0b32959b::t_e0bebfcadb3270 206
+  s_d860ac0b32959b::t_fbe0198fcf7cfd 187
+  s_d860ac0b32959b::t_b808416fc65fce 195
+  s_d860ac0b32959b::t_3035958f385b89 174-178,189-194,197-205
+  s_d380c7b2242ded::t_95a72cc5195d61 169
+  s_d68d7b3654d5dc::t_099884f4f841f5 154
+  s_5261ecf0aaee65::t_d60ec3782942a9 127
+  s_5261ecf0aaee65::t_e07c6dddc64246 112,120-123,133,136,139,224,230,293,367-372
+  s_5261ecf0aaee65::t_d23cc9d0a07169 110,126,128,137
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_d860ac0b32959b::t_d2253ab6a06900 137
+  s_d68d7b3654d5dc::t_88d05f9da64804 350-351,376
+  s_d68d7b3654d5dc::t_106bb720498dad 377
+  s_0328e71b2d606c::t_560e5f2c3b4520 220,224-225
+  s_604d69e5f7cb1f::t_4cf7dece3b5a2d 19
+  s_5261ecf0aaee65::t_e07c6dddc64246 100,141,147,307-308,316
+  s_5261ecf0aaee65::t_d60ec3782942a9 67-91
+  s_5261ecf0aaee65::t_d23cc9d0a07169 45-66,92-93,98,136,170,176,190,193,213,220,222,228,234,238,259,267,270,276,302-304,319-322,324,330-336,353-359
+  s_5261ecf0aaee65::t_169761b9cf885d 11-15,16,17,18
+  s_0328e71b2d606c::t_740dcaeb19f5a8 177
+packages/views/workflows/components/workflow-dag-board.tsx
+  s_d860ac0b32959b::t_99c2b820e58162 13,20
+  s_d860ac0b32959b::t_fc48c6ec9a2330 11
+  s_d860ac0b32959b::t_6898ac9e607dec 61
+  s_d68d7b3654d5dc::t_264cea3d746a65 198
+  s_5261ecf0aaee65::t_d60ec3782942a9 341
+  s_5261ecf0aaee65::t_d23cc9d0a07169 28,133,339
+  s_5261ecf0aaee65::t_e07c6dddc64246 75-77,123,131-132,340,342
+  s_5261ecf0aaee65::t_2f1e1c81f6cd8f 343-351,353-357
+  s_0328e71b2d606c::t_849a07b6fc2c54 54
+packages/views/agents/components/agents-page.test.tsx
+  h_33a1bf155b9880 509-510
+packages/views/agents/components/agent-overview-summary.test.tsx
+  h_33a1bf155b9880 3
+server/internal/daemon/execenv/task_home_test.go
+  h_33a1bf155b9880 11,30,35,37,79,84-89
+server/internal/daemon/daemon_script.go
+  h_33a1bf155b9880 116,180
+server/internal/daemon/daemon_script_test.go
+  h_33a1bf155b9880 36,58
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_33a1bf155b9880 161-162
+server/internal/handler/comment.go
+  h_33a1bf155b9880 1612
+  s_d380c7b2242ded::t_d5e17d559d9a24 1992-1993
+  s_d7e185a2be6a50::t_987d27fcf4a257 206,275,277-278,654
+server/internal/handler/source_context.go
+  h_33a1bf155b9880 812-813
+server/internal/service/workflow_v2_task_failure.go
+  h_33a1bf155b9880 26-32
+  s_8ebb69de74a6a8::t_9c06cd0d1649ac 187
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 825,1117
+packages/core/workflows/board-store.ts
+  s_d860ac0b32959b::t_2b4cc66f9e48ac 7,10-11
+server/internal/daemon/daemon_test.go
+  h_33a1bf155b9880 3985
+docs/workflow-skill-source-map.md
+  h_33a1bf155b9880 5-7,20,25,36,49,55
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_33a1bf155b9880 3,28-31,38-39,50-51,61
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_33a1bf155b9880 33-37
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  h_33a1bf155b9880 35
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 28-29
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_33a1bf155b9880 75-76
+  s_49bd4120e6f567::t_3fc1b535322c42 93,98
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  h_33a1bf155b9880 41-42
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_33a1bf155b9880 70-71,76-77
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 112
+server/internal/service/builtin_skills/multica-platform/references/skill-import.md
+  h_33a1bf155b9880 292
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_33a1bf155b9880 3,32,41,46-51
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_33a1bf155b9880 140,157-158
+apps/docs/content/docs/agents.mdx
+  h_33a1bf155b9880 26
+  s_be806f1519e3cf::t_3b3887ca4f4590 128
+  s_be806f1519e3cf::t_b1318a8186529a 188
+  s_be806f1519e3cf::t_4a1746f95f3c3a 152
+  s_c5697ccf70d79a::t_71f62534287937 26
+  h_e75ef2383ef522 11
+  s_66c9d815a55e4c::t_6d88d057cc7e6a 148,150
+apps/docs/content/docs/agents.zh.mdx
+  h_33a1bf155b9880 32
+  s_be806f1519e3cf::t_def2f824dfca93 192
+  s_be806f1519e3cf::t_3aec5d3e6990b1 156
+  s_f5990153f650b8::t_e2acc77bac0b8d 186
+  s_c5697ccf70d79a::t_bcd8e14e4d23f6 32
+  s_f5990153f650b8::t_88840dfeb903bb 213
+  h_e75ef2383ef522 11
+  s_66c9d815a55e4c::t_83a33915b9c249 152
+packages/views/issues/components/issue-detail-route.test.tsx
+  s_d380c7b2242ded::t_998ecca5e86656 173
+packages/views/inbox/components/inbox-page.test.tsx
+  s_39861f7d39b6c8::t_a0a9f5122d04da 546
+  s_d860ac0b32959b::t_787e32d4812b24 545
+packages/core/issues/mutations.ts
+  s_d380c7b2242ded::t_dc1a2bf9baeb09 904-905,910
+  s_d7e185a2be6a50::t_987d27fcf4a257 903,911
+packages/views/issues/actions/use-issue-actions.ts
+  h_9bd5a639df3eb2 94
+  s_de4af68daf04fb::t_7a4881b461e677 3-4
+packages/views/market/market-visibility-badge.tsx
+  s_681ec0c4d4271c::t_56496ec2911d21 19
+server/internal/handler/market.go
+  s_1576c286fc974a::t_1fa439a828e479 1925
+  s_f5990153f650b8::t_6ac30614b0e38e 1055
+  s_f5990153f650b8::t_a9f397f1dbe6e9 1203-1205,1263-1267,1271-1272
+  s_f5990153f650b8::t_6c058ce231586a 1255
+apps/docs/content/docs/squads.mdx
+  s_7b0e88a1a06180::t_ac54bc235efe2d 55
+  s_f5990153f650b8::t_497e2ff5d79c1f 67
+  s_0328e71b2d606c::t_667e79d59382bd 279
+apps/docs/content/docs/squads.zh.mdx
+  s_7b0e88a1a06180::t_f2e69780e7fd27 45
+  s_be806f1519e3cf::t_894b5cbc7e03d0 47
+  s_be806f1519e3cf::t_3b3887ca4f4590 49
+  s_f5990153f650b8::t_f04b5debc63cc6 65
+packages/views/market/market-detail-page.tsx
+  s_af8e02f6e93363::t_171bcd746446bc 1187
+packages/views/market/market-visibility-badge.test.tsx
+  s_681ec0c4d4271c::t_56496ec2911d21 27
+  s_681ec0c4d4271c::t_b9830a9c87b9a6 28
+packages/views/settings/components/dingtalk-tab.tsx
+  s_4fd687774a0ae0::t_6ff29c72e32b15 919,921-922
+  s_fd07d99b2a3ea0::t_7e1347eaaf5a0c 1785
+packages/core/market/queries.ts
+  s_be806f1519e3cf::t_0f0fa988d26058 46-47
+  s_f5990153f650b8::t_a77bbdb6a74190 46-47
+packages/views/workflows/components/workflow-status-badge.tsx
+  s_5261ecf0aaee65::t_e07c6dddc64246 7
+server/cmd/multica/cmd_autopilot_dima_test.go
+  s_20dbe81cfb171b::t_5d2f594460782c 126
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_c705677de3556b::t_b030e0459ea9f2 236
+  s_c705677de3556b::t_49054db5c554c3 1088,1178
+packages/views/market/market-install-dialog.test.ts
+  s_be806f1519e3cf::t_41f83cfb017e00 227,228
+packages/views/issues/surface/use-issue-surface-actions.ts
+  s_de4af68daf04fb::t_20d2210330c66b 134,136
+apps/docs/content/docs/issues.zh.mdx
+  s_94d712c2087b59::t_4d5aa316e0eafb 21
+apps/docs/content/docs/issues.mdx
+  s_94d712c2087b59::t_4d5aa316e0eafb 20
+packages/views/market/personal-market-agent-metadata-dialog.tsx
+  s_f5990153f650b8::t_d0afbb18bc7942 80
+packages/views/workflows/components/workflow-dag-routing.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 80-81
+server/internal/daemon/health.go
+  s_97444412cefe1d::t_5e72147ab8d92d 537
+packages/views/issues/components/issue-timeline-view.tsx
+  s_94d712c2087b59::t_63fe4ab8be61d6 278
+  s_94d712c2087b59::t_0d0b00c13664b8 244-245
+  s_94d712c2087b59::t_bc641d92f899aa 120
+  s_94d712c2087b59::t_69d6fab5110b58 121
+packages/views/issues/components/issue-runs-dialog.tsx
+  s_94d712c2087b59::t_eb1e654f6a2de1 652-653,655
+packages/views/issues/components/execution-log-section.test.tsx
+  s_94d712c2087b59::t_ef43b168e4bee6 564,576,579-580,589,594-598,614,625-626
+packages/views/issues/components/execution-log-section.tsx
+  s_94d712c2087b59::t_3cf1e1930008da 35,304,310-311,321-322,342,343,352-355,357-359,376,399-401,404-418,429-432,442-443,448,470
+packages/views/ant-dingtalk/installation-panel.tsx
+  s_5ca1aad44ad5be::t_d99cf7cc8d5491 627,629-630
+server/internal/handler/workspace_labs.go
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 14
+packages/views/settings/components/labs-tab.test.tsx
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 103,107-108,110-111
+  s_e69756f3c1cbfe::t_602814af619f47 101,103,107
+packages/views/settings/components/labs-tab.tsx
+  s_1ad7a1e8d11e84::t_ea175b89fcf465 54,56-61,97-98,101-102,103,106
+  s_1ad7a1e8d11e84::t_0e4d3a6c1711dc 108-110
+server/internal/handler/market_personal.go
+  s_f5990153f650b8::t_e9f0d0dafba680 918
+packages/ui/components/common/file-upload-button.tsx
+  s_0328e71b2d606c::t_974d27ac125406 6
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  s_d26012e65262b7::t_f33f111c8bc514 54
+packages/views/settings/components/members-tab.test.tsx
+  s_e69756f3c1cbfe::t_79884513a4d7fd 32
+packages/views/workspace/no-access-page.tsx
+  s_e69756f3c1cbfe::t_bb094d9adce287 5
+packages/views/workspace/no-access-page.test.tsx
+  s_e69756f3c1cbfe::t_04a542ba66fae1 34
+  s_e69756f3c1cbfe::t_c9a4869f51f64d 67
+packages/views/market/market-page.tsx
+  h_e75ef2383ef522 587
+packages/views/agents/components/agent-overview-pane.tsx
+  s_2328bb477f0aa2::t_d377b05256bc11 393-394
+packages/views/issues/components/inline-comment-run.tsx
+  s_03e7f3fe0c14cc::t_aaec5e62f2831a 114
+  s_d7e185a2be6a50::t_987d27fcf4a257 109,113,115
+packages/views/issues/components/comment-card.tsx
+  s_03e7f3fe0c14cc::t_afc82fa31afc61 1187
+  s_d7e185a2be6a50::t_0449ca3ac5fd9c 1150,1234,1237
+  s_d7e185a2be6a50::t_a89b8d27829ecc 1096,1195
+server/internal/handler/activity.go
+  s_03e7f3fe0c14cc::t_e083fde0b690e9 298
+  s_d7e185a2be6a50::t_987d27fcf4a257 38-42,232,268,270,291,295-297,299-301,314
+packages/core/api/schemas.ts
+  s_776e9336df1b6e::t_e8aecfca2f8fc6 3643
+packages/views/settings/components/global-admins-tab.tsx
+  s_2328bb477f0aa2::t_c9766691435d89 40
+server/pkg/db/generated/workspace.sql.go
+  s_776e9336df1b6e::t_07f7e5c927d233 440-466
+packages/core/issues/queries.ts
+  s_d7e185a2be6a50::t_987d27fcf4a257 611,613-614
+packages/views/issues/components/resolved-thread-bar.tsx
+  s_d7e185a2be6a50::t_987d27fcf4a257 57,74,94,107
+packages/views/issues/components/comment-card-deleted.test.tsx
+  s_d7e185a2be6a50::t_d8620cd74c0e36 23
+packages/views/issues/hooks/use-issue-timeline.ts
+  s_d7e185a2be6a50::t_987d27fcf4a257 9,95,155,162,172,174,190,192,202,204,217,221,233,239,250,275,286,316
+server/internal/daemon/config.go
+  s_2328bb477f0aa2::t_a56144aca41ea1 74-82,566,578-581
+server/internal/service/workflow_def.go
+  s_4b724be02241d8::t_639937c2592535 158,161
+packages/views/workflows/components/workflow-assignee-picker.tsx
+  s_4b724be02241d8::t_d6aad76884744d 153
+server/pkg/db/generated/comment.sql.go
+  s_f0887fb3b9942c::t_5394d4b45d7f6a 239-240
+server/pkg/db/queries/comment.sql
+  s_f0887fb3b9942c::t_26eccfea7b7004 472-473
+server/cmd/multica/cmd_issue.go
+  s_18632f806397d2::t_2580e106fb8a9b 2638
+  s_18632f806397d2::t_ef4bddbfedd924 2641
+apps/docs/content/docs/chat.mdx
+  s_0bdbb27d9ddf0b::t_1e9d7bce5a48ab 17
+apps/docs/content/docs/chat.zh.mdx
+  s_0bdbb27d9ddf0b::t_69cae64a59bc86 17
+server/internal/handler/daemon_test.go
+  s_4fd2b1157368f2::t_09845c3e60a22f 647,703-705
+apps/docs/content/docs/troubleshooting.zh.mdx
+  h_1c1b5bd8cd69f3 25
+packages/views/runtimes/components/runtimes-page.tsx
+  h_1c1b5bd8cd69f3 526
+  s_590911a4c4dd90::t_d417ec4b63a13f 506,526
+server/internal/service/issue_trigger.go
+  s_6015fac8dee924::t_f6a990cda2250d 192
+server/pkg/db/generated/ant_dingtalk_runtime.sql.go
+  s_0b838203a40c52::t_8cf2ddcfd6410f 969-970
+server/internal/antdingtalk/dingtalk/outbound.go
+  s_58ec3e02b7245b::t_1cd29b4ab063a2 136,146
+server/internal/handler/agent_env.go
+  s_66c9d815a55e4c::t_ebfcd5d79a14c1 213-221
+packages/views/agents/components/tabs/env-tab.tsx
+  s_66c9d815a55e4c::t_c8df8556ce22fb 503
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_e304e5bf3b1ae0::t_0f0b091302d4b1 9
+server/internal/daemon/repocache/cache.go
+  s_0bdbb27d9ddf0b::t_50a50cbe16ed43 176-177
+apps/mobile/app/(app)/[workspace]/chat-sessions.tsx
+  s_fd07d99b2a3ea0::t_f6587d2a6a8190 13,28,81
+apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
+  s_fd07d99b2a3ea0::t_1f80a370ca2901 54,120,138,158-159,161-162,196-200,245,257,260,264,302,364,431,452,457,465,470,481,488,527,543,547,560-569
+apps/mobile/data/queries/chat.ts
+  s_fd07d99b2a3ea0::t_0cf0c4838514f3 13-16,51,55-56,59,63-64,67,71-72
+packages/views/chat/components/chat-window.tsx
+  s_fd07d99b2a3ea0::t_46cf636a4fdd00 126,154-156,180,182,217-219,353,358,644,970,985,993,998,1036,1407
+packages/views/chat/components/use-chat-controller.test.tsx
+  s_fd07d99b2a3ea0::t_800b400079d355 343,370
+packages/views/chat/components/use-chat-controller.ts
+  s_fd07d99b2a3ea0::t_f0c36c945a1637 227,242-244,259,267,306
+packages/views/locales/en/chat.json
+  s_fd07d99b2a3ea0::t_2cbcc86f49f730 7,252
+packages/views/locales/zh-Hans/chat.json
+  s_fd07d99b2a3ea0::t_dd5bfde386c414 7,248
+server/internal/handler/chat.go
+  s_fd07d99b2a3ea0::t_de2dc69943599b 287-288
+server/internal/handler/dingtalk.go
+  s_fd07d99b2a3ea0::t_1e0e7add4091f9 625-626,629-630
+server/pkg/db/generated/chat.sql.go
+  s_fd07d99b2a3ea0::t_d1e650affc6aac 1730,1739-1745,2317,2326-2332
+server/pkg/db/queries/chat.sql
+  s_fd07d99b2a3ea0::t_719423443f28b0 55,64-70,92,101-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "3c4a8e2593cb7bce8a42db83036a9411bc6aa95b",
+  "prompts": {},
+  "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "h_9bd5a639df3eb2": {
+      "author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "h_cee4b617ddf76c": {
+      "author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_002a99031e409f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186c4-ecb7-76e0-b0c8-0c000e648950",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_023267fb02f6d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ecc6-c104-7431-9c6f-97adcd5ba7a4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    },
+    "s_0328e71b2d606c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17867-1614-7552-a1c5-28c4b93b0584",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    },
+    "s_03e7f3fe0c14cc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bf3a-3701-7b10-8c04-c740a7687c25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    },
+    "s_05e05da9bc5ad3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1804b-ff04-7e73-89be-8e9510f293b2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_0b838203a40c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3b3-b7a2-7f00-b738-bbed87909ece",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_0cdcc7fb0ca8a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee61-64b3-7592-9250-127a1aaed046",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_0e4ab71f28a335": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be0a-f83a-7661-821c-02d1f8da2f2a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_1576c286fc974a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1880b-54f5-7a32-8f6d-47f712579299",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_18632f806397d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13e3a-b720-77d3-9ba4-7eba32eea1ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "s_1ad7a1e8d11e84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18052-95d8-74e3-9d66-30090e6a4cfa",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_1bf01250087218": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1399f-851f-75c3-95d1-ed05cd23b26a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_1d6a1bc14283a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a493-993e-7592-9f24-ded14f7f7e89",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_20dbe81cfb171b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c23-4b1d-7e51-8cd6-f68ddbf7c12d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_21d00530948cd0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186d3-ebc3-7d42-987c-f85fadcae6c9",
+        "model": "gpt-5.5"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_2225bd55117fcf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f28-9493-7661-83b8-86eb0eccba00",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_298eeaead16da4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bf72-d7a1-7571-9c82-239d8dc0ee4c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_2cd722caa47f6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dcf7-4b0d-70d3-9fa6-9658cefa4b33",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_3299a3e5913b13": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186b5-bac5-75e0-a1b1-f48fae2b8ae3",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_333925286eecf3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c323-4ff1-7372-aed9-2b32208f7e0b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_357c3f91b2fb92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18692-834c-7261-9a03-cecbd9195ec6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_39861f7d39b6c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17d42-1fc1-7f71-b7d4-e032b093f77f",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    },
+    "s_3c24876f48d549": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "86bda4ac-fa3a-4c7f-9161-ae520807965c",
+        "model": "glink/GLM-5.2:glink_domestic"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    },
+    "s_3c58846764e3f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c32f-ab8d-71f3-8d52-42acfca912d5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_3cf1d30e4680b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17b67-4d95-7c12-b770-139170c96fa9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_3d3a27f0555c17": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f28b-7a13-7931-8227-6dbd52cca9bb",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_3db063e8a4feec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f2297-5dcc-79a1-9240-c826e58d595d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_3eee03178bb49d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18589-3f95-71d3-8260-02c2968d6e2c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_40675e0d1dec5d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1816e-bf4c-7891-9320-acd62603d293",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_422cf50eee6aea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1814f-de82-7b10-8623-e05ad68be945",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_437830d2e1d911": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0a3-87f4-7761-bbfe-0af41d8113b6",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_45b43a788829cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17beb-77ed-75c2-b541-9a7cd12e4ebb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_47813f0efd09ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16807-cba5-74b0-8512-3196d3c8405d",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_482a7b7e87402a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_482a7b7e87402a",
+        "model": "unknown"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    },
+    "s_4871834ebff759": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18ac8-b206-7ac1-aebe-4211cd37a973",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_49bd4120e6f567": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a4b5-b92d-7b32-9a21-e33a25d831af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_4b0e82c6224101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e78d-dbf8-7ca1-8225-610c2318e6e4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_4b724be02241d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c533-dd1b-7111-ad7b-45d828a29c79",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_4dbade46321df1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a152d7-84c9-7fa1-8d96-b58c3c2329ca",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_4fd2b1157368f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c893-7467-74c0-bef3-d1d9cd85ae7d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_4fd687774a0ae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18ae5-908c-75a3-96c3-bad45b7cee39",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_5261ecf0aaee65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1873a-ddf8-7fc2-820b-5635407fd192",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_58ec3e02b7245b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce9a-f49a-7fd3-9eb0-b0f489c536a0",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_590911a4c4dd90": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cb31-f754-70f2-bc71-0380ce12d1b5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_5ca1aad44ad5be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f89-0aa5-72a3-809b-4a97f7976e04",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_5dddad604a096f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f40-3f31-7981-abda-5cb00b60a8eb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_6015fac8dee924": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e22a-b574-7151-be0f-7e67d8388752",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "s_604d69e5f7cb1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18a92-611b-7140-a578-38ba3753f9d3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_63bb9f31957b39": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e836-d67d-7d03-834d-76004aa308ac",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_681ec0c4d4271c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1867d-3a52-77a2-a19d-cbc997af7e41",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_6dce600b06b831": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a072-e652-7e92-ac2e-47961a1bcfec",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_6e7aac990497ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfb6-d67d-7031-b64c-770f85cc862e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_6f8319d0c5f635": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c413-2a0f-75a0-9d32-7d74e980238d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_776e9336df1b6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c33f-462d-7430-8132-637d324ec86f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_7ab068bdaadf33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c45b-7aa0-7fa1-b764-6e70e636b9f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_7b0e88a1a06180": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1871a-ba42-7833-8512-3c3c4e36978e",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_7ddb5abbc392ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed34-8be7-71b1-8802-1d0a05b70f7d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "s_8093d302556105": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a151ed-5c9f-73a2-af90-370d319dbf1d",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_82a22c3a2791e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18587-f19b-71c3-8a97-e97078e457d2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_864a75dc013a72": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a178a0-d9e4-7250-b4a6-aeeed1e487e5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_891b0856717359": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14e16-fd6a-73a1-be93-2872090176a0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_8e52b30e1c0381": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c471-373e-7ee3-9840-523004b107c6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_93d42566196ed7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1eea1-b8a9-7a92-be2a-1e4f946850a6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_94d712c2087b59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a15-7cc5-7241-b078-cc3b7042d4c3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_97444412cefe1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b3a-22dc-7070-9ba8-9b82a02c1da2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_9a99ca55b2a53d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a584-3597-7f93-be5d-0dfd94d9f5a2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_9dfbb0f1078119": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18640-1dc9-7e51-bf7f-4059ca25b4fa",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_9e3ff5560de7c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18603-6201-78b2-a666-972c05596085",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_9fe9c924ae0424": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c860-d9dc-72b3-ae27-9026e14ba54c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_a02546b71abb37": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a2a-e3e5-79f1-81dd-5159d12d6570",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_a8b393840f66b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c9f1-8bb8-78f2-9f97-74642a29ebb8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_a9abc5d19518ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a075-baf0-7b41-af57-b804c37f9f14",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_aa1cd26e13fb28": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a59e-a6e3-7033-9866-4ccb8c80d9de",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_aafbf3b32f2694": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be16-19c6-74d3-b5d6-bbabb1103d27",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_af8e02f6e93363": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17802-8753-7da1-80d3-c749208151a4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_b4125774730c3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0bd-0ce5-7b63-b5e4-c0c89ee5ad43",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_b6174660a4f4c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13ec1-7b7f-7323-92b9-de97973484a2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_b6468d73ff32b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19bbd-b974-70c3-b221-91294e826835",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_b718f33bf7b8fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a185b9-34cf-7071-aeca-e5f2a83a02d3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_b9fb0586bdb136": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1d4-5586-7b80-90ee-7ca8afef40dc",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_bafcab004f4684": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e91a-ab83-78e1-af03-05879942e54e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "s_bbbcfae8b88d63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13f71-dc6e-7641-9d7d-f2dd45f4fb3e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_bc2f51ffe432d3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0bf-f6e1-7952-a46c-e4825d8eb99c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_bc68375aa0346b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a1d-3bff-7990-a024-b7e95ccb094b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_be806f1519e3cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1884c-1916-7d41-a864-13507773cc70",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_c0f19ecf083ed5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18bf1-ed71-7f50-add2-084cf5b765af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_c2345180b1f9b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18135-cd75-7780-afaf-877a24ec03db",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_c5697ccf70d79a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18577-8260-74b0-a7b9-07f2bdf1c904",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_c705677de3556b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a181c9-724a-7880-a334-5dcd8998f592",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_c78240255c0b8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1774c-58fd-7bf0-9e10-e6c40a359491",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_cbcef95d33e635": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a045-5331-7a61-b069-38947aa0daab",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "s_d26012e65262b7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a19f-3258-7402-8c56-8b4c05815def",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    },
+    "s_d2daeca2289535": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18683-ca5e-7831-8502-ddc0b898ad2e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_d2e125c5fb7a92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a9-7123-7472-a915-918b4a5c04e5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_d380c7b2242ded": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18074-170e-73a0-bb1b-34da6c3b0531",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_d68d7b3654d5dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18109-bec2-7b22-9326-2e79c3075da3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_d7e185a2be6a50": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c426-b953-7a71-9978-0dfa872a30de",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_d860ac0b32959b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a162c3-7aee-7721-b1d5-b6143921ec16",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_de4af68daf04fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a13-392c-7123-9a7e-3a939a6c234b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_e146e4a4f85cae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17604-888d-7781-83a7-262eb92d2db7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_e1d75063dca3e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7a1-5859-7913-8677-3a25c1e76061",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_e304e5bf3b1ae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec8f-dbd9-7cb3-b22f-5198d48eaeaa",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_e64f81272e4316": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1882f-157d-70c2-bad8-31916803da62",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_e69756f3c1cbfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1b4-94a2-7343-9b83-cd06cd8ec422",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_e8b604320f726b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19fd1-89c2-7933-b436-fac8719a3d68",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_ea7b4062609128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c4ca-f83b-70a0-b85e-7bdc9d3bce94",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_ed08cd576eb80c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18699-5060-7f21-b66f-3908d9e4448f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_ed5b31ef179cc6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a15717-a57c-73f1-8976-e27117d684ab",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_eea72851b15333": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c98a-5826-7f62-be99-ec138d51f5a6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "s_eebb88788394ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c90-dac2-7863-a012-f312cc5f4cf9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "s_f0887fb3b9942c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5e-e47d-74f2-aff5-e936521eb479",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_f0a09142a38728": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be58-b091-7ba2-8bf6-9a38ce3f423a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_f3428f5ac89180": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18087-af46-7420-91f0-be896b25ac45",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_f6039818870750": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13e13-334d-7d23-829d-13af07550925",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_f7e72b7be69bed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a59d-e7c9-7c53-a270-b17489e872dd",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_fd07d99b2a3ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e835-9961-71b3-bcd0-e1a0a35adb83",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_fd22b9c3877db7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a64c-65d2-7661-a8ab-6b7dfed346af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_fdb0b4587dd1f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1862f-aada-7931-9171-adac92c60ce5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}
