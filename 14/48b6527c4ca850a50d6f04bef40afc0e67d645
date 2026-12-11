@@ -1,0 +1,14 @@
+conf/docker/scripts/admin/bin/start.sh
+  h_e75ef2383ef522 350,361
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1448b6527c4ca850a50d6f04bef40afc0e67d645",
+  "prompts": {},
+  "humans": {
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}
