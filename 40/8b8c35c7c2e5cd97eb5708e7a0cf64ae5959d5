@@ -9,6 +9,9 @@ packages/views/ant-dingtalk/official-groups.tsx
   "base_commit_sha": "408b8c35c7c2e5cd97eb5708e7a0cf64ae5959d5",
   "prompts": {},
   "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "h_dd9f7e963c6b73": {
       "author": "wangjince <wangjince.wjc@antgroup.com>"
     }

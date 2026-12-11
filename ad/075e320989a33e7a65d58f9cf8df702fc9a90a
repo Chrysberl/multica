@@ -16,6 +16,12 @@ packages/views/ant-dingtalk/agent-tab.test.tsx
   h_dd9f7e963c6b73 205-206
 packages/views/settings/components/global-admins-tab.test.tsx
   h_dd9f7e963c6b73 24
+apps/docs/content/docs/mobile-app.mdx
+  s_83cd4bbb7bb394::t_1084e83cfa1a78 12,12
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_83cd4bbb7bb394::t_1fc074173f736f 12,12
+apps/mobile/README.md
+  s_83cd4bbb7bb394::t_2375751dd1ef4c 4,4
 ---
 {
   "schema_version": "authorship/3.0.0",
