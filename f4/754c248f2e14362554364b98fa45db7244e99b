@@ -5,7 +5,7 @@ docs/android-first-apk-review.md
 server/internal/handler/dingtalk_project_notification_test.go
   h_dd9f7e963c6b73 258-259,263-264
 packages/views/ant-dingtalk/agent-tab.test.tsx
-  h_dd9f7e963c6b73 210-212
+  h_dd9f7e963c6b73 210-212,211-212
 packages/views/settings/components/global-admins-tab.test.tsx
   h_dd9f7e963c6b73 26
 server/internal/integrations/dingtalk/card_template_config_test.go

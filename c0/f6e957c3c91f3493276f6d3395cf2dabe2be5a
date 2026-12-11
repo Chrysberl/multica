@@ -1,13 +1,64 @@
 docs/android-first-apk-review.md
   s_83cd4bbb7bb394::t_0ab7b6e64a3040 110-122
   s_83cd4bbb7bb394::t_6bba608e5f009c 123
+server/cmd/server/router.go
+  s_e3ef01bef198b8::t_c8d3ca457ed144 1107,1111-1112
+server/internal/antdingtalk/runtime_store.go
+  s_e3ef01bef198b8::t_9136336c9d1fd4 25,55,234,238,240-241,243-245,254-255,264-266,292-293
+  s_e3ef01bef198b8::t_9f1ff7ed246714 254
+server/internal/integrations/dingtalk/notification_client.go
+  s_e3ef01bef198b8::t_079601bcbf0216 205,223
+packages/views/settings/components/settings-page.test.tsx
+  s_e3ef01bef198b8::t_f2522a4adc7125 319
+packages/views/settings/components/settings-page.tsx
+  s_e3ef01bef198b8::t_76dee9668e2ad8 267
+server/internal/integrations/dingtalk/platform_robot_config.go
+  s_90dde0fc9be5ec::t_adb2714357c6ba 73
+server/internal/handler/dingtalk_project_notification_test.go
+  h_dd9f7e963c6b73 248,255,258-259,263-264
+server/internal/integrations/dingtalk/inbox_notifier.go
+  h_dd9f7e963c6b73 319-321,351,470
+apps/mobile/README.md
+  s_83cd4bbb7bb394::t_2375751dd1ef4c 21,21
+packages/views/ant-dingtalk/agent-tab.test.tsx
+  h_dd9f7e963c6b73 210-212
+packages/views/settings/components/global-admins-tab.test.tsx
+  h_dd9f7e963c6b73 26
+server/internal/integrations/dingtalk/card_template_config_test.go
+  h_dd9f7e963c6b73 149
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  h_dd9f7e963c6b73 866
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "c0f6e957c3c91f3493276f6d3395cf2dabe2be5a",
   "prompts": {},
+  "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
   "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_3e5853b4972e52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239b1-9dc2-7f60-8a44-581bda57b6c7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
     "s_83cd4bbb7bb394": {
       "agent_id": {
         "tool": "codex",
@@ -15,6 +66,22 @@ docs/android-first-apk-review.md
         "model": "gpt-6.2-astra"
       },
       "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_90dde0fc9be5ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f7e9-27ec-7a63-8619-d529931e0993",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_e3ef01bef198b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e826-f92b-7a92-8621-49605110d7c1",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
     }
   }
 }
