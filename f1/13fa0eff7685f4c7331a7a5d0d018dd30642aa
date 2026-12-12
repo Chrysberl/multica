@@ -12,6 +12,11 @@ apps/docs/content/docs/mobile-app.mdx
   "git_ai_version": "1.7.4",
   "base_commit_sha": "f113fa0eff7685f4c7331a7a5d0d018dd30642aa",
   "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_83cd4bbb7bb394": {
       "agent_id": {
