@@ -1,9 +1,9 @@
 apps/docs/content/docs/mobile-app.mdx
   s_83cd4bbb7bb394::t_c32e65b96cfd91 21-22
-apps/mobile/components/nav/navigation-icon.android.tsx
-  s_83cd4bbb7bb394::t_a5856ab108bb86 1-37
 apps/docs/content/docs/mobile-app.zh.mdx
   s_83cd4bbb7bb394::t_c32e65b96cfd91 21-22
+apps/mobile/components/nav/navigation-icon.android.tsx
+  s_83cd4bbb7bb394::t_a5856ab108bb86 1-37
 ---
 {
   "schema_version": "authorship/3.0.0",
