@@ -1,0 +1,28 @@
+packages/core/realtime/index.ts
+  h_33a1bf155b9880 6-10
+packages/core/realtime/reconnect-issue-invalidation.test.tsx
+  h_33a1bf155b9880 1-117
+packages/core/realtime/reconnect-issue-invalidation.ts
+  h_33a1bf155b9880 1-100
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  h_33a1bf155b9880 158-160,163,168
+packages/core/realtime/use-realtime-sync.ts
+  h_33a1bf155b9880 26,726
+packages/views/issues/components/issue-detail-route-reconnect.test.tsx
+  h_33a1bf155b9880 1-135
+packages/views/issues/components/issue-detail-route.tsx
+  h_33a1bf155b9880 6,94-98
+packages/views/issues/components/issue-detail.tsx
+  h_33a1bf155b9880 173,1264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "57f9ba16d83901e84ad3759f844c4ac1440fd13f",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
