@@ -1,6 +1,7 @@
 apps/mobile/README.md
   s_83cd4bbb7bb394::t_8cc3425ded13e5 18
   s_83cd4bbb7bb394::t_d08fc025c24bc7 1,3-17
+  s_83cd4bbb7bb394::t_2375751dd1ef4c 19,19
 apps/mobile/scripts/android-test-apk.sh
   s_83cd4bbb7bb394::t_5a541b20dcff86 5-48
   s_83cd4bbb7bb394::t_9bd71582ade6db 1-4
@@ -12,8 +13,10 @@ apps/mobile/scripts/partner-tools.sh
   s_83cd4bbb7bb394::t_5a541b20dcff86 7-11,13,15,23-24
 apps/docs/content/docs/mobile-app.mdx
   s_83cd4bbb7bb394::t_fc91aaa02becbd 2-3,9,11-15
+  s_83cd4bbb7bb394::t_1084e83cfa1a78 20,20
 apps/docs/content/docs/mobile-app.zh.mdx
   s_83cd4bbb7bb394::t_683f1c5f27341e 2-3,9,11-15
+  s_83cd4bbb7bb394::t_1fc074173f736f 20,20
 apps/mobile/app.config.test.ts
   s_83cd4bbb7bb394::t_dd9dd1a318d119 12,19,49-52
 apps/mobile/app.config.ts
@@ -46,6 +49,10 @@ server/internal/antdingtalk/stream_owner.go
   h_dd9f7e963c6b73 1-78
 server/internal/integrations/dingtalk/platform_robot_config_test.go
   h_dd9f7e963c6b73 53-55,67-69
+packages/views/ant-dingtalk/agent-tab.test.tsx
+  h_dd9f7e963c6b73 211-212
+packages/views/settings/components/global-admins-tab.test.tsx
+  h_dd9f7e963c6b73 26
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -58,6 +65,22 @@ server/internal/integrations/dingtalk/platform_robot_config_test.go
     }
   },
   "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_3e5853b4972e52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239b1-9dc2-7f60-8a44-581bda57b6c7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
     "s_83cd4bbb7bb394": {
       "agent_id": {
         "tool": "codex",

@@ -8,6 +8,16 @@ server/internal/handler/dingtalk_project_notification_test.go
   h_dd9f7e963c6b73 248,255,258-259,263-264
 server/internal/integrations/dingtalk/inbox_notifier.go
   h_dd9f7e963c6b73 319-321
+packages/views/ant-dingtalk/agent-tab.test.tsx
+  h_dd9f7e963c6b73 211-212
+packages/views/settings/components/global-admins-tab.test.tsx
+  h_dd9f7e963c6b73 26
+apps/docs/content/docs/mobile-app.mdx
+  s_83cd4bbb7bb394::t_1084e83cfa1a78 20,20
+  s_83cd4bbb7bb394::t_db1499e508cc37 20
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_83cd4bbb7bb394::t_1fc074173f736f 20,20
+  s_83cd4bbb7bb394::t_efd8ca63915d52 20
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -15,11 +25,30 @@ server/internal/integrations/dingtalk/inbox_notifier.go
   "base_commit_sha": "3fcb2e224fa699e67122c6db112b9bbf4b4895b6",
   "prompts": {},
   "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "h_dd9f7e963c6b73": {
       "author": "wangjince <wangjince.wjc@antgroup.com>"
     }
   },
   "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_3e5853b4972e52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239b1-9dc2-7f60-8a44-581bda57b6c7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
     "s_83cd4bbb7bb394": {
       "agent_id": {
         "tool": "codex",
