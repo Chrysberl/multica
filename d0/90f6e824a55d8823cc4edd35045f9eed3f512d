@@ -52,7 +52,7 @@ server/internal/antdingtalk/stream_owner.go
 server/internal/integrations/dingtalk/platform_robot_config_test.go
   h_dd9f7e963c6b73 53-55,67-69
 packages/views/ant-dingtalk/agent-tab.test.tsx
-  h_dd9f7e963c6b73 211-212
+  h_dd9f7e963c6b73 210-212,211-212
 packages/views/settings/components/global-admins-tab.test.tsx
   h_dd9f7e963c6b73 26
 ---

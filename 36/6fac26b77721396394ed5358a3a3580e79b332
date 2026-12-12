@@ -4,7 +4,7 @@ docs/android-first-apk-review.md
 server/internal/handler/dingtalk_project_notification_test.go
   h_dd9f7e963c6b73 258-259,263-264
 packages/views/ant-dingtalk/agent-tab.test.tsx
-  h_dd9f7e963c6b73 210-212
+  h_dd9f7e963c6b73 210-212,211-212
 packages/views/settings/components/global-admins-tab.test.tsx
   h_dd9f7e963c6b73 26
 server/internal/integrations/dingtalk/card_template_config_test.go
@@ -22,6 +22,9 @@ apps/mobile/README.md
   "base_commit_sha": "366fac26b77721396394ed5358a3a3580e79b332",
   "prompts": {},
   "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "h_dd9f7e963c6b73": {
       "author": "wangjince <wangjince.wjc@antgroup.com>"
     }
