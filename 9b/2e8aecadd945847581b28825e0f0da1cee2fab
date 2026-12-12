@@ -1,12 +1,16 @@
 apps/docs/content/docs/mobile-app.zh.mdx
   s_83cd4bbb7bb394::t_1fc074173f736f 17-20
+  s_83cd4bbb7bb394::t_b94e214287132f 17-20
 apps/docs/content/docs/mobile-app.mdx
   s_83cd4bbb7bb394::t_1084e83cfa1a78 17-20
+  s_83cd4bbb7bb394::t_b94e214287132f 17-20
 apps/mobile/app/(app)/[workspace]/switch-workspace.tsx
   s_83cd4bbb7bb394::t_30b9b394f02d6d 29
   s_83cd4bbb7bb394::t_86ebe586e776c1 24,44,72
+  s_83cd4bbb7bb394::t_666e589819c85c 24,29,44,72
 apps/mobile/app/(app)/[workspace]/more/settings.tsx
   s_83cd4bbb7bb394::t_8015ad032d6fba 15-16,56,108
+  s_83cd4bbb7bb394::t_666e589819c85c 15-16,56,108
 ---
 {
   "schema_version": "authorship/3.0.0",
