@@ -15,7 +15,7 @@ apps/mobile/components/nav/navigation-icon.tsx
 server/internal/antdingtalk/stream_lock.go
   h_dd9f7e963c6b73 1-145
 server/internal/antdingtalk/stream_owner.go
-  h_dd9f7e963c6b73 1-78
+  h_dd9f7e963c6b73 1-78,1-16,17-78
 server/internal/integrations/dingtalk/platform_robot_config.go
   h_dd9f7e963c6b73 25-28,84-87
 server/internal/integrations/dingtalk/platform_robot_config_test.go
@@ -23,7 +23,7 @@ server/internal/integrations/dingtalk/platform_robot_config_test.go
 server/internal/handler/dingtalk_project_notification_test.go
   h_dd9f7e963c6b73 248,255,258-259,263-264
 server/internal/integrations/dingtalk/inbox_notifier.go
-  h_dd9f7e963c6b73 319-321,351,470
+  h_dd9f7e963c6b73 311,319-321,351,470
 packages/views/ant-dingtalk/agent-tab.test.tsx
   h_dd9f7e963c6b73 210-212,211-212
 packages/views/settings/components/global-admins-tab.test.tsx

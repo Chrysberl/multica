@@ -14,9 +14,11 @@ apps/mobile/scripts/partner-tools.sh
 apps/docs/content/docs/mobile-app.mdx
   s_83cd4bbb7bb394::t_fc91aaa02becbd 2-3,9,11-15
   s_83cd4bbb7bb394::t_1084e83cfa1a78 20,20
+  s_83cd4bbb7bb394::t_db1499e508cc37 20
 apps/docs/content/docs/mobile-app.zh.mdx
   s_83cd4bbb7bb394::t_683f1c5f27341e 2-3,9,11-15
   s_83cd4bbb7bb394::t_1fc074173f736f 20,20
+  s_83cd4bbb7bb394::t_efd8ca63915d52 20
 apps/mobile/app.config.test.ts
   s_83cd4bbb7bb394::t_dd9dd1a318d119 12,19,49-52
 apps/mobile/app.config.ts
@@ -60,6 +62,9 @@ packages/views/settings/components/global-admins-tab.test.tsx
   "base_commit_sha": "d090f6e824a55d8823cc4edd35045f9eed3f512d",
   "prompts": {},
   "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "h_dd9f7e963c6b73": {
       "author": "wangjince <wangjince.wjc@antgroup.com>"
     }
