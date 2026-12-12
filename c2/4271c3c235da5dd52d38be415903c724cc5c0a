@@ -9,6 +9,9 @@ scripts/dev-db-pool-deploy-config.test.sh
   "base_commit_sha": "c24271c3c235da5dd52d38be415903c724cc5c0a",
   "prompts": {},
   "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    },
     "h_47ba07107010da": {
       "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
     }

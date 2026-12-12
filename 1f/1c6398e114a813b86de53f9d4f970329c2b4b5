@@ -10,15 +10,20 @@ apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
 apps/mobile/app/(app)/[workspace]/switch-workspace.tsx
   s_83cd4bbb7bb394::t_30b9b394f02d6d 28,137
 apps/docs/content/docs/mobile-app.mdx
-  s_83cd4bbb7bb394::t_1084e83cfa1a78 17-20
+  s_83cd4bbb7bb394::t_1084e83cfa1a78 17-20,18,20
 apps/docs/content/docs/mobile-app.zh.mdx
-  s_83cd4bbb7bb394::t_1fc074173f736f 17-20
+  s_83cd4bbb7bb394::t_1fc074173f736f 17-20,18,20
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "1f1c6398e114a813b86de53f9d4f970329c2b4b5",
   "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_83cd4bbb7bb394": {
       "agent_id": {
