@@ -24,8 +24,10 @@ apps/mobile/README.md
   s_83cd4bbb7bb394::t_2375751dd1ef4c 4,4
 apps/docs/content/docs/mobile-app.mdx
   s_83cd4bbb7bb394::t_1084e83cfa1a78 12,12
+  s_83cd4bbb7bb394::t_db1499e508cc37 12
 apps/docs/content/docs/mobile-app.zh.mdx
   s_83cd4bbb7bb394::t_1fc074173f736f 12,12
+  s_83cd4bbb7bb394::t_efd8ca63915d52 12
 packages/views/ant-dingtalk/agent-tab.test.tsx
   h_dd9f7e963c6b73 211-212
 packages/views/settings/components/global-admins-tab.test.tsx
@@ -37,6 +39,9 @@ packages/views/settings/components/global-admins-tab.test.tsx
   "base_commit_sha": "7b14cf206142d0cde46225253339097d897fc930",
   "prompts": {},
   "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "h_dd9f7e963c6b73": {
       "author": "wangjince <wangjince.wjc@antgroup.com>"
     }

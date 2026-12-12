@@ -23,7 +23,7 @@ server/internal/integrations/dingtalk/platform_robot_config_test.go
 server/internal/handler/dingtalk_project_notification_test.go
   h_dd9f7e963c6b73 249,385,388-389,393-394
 server/internal/integrations/dingtalk/inbox_notifier.go
-  h_dd9f7e963c6b73 357-359,513
+  h_dd9f7e963c6b73 349,357-359,513
 packages/views/ant-dingtalk/agent-tab.test.tsx
   h_dd9f7e963c6b73 219-221,220-221
 packages/views/settings/components/global-admins-tab.test.tsx
