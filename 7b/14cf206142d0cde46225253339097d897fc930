@@ -29,7 +29,7 @@ apps/docs/content/docs/mobile-app.zh.mdx
   s_83cd4bbb7bb394::t_1fc074173f736f 12,12
   s_83cd4bbb7bb394::t_efd8ca63915d52 12
 packages/views/ant-dingtalk/agent-tab.test.tsx
-  h_dd9f7e963c6b73 211-212
+  h_dd9f7e963c6b73 210-212,211-212
 packages/views/settings/components/global-admins-tab.test.tsx
   h_dd9f7e963c6b73 24
 ---
