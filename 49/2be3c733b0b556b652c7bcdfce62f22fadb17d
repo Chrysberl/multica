@@ -5,9 +5,13 @@ apps/mobile/components/nav/more-tab-dropdown.tsx
 apps/docs/content/docs/mobile-app.mdx
   s_83cd4bbb7bb394::t_b35d1cbeb9c885 25
   s_83cd4bbb7bb394::t_1084e83cfa1a78 26,26
+  s_83cd4bbb7bb394::t_db1499e508cc37 26
+  s_83cd4bbb7bb394::t_7ce2a598e55117 16
 apps/docs/content/docs/mobile-app.zh.mdx
   s_83cd4bbb7bb394::t_b35d1cbeb9c885 25
   s_83cd4bbb7bb394::t_1fc074173f736f 26,26
+  s_83cd4bbb7bb394::t_efd8ca63915d52 26
+  s_83cd4bbb7bb394::t_7ce2a598e55117 16
 apps/mobile/assets/navigation/lucide-LICENSE.txt
   s_83cd4bbb7bb394::t_b35d1cbeb9c885 1-43
 apps/mobile/components/nav/navigation-icon.tsx
@@ -41,6 +45,9 @@ apps/mobile/README.md
   "base_commit_sha": "492be3c733b0b556b652c7bcdfce62f22fadb17d",
   "prompts": {},
   "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "h_dd9f7e963c6b73": {
       "author": "wangjince <wangjince.wjc@antgroup.com>"
     }
