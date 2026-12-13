@@ -1,0 +1,20 @@
+server/internal/handler/workflow_leader_start_failure_test.go
+  s_79313fc9a54b97::t_e283ccefd52b1c 203-227,245
+  s_79313fc9a54b97::t_89cd5fd4a4b7f9 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "09ea360b9a0a762a2bbefee80d83b8375b63a5dc",
+  "prompts": {},
+  "sessions": {
+    "s_79313fc9a54b97": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1f197-2431-77de-b6ef-7a5a284b963e",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

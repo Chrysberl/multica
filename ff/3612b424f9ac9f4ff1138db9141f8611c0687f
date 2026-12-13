@@ -1,0 +1,34 @@
+apps/docs/content/docs/cli.mdx
+  s_acc7ec0f36febe::t_efd7f69b705f1b 471
+server/cmd/multica/cmd_autopilot_test.go
+  s_acc7ec0f36febe::t_09af9c9a004475 1553-1575,1577-1814
+  s_acc7ec0f36febe::t_326329987f049f 1576
+  s_acc7ec0f36febe::t_ba40869a05e436 11,1140-1149,1515-1526
+server/cmd/multica/cmd_autopilot_dima_test.go
+  s_acc7ec0f36febe::t_531a4bc97db4af 111-114
+apps/docs/content/docs/cli.zh.mdx
+  s_acc7ec0f36febe::t_44a32a67b74033 450
+CLI_AND_DAEMON.md
+  s_acc7ec0f36febe::t_8c6e7fd7b8bd75 1175-1188
+specs/autopilot-update-json-shape/TECH.md
+  s_acc7ec0f36febe::t_a659f3d6a6c6de 1-64
+server/cmd/multica/cmd_autopilot.go
+  s_acc7ec0f36febe::t_499f2e7b6660a2 672
+  s_acc7ec0f36febe::t_e87440aa762bad 307-321,342-343,350,354,357,673,704-715,718-719
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ff3612b424f9ac9f4ff1138db9141f8611c0687f",
+  "prompts": {},
+  "sessions": {
+    "s_acc7ec0f36febe": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a25526-7349-758b-b5cf-561f0522fa6f",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@antgroup.com>"
+    }
+  }
+}

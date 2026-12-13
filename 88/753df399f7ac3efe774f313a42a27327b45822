@@ -1,0 +1,19 @@
+.aci/dev-deploy.yml
+  s_66c9d815a55e4c::t_b25a651af6f599 24,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "88753df399f7ac3efe774f313a42a27327b45822",
+  "prompts": {},
+  "sessions": {
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

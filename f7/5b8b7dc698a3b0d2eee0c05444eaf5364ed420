@@ -1,0 +1,19 @@
+server/internal/daemon/repocache/cache_test.go
+  s_0bdbb27d9ddf0b::t_fb6635bab60eb3 2442,2452,2455,2463,2668,2676
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f75b8b7dc698a3b0d2eee0c05444eaf5364ed420",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+apps/docs/content/docs/cli.mdx
+  s_5dddad604a096f::t_e1b19fefb523bc 90
+server/cmd/multica/cmd_daemon.go
+  s_5dddad604a096f::t_6b379777a8246f 539-541
+apps/docs/content/docs/cli.zh.mdx
+  s_5dddad604a096f::t_e1b19fefb523bc 90
+server/cmd/multica/cmd_workspace.go
+  s_5dddad604a096f::t_6b379777a8246f 228,232-235
+server/cmd/multica/cmd_official_auth_test.go
+  s_5dddad604a096f::t_ccc6db3e75024f 88-90,116-144
+  s_5dddad604a096f::t_6b379777a8246f 60-63
+  s_5dddad604a096f::t_d0b5000485cee8 145
+server/internal/service/builtin_skills/multica-platform/references/authentication-source-map.md
+  s_5dddad604a096f::t_e1b19fefb523bc 4,8
+specs/cli-unified-auth/ONBOARDING.md
+  s_5dddad604a096f::t_d98a69c63e9345 38-53,55-59,61-75
+  s_5dddad604a096f::t_e0582471e5f205 54,60
+specs/cli-unified-auth/TECH.md
+  s_5dddad604a096f::t_e1b19fefb523bc 18
+server/cmd/multica/cmd_official_auth.go
+  s_5dddad604a096f::t_6b379777a8246f 75-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b8e91ba3ff4dd397102025e22e5ee615c53ead77",
+  "prompts": {},
+  "sessions": {
+    "s_5dddad604a096f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f40-3f31-7981-abda-5cb00b60a8eb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

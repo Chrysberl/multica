@@ -1,0 +1,55 @@
+server/internal/integrations/dima/client_test.go
+  s_832c6ee712a16a::t_d7300ab5fa85d1 342-354
+  s_832c6ee712a16a::t_edb3c702289661 8
+  s_832c6ee712a16a::t_4eb38d483827d9 214,217-222,224-234,262
+  s_832c6ee712a16a::t_e9861df1e2911d 235-237
+packages/core/autopilots/dima-queries.ts
+  s_832c6ee712a16a::t_e3607d0ea045a3 17,79,88,92
+  s_832c6ee712a16a::t_a2a4cf5cf9ab81 20,85
+server/internal/integrations/dima/client.go
+  s_832c6ee712a16a::t_d7300ab5fa85d1 395-396
+  s_832c6ee712a16a::t_e3607d0ea045a3 394,436-442,444,450,455-466
+packages/views/locales/en/issues.json
+  s_832c6ee712a16a::t_6cd9074a07de44 396-397
+apps/docs/content/docs/issues.zh.mdx
+  s_832c6ee712a16a::t_6cd9074a07de44 34,36
+packages/core/api/client.ts
+  s_832c6ee712a16a::t_e3607d0ea045a3 3029,3035
+  s_832c6ee712a16a::t_a2a4cf5cf9ab81 3033
+server/internal/integrations/dima/types.go
+  s_832c6ee712a16a::t_59001e1fd3883c 249-251,253-256
+  s_832c6ee712a16a::t_e3607d0ea045a3 252
+server/internal/handler/issue_external_link.go
+  s_832c6ee712a16a::t_d7300ab5fa85d1 47-50
+  s_832c6ee712a16a::t_59001e1fd3883c 69-71,73-75
+  s_832c6ee712a16a::t_e3607d0ea045a3 37,39-40,55-58,72
+packages/views/issues/components/dima-work-item-picker-dialog.tsx
+  s_832c6ee712a16a::t_a2a4cf5cf9ab81 6,58-59,66-73,85-86,101-110,142,173-183,221,226
+packages/views/issues/components/dima-work-item-picker-dialog.test.tsx
+  s_832c6ee712a16a::t_e9861df1e2911d 68-75
+  s_832c6ee712a16a::t_6cd9074a07de44 60-67,76-89
+  s_832c6ee712a16a::t_b376a7e001c1eb 90
+packages/views/locales/zh-Hans/issues.json
+  s_832c6ee712a16a::t_6cd9074a07de44 390-391
+server/internal/handler/issue_external_link_test.go
+  s_832c6ee712a16a::t_d7300ab5fa85d1 108-124
+  s_832c6ee712a16a::t_4eb38d483827d9 95,102
+apps/docs/content/docs/issues.mdx
+  s_832c6ee712a16a::t_6cd9074a07de44 33,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "bcc45015a4f84b213026a1ed0618f3fa24a6fef0",
+  "prompts": {},
+  "sessions": {
+    "s_832c6ee712a16a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a40d-eb2e-7f81-b67d-dc5f447729ad",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

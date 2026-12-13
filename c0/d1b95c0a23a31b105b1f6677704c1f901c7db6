@@ -1,0 +1,71 @@
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  s_2328bb477f0aa2::t_4b781e96f27d37 347-357
+  s_2328bb477f0aa2::t_1ff484a8ca605f 331-346
+  s_2328bb477f0aa2::t_e1aeb0f3476d28 321-326
+packages/views/locales/zh-Hans/runtimes.json
+  s_2328bb477f0aa2::t_f18ddbaedf1279 659,722,725,727-730
+  s_2328bb477f0aa2::t_ebb8943fa4d562 731-734
+packages/core/runtime-pools/index.ts
+  s_2328bb477f0aa2::t_d01815c9d33bfa 42-44
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_13ef4db28a97a4 811-812
+  s_2328bb477f0aa2::t_d73841a0db4337 816-817
+  s_2328bb477f0aa2::t_d5b00a6072ba02 92,807,814-815
+server/internal/handler/runtime_pool_history_test.go
+  s_2328bb477f0aa2::t_6632bb18531fa2 90,124-125
+  s_2328bb477f0aa2::t_3d76ce7e767aa6 126
+packages/views/locales/zh-Hans/chat.json
+  s_2328bb477f0aa2::t_0ddf4496188f47 209,217
+server/pkg/db/generated/runtime_pool_admin.sql.go
+  s_2328bb477f0aa2::t_d8acb979ef6f60 72,147,204
+packages/views/locales/en/chat.json
+  s_2328bb477f0aa2::t_0ddf4496188f47 213,221
+server/internal/handler/runtime_pool_history.go
+  s_2328bb477f0aa2::t_93fe5996f7edb0 99
+packages/views/chat/components/task-status-pill.tsx
+  s_2328bb477f0aa2::t_44600bb60652e3 178-179
+  s_2328bb477f0aa2::t_f1a4669f3acc93 32,107,113,130-133,176-177,180-181,183,193-194,201,206-207,220
+packages/views/locales/en/runtimes.json
+  s_2328bb477f0aa2::t_f18ddbaedf1279 678,742,745,747-750
+  s_2328bb477f0aa2::t_ebb8943fa4d562 751-754
+packages/views/chat/components/task-status-pill.test.ts
+  s_2328bb477f0aa2::t_d3abe80f2c103d 13,86
+  s_2328bb477f0aa2::t_701d7edbc85282 82,84-85,87-88,90-93
+  s_2328bb477f0aa2::t_0ddf4496188f47 83,89
+  s_2328bb477f0aa2::t_44600bb60652e3 1-12,14-17,19-20
+  s_c5697ccf70d79a::t_bdafc12dd49430 18
+server/pkg/db/queries/runtime_pool_admin.sql
+  s_2328bb477f0aa2::t_93fe5996f7edb0 36
+packages/views/runtime-pools/pool-scheduling.tsx
+  s_2328bb477f0aa2::t_d3abe80f2c103d 194,196-198,222,227
+  s_2328bb477f0aa2::t_452ba5fdadcd57 189
+  s_2328bb477f0aa2::t_d01815c9d33bfa 49-51,156,190-191,223,230,236,240,246
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_d73841a0db4337 668-669
+  s_2328bb477f0aa2::t_ff61c83b91ab56 663-664
+  s_2328bb477f0aa2::t_3063ab3a633abf 74,659,666-667
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c0d1b95c0a23a31b105b1f6677704c1f901c7db6",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_c5697ccf70d79a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18577-8260-74b0-a7b9-07f2bdf1c904",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+conf/docker/nginx-collab.conf
+  h_e75ef2383ef522 25-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "deb1b7c1a6c18a54dd643ec1a8c89e037e63240f",
+  "prompts": {},
+  "humans": {
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

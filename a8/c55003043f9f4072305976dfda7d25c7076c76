@@ -1,0 +1,52 @@
+server/internal/daemon/repocache/cache.go
+  s_2225bd55117fcf::t_825e14dc3d3d20 769,831,835,896
+  s_2225bd55117fcf::t_6faff1e66eed19 770-772
+  s_2225bd55117fcf::t_7b39206a9e4a2f 897-901
+  s_2225bd55117fcf::t_6ef1dc016e108a 902
+server/internal/daemon/health.go
+  s_2225bd55117fcf::t_825e14dc3d3d20 558
+docs/references/issues-source-map.md
+  s_2225bd55117fcf::t_6faff1e66eed19 66-67,69
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_2225bd55117fcf::t_6faff1e66eed19 26-27,29
+apps/docs/content/docs/cli.mdx
+  s_2225bd55117fcf::t_6faff1e66eed19 412-413
+  s_2225bd55117fcf::t_ef8cf247a97607 417-418
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  s_2225bd55117fcf::t_ef8cf247a97607 133
+  s_2225bd55117fcf::t_6faff1e66eed19 122-124
+server/internal/daemon/repocache/checkout_ref_test.go
+  s_2225bd55117fcf::t_cc8af8fcd95d5c 1-26,28-52
+  s_2225bd55117fcf::t_825e14dc3d3d20 27
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_2225bd55117fcf::t_6faff1e66eed19 665-669
+  s_2225bd55117fcf::t_ef8cf247a97607 671-672
+server/cmd/multica/cmd_issue_checkout_records_test.go
+  s_2225bd55117fcf::t_ef8cf247a97607 13-15,17,49
+  s_2225bd55117fcf::t_7b39206a9e4a2f 16,18-20,35,62
+server/cmd/multica/cmd_issue_checkout_records.go
+  s_2225bd55117fcf::t_ef8cf247a97607 1-80
+apps/docs/content/docs/cli.zh.mdx
+  s_2225bd55117fcf::t_ef8cf247a97607 396-397
+  s_2225bd55117fcf::t_6faff1e66eed19 391-392
+server/internal/daemon/repo_checkout_history_test.go
+  s_2225bd55117fcf::t_cd0e9a93b0a5ad 23-26,31-47,50-51,55,77,80,89,91-98
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_2225bd55117fcf::t_6faff1e66eed19 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a8c55003043f9f4072305976dfda7d25c7076c76",
+  "prompts": {},
+  "sessions": {
+    "s_2225bd55117fcf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f28-9493-7661-83b8-86eb0eccba00",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

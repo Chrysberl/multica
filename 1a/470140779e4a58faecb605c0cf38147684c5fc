@@ -1,0 +1,28 @@
+docs/dynamic-workflow-lightweight.md
+  h_736e25de75185c 23-66
+server/internal/service/workflow_planning.go
+  h_736e25de75185c 179,181,199,205-217,244-257,458-470,473-475,477,505,894
+server/internal/service/workflow_planning_prepare.go
+  h_736e25de75185c 37
+server/internal/service/workflow_planning_test.go
+  h_736e25de75185c 91-132
+server/internal/service/workflow_v2_execute.go
+  h_736e25de75185c 69,262,379-380
+server/internal/service/workflow_v2_execute_test.go
+  h_736e25de75185c 19,133-157
+specs/dynamic-workflow-lightweight/TECH.md
+  h_736e25de75185c 33-54
+specs/dynamic-workflow-lightweight/VALIDATION.md
+  h_736e25de75185c 3-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "1a470140779e4a58faecb605c0cf38147684c5fc",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

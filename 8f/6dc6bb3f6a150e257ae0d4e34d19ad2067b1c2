@@ -1,0 +1,19 @@
+docs/workspace-join-requests.md
+  s_e69756f3c1cbfe::t_0e97f57af47831 24-25,61-64,71-97,166-183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8f6dc6bb3f6a150e257ae0d4e34d19ad2067b1c2",
+  "prompts": {},
+  "sessions": {
+    "s_e69756f3c1cbfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1b4-94a2-7343-9b83-cd06cd8ec422",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

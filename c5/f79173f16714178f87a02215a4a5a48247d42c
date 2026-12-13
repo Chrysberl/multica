@@ -1,0 +1,29 @@
+packages/views/personal/personal-assistant-page.test.tsx
+  s_a309811e803e9c::t_353fc40219600c 22
+packages/views/personal/personal-assistant-page.tsx
+  s_5f1c6db2022220::t_606748bd216536 16,52,59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c5f79173f16714178f87a02215a4a5a48247d42c",
+  "prompts": {},
+  "sessions": {
+    "s_5f1c6db2022220": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b627-6597-7890-8d80-1ccdf28dbae3",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

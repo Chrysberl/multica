@@ -1,0 +1,20 @@
+.aci/base-images.yml
+  h_33a1bf155b9880 13,18-28
+conf/docker/Dockerfile
+  h_33a1bf155b9880 2-3,78,112-113,141-144,147,150,152,154,157,176-178
+conf/docker/Dockerfile.base-runtime
+  h_33a1bf155b9880 1-13
+conf/docker/Dockerfile.base-web
+  h_33a1bf155b9880 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6348a4373da86229baf8976392f0753b425fed5f",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

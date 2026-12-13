@@ -1,0 +1,103 @@
+apps/docs/content/docs/squads.zh.mdx
+  s_4b724be02241d8::t_aad3eafaeb704c 357
+  s_4b724be02241d8::t_ef75e92ce505cc 361
+  s_4b724be02241d8::t_3d8a5d3c3d7544 71,355,358-360,374-378
+  s_4b724be02241d8::t_01d066ae4ec1d4 356
+server/internal/service/workflow_confirmation_sources.go
+  s_4b724be02241d8::t_68656b649f70c0 1-23,26-178
+  s_4b724be02241d8::t_0c0e8a036ddba3 24-25
+docs/workflow-skill-source-map.md
+  s_4b724be02241d8::t_3d8a5d3c3d7544 41
+server/internal/service/workflow_source_convert.go
+  s_4b724be02241d8::t_639937c2592535 68-69
+server/internal/service/workflow_v2_api.go
+  s_4b724be02241d8::t_68656b649f70c0 149
+  s_4b724be02241d8::t_0109e009a9768f 82-86,109,116
+server/internal/service/workflow_v2_confirmation.go
+  s_4b724be02241d8::t_639937c2592535 356
+server/internal/service/workflow_v2_context.go
+  s_4b724be02241d8::t_68656b649f70c0 28-29,388-390
+  s_4b724be02241d8::t_2b53feef64cd1b 391
+server/internal/service/workflow_def.go
+  s_4b724be02241d8::t_639937c2592535 155,157-161,166,168-169,171-179,182,187,190-195,1072-1074
+packages/views/locales/zh-Hans/workflows.json
+  s_4b724be02241d8::t_d6aad76884744d 331-342
+server/internal/service/workflow_v2_activation.go
+  s_4b724be02241d8::t_68656b649f70c0 176,403-411,511-521
+packages/views/workflows/components/editor-step-inspector.tsx
+  s_4b724be02241d8::t_d6aad76884744d 24,214,216-225,227-237,239-252
+server/internal/service/workflow_execution_source.go
+  s_4b724be02241d8::t_639937c2592535 87-91,93-97,209-215,217,226-227
+  s_4b724be02241d8::t_68656b649f70c0 27
+  s_4b724be02241d8::t_aa0aaf216b39d0 218-225
+server/internal/service/workflow_v2_execute.go
+  s_4b724be02241d8::t_68656b649f70c0 33-37,117-126,161,574,577-581,583-589,599,607
+packages/views/workflows/components/workflow-assignee-picker.tsx
+  s_4b724be02241d8::t_d6aad76884744d 8-10,132-134,137-142,148-153,155-175,177-180,189,191,193-194,196-197,199-202,210-212,214-228
+  s_4b724be02241d8::t_227728317e1e37 213
+  s_4b724be02241d8::t_aad3eafaeb704c 203-209
+  s_4b724be02241d8::t_11c23b920dfd7c 198
+packages/views/locales/en/workflows.json
+  s_4b724be02241d8::t_d6aad76884744d 331-342
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  s_4b724be02241d8::t_3d8a5d3c3d7544 126-130
+  s_4b724be02241d8::t_f611c5d534306d 117
+  s_4b724be02241d8::t_c3a30c8f580247 131-132
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  s_4b724be02241d8::t_3d8a5d3c3d7544 105-111
+server/internal/service/workflow_v2_signal.go
+  s_4b724be02241d8::t_639937c2592535 775
+apps/docs/content/docs/squads.mdx
+  s_4b724be02241d8::t_3d8a5d3c3d7544 351,354-356,370-374,430
+  s_4b724be02241d8::t_ef75e92ce505cc 357
+  s_4b724be02241d8::t_aad3eafaeb704c 353
+  s_4b724be02241d8::t_9ba7607f5279eb 352
+packages/core/workflows/source.test.ts
+  s_4b724be02241d8::t_f611c5d534306d 487-510
+packages/views/workflows/components/workflow-step-properties.tsx
+  s_4b724be02241d8::t_f611c5d534306d 22-28,36,38
+packages/views/workflows/components/workflow-editor.test.tsx
+  s_4b724be02241d8::t_3d8a5d3c3d7544 27-28,766
+  s_4b724be02241d8::t_f611c5d534306d 763,771
+  s_4b724be02241d8::t_abf2303c03fd61 24,31
+packages/core/api/workflow-schemas.ts
+  s_4b724be02241d8::t_0b27c39ed41236 80-85
+packages/core/types/squad.ts
+  s_4b724be02241d8::t_d059521a12831a 73
+packages/core/workflows/source.ts
+  s_4b724be02241d8::t_f482268d388f00 298-306
+packages/views/squads/components/squad-detail-page.tsx
+  s_4b724be02241d8::t_51e1652a72ab1e 1419
+server/cmd/multica/cmd_squad.go
+  s_4b724be02241d8::t_7054d017d53bf0 239,551-553
+server/internal/handler/market_squad_workflow.go
+  s_4b724be02241d8::t_985ad11874d108 96-98
+server/internal/handler/squad.go
+  s_4b724be02241d8::t_48f4e619e86935 9,16,111,116-119,136,148-162,579-587,611-614,623,638,685-693
+server/internal/handler/squad_creator_scope_test.go
+  s_4b724be02241d8::t_41aa0eb44117cf 341,363
+server/internal/handler/squad_workflow_autojoin_test.go
+  s_4b724be02241d8::t_4fb55a577a132f 42
+server/internal/service/autopilot.go
+  s_4b724be02241d8::t_23090fea033069 396,1001
+server/internal/service/workflow_confirmation_sources_test.go
+  s_4b724be02241d8::t_753326dc4c92c9 1-82
+server/internal/service/workflow_def_test.go
+  s_4b724be02241d8::t_b56b46aa773a29 193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c5b8107832e13768b8f1596040cf2006bde486f1",
+  "prompts": {},
+  "sessions": {
+    "s_4b724be02241d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c533-dd1b-7111-ad7b-45d828a29c79",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

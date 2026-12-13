@@ -1,0 +1,19 @@
+server/internal/handler/agent.go
+  s_bde3ef60697568::t_e56fb515b6fbf7 2531-2534,2545-2551
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "268f4d0e1d149f34b659c76f22afe4c5e042a83f",
+  "prompts": {},
+  "sessions": {
+    "s_bde3ef60697568": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a7d-3a1a-78a2-ac32-97487e7fa19a",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

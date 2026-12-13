@@ -1,0 +1,50 @@
+packages/views/issues/components/issue-detail.test.tsx
+  s_604d69e5f7cb1f::t_b9f0e0a36be7b1 1521
+apps/docs/content/docs/squads.mdx
+  s_604d69e5f7cb1f::t_43e5ad8acf9b54 326-327
+packages/core/workflows/board-store.test.ts
+  s_604d69e5f7cb1f::t_c7b97c59c0481d 9,37-49
+  s_604d69e5f7cb1f::t_33b185739021d1 50
+packages/views/locales/zh-Hans/workflows.json
+  s_604d69e5f7cb1f::t_d99d316c97b966 120-121
+packages/core/workflows/board-store.ts
+  s_604d69e5f7cb1f::t_d99d316c97b966 22-23,48-50
+  s_604d69e5f7cb1f::t_0e41ed90ab27f6 42-43
+packages/views/locales/en/workflows.json
+  s_604d69e5f7cb1f::t_d99d316c97b966 120-121
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_604d69e5f7cb1f::t_c33be37e788d73 289-290,292-295,304-306,311-312
+  s_604d69e5f7cb1f::t_4cf7dece3b5a2d 18-19,34-40,260-262,288,291,296-303,307-310
+  s_604d69e5f7cb1f::t_4ec4df98a5e075 313-314
+docs/ui-design-contract.md
+  s_604d69e5f7cb1f::t_43e5ad8acf9b54 170
+apps/docs/content/docs/squads.zh.mdx
+  s_604d69e5f7cb1f::t_43e5ad8acf9b54 335-336
+packages/views/issues/components/issue-detail.tsx
+  s_604d69e5f7cb1f::t_e360386c31d2e1 3483-3484,5082,5084,5607
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_604d69e5f7cb1f::t_d99d316c97b966 10-11,17-18,114-130,367,396-405,433
+  s_604d69e5f7cb1f::t_efa800b77dee3e 263,368
+packages/views/issues/components/use-comment-scroll-spy.test.tsx
+  s_604d69e5f7cb1f::t_99236024698f39 100-111
+packages/views/issues/components/use-comment-scroll-spy.ts
+  s_604d69e5f7cb1f::t_e360386c31d2e1 114-116,121,131
+packages/views/issues/components/comment-card.tsx
+  s_604d69e5f7cb1f::t_e360386c31d2e1 99,1284,1324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6d80fd5b97bf1a8891baac4fa949772b732676a3",
+  "prompts": {},
+  "sessions": {
+    "s_604d69e5f7cb1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18a92-611b-7140-a578-38ba3753f9d3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+server/internal/handler/workflow_snapshot_test.go
+  s_0e3fb1dad7cbda::t_3eaf659e3e2fd3 117,119-124,131-140
+server/internal/handler/workflow_v2.go
+  s_0e3fb1dad7cbda::t_3d7f7071a4b01f 824-825
+server/internal/cli/errors.go
+  s_0e3fb1dad7cbda::t_11aec77e9f058d 568-569,571,584-587,596-599,602-603
+server/internal/cli/errors_test.go
+  s_0e3fb1dad7cbda::t_0fac19d09f1c91 746-757,759
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e5b0d996bc360fcdd7a48a7dcf7d958585acd679",
+  "prompts": {},
+  "sessions": {
+    "s_0e3fb1dad7cbda": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a22b8e-5b96-77e4-acc0-814f3acf4e3a",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

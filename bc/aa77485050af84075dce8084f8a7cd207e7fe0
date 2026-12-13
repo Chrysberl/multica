@@ -1,0 +1,29 @@
+packages/views/locales/en/skills.json
+  s_1fa33c8ad3ffff::t_6a0448512c7218 73,155
+packages/views/locales/zh-Hans/skills.json
+  s_1fa33c8ad3ffff::t_6a0448512c7218 73,147
+apps/docs/content/docs/skills.zh.mdx
+  s_1fa33c8ad3ffff::t_6a0448512c7218 66
+apps/docs/content/docs/skills.mdx
+  s_1fa33c8ad3ffff::t_6a0448512c7218 68
+packages/views/skills/components/skills-page.source-link.test.tsx
+  s_1fa33c8ad3ffff::t_6a0448512c7218 187-208
+packages/views/skills/components/skill-detail-page.test.tsx
+  s_1fa33c8ad3ffff::t_f415362dc4ae09 465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "bcaa77485050af84075dce8084f8a7cd207e7fe0",
+  "prompts": {},
+  "sessions": {
+    "s_1fa33c8ad3ffff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08f39-edce-7b91-ae57-deabca999346",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

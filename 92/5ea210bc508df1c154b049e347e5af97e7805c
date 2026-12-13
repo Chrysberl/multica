@@ -1,0 +1,60 @@
+.env.example
+  h_dd9f7e963c6b73 671,675-677
+server/internal/antdingtalk/callback.go
+  h_dd9f7e963c6b73 11-20
+server/internal/antdingtalk/dingtalk/ant_shared.go
+  h_dd9f7e963c6b73 45,59
+server/internal/antdingtalk/dingtalk/group_card.go
+  h_dd9f7e963c6b73 81,90
+server/internal/antdingtalk/dingtalk/group_card_test.go
+  h_dd9f7e963c6b73 135,141,172
+server/internal/antdingtalk/dingtalk/outbound.go
+  h_dd9f7e963c6b73 18,44-51,63-81,222,224,226
+server/internal/antdingtalk/dingtalk/outbound_test.go
+  h_dd9f7e963c6b73 77,209,358,462-463,479
+server/internal/antdingtalk/dingtalk/reply_card_template_config.go
+  h_dd9f7e963c6b73 1-63
+server/internal/antdingtalk/dingtalk/reply_card_template_config_test.go
+  h_dd9f7e963c6b73 1-62
+server/internal/antdingtalk/install.go
+  h_dd9f7e963c6b73 23,42,55,378-379
+server/internal/antdingtalk/runtime_store.go
+  h_dd9f7e963c6b73 38-41
+server/internal/antdingtalk/send.go
+  h_dd9f7e963c6b73 201-202
+server/internal/antdingtalk/user_card.go
+  h_dd9f7e963c6b73 21-25,37,41-45,47
+server/internal/antdingtalk/user_card_test.go
+  h_dd9f7e963c6b73 139,146,150-155
+server/internal/handler/workspace_join_request.go
+  h_dd9f7e963c6b73 11,378-405,474-478
+server/internal/handler/workspace_join_request_test.go
+  h_dd9f7e963c6b73 328,332-333
+server/internal/integrations/dingtalk/card_template_config.go
+  h_dd9f7e963c6b73 19,24
+server/internal/integrations/dingtalk/card_template_config_test.go
+  h_dd9f7e963c6b73 46,69-71,79,153-156,160,168-169,179-181
+server/internal/integrations/dingtalk/inbox_notifier.go
+  h_dd9f7e963c6b73 351,360-366,369,478,487-493,496
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  h_dd9f7e963c6b73 744,866,901,907
+server/internal/integrations/dingtalk/notification_client.go
+  h_dd9f7e963c6b73 14,54,63,80,104-107,109,129-131,190-233,238,241
+server/internal/integrations/dingtalk/notification_client_test.go
+  h_dd9f7e963c6b73 63,123-126,341-343
+server/migrations/ant_20261202_007_dingtalk_card_and_callback_config.down.sql
+  h_dd9f7e963c6b73 1-3
+server/migrations/ant_20261202_007_dingtalk_card_and_callback_config.up.sql
+  h_dd9f7e963c6b73 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "925ea210bc508df1c154b049e347e5af97e7805c",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

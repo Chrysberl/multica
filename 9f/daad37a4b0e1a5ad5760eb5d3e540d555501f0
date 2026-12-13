@@ -1,0 +1,37 @@
+server/internal/antdingtalk/dingtalk/inbound.go
+  s_58ec3e02b7245b::t_e0ae0c27d0c8fb 36,48-52,91-94,100-106,116,125,236-240
+server/internal/antdingtalk/dingtalk/inbound_quote.go
+  s_58ec3e02b7245b::t_e0ae0c27d0c8fb 219,230
+server/internal/antdingtalk/dingtalk/media.go
+  s_58ec3e02b7245b::t_e0ae0c27d0c8fb 18,30,33-35,85,219-220,268-281,283,287,293,315,319,329,334-343,349,354,358,367,369,373,375,377,379-380
+server/internal/antdingtalk/dingtalk/media_test.go
+  s_58ec3e02b7245b::t_e0ae0c27d0c8fb 233
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_58ec3e02b7245b::t_8eb1b82d9fb5d7 104-105,130,132
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_58ec3e02b7245b::t_d87b77a6503c59 136,140-141
+server/internal/antdingtalk/dingtalk/media_file_test.go
+  s_58ec3e02b7245b::t_0092078551a79d 1-93
+server/internal/integrations/channel/engine/session_test.go
+  s_58ec3e02b7245b::t_8c4b6313880c80 998-1022
+server/internal/integrations/channel/engine/title.go
+  s_58ec3e02b7245b::t_62c0f56f7e0dc6 43
+server/internal/integrations/channel/engine/title_test.go
+  s_58ec3e02b7245b::t_34bddf92847014 21-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9fdaad37a4b0e1a5ad5760eb5d3e540d555501f0",
+  "prompts": {},
+  "sessions": {
+    "s_58ec3e02b7245b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce9a-f49a-7fd3-9eb0-b0f489c536a0",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

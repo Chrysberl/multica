@@ -1,0 +1,70 @@
+apps/desktop/src/renderer/src/components/desktop-layout.tsx
+  s_546ae3daa94f25::t_46c3152a1a64d9 4,246,311
+apps/desktop/src/renderer/src/components/desktop-layout.test.tsx
+  s_546ae3daa94f25::t_8def703bc38e27 166-182
+  s_546ae3daa94f25::t_3eea46b29b0bd9 3,183-190
+packages/views/layout/ant-classic-navigation/more-menu.tsx
+  s_546ae3daa94f25::t_6b0f77e3d97c16 4,10-14,18,25
+apps/docs/content/docs/themes.zh.mdx
+  s_546ae3daa94f25::t_f3ee48c8dfe4d2 33
+  s_546ae3daa94f25::t_2b2488875ce35d 31
+packages/views/layout/ant-classic-navigation/sidebar.tsx
+  s_546ae3daa94f25::t_d83f5370b716e5 8,115
+.agents/memory/feedback-restore-historical-navigation.md
+  s_546ae3daa94f25::t_3e686e1463f547 13-18
+apps/desktop/src/renderer/src/components/ant-classic-toolbar.tsx
+  s_546ae3daa94f25::t_d83f5370b716e5 12
+packages/views/layout/app-sidebar.tsx
+  s_546ae3daa94f25::t_6b0f77e3d97c16 1015
+packages/views/layout/dashboard-layout.tsx
+  s_546ae3daa94f25::t_c82729986852ee 11,40
+  s_546ae3daa94f25::t_46c3152a1a64d9 4,51,67
+apps/docs/content/docs/themes.mdx
+  s_546ae3daa94f25::t_f3ee48c8dfe4d2 33
+  s_546ae3daa94f25::t_2b2488875ce35d 31
+packages/views/layout/sidebar-auto-collapse.test.tsx
+  s_546ae3daa94f25::t_cd0f1f1fdb5e32 80-92
+docs/antmultica-internal-features.md
+  s_546ae3daa94f25::t_f3ee48c8dfe4d2 48
+packages/views/layout/page-header.tsx
+  s_546ae3daa94f25::t_c82729986852ee 13,49-50
+packages/views/layout/ant-classic-navigation/navigation.ant.test.tsx
+  s_546ae3daa94f25::t_8def703bc38e27 14-15,38,43,59,98,108,110-124,129-130,135,139-141,170-173,186-187,189,192-203
+packages/ui/components/ui/sidebar.tsx
+  s_546ae3daa94f25::t_46c3152a1a64d9 80,83-84,88-90,94-95,157,167-168,186,207-208,215,218,234,237-238,241-242,244-248,255
+packages/views/layout/sidebar-resize.test.tsx
+  s_546ae3daa94f25::t_3eea46b29b0bd9 27-30,32-44,46-55
+  s_546ae3daa94f25::t_2b2488875ce35d 8,31,45,238
+packages/views/layout/ant-classic-navigation/content-toggle.tsx
+  s_546ae3daa94f25::t_c82729986852ee 3-4,6,10,16,23-62,64
+  s_546ae3daa94f25::t_85b0179440afab 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a3d025f26a3f3897e0a563d41c195211bca3acae",
+  "prompts": {},
+  "sessions": {
+    "s_546ae3daa94f25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e46-7543-79e3-9aaf-59308faee9fe",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01286d083d78e0": 15,
+    "t_2b2488875ce35d": 15,
+    "t_3e686e1463f547": 15,
+    "t_3eea46b29b0bd9": 15,
+    "t_46c3152a1a64d9": 15,
+    "t_6b0f77e3d97c16": 15,
+    "t_8def703bc38e27": 15,
+    "t_c82729986852ee": 15,
+    "t_cd0f1f1fdb5e32": 15,
+    "t_d83f5370b716e5": 15,
+    "t_f3ee48c8dfe4d2": 15
+  }
+}

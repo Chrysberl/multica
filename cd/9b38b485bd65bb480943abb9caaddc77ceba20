@@ -1,0 +1,21 @@
+conf/docker/scripts/admin/bin/start.sh
+  s_2328bb477f0aa2::t_08648d170d67aa 216
+scripts/dws-group-history-deploy-config.test.sh
+  s_2328bb477f0aa2::t_dac261a9188d9d 103,131-132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cd9b38b485bd65bb480943abb9caaddc77ceba20",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

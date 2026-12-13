@@ -1,0 +1,205 @@
+server/internal/handler/activity.go
+  s_3590c57316e0cd::t_ff274d3c014dd9 39-44
+  s_3590c57316e0cd::t_7d6305c712111d 16,319
+specs/codefuse-one/PRODUCT.md
+  s_3590c57316e0cd::t_33ed2e31a80f15 1-6,9-13
+  s_3590c57316e0cd::t_c57959c9ab3603 7-8
+server/migrations/ant_20261119_002_inbox_msgbroker_pending.down.sql
+  s_3590c57316e0cd::t_b2720c2ce1f8ef 1
+server/internal/handler/comment.go
+  s_3590c57316e0cd::t_5493bb9dad215a 2231-2235
+  s_3590c57316e0cd::t_7d6305c712111d 30,112-122,132,1883,1885-1886
+  s_3590c57316e0cd::t_ea9559378d6217 1884,1887-1897,1899,1906,2147,2230
+  s_3590c57316e0cd::t_dd05f2153fd681 778,875,966,1027-1028,1059-1060,1446,2140
+packages/core/api/schemas.ts
+  s_3590c57316e0cd::t_7d6305c712111d 1,1535,1706
+packages/core/api/comment-source-schema.test.ts
+  s_3590c57316e0cd::t_b54653fa93008f 1-8,10-14
+  s_3590c57316e0cd::t_c6693c659f000b 9
+server/cmd/migrate/main.go
+  s_3590c57316e0cd::t_55c64df2296901 175
+server/pkg/db/queries/inbox.sql
+  s_3590c57316e0cd::t_79dfb288c53c89 2-4,78-80,101-109
+  s_3590c57316e0cd::t_128859d5143305 98-100,110,112-115,117-133
+  s_3590c57316e0cd::t_369b13ff3cbeed 134
+server/internal/handler/comment_submission.go
+  s_3590c57316e0cd::t_dd05f2153fd681 116-125,138-140,193,195
+  s_3590c57316e0cd::t_7d6305c712111d 16,153
+  s_3590c57316e0cd::t_ea9559378d6217 19,31-36,50-53,55,58,72,96,98,102-110,113-114,128-130,135,143-152,154,157-158,184-190,198
+  s_3590c57316e0cd::t_501ec1b926fcc6 115
+packages/core/types/comment.ts
+  s_3590c57316e0cd::t_7d6305c712111d 1-3,40
+specs/codefuse-one/TECH.md
+  s_3590c57316e0cd::t_92f508a58e4267 27-28,138,140,146-148
+  s_3590c57316e0cd::t_8906caaf14714d 196-197
+  s_3590c57316e0cd::t_21b44fbd962900 35-39,51,87-88,127-129,143-145,162-179
+  s_3590c57316e0cd::t_4cb6c71a2deddc 68-69,71-74,78-79
+  s_3590c57316e0cd::t_1bc789db96f019 134-136
+  s_3590c57316e0cd::t_369b13ff3cbeed 26
+  s_3590c57316e0cd::t_64ead20c046125 139,141-142,149-150,152,156-161
+  s_3590c57316e0cd::t_33ed2e31a80f15 40,53,56,61-64
+  s_3590c57316e0cd::t_68be614c98a639 151,153-155
+  s_3590c57316e0cd::t_6d9bb2ee6aa6b6 180-195,198-201
+  s_3590c57316e0cd::t_1ae2125ae956de 202-218
+  s_3590c57316e0cd::t_29dae34149b0a0 17-25,65-67,70,75-77
+  s_3590c57316e0cd::t_1b0cbbfb2dd2eb 57-60
+server/pkg/db/generated/inbox_notification_delivery.sql.go
+  s_3590c57316e0cd::t_641c69871e6a23 17-21,25-27,30,39-40,43-45,51,53-54,66-69,74,83-86,90,92,96
+  s_3590c57316e0cd::t_7eb336fa22fcce 41-42
+server/internal/handler/workspace_test.go
+  s_3590c57316e0cd::t_6fee5acc9765de 1529
+  s_3590c57316e0cd::t_e48467b86fce64 1525-1526,1528
+server/pkg/db/generated/inbox.sql.go
+  s_3590c57316e0cd::t_641c69871e6a23 186-188,263,274,276-279,281,283-285,287-293,295-297,303,318,322,352-354,383-385,419-421,686-688,724-726,787-789
+  s_3590c57316e0cd::t_938b86fd5e3cdb 164,298,319,335,360,391,664,696,762
+  s_3590c57316e0cd::t_69f649aecac6f7 264-273,282,286,294,471-473,568-570
+  s_3590c57316e0cd::t_7dd5ef1ebdedf7 302,321
+server/internal/handler/comment_submission_test.go
+  s_3590c57316e0cd::t_8a499285c3706c 171-181,209,216-221
+  s_3590c57316e0cd::t_b54653fa93008f 94,96-98,100-101,149-170,182-208
+  s_3590c57316e0cd::t_1bc789db96f019 6,11,13,43-46,54,62-64
+  s_3590c57316e0cd::t_ff274d3c014dd9 214,222-257
+  s_3590c57316e0cd::t_58e945cedd9533 210-213,215
+server/pkg/db/queries/inbox_notification_delivery.sql
+  s_3590c57316e0cd::t_b2720c2ce1f8ef 4-8,12-14,17,20-23,26-29
+server/migrations/ant_20261119_003_comment_source.down.sql
+  s_3590c57316e0cd::t_33ed2e31a80f15 1
+apps/docs/content/docs/cli.mdx
+  s_3590c57316e0cd::t_ff274d3c014dd9 195-197
+  s_3590c57316e0cd::t_035140dc0534e2 556
+  s_3590c57316e0cd::t_21b44fbd962900 186-194,198,208,221-224
+server/migrations/ant_20261119_002_inbox_msgbroker_pending.up.sql
+  s_3590c57316e0cd::t_b2720c2ce1f8ef 1-3
+packages/views/issues/components/comment-card.tsx
+  s_3590c57316e0cd::t_b54653fa93008f 716
+  s_3590c57316e0cd::t_6ead5b7cdf45c6 722
+apps/docs/content/docs/issues.mdx
+  s_3590c57316e0cd::t_1bc789db96f019 210
+  s_3590c57316e0cd::t_21b44fbd962900 211
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_3590c57316e0cd::t_21b44fbd962900 394,401,404-407
+  s_3590c57316e0cd::t_ff274d3c014dd9 408-409
+.env.example
+  s_3590c57316e0cd::t_035140dc0534e2 717-718
+specs/codefuse-one/dev-verification-20261117.md
+  s_3590c57316e0cd::t_ca3c0dfda994e5 47,125-130,132
+  s_3590c57316e0cd::t_a00189bdf3c8da 136-137
+  s_3590c57316e0cd::t_059743e074cd8f 159-168
+  s_3590c57316e0cd::t_3adcc2b96b8e24 138-139
+  s_3590c57316e0cd::t_19c8d28ba5c3c1 149-158
+  s_3590c57316e0cd::t_f274e78041f702 133
+  s_3590c57316e0cd::t_0eecb49fb6f36b 118-124
+  s_3590c57316e0cd::t_9772686be8b0ce 140-148
+  s_3590c57316e0cd::t_5818ff18deaaaf 131,134-135
+apps/mobile/data/schemas.ts
+  s_3590c57316e0cd::t_7d6305c712111d 1,95
+server/cmd/multica/cmd_issue.go
+  s_3590c57316e0cd::t_5493bb9dad215a 2758,2803,2853-2855
+  s_3590c57316e0cd::t_7d6305c712111d 26,740,2749-2750
+  s_3590c57316e0cd::t_3833a9a23e3056 2756-2757,2759,2801-2802
+packages/views/issues/components/comment-card-copy-link.test.tsx
+  s_3590c57316e0cd::t_b54653fa93008f 158-164,167-169
+  s_3590c57316e0cd::t_7d6305c712111d 165-166
+server/pkg/protocol/comment_source.go
+  s_3590c57316e0cd::t_7d6305c712111d 1-20
+server/internal/inbox/create.go
+  s_3590c57316e0cd::t_d7cf512b369f53 38
+server/sqlc.yaml
+  s_3590c57316e0cd::t_f8474d563b040c 18-23
+server/pkg/db/queries/comment.sql
+  s_3590c57316e0cd::t_33ed2e31a80f15 491-492,712,730
+  s_3590c57316e0cd::t_dfe4b35a74d591 111,157,198,205,214,227,232,239,304,977
+server/pkg/db/generated/comment_row.go
+  s_3590c57316e0cd::t_dd05f2153fd681 8,36
+packages/core/types/index.ts
+  s_3590c57316e0cd::t_7d6305c712111d 170
+server/internal/inboxmsgbroker/worker.go
+  s_3590c57316e0cd::t_b2720c2ce1f8ef 102,127,138,141
+server/pkg/db/generated/models.go
+  s_3590c57316e0cd::t_641c69871e6a23 1336-1350
+  s_3590c57316e0cd::t_011f0f1ff0b794 1054,1351-1353
+server/pkg/db/queries/inbox_archive.sql
+  s_3590c57316e0cd::t_79dfb288c53c89 47-48
+  s_3590c57316e0cd::t_aebabe17f2465e 49-51
+apps/mobile/data/comment-source-schema.test.ts
+  s_3590c57316e0cd::t_1bc789db96f019 1-8,10-11
+  s_3590c57316e0cd::t_e292467aab1657 9
+apps/mobile/data/realtime/issue-ws-updaters.test.ts
+  s_3590c57316e0cd::t_1bc789db96f019 342,346
+apps/mobile/components/issue/comment-card.tsx
+  s_3590c57316e0cd::t_dd05f2153fd681 426
+  s_3590c57316e0cd::t_1bc789db96f019 546
+server/cmd/server/inbox_msgbroker_test.go
+  s_3590c57316e0cd::t_b668f6b8f7cf2d 44-45,47
+  s_3590c57316e0cd::t_33f2135c8a87fb 63,106,128,131,140,142,150,159,164,182,191,205,245
+  s_3590c57316e0cd::t_5609f3b489e8f3 43,46,48-59
+server/migrations/ant_20261119_001_inbox_msgbroker_columns.down.sql
+  s_3590c57316e0cd::t_b2720c2ce1f8ef 1-4
+server/internal/inboxmsgbroker/worker_test.go
+  s_3590c57316e0cd::t_1d5fd866abb952 62-72,139-142,155,172,183-186,188,190,192-193,201,212,214-215,242,260-261,263-266,268-269,271,273-274
+  s_3590c57316e0cd::t_d7cf512b369f53 153,168,171,173
+  s_3590c57316e0cd::t_33f2135c8a87fb 316,319-321,324-326,329-331,371,379,434,437,440
+server/migrations/ant_20261119_003_comment_source.up.sql
+  s_3590c57316e0cd::t_33ed2e31a80f15 1
+server/internal/handler/inbox.go
+  s_3590c57316e0cd::t_901dea6d025f4e 147-148
+server/cmd/multica/cmd_issue_comment_submission_test.go
+  s_3590c57316e0cd::t_b54653fa93008f 55,62,73,85,170-171,173-185,187-188,190-214
+  s_3590c57316e0cd::t_9a29c7dbaf4424 172,186,189,215
+server/pkg/db/generated/inbox_archive.sql.go
+  s_3590c57316e0cd::t_625e8fe1c1cbda 148,153-155
+  s_3590c57316e0cd::t_69f649aecac6f7 151-152
+  s_3590c57316e0cd::t_641c69871e6a23 225-227
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_3590c57316e0cd::t_ff274d3c014dd9 19
+packages/core/types/activity.ts
+  s_3590c57316e0cd::t_7d6305c712111d 1,35
+apps/docs/content/docs/issues.zh.mdx
+  s_3590c57316e0cd::t_21b44fbd962900 166
+  s_3590c57316e0cd::t_1bc789db96f019 165
+apps/docs/content/docs/cli.zh.mdx
+  s_3590c57316e0cd::t_1bc789db96f019 188
+  s_3590c57316e0cd::t_ff274d3c014dd9 190-191
+  s_3590c57316e0cd::t_035140dc0534e2 518
+  s_3590c57316e0cd::t_21b44fbd962900 182-187,189,192,202,212-214
+server/migrations/ant_20261119_001_inbox_msgbroker_columns.up.sql
+  s_3590c57316e0cd::t_b2720c2ce1f8ef 1-4
+apps/mobile/data/realtime/issue-ws-updaters.ts
+  s_3590c57316e0cd::t_337618dd057c2a 637
+apps/mobile/locales/en/issues.json
+  s_3590c57316e0cd::t_dc1f48130d0683 2-4
+apps/mobile/locales/zh-Hans/issues.json
+  s_3590c57316e0cd::t_a40b87b01ccf13 2-4
+packages/views/issues/hooks/use-issue-timeline.ts
+  s_3590c57316e0cd::t_d42b6b54a30a7d 69
+packages/views/locales/en/issues.json
+  s_3590c57316e0cd::t_bcda8fb674affc 2-4
+packages/views/locales/zh-Hans/issues.json
+  s_3590c57316e0cd::t_668210cb2bd00f 2-4
+server/cmd/multica/cmd_issue_comment_receipt.go
+  s_3590c57316e0cd::t_4bd933d512f0e1 24
+server/cmd/multica/cmd_issue_test.go
+  s_3590c57316e0cd::t_e87efee1f9cb01 566
+server/pkg/db/generated/agent.sql.go
+  s_3590c57316e0cd::t_f58293942971b3 7393,7514
+server/pkg/db/generated/comment.sql.go
+  s_3590c57316e0cd::t_4b15fb656012a1 20,54,94,145,241-242,244,246,263,290,323,350,370,415,434,480,541,571,577,612,618,664,670,716,722,770,776,825,831,881,896,936,942,982,988,1027,1084,1150,1164,1172,1186,1216,1249,1265,1278,1288,1326,1371,1384,1438,1451-1452,1515,1528,1580,1609,1685,1731,1767,1834,1849,1987,2029,2062,2106,2151,2185,2229,2261,2268,2277,2290,2295,2302,2336,2390,2511,2563,2579,2625,2639,2677,2693,2732,2768,2798,2821,2855,2873,2906,2939
+server/pkg/db/generated/supplement.sql.go
+  s_3590c57316e0cd::t_8549f7eefd3147 300,314,355,400
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f4bac72062c3e661cfb58fd01147709ffa2afdd9",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

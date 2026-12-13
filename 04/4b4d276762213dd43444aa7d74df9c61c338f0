@@ -1,0 +1,29 @@
+packages/views/market/market-install-dialog.tsx
+  s_aa1cd26e13fb28::t_b37a35ef4054bc 6,330,342-366,371-378,382,384,386,388-389,392,525-529,545,560-566,569-572,574,625,629
+packages/views/locales/en/market.json
+  s_aa1cd26e13fb28::t_134a0649d32624 521-522
+apps/docs/content/docs/squads.mdx
+  s_aa1cd26e13fb28::t_de5fa92887bbf9 206
+apps/docs/content/docs/squads.zh.mdx
+  s_aa1cd26e13fb28::t_f257777f1e054a 208
+packages/views/locales/zh-Hans/market.json
+  s_aa1cd26e13fb28::t_902849f8ce8b85 520
+packages/views/market/market-install-dialog.render.test.tsx
+  s_aa1cd26e13fb28::t_5386305179cbee 179,192-201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "044b4d276762213dd43444aa7d74df9c61c338f0",
+  "prompts": {},
+  "sessions": {
+    "s_aa1cd26e13fb28": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a59e-a6e3-7033-9866-4ccb8c80d9de",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

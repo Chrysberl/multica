@@ -1,0 +1,22 @@
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_1bf01250087218::t_9972f902362ac3 36
+specs/workflow-creator-retry/TECH.md
+  s_1bf01250087218::t_64eacf2eaa8a76 31
+  s_1bf01250087218::t_9972f902362ac3 15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "0da76c4ee6b03c7be7b4818487878ed48ef8977e",
+  "prompts": {},
+  "sessions": {
+    "s_1bf01250087218": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1399f-851f-75c3-95d1-ed05cd23b26a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

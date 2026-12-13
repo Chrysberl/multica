@@ -1,0 +1,19 @@
+specs/workflow-step-retry/VALIDATION.md
+  s_b6174660a4f4c8::t_cf781bd1b22a6d 63-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "68c31d8bf70aca6a8b8517ecd5bdc42449792226",
+  "prompts": {},
+  "sessions": {
+    "s_b6174660a4f4c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13ec1-7b7f-7323-92b9-de97973484a2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

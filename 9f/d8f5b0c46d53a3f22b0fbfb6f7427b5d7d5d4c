@@ -1,0 +1,28 @@
+buildconfig.json
+  s_83cd4bbb7bb394::t_b010ffa9b97dba 31-32
+apps/mobile/scripts/android-test-apk.sh
+  s_83cd4bbb7bb394::t_b010ffa9b97dba 6,8-11,37,46,53-67,73-74,76,78-79,81-93
+  s_83cd4bbb7bb394::t_2c1081567474e2 68-72,75,77,80
+apps/mobile/scripts/android-test-apk.test.sh
+  s_83cd4bbb7bb394::t_b010ffa9b97dba 1-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9fd8f5b0c46d53a3f22b0fbfb6f7427b5d7d5d4c",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2c1081567474e2": 124,
+    "t_b010ffa9b97dba": 124
+  }
+}

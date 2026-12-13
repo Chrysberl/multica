@@ -1,0 +1,21 @@
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_f200fa0ad57a62::t_68bea5efd645dc 304-306
+apps/docs/content/docs/environment-variables.mdx
+  s_f200fa0ad57a62::t_68bea5efd645dc 304-306
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b359c94d619d3d1c2e3c9c2349939e85073633bd",
+  "prompts": {},
+  "sessions": {
+    "s_f200fa0ad57a62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a240ea-9634-7303-af1f-260583de345f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

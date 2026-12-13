@@ -1,0 +1,35 @@
+apps/docs/content/docs/agents.mdx
+  s_bb52f421b3553b::t_fac94323565b57 308
+apps/docs/content/docs/agents.zh.mdx
+  s_bb52f421b3553b::t_1ea73f0b908dbb 26
+apps/docs/content/docs/autopilots.mdx
+  s_bb52f421b3553b::t_562ba31f31737b 21
+apps/docs/content/docs/autopilots.zh.mdx
+  s_bb52f421b3553b::t_209b735088ca65 21
+server/internal/handler/agent.go
+  s_bb52f421b3553b::t_a33710631e67fe 3424,3430-3435,3455-3471,3475,3499
+server/internal/handler/autopilot.go
+  s_bb52f421b3553b::t_4421892e873972 552
+server/internal/handler/list_pagination_test.go
+  s_bb52f421b3553b::t_435a93705f9cec 89-90,129-131,174,179-182
+server/pkg/db/queries/agent.sql
+  s_bb52f421b3553b::t_d1d336ef10e2da 429,438-439,444-447
+server/pkg/db/queries/autopilot.sql
+  s_bb52f421b3553b::t_2d30425e8c22f9 64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d0ce8c4aa940e04931d276054f0dc7c336e8bf43",
+  "prompts": {},
+  "sessions": {
+    "s_bb52f421b3553b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207d7-e334-70a2-a4dd-ea93175271d6",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

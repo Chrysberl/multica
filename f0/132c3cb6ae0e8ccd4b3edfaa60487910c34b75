@@ -1,0 +1,34 @@
+packages/views/locales/en/workflows.json
+  s_a6b7ae0aaf389b::t_d4bbee561e4b56 530
+  s_a6b7ae0aaf389b::t_bcf18aac21d4da 531,551
+docs/ui-design-contract.md
+  s_a6b7ae0aaf389b::t_d4bbee561e4b56 295
+packages/views/locales/zh-Hans/workflows.json
+  s_a6b7ae0aaf389b::t_d4bbee561e4b56 530
+  s_a6b7ae0aaf389b::t_bcf18aac21d4da 531,551
+packages/views/workflows/components/workflow-retry-impact.tsx
+  s_a6b7ae0aaf389b::t_fd4c8d7b0444af 3,39,44,65
+apps/docs/content/docs/workflows.mdx
+  s_a6b7ae0aaf389b::t_d4bbee561e4b56 121
+apps/docs/content/docs/workflows.zh.mdx
+  s_a6b7ae0aaf389b::t_d4bbee561e4b56 123
+packages/views/workflows/components/workflow-step-retry.tsx
+  s_a6b7ae0aaf389b::t_d4bbee561e4b56 289,292
+  s_a6b7ae0aaf389b::t_fd4c8d7b0444af 270-274,287-288,290-291,293-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f0132c3cb6ae0e8ccd4b3edfaa60487910c34b75",
+  "prompts": {},
+  "sessions": {
+    "s_a6b7ae0aaf389b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e397-29c8-7c72-b360-30befd5a13f3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

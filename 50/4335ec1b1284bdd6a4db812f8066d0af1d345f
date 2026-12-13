@@ -1,0 +1,67 @@
+server/internal/daemon/execenv/hermes_home_test.go
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 804,811
+server/internal/daemon/execenv/reasonix_permissions_test.go
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 105
+apps/docs/content/docs/providers.mdx
+  s_fa419a91ae0faa::t_07f5664757cff4 149-156
+server/internal/daemon/execenv/codex_home.go
+  s_fa419a91ae0faa::t_e6112e0fa7549d 6,217
+  s_fa419a91ae0faa::t_d6a9128f7aa433 215,290,325
+  s_fa419a91ae0faa::t_57fab6409aeb2c 218-221
+  s_fa419a91ae0faa::t_cfff810a09e6bd 91-93
+  s_fa419a91ae0faa::t_64f895b11fb4cc 211-214,216,222-223,291,326-328
+  s_fa419a91ae0faa::t_709df81884e120 292
+  s_fa419a91ae0faa::t_1daf8837c7a172 329
+server/internal/daemon/execenv/antcodex_home_test.go
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 81
+server/internal/daemon/runtime_skill_policy_test.go
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 257,260,323,326
+server/internal/daemon/execenv/codex_real_home_test.go
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 161
+apps/docs/content/docs/providers.zh.mdx
+  s_fa419a91ae0faa::t_72d951ceb42c38 148-155
+server/internal/daemon/execenv/claude_alignment_test.go
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 44,56,60
+server/internal/daemon/execenv/codex_marketplaces_test.go
+  s_fa419a91ae0faa::t_f6c9a6e7cc4b02 1-6,8-10,12-43,45-134,138,150,154,158,162,166,173-186,188,195,202-206,208-210,220,222,269-270,275-280,302
+  s_fa419a91ae0faa::t_ae9a630da894a0 213-215,244-249,251-253,255-263
+  s_fa419a91ae0faa::t_b9b6ca41fc4dfd 7,44,135-137,139-149,151-153,155-157,159-161,163-165,167-172,187,189-194,196-201,211,217-219,221,223-241,265-268,271,273-274,281-301
+  s_fa419a91ae0faa::t_8c9d89bbd0064f 272
+  s_fa419a91ae0faa::t_57fab6409aeb2c 207,212,216,250
+  s_fa419a91ae0faa::t_a7fd77b3a4a39e 11,242-243,254,264
+server/internal/daemon/execenv/runtime_skill_policy_test.go
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 120
+server/internal/daemon/execenv/context_marker_test.go
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 160
+server/internal/daemon/daemon.go
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 7633
+server/internal/daemon/execenv/isolation.go
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 290-295
+server/internal/daemon/execenv/execenv_test.go
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 1034,1104,4377,4435,4473,4518,4576,4600,4653,4703,4722,4758,4817,5094,5150,5212,7030
+  s_fa419a91ae0faa::t_a7fd77b3a4a39e 2844-2845
+server/internal/daemon/execenv/execenv.go
+  s_fa419a91ae0faa::t_57fab6409aeb2c 879-884
+  s_fa419a91ae0faa::t_8b36b8b88b4be2 889,925,931,935,1002,1012,1016,1024,1029,1041-1043,1045,1050,1059,1080,1101,1127,1154,1161
+  s_fa419a91ae0faa::t_ccdde5d80c649b 930,934,1001,1011,1015,1023,1028,1039-1040,1044,1049,1058,1079,1100
+  s_fa419a91ae0faa::t_a7fd77b3a4a39e 872-878,885-887
+server/internal/daemon/execenv/codex_marketplaces.go
+  s_fa419a91ae0faa::t_43c87ba353fd35 1-150,152-156,175-288
+  s_fa419a91ae0faa::t_64f895b11fb4cc 151,157-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "504335ec1b1284bdd6a4db812f8066d0af1d345f",
+  "prompts": {},
+  "sessions": {
+    "s_fa419a91ae0faa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e343-893e-7f71-ab74-1ccbea6a5906",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

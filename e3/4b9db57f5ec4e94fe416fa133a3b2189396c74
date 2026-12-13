@@ -1,0 +1,26 @@
+packages/views/squads/components/squad-detail-page.tsx
+  s_97be3b2f690a29::t_3684e4c472e559 1500-1503,1542
+apps/docs/content/docs/squads.mdx
+  s_97be3b2f690a29::t_2b98e98a1eca96 150-151
+packages/views/squads/components/squad-detail-page.test.tsx
+  s_97be3b2f690a29::t_f22dc8efa12051 6,40-43,59-118
+  s_97be3b2f690a29::t_b9549470253365 119
+apps/docs/content/docs/squads.zh.mdx
+  s_97be3b2f690a29::t_2b98e98a1eca96 163-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e34b9db57f5ec4e94fe416fa133a3b2189396c74",
+  "prompts": {},
+  "sessions": {
+    "s_97be3b2f690a29": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c83d-75c9-73a2-9b67-da2d71a05ba0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

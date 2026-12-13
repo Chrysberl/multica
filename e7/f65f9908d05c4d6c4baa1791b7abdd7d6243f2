@@ -1,0 +1,85 @@
+packages/core/api/workflow-schemas.test.ts
+  s_19849290e9bdd6::t_505bb0323641f3 8,11-19
+  s_19849290e9bdd6::t_498e23b9150a29 20
+server/cmd/server/router.go
+  s_19849290e9bdd6::t_a56e3d65566383 2700-2701
+packages/core/types/comment.ts
+  s_19849290e9bdd6::t_9ad678041906f1 113
+packages/core/workflows/queries.ts
+  s_19849290e9bdd6::t_87946b029b9f56 46-55
+packages/core/api/client.ts
+  s_19849290e9bdd6::t_459f64458f74e4 702-704,6159-6173
+  s_19849290e9bdd6::t_bc98cb5500b8d0 6174
+packages/core/api/schemas.ts
+  s_19849290e9bdd6::t_9ad678041906f1 1772,1779
+packages/views/issues/components/comment-input.tsx
+  s_19849290e9bdd6::t_743a1e03d7b4e3 252
+specs/workflow-comment-guidance-p1/TECH.md
+  s_19849290e9bdd6::t_887dd4aee34b51 19-26
+packages/core/workflows/index.ts
+  s_19849290e9bdd6::t_459f64458f74e4 15
+  s_19849290e9bdd6::t_fee99d1dcd6899 38-39
+  s_19849290e9bdd6::t_87946b029b9f56 4
+packages/views/issues/components/reply-input.tsx
+  s_19849290e9bdd6::t_743a1e03d7b4e3 284
+server/internal/service/workflow_rework_request.go
+  s_19849290e9bdd6::t_0fa0e8fafdcfdc 149
+  s_19849290e9bdd6::t_a03cc435e59bf7 48-49,51,145-148,150-152,161,168-174,191-197,200-202,204-206,209-214,216-224,226-231,233-235,245-247,251-259,261-263,265-267,269-271,274-276,278-283,285-296,298-303,305-307,310-312,315-323
+  s_19849290e9bdd6::t_b352e33c9d4955 236-243
+  s_19849290e9bdd6::t_ba3f99257f40e7 65-68,71-78
+  s_19849290e9bdd6::t_8fa7ad04dbca46 1-47,50,52-64,69-70,79-144,153-160,162-167,175-190,198-199,203,207-208,215,225,232,244,248-250,260,264,268,272-273,277,284,297,304,308-309,313-314,324-330
+server/internal/handler/workflow_rework_request.go
+  s_19849290e9bdd6::t_a56e3d65566383 1-19,23-27,31,35,39,44-48,52,56-58,67,71,75,79,84-88,92-105,107,110-111
+  s_19849290e9bdd6::t_ba3f99257f40e7 20-22,28-30,32-34,36-38,40-43,49-51,53-55,59-66,68-70,72-74,76-78,80-83,89-91,106,108-109
+packages/core/workflows/mutations.ts
+  s_19849290e9bdd6::t_459f64458f74e4 7-25
+apps/docs/content/docs/squads.mdx
+  s_19849290e9bdd6::t_fee99d1dcd6899 548-551
+server/internal/handler/workflow_comment_preview.go
+  s_19849290e9bdd6::t_9ad678041906f1 24-25,107-109
+  s_19849290e9bdd6::t_642e018f35d725 21-23
+apps/docs/content/docs/squads.zh.mdx
+  s_19849290e9bdd6::t_fee99d1dcd6899 538-541
+packages/views/issues/components/workflow-rework-request.test.tsx
+  s_19849290e9bdd6::t_4c783cb1237bec 1-72
+server/internal/service/workflow_rework_request_test.go
+  s_19849290e9bdd6::t_5afc8aea99a664 1-87
+  s_19849290e9bdd6::t_9a4042c79b2124 88-90
+packages/views/issues/components/workflow-comment-guidance.test.tsx
+  s_19849290e9bdd6::t_a24db75cab0b00 22,72-75
+  s_19849290e9bdd6::t_f41bfce8db8aac 76
+packages/views/issues/components/workflow-comment-guidance.tsx
+  s_19849290e9bdd6::t_743a1e03d7b4e3 18,28,37,59-61,100-103
+packages/views/issues/components/workflow-rework-request.tsx
+  s_19849290e9bdd6::t_87946b029b9f56 1-9,11-67,69-113
+  s_19849290e9bdd6::t_fee99d1dcd6899 10
+  s_19849290e9bdd6::t_a03cc435e59bf7 68
+server/internal/handler/workflow_rework_request_test.go
+  s_19849290e9bdd6::t_505bb0323641f3 12,15,55-59,61,70,114-115,124-127,136-138,165
+  s_19849290e9bdd6::t_304ea9f34b6eb1 51
+  s_19849290e9bdd6::t_b7835a0b1116aa 28,33,42,48-50,156
+  s_19849290e9bdd6::t_ce2f66e6a1da7e 1-11,13-14,16-27,29-32,34-41,43-47,52-54,60,62-69,71-113,116-123,128-135,139-155,157-164,166-169,173
+  s_19849290e9bdd6::t_1e32827cbf3ff0 170-172
+specs/workflow-comment-guidance-p1/PRODUCT.md
+  s_19849290e9bdd6::t_887dd4aee34b51 12-15
+packages/core/api/workflow-schemas.ts
+  s_19849290e9bdd6::t_9ad678041906f1 371-401
+server/pkg/db/queries/supplement.sql
+  s_19849290e9bdd6::t_a56e3d65566383 227-228,232-240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e7f65f9908d05c4d6c4baa1791b7abdd7d6243f2",
+  "prompts": {},
+  "sessions": {
+    "s_19849290e9bdd6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c37c-624a-79c3-baba-dbeb77ea3fa0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

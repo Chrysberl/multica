@@ -1,0 +1,244 @@
+apps/desktop/src/renderer/src/App.auth-recovery.test.tsx
+  h_33a1bf155b9880 78-79
+apps/desktop/src/renderer/src/App.tsx
+  h_33a1bf155b9880 14,97,339
+apps/desktop/src/renderer/src/components/desktop-layout.tsx
+  h_33a1bf155b9880 5,140
+apps/desktop/src/renderer/src/components/issue-window.test.tsx
+  h_33a1bf155b9880 42
+apps/desktop/src/renderer/src/components/issue-window.tsx
+  h_33a1bf155b9880 14,70
+apps/docs/content/docs/agents.mdx
+  h_33a1bf155b9880 12
+apps/docs/content/docs/agents.zh.mdx
+  h_33a1bf155b9880 12
+apps/docs/content/docs/chat.mdx
+  h_33a1bf155b9880 20
+apps/docs/content/docs/chat.zh.mdx
+  h_33a1bf155b9880 20
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_33a1bf155b9880 186-187,356-357
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_33a1bf155b9880 191-192,355-356
+apps/docs/content/docs/issues.mdx
+  h_33a1bf155b9880 12-17,37,230,252-253
+apps/docs/content/docs/issues.zh.mdx
+  h_33a1bf155b9880 13-18,38,234,256-257
+apps/docs/content/docs/squads.mdx
+  h_33a1bf155b9880 658-700
+apps/docs/content/docs/squads.zh.mdx
+  h_33a1bf155b9880 628-664
+apps/docs/content/docs/workspaces.mdx
+  h_33a1bf155b9880 41,47,51-52,55-59,65,155-156
+apps/docs/content/docs/workspaces.zh.mdx
+  h_33a1bf155b9880 46,52,56-57,60-61,66-68,74,158-161
+apps/web/app/[workspaceSlug]/layout.test.tsx
+  h_33a1bf155b9880 89-90
+apps/web/app/[workspaceSlug]/layout.tsx
+  h_33a1bf155b9880 14,110
+docs/ui-design-contract.md
+  h_33a1bf155b9880 18,22-26,28,34,40,56,60,66-70,80,127-155
+docs/workflow-design-philosophy.md
+  h_33a1bf155b9880 33-34
+docs/workflow-skill-source-map.md
+  h_33a1bf155b9880 93-109
+packages/core/api/schemas.test.ts
+  h_33a1bf155b9880 1716-1733
+packages/core/api/schemas.ts
+  h_33a1bf155b9880 2972
+packages/core/issues/config/priority.ts
+  h_33a1bf155b9880 36-39
+packages/core/issues/config/status.ts
+  h_33a1bf155b9880 66-67
+packages/core/projects/config.ts
+  h_33a1bf155b9880 15-19,34-37
+packages/core/shortcuts/definitions.test.ts
+  h_33a1bf155b9880 160-167
+packages/core/shortcuts/definitions.ts
+  h_33a1bf155b9880 221,250,260
+packages/core/squads/clone.test.ts
+  h_33a1bf155b9880 82
+packages/core/types/squad.ts
+  h_33a1bf155b9880 15,57
+packages/ui/components/ui/empty-state-illustration.tsx
+  h_33a1bf155b9880 10,12,14-29
+packages/ui/components/ui/sidebar.tsx
+  h_33a1bf155b9880 29
+packages/ui/styles/tokens.css
+  h_33a1bf155b9880 4-13,149-156,266-267,352-354
+packages/views/agents/components/agent-list-toolbar.tsx
+  h_33a1bf155b9880 60,205,214,227,240,445,449,540,546,555,565,574,581,583
+packages/views/agents/components/agent-scope-tabs.tsx
+  h_33a1bf155b9880 48
+packages/views/agents/components/agents-page.test.tsx
+  h_33a1bf155b9880 396,415,418,473,514
+packages/views/agents/components/agents-page.tsx
+  h_33a1bf155b9880 87,308,391,1495
+packages/views/autopilots/components/autopilot-list-toolbar.tsx
+  h_33a1bf155b9880 49,191,199,206,366,370,459
+packages/views/autopilots/components/autopilots-page.tsx
+  h_33a1bf155b9880 814,822,831,835,861
+packages/views/chat/components/chat-fab.tsx
+  h_33a1bf155b9880 168
+packages/views/common/collapsible-search-field.test.tsx
+  h_33a1bf155b9880 19,27-36,47
+packages/views/common/collapsible-search-field.tsx
+  h_33a1bf155b9880 3-4,18-20,27-28,36,43-44,47-59
+packages/views/common/single-row-fit.test.tsx
+  h_33a1bf155b9880 1-75
+packages/views/common/single-row-fit.ts
+  h_33a1bf155b9880 31-33,41-46,51-52,58-63,67-74,78,81,86,89,99-102,104,107
+packages/views/dashboard/components/dashboard-page.tsx
+  h_33a1bf155b9880 473,479
+packages/views/editor/title-editor.css
+  h_33a1bf155b9880 11-12
+packages/views/editor/title-editor.placeholder.test.ts
+  h_33a1bf155b9880 1-32
+packages/views/inbox/components/inbox-list.tsx
+  h_33a1bf155b9880 207
+packages/views/issues/components/issues-header.refresh.test.tsx
+  h_33a1bf155b9880 1-56
+packages/views/issues/components/issues-header.tsx
+  h_33a1bf155b9880 112,1305,1307,1314-1317,1319-1329,1331-1355,1357-1380,1932,1943,2118,2122,2129,2151,2161,2215,2219,2231,2235,2452,2464,2466-2468,2479
+packages/views/issues/components/issues-page.tsx
+  h_33a1bf155b9880 62
+packages/views/issues/components/issues-scope-tabs.tsx
+  h_33a1bf155b9880 3,23,29,44,53,62-78,80-89
+packages/views/issues/components/priority-icon.tsx
+  h_33a1bf155b9880 8,45-46
+packages/views/issues/components/status-icon.test.tsx
+  h_33a1bf155b9880 12-39
+packages/views/issues/components/status-icon.tsx
+  h_33a1bf155b9880 107,109-116,183-189
+packages/views/issues/components/view-bar.test.tsx
+  h_33a1bf155b9880 1-97
+packages/views/issues/components/view-bar.tsx
+  h_33a1bf155b9880 3,76-77,147-148,152-153,158,162,164-166,172,197,210-211,304-307,309,313,404,408,410-412,415,420,462,464-465,467-468,488,491,493,499,502-503,525,564-566,569,578,611-617,642
+packages/views/issues/components/workspace-agent-working-chip.test.tsx
+  h_33a1bf155b9880 92,107,154,163,208,210,212,215,217,219,222,224,230,238
+packages/views/issues/components/workspace-agent-working-chip.tsx
+  h_33a1bf155b9880 35,45-46,49-50,54,57,59
+packages/views/layout/app-sidebar.test.tsx
+  h_33a1bf155b9880 460-475,498,501,505,507
+packages/views/layout/app-sidebar.tsx
+  h_33a1bf155b9880 2,4,6-7,111,172,241,247-252,406,558,569-572,649,655-656,670,672,676,680,703,797,809,823,844-848,894-895,898,902,922,930,988,1019,1021,1052-1055
+packages/views/layout/assets/antmultica-brand-dark.svg
+  h_33a1bf155b9880 1
+packages/views/layout/collection-page.tsx
+  h_33a1bf155b9880 17,86,88,118-119
+packages/views/layout/help-launcher.tsx
+  h_33a1bf155b9880 67,75-83
+packages/views/layout/index.ts
+  h_33a1bf155b9880 22-23
+packages/views/layout/loading-logo.tsx
+  h_33a1bf155b9880 1-13
+packages/views/layout/navigation-icons.test.tsx
+  h_33a1bf155b9880 24
+packages/views/layout/navigation-icons.tsx
+  h_33a1bf155b9880 402-438
+packages/views/layout/sidebar-resize.test.tsx
+  h_33a1bf155b9880 127,199,204-213
+packages/views/layout/toolbar-actions.tsx
+  h_33a1bf155b9880 1-44
+packages/views/layout/workspace-loader.tsx
+  h_33a1bf155b9880 3,25
+packages/views/locales/en/common.json
+  h_33a1bf155b9880 2
+packages/views/locales/en/squads.json
+  h_33a1bf155b9880 2-4
+packages/views/locales/zh-Hans/common.json
+  h_33a1bf155b9880 2
+packages/views/locales/zh-Hans/squads.json
+  h_33a1bf155b9880 2-4
+packages/views/market/market-page.render.test.tsx
+  h_33a1bf155b9880 227,229,331
+packages/views/market/market-page.tsx
+  h_33a1bf155b9880 37,452,455,470,481,493,507
+packages/views/my-issues/components/my-issues-header.tsx
+  h_33a1bf155b9880 19,86-89,96-99,102,115,122,125-145
+packages/views/my-issues/components/my-issues-page.tsx
+  h_33a1bf155b9880 46
+packages/views/my-issues/components/my-issues-scope-tabs.tsx
+  h_33a1bf155b9880 3,26,31,49,58,67
+packages/views/projects/components/project-list-toolbar.tsx
+  h_33a1bf155b9880 52,207,215,223,343,348,439,445,454,464,473,480,482
+packages/views/projects/components/projects-page.tsx
+  h_33a1bf155b9880 868
+packages/views/runtimes/components/default-runtime-settings.tsx
+  h_33a1bf155b9880 64-65
+packages/views/runtimes/components/runtime-alert.tsx
+  h_33a1bf155b9880 591
+packages/views/runtimes/components/runtime-alert.updates.test.tsx
+  h_33a1bf155b9880 262-264,295,312-324
+packages/views/runtimes/components/runtimes-page.tsx
+  h_33a1bf155b9880 516,520,752,754
+packages/views/runtimes/components/update-section.tsx
+  h_33a1bf155b9880 60,84,101-108,299,301,359-369,371-391
+packages/views/search/search-trigger.test.tsx
+  h_33a1bf155b9880 1-48
+packages/views/search/search-trigger.tsx
+  h_33a1bf155b9880 6-7,26-28
+packages/views/skills/components/skill-list-toolbar.tsx
+  h_33a1bf155b9880 69,232,241,248,465,469,560,566,575,585,594,601,603
+packages/views/skills/components/skill-scope-tabs.tsx
+  h_33a1bf155b9880 47
+packages/views/skills/components/skills-page.tsx
+  h_33a1bf155b9880 1196
+packages/views/squads/components/squad-detail-page.tsx
+  h_33a1bf155b9880 75,280
+packages/views/squads/components/squad-list-toolbar.tsx
+  h_33a1bf155b9880 51,147,154,161,264,268,358,364,373,383,392,399,401
+packages/views/squads/components/squad-profile-card.tsx
+  h_33a1bf155b9880 18,81
+packages/views/squads/components/squad-scope-tabs.tsx
+  h_33a1bf155b9880 47
+packages/views/squads/components/squads-page.test.tsx
+  h_33a1bf155b9880 335,339-351
+packages/views/squads/components/squads-page.tsx
+  h_33a1bf155b9880 82,178,317,763,779
+packages/views/squads/components/temporary-squad-badge.tsx
+  h_33a1bf155b9880 1-10
+scripts/workflow-planning-skill.py
+  h_33a1bf155b9880 1-70
+scripts/workflow-planning-skill.test.py
+  h_33a1bf155b9880 1-185
+server/cmd/multica/cmd_squad.go
+  h_33a1bf155b9880 162-166,171-173,643
+server/cmd/multica/cmd_squad_test.go
+  h_33a1bf155b9880 7,94-151
+server/internal/handler/squad.go
+  h_33a1bf155b9880 27,79-82,84,429,482-485,487
+server/internal/handler/squad_assign_trigger_test.go
+  h_33a1bf155b9880 75-79,140-144
+server/internal/handler/squad_temporary_test.go
+  h_33a1bf155b9880 1-110
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  h_33a1bf155b9880 108-116
+server/internal/service/external_squad_skill_test.go
+  h_33a1bf155b9880 1-36
+server/pkg/db/generated/squad.sql.go
+  h_33a1bf155b9880 92-93,104,115
+server/pkg/db/queries/squad.sql
+  h_33a1bf155b9880 2-3
+skills/multica-workflow-planning/SKILL.md
+  h_33a1bf155b9880 1-66
+skills/multica-workflow-planning/references/operations.md
+  h_33a1bf155b9880 1-101
+skills/multica-workflow-planning/references/workflow-authoring.md
+  h_33a1bf155b9880 1-71
+specs/dynamic-workflow-lightweight/PRODUCT.md
+  h_33a1bf155b9880 1-16
+specs/dynamic-workflow-lightweight/TECH.md
+  h_33a1bf155b9880 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "de2ff307f39a30ba692c7f6dc49c54f70aeeb18a",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

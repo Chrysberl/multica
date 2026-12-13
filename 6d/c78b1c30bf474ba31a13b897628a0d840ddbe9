@@ -1,0 +1,31 @@
+apps/docs/content/docs/agents.mdx
+  s_66c9d815a55e4c::t_c8324c99d8f5bf 233-234
+apps/docs/content/docs/agents.zh.mdx
+  s_66c9d815a55e4c::t_511dd1100ba466 238-239
+packages/views/locales/en/market.json
+  s_66c9d815a55e4c::t_66cc3e3c4cfdc9 380-381
+packages/views/locales/zh-Hans/market.json
+  s_66c9d815a55e4c::t_6e8cbca2b34bc2 380-381
+packages/views/market/market-page.render.test.tsx
+  s_66c9d815a55e4c::t_dc8f91f29ecb0e 190,194-197,277,290,294-295,310,312,330,347
+packages/views/market/personal-market-agent-dialog.render.test.tsx
+  s_66c9d815a55e4c::t_dc0899bc910f06 100-136
+packages/views/market/personal-market-agent-dialog.tsx
+  s_66c9d815a55e4c::t_5b3079c222a13c 44-50,304-341,841
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6dc78b1c30bf474ba31a13b897628a0d840ddbe9",
+  "prompts": {},
+  "sessions": {
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

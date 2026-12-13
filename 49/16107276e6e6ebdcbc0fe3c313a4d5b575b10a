@@ -1,0 +1,27 @@
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_2328bb477f0aa2::t_50de0d668b2946 136
+conf/docker/scripts/admin/bin/start.sh
+  s_2328bb477f0aa2::t_50de0d668b2946 216-217,229-230
+.aci/stable-deploy.yml
+  s_2328bb477f0aa2::t_50de0d668b2946 7,44
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_2328bb477f0aa2::t_50de0d668b2946 335
+scripts/dws-group-history-deploy-config.test.sh
+  s_2328bb477f0aa2::t_50de0d668b2946 90-91,94,96,101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4916107276e6e6ebdcbc0fe3c313a4d5b575b10a",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

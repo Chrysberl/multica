@@ -1,0 +1,35 @@
+server/internal/service/workflow_v2_leader.go
+  s_0e3fb1dad7cbda::t_cad90fa748b800 299
+server/internal/service/workflow_v2_leader_wake_test.go
+  s_0e3fb1dad7cbda::t_9ccf0a927e4df6 28
+server/internal/service/workflow_v2_leader_control_scope_test.go
+  s_0e3fb1dad7cbda::t_bb7963b761f4c2 1-7,10-47,51-53,59-60,64-84
+  s_0e3fb1dad7cbda::t_4ec41b20951aa7 62
+  s_0e3fb1dad7cbda::t_0ca93cbed2e94a 9
+  s_0e3fb1dad7cbda::t_264c5e6b2ad244 8,48-50,54-58,61,63
+server/internal/handler/workflow_v2.go
+  s_0e3fb1dad7cbda::t_cad90fa748b800 826-827
+server/internal/service/workflow_v2_agent_retry_budget_test.go
+  s_0e3fb1dad7cbda::t_147ce728be7f93 87-91,106-109,111,117,171,179,201,210
+server/internal/service/workflow_v2_control.go
+  s_0e3fb1dad7cbda::t_ac952a2f0d31f0 606
+  s_0e3fb1dad7cbda::t_267a60a7bca688 23-27
+  s_0e3fb1dad7cbda::t_63eda7a35c9286 582-584,588-605,607-616
+  s_0e3fb1dad7cbda::t_82b94a71dcc2d4 617-618
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a249c76368a7159060df49d588f1b170213168a7",
+  "prompts": {},
+  "sessions": {
+    "s_0e3fb1dad7cbda": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a22b8e-5b96-77e4-acc0-814f3acf4e3a",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

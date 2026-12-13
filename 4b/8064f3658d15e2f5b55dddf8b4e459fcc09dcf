@@ -1,0 +1,35 @@
+packages/core/workspace/hooks.ts
+  s_f0887fb3b9942c::t_9f0e61a6c26aa8 89
+apps/docs/content/docs/issues.zh.mdx
+  s_f0887fb3b9942c::t_9f0e61a6c26aa8 165-166
+packages/core/workspace/hooks.test.tsx
+  s_f0887fb3b9942c::t_9f0e61a6c26aa8 162
+packages/views/inbox/components/inbox-filter-menu.tsx
+  s_f0887fb3b9942c::t_9f0e61a6c26aa8 40,302
+packages/views/common/actor-avatar.tsx
+  s_f0887fb3b9942c::t_9f0e61a6c26aa8 24,125
+docs/ui-design-contract.md
+  s_f0887fb3b9942c::t_9f0e61a6c26aa8 65
+packages/ui/components/common/actor-avatar.tsx
+  s_f0887fb3b9942c::t_9f0e61a6c26aa8 3,20,32,83
+apps/docs/content/docs/issues.mdx
+  s_f0887fb3b9942c::t_9f0e61a6c26aa8 210-211
+packages/views/common/actor-avatar-profile-link.test.tsx
+  s_f0887fb3b9942c::t_9f0e61a6c26aa8 128-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4b8064f3658d15e2f5b55dddf8b4e459fcc09dcf",
+  "prompts": {},
+  "sessions": {
+    "s_f0887fb3b9942c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5e-e47d-74f2-aff5-e936521eb479",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

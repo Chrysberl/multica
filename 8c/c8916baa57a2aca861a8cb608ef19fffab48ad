@@ -1,0 +1,39 @@
+docs/memory/1.0.0-agent-context.md
+  s_c5c7b679d34842::t_368353c7c9c563 11,59
+docs/memory/next-generation/migrations.md
+  s_c5c7b679d34842::t_aaba86e2105b68 5,8,19-28,42-46
+docs/memory/next-generation/skill-source-map.md
+  s_c5c7b679d34842::t_7f504d4c1377df 25
+packages/core/api/client.ts
+  s_c5c7b679d34842::t_7a7320811ca613 369
+server/cmd/migrate/main.go
+  s_c5c7b679d34842::t_8f63986d8e9e6d 176,1055-1062,1100-1101,1268-1269,1274,1279,1324
+server/cmd/migrate/memory_migration_test.go
+  s_c5c7b679d34842::t_1c756caa9d0200 8-9
+server/cmd/server/router.go
+  s_c5c7b679d34842::t_ce67eb90ea2654 297
+server/internal/migrations/migrations.go
+  s_c5c7b679d34842::t_4f32c16abbeef7 34
+server/internal/migrations/migrations_test.go
+  s_c5c7b679d34842::t_3c31257a4b1713 9,14-18,20-22,28-29
+server/migrations/ant_20261101_001_episodic_memory_core.up.sql
+  s_c5c7b679d34842::t_f32e8bf0ea7fcc 175,177,179,181,183,185,187,189,191,193,195,197,199,201,203,205,207,209,211,213,215,217,219,221,223,225,229
+server/migrations/ant_20261101_002_next_generation_memory_delivery.up.sql
+  s_c5c7b679d34842::t_79467df62421d9 32,34,36,38,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "8cc8916baa57a2aca861a8cb608ef19fffab48ad",
+  "prompts": {},
+  "sessions": {
+    "s_c5c7b679d34842": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21144-85be-7561-811a-23c28fdb4e97",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

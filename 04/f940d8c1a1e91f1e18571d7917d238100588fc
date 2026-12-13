@@ -1,0 +1,47 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_08d456b7db4f24::t_7bd659432af67c 187-189
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_08d456b7db4f24::t_aab95b07aea0a9 216-217
+packages/core/ant-dingtalk/client.test.ts
+  s_08d456b7db4f24::t_e85227ba8ae988 76-86
+packages/core/ant-dingtalk/schemas.ts
+  s_08d456b7db4f24::t_498dfc95a58c1a 117
+packages/core/api/schema.test.ts
+  s_08d456b7db4f24::t_a38f094bc69519 29-35
+packages/core/api/schemas.ts
+  s_08d456b7db4f24::t_dec977b36a1fd1 4270
+packages/views/ant-dingtalk/notification-group-picker.tsx
+  s_08d456b7db4f24::t_e0aef5b7737213 26,30,42,44
+packages/views/issues/components/dingtalk-notification-picker.test.tsx
+  s_08d456b7db4f24::t_f731010b662027 78,90,111,121-122,125,133,140,144-165
+packages/views/issues/components/dingtalk-notification-picker.tsx
+  s_08d456b7db4f24::t_576453bbedd552 63-64,69
+server/internal/handler/dingtalk_issue_notification.go
+  s_08d456b7db4f24::t_869f6b2305a87e 103-104,109
+server/internal/handler/dingtalk_notification_channel.go
+  s_08d456b7db4f24::t_34571ef1c4f389 101-109,135
+server/internal/handler/dingtalk_notification_channel_test.go
+  s_08d456b7db4f24::t_e4274060a21e14 449-518
+server/internal/handler/dingtalk_project_notification.go
+  s_08d456b7db4f24::t_f53aea0b28b3c2 164-165,167
+server/pkg/db/generated/dingtalk_notification_channel.sql.go
+  s_08d456b7db4f24::t_2f4aba4569916b 686-692,695-699,702,708,710,712-739
+server/pkg/db/queries/dingtalk_notification_channel.sql
+  s_08d456b7db4f24::t_da81ededa74b7c 5-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "04f940d8c1a1e91f1e18571d7917d238100588fc",
+  "prompts": {},
+  "sessions": {
+    "s_08d456b7db4f24": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c371-3e65-7ac1-987e-61864bd38ac5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_f13bddb0f657f4::t_01856d5adde667 291
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_f13bddb0f657f4::t_bb945aafaa05f9 137
+conf/docker/scripts/admin/bin/resolve-dws-group-history-token.sh
+  s_f13bddb0f657f4::t_a01788ab35d3de 4-6,10
+conf/docker/scripts/admin/bin/start.sh
+  s_f13bddb0f657f4::t_932ccd607f3413 96,186-187
+scripts/dws-group-history-deploy-config.test.sh
+  s_f13bddb0f657f4::t_f2a93d00da840a 8-9,13,25-37,48-71,74-80
+tools/mist-db-url/main.go
+  s_f13bddb0f657f4::t_b35383c1f86491 29
+tools/mist-db-url/main_test.go
+  s_f13bddb0f657f4::t_48deee70a17d88 24,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "c7059b871bd92375ffbf0dd23101bfd68f668d06",
+  "prompts": {},
+  "sessions": {
+    "s_f13bddb0f657f4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0bdbf-0bed-72e0-a681-3f4179c60da0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

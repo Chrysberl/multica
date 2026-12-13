@@ -1,0 +1,96 @@
+apps/desktop/src/renderer/src/components/desktop-layout.test.tsx
+  h_33a1bf155b9880 71
+apps/desktop/src/renderer/src/components/desktop-layout.tsx
+  h_33a1bf155b9880 21,337
+apps/desktop/src/renderer/src/components/desktop-layout.workspace-gate.test.tsx
+  h_33a1bf155b9880 84,169,186
+apps/docs/content/docs/autopilots.mdx
+  h_33a1bf155b9880 252
+apps/docs/content/docs/autopilots.zh.mdx
+  h_33a1bf155b9880 266
+apps/web/package.json
+  h_33a1bf155b9880 34,36
+conf/docker/Dockerfile.base-web
+  h_33a1bf155b9880 18-19,22-29,36-37
+packages/views/layout/dashboard-layout.tsx
+  h_33a1bf155b9880 6,82
+packages/views/layout/index.ts
+  h_33a1bf155b9880 2
+pnpm-lock.yaml
+  h_33a1bf155b9880 457,478,527,799,829,841,844,850,861,867,908,923,1063,1078,1255,1315,1324,1333,1336,1342,1345,1360,13961,15122-15123,16918,16932,17444,17449,17460,17462,17464,17467,17472,17477,17494,17498,17500,17509,17511,17513,17517,17525,17534,17538,17544,17546,17548,17550,17552,17563,17565,17567,17571,17573,17575,17596,17604,17608,17655-17676,18383,18386,18390,18393,21212,21240,21276,21284,21291,21309,21340,21374,23680,23689,25891,25895-25896
+server/internal/daemon/daemon.go
+  h_33a1bf155b9880 20,9465-9468,9720,12221,12233-12235
+server/internal/daemon/daemon_test.go
+  h_33a1bf155b9880 543-565,570,600,622,658
+server/internal/handler/comment.go
+  h_33a1bf155b9880 2140-2149
+server/internal/handler/workflow_steer_test.go
+  h_33a1bf155b9880 51-61
+server/internal/handler/workflow_v2.go
+  h_33a1bf155b9880 548-552,573-586,589,617
+server/internal/handler/workflow_v2_handler_test.go
+  h_33a1bf155b9880 644-645,649,653,704-744
+server/internal/service/autopilot.go
+  h_33a1bf155b9880 856,875,906-909
+server/internal/service/autopilot_run_principal_test.go
+  h_33a1bf155b9880 10,48-52
+server/internal/service/autopilot_runtime_grant_contention_test.go
+  h_33a1bf155b9880 155,163,191-195
+server/internal/service/autopilot_title_template_test.go
+  h_33a1bf155b9880 138-139,155-156
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 3
+server/internal/service/builtin_skills_test.go
+  h_33a1bf155b9880 358
+server/internal/service/private_project_background_runs_test.go
+  h_33a1bf155b9880 6,36-40,77-118
+server/internal/service/retry_runtime_test.go
+  h_33a1bf155b9880 5,9-10,19,33,37-42,46-47
+server/internal/service/task.go
+  h_33a1bf155b9880 2079-2081
+server/internal/service/task_project_access.go
+  h_33a1bf155b9880 29-36,56-59,65,86
+server/internal/service/task_workflow_v2.go
+  h_33a1bf155b9880 329-331
+server/internal/service/workflow_delegated_recovery.go
+  h_33a1bf155b9880 131-137
+server/internal/service/workflow_v2_api.go
+  h_33a1bf155b9880 480,490,499
+server/internal/service/workflow_v2_confirmation.go
+  h_33a1bf155b9880 443-445
+server/migrations/ant_20261204_001_workflow_steering_intent.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261204_001_workflow_steering_intent.up.sql
+  h_33a1bf155b9880 1
+server/pkg/agent/warm_pool_test.go
+  h_33a1bf155b9880 202-207,268-269
+server/pkg/db/generated/agent.sql.go
+  h_33a1bf155b9880 3132-3134,3155,7693,7835
+server/pkg/db/generated/autopilot_antcode.sql.go
+  h_33a1bf155b9880 15,65
+server/pkg/db/generated/comment.sql.go
+  h_33a1bf155b9880 20,54,94,145,241-242,244,246,252-264,268-291,324,350,370,415,434,480,541,571,577,612,618,664,670,716,722,770,776,825,831,881,896,936,942,982,988,1027,1084,1150,1164,1172,1311,1324,1334,1350-1372,1417,1430,1484,1497-1498,1561,1574,1626,1655,1682,1732,1894,2045,2655,2707,2723,2769,2783,2821,2837,2876,2912,2942,2965
+server/pkg/db/generated/models.go
+  h_33a1bf155b9880 1225-1247
+server/pkg/db/generated/supplement.sql.go
+  h_33a1bf155b9880 338,352,393,438
+server/pkg/db/generated/workflow_run.sql.go
+  h_33a1bf155b9880 856-906,1964-1977,1981-1986,1995
+server/pkg/db/queries/agent.sql
+  h_33a1bf155b9880 1075,1096-1098
+server/pkg/db/queries/comment.sql
+  h_33a1bf155b9880 539-540,669
+server/pkg/db/queries/workflow_run.sql
+  h_33a1bf155b9880 68-78,134-143,145-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9d6d2b01e293dda984f6550e8ede138dc655e443",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

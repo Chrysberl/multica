@@ -1,0 +1,51 @@
+server/internal/daemon/execenv/codex_marketplaces.go
+  s_94b9210aadc21b::t_00d802f611cd06 1-288
+server/internal/daemon/daemon.go
+  s_94b9210aadc21b::t_00d802f611cd06 7578
+server/internal/daemon/execenv/isolation.go
+  s_94b9210aadc21b::t_00d802f611cd06 290-295
+server/internal/daemon/execenv/antcodex_home_test.go
+  s_94b9210aadc21b::t_00d802f611cd06 81
+server/internal/daemon/execenv/hermes_home_test.go
+  s_94b9210aadc21b::t_00d802f611cd06 804,811
+server/internal/daemon/runtime_skill_policy_test.go
+  s_94b9210aadc21b::t_00d802f611cd06 257,260,323,326
+server/internal/daemon/execenv/execenv_test.go
+  s_94b9210aadc21b::t_00d802f611cd06 1034,1104,2844-2845,4377,4435,4473,4518,4576,4600,4653,4703,4722,4758,4817,5094,5150,5212,7030
+server/internal/daemon/execenv/codex_marketplaces_test.go
+  s_94b9210aadc21b::t_00d802f611cd06 1-302
+server/internal/daemon/execenv/reasonix_permissions_test.go
+  s_94b9210aadc21b::t_00d802f611cd06 105
+apps/docs/content/docs/providers.mdx
+  s_94b9210aadc21b::t_00d802f611cd06 149-156
+server/internal/daemon/execenv/context_marker_test.go
+  s_94b9210aadc21b::t_00d802f611cd06 160
+server/internal/daemon/execenv/codex_real_home_test.go
+  s_94b9210aadc21b::t_00d802f611cd06 161
+server/internal/daemon/execenv/claude_alignment_test.go
+  s_94b9210aadc21b::t_00d802f611cd06 44,56,60
+server/internal/daemon/execenv/codex_home.go
+  s_94b9210aadc21b::t_00d802f611cd06 6,91-93,211-223,290-292,325-329
+apps/docs/content/docs/providers.zh.mdx
+  s_94b9210aadc21b::t_00d802f611cd06 148-155
+server/internal/daemon/execenv/execenv.go
+  s_94b9210aadc21b::t_00d802f611cd06 872-887,889,925,930-931,934-935,1001-1002,1011-1012,1015-1016,1023-1024,1028-1029,1039-1045,1049-1050,1058-1059,1079-1080,1100-1101,1127,1154,1161
+server/internal/daemon/execenv/runtime_skill_policy_test.go
+  s_94b9210aadc21b::t_00d802f611cd06 120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d2f71b3513a3c259276691cc3be01c09f6608a31",
+  "prompts": {},
+  "sessions": {
+    "s_94b9210aadc21b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed78-b0b7-7661-874d-0c167adca8ab",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

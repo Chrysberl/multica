@@ -1,0 +1,19 @@
+.antcode-comment-probe.txt
+  s_f0887fb3b9942c::t_91818792eeba97 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a339b7eef5b77c128a8d0c3bd9a52b857ca29598",
+  "prompts": {},
+  "sessions": {
+    "s_f0887fb3b9942c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5e-e47d-74f2-aff5-e936521eb479",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

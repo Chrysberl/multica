@@ -1,0 +1,19 @@
+server/internal/handler/handler.go
+  s_396f32db0cd442::t_2d8225e5626085 23,28,218,220,373,376-379,439-443,591-595,714,1059-1065,1230-1236,1245-1256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6ca9ff9ddc8f5d0caddc4e66d5ca3778b48b9032",
+  "prompts": {},
+  "sessions": {
+    "s_396f32db0cd442": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a56-2669-7573-abb2-b07f496ec7b2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

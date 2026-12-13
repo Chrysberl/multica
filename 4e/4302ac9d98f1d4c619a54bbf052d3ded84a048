@@ -1,0 +1,22 @@
+server/cmd/multica/cmd_issue_comment_outcomes_test.go
+  s_79313fc9a54b97::t_f8ca6db2aeaa71 3-6,50-102
+server/cmd/multica/cmd_issue.go
+  s_79313fc9a54b97::t_ad41bbb3cb2d0e 2902-2903,2921,2925,2943-2970,2972,2974,2979-2984,2986,2988-2995,2997
+  s_79313fc9a54b97::t_652fc863d09b1a 2867
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4e4302ac9d98f1d4c619a54bbf052d3ded84a048",
+  "prompts": {},
+  "sessions": {
+    "s_79313fc9a54b97": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1f197-2431-77de-b6ef-7a5a284b963e",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

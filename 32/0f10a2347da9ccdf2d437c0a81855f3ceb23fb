@@ -1,0 +1,31 @@
+server/internal/handler/dima_directory.go
+  s_20dbe81cfb171b::t_aa3c5a0fb5eff1 297-298
+apps/docs/content/docs/autopilots.zh.mdx
+  s_20dbe81cfb171b::t_f2143e4675e9f6 279-280
+packages/views/autopilots/components/dima-trigger-activity.test.tsx
+  s_20dbe81cfb171b::t_daa046a68db11c 63,107-116
+  s_20dbe81cfb171b::t_92354fbb69e259 117
+apps/docs/content/docs/autopilots.mdx
+  s_20dbe81cfb171b::t_f2143e4675e9f6 266-267
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  s_20dbe81cfb171b::t_f2143e4675e9f6 52-53
+server/internal/handler/dima_tags_test.go
+  s_20dbe81cfb171b::t_e706341fed5299 55-76,78-83
+  s_20dbe81cfb171b::t_92ec95909ffb30 77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "320f10a2347da9ccdf2d437c0a81855f3ceb23fb",
+  "prompts": {},
+  "sessions": {
+    "s_20dbe81cfb171b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c23-4b1d-7e51-8cd6-f68ddbf7c12d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

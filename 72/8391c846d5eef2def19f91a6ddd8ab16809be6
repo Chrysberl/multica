@@ -1,0 +1,32 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 33,76-77
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 28,70-71
+packages/views/runtime-pools/pool-capacity.tsx
+  h_33a1bf155b9880 3,20,24-25,28,33-34
+packages/views/runtime-pools/pool-credentials.test.tsx
+  h_33a1bf155b9880 24,29,33,36,99,104-117
+packages/views/runtime-pools/pool-credentials.tsx
+  h_33a1bf155b9880 26-27,29-32,46,48,55,57,62-63,66,73-74,77,79
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 198-216
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_33a1bf155b9880 3-4,32-39,43-47,50,54-56,82-83,93,95,97,102-103,110-112,116,120,154-163,167-169,172-173
+packages/views/runtime-pools/pool-settings.tsx
+  h_33a1bf155b9880 56,100-101
+packages/views/runtimes/components/runtimes-page.pools.test.tsx
+  h_33a1bf155b9880 40
+packages/views/runtimes/components/runtimes-page.tsx
+  h_33a1bf155b9880 520,537
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "728391c846d5eef2def19f91a6ddd8ab16809be6",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

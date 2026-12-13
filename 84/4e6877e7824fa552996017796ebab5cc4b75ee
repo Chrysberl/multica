@@ -1,0 +1,25 @@
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_a9abc5d19518ad::t_7cf3762280fa28 25
+  s_a9abc5d19518ad::t_8db5bfd6a40364 3
+server/internal/service/builtin_skills/multica-antinternal/references/issues.md
+  s_a9abc5d19518ad::t_7cf3762280fa28 1,6-32
+  s_a9abc5d19518ad::t_ce99525155c42c 33
+server/internal/service/builtin_skills/multica-antinternal/references/issues-source-map.md
+  s_a9abc5d19518ad::t_7cf3762280fa28 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "844e6877e7824fa552996017796ebab5cc4b75ee",
+  "prompts": {},
+  "sessions": {
+    "s_a9abc5d19518ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a075-baf0-7b41-af57-b804c37f9f14",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

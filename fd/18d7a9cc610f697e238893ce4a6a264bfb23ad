@@ -1,0 +1,302 @@
+packages/core/issues/comment-target.ts
+  s_d380c7b2242ded::t_810fbe76382972 1,24,41,54,66-72
+  s_d380c7b2242ded::t_81a337f90a0904 28,31-34,36
+  s_d380c7b2242ded::t_8191d8087648f5 2-23,25-27,29-30,35,37
+  s_d380c7b2242ded::t_e242fda0959a31 38-40,42-53,55-65,73-74
+packages/views/issues/hooks/use-comment-trigger-preview.ts
+  s_d380c7b2242ded::t_e50b4d827414af 145,149,165
+packages/views/navigation/context.tsx
+  s_d380c7b2242ded::t_26659ff113b287 49
+server/cmd/server/notification_listeners.go
+  s_d860ac0b32959b::t_dde7da5c5856e4 35-67,988
+packages/core/realtime/use-realtime-sync.ts
+  s_d380c7b2242ded::t_e242fda0959a31 1169,1195,1210,1212,1228-1231,1236-1239
+  s_d380c7b2242ded::t_1809e9efb329e8 649
+  s_d380c7b2242ded::t_8a041608e2b45d 3
+  s_d380c7b2242ded::t_549280c1b6103a 4
+docs/workflow-design-philosophy.md
+  s_d380c7b2242ded::t_e99af2d5bfcb02 328-332
+packages/views/issues/actions/use-issue-actions.ts
+  s_d380c7b2242ded::t_8191d8087648f5 3,46,186,192
+packages/views/issues/components/use-issue-activity-navigation.test.tsx
+  s_d380c7b2242ded::t_c9a5893f035419 1-36
+  s_d380c7b2242ded::t_428895483a27c8 37-53
+apps/desktop/src/renderer/src/platform/issue-window-navigation.test.tsx
+  s_d380c7b2242ded::t_060721e517cb2c 153-161
+packages/views/navigation/types.ts
+  s_d380c7b2242ded::t_26659ff113b287 3
+docs/workflow-skill-source-map.md
+  s_d380c7b2242ded::t_dbe56d2bd57383 11
+packages/views/inbox/components/inbox-page.tsx
+  s_d380c7b2242ded::t_e5a416f0fc3630 708
+  s_d380c7b2242ded::t_a08693312557ba 974
+  s_d380c7b2242ded::t_05c0cf1729b975 197
+  s_d380c7b2242ded::t_fb8dbc1588d2c9 117-118,193
+  s_d380c7b2242ded::t_0db6080a31405a 271,281-287
+  s_d380c7b2242ded::t_5b90cfc9b75c84 713
+  s_d380c7b2242ded::t_bbb70b26add141 3-4,184-192,194-196,198-200,359-363,712,714-716,718,967-973
+  s_d380c7b2242ded::t_e53e88ccf4bfd3 222,226,233,364,717
+packages/views/issues/components/use-issue-activity-navigation.ts
+  s_d380c7b2242ded::t_63b1f29ccb1983 1,11,18-20,36-37,40
+  s_d380c7b2242ded::t_d0c5dadac67fb6 2-10,12-17,21-30,41
+  s_d380c7b2242ded::t_9f719730a5879c 31-35,38-39
+packages/views/issues/hooks/use-comment-trigger-preview.test.ts
+  s_d380c7b2242ded::t_02e0d011864c2b 287-299,310
+packages/core/issues/comment-target.test.ts
+  s_d380c7b2242ded::t_ca722708565291 6,33-57
+  s_d380c7b2242ded::t_dc1a2bf9baeb09 8
+  s_d380c7b2242ded::t_4833cbd12daabc 31
+  s_d380c7b2242ded::t_52f1719fb21392 3-4,11-12
+  s_d380c7b2242ded::t_ae1d2d83990a07 1-2,5,7,9-10,13-30,32,58
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_d380c7b2242ded::t_fb8dbc1588d2c9 672
+  s_d860ac0b32959b::t_8093a0ea03680c 628,644
+  s_d380c7b2242ded::t_7b5f9b47218bb5 629-630,669,673,704
+packages/core/issues/activity-target.test.ts
+  s_d380c7b2242ded::t_5afba7365e1664 2,7-11
+  s_d380c7b2242ded::t_c9a5893f035419 1,3-6,12-45
+apps/docs/content/docs/issues.mdx
+  s_d380c7b2242ded::t_e5925c67ff89fd 178,194
+  s_d380c7b2242ded::t_43aebc959e1f81 179
+  s_d380c7b2242ded::t_12f136393a89d1 195
+packages/views/issues/components/issue-detail-route.test.tsx
+  s_d380c7b2242ded::t_5b90cfc9b75c84 241,246,277,283
+  s_d380c7b2242ded::t_fb8dbc1588d2c9 245,282
+  s_d380c7b2242ded::t_998ecca5e86656 157-158,161,164,166
+apps/docs/content/docs/squads.zh.mdx
+  s_d380c7b2242ded::t_43aebc959e1f81 311,329-331
+  s_d380c7b2242ded::t_566ce0f3868a32 309
+  s_d380c7b2242ded::t_9219764703a5b7 332
+apps/desktop/src/renderer/src/platform/issue-window-navigation.tsx
+  s_d380c7b2242ded::t_9f719730a5879c 98,119
+packages/core/api/client.test.ts
+  s_d380c7b2242ded::t_63b1f29ccb1983 4546-4552,4554-4560
+  s_d380c7b2242ded::t_dc1a2bf9baeb09 4553
+packages/core/inbox/queries.test.ts
+  s_d380c7b2242ded::t_13e8643b3059e1 253-260
+  s_d860ac0b32959b::t_59c665e7aecbb2 41-45,63-64
+server/internal/handler/comment_content_sanitize_test.go
+  s_d380c7b2242ded::t_8ed139fd01e0ab 54,87-88
+apps/docs/content/docs/issues.zh.mdx
+  s_d380c7b2242ded::t_43aebc959e1f81 182
+  s_d380c7b2242ded::t_e5925c67ff89fd 181,197
+  s_d380c7b2242ded::t_5bea0d21ab05d5 198
+packages/views/issues/components/issue-detail.tsx
+  s_d380c7b2242ded::t_63b1f29ccb1983 1845,1994,3217,3339,3381-3384,3386-3387,3392-3393,3418,5495
+  s_d380c7b2242ded::t_9a4ce137c68f23 4616
+  s_d860ac0b32959b::t_811f1176d88971 3833-3834
+  s_d380c7b2242ded::t_d0c5dadac67fb6 6-7,1571-1572,1826-1827,1846-1847,2050-2053,2076-2077,2080,2082-2083,2085-2086,2382-2385,2493,2902,2923-2925,2983,3236,3238,3340,3415-3417,4628,4630,4647,4673,5501-5502,5509
+  s_d860ac0b32959b::t_6d7e9e94206e8a 4961-4963
+  s_d380c7b2242ded::t_a5bae83fe95070 2043-2045,2106-2115,2118,2900-2901,2939,2946,2966,2974,2982,3007-3008,3014-3015,3603-3611
+  s_d380c7b2242ded::t_da5c85bddebd25 2455-2459
+  s_d380c7b2242ded::t_c8cc7f570662b3 3343-3346
+  s_d380c7b2242ded::t_6ddb473c27a19a 4955
+  s_d380c7b2242ded::t_b040bb1b22be02 2784-2785
+  s_d380c7b2242ded::t_7dbe7fa1f32b0e 3194-3196,4619,5702-5703
+  s_d380c7b2242ded::t_2d8aa58d3b6f02 4,2487-2490,2494-2499,3201,3203,3348-3349,3352,3369-3372,3419
+  s_d380c7b2242ded::t_7b5f9b47218bb5 2189
+  s_d860ac0b32959b::t_f71122ccfe1027 3230,3235,3248-3249,3365-3366,3414
+  s_d860ac0b32959b::t_1048aba41856c1 4954
+  s_d380c7b2242ded::t_dc1a2bf9baeb09 1841,2078,3205-3206,4994
+  s_d380c7b2242ded::t_8191d8087648f5 3,2194,2363,2374-2377,3192-3193,3197-3200,3202,3665-3668
+  s_d380c7b2242ded::t_95a72cc5195d61 5,195,2079,2081,2084,2373,2451,2471-2472,2476,2484
+  s_d380c7b2242ded::t_5b90cfc9b75c84 1568-1570,1825,1844,2187,2395
+  s_d380c7b2242ded::t_7e148308820df3 3204
+packages/views/issues/components/comment-input.tsx
+  s_d380c7b2242ded::t_e50b4d827414af 105-113
+  s_d380c7b2242ded::t_5b90cfc9b75c84 283
+packages/core/realtime/use-realtime-sync-comment.test.tsx
+  s_d380c7b2242ded::t_c8085ca4cb2a3a 9-10,92-103
+  s_d380c7b2242ded::t_e5b171885429a0 104-105
+packages/core/issues/index.ts
+  s_d380c7b2242ded::t_26659ff113b287 23-24
+server/cmd/server/notification_listeners_test.go
+  s_d380c7b2242ded::t_115ca605648a65 5-6,1504-1551
+  s_d380c7b2242ded::t_ba990f444bb01a 1552-1553
+packages/views/issues/components/issue-detail-route.tsx
+  s_d380c7b2242ded::t_bbb70b26add141 3,53,88,123-124
+  s_d380c7b2242ded::t_fce08498ffde9a 4,68,71-72
+  s_d380c7b2242ded::t_5b90cfc9b75c84 128
+apps/desktop/src/renderer/src/platform/navigation.tsx
+  s_d380c7b2242ded::t_26659ff113b287 203
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  s_d380c7b2242ded::t_dbe56d2bd57383 50-57
+e2e/issue-activity-routing.spec.ts
+  s_d380c7b2242ded::t_db9ae4fd2b969f 292-294,296-297
+  s_d380c7b2242ded::t_9a4ce137c68f23 10,133-138,140-141,145-160,484-500,504
+  s_d380c7b2242ded::t_b3f41b44ab3577 139,161-173,206-207
+  s_d380c7b2242ded::t_c87e4075a1518d 142-144
+  s_d380c7b2242ded::t_501a309c712090 33-45,208-216,254,298-330
+  s_d380c7b2242ded::t_f6e10d8e543ca1 411
+  s_d380c7b2242ded::t_e5925c67ff89fd 443-455
+  s_d380c7b2242ded::t_d739894e55a6b7 535-545
+  s_d380c7b2242ded::t_e7795e316c6228 559-561,563,565
+  s_d380c7b2242ded::t_52f1719fb21392 53,99
+  s_d380c7b2242ded::t_ebece9198bdb3f 182
+  s_d380c7b2242ded::t_dc1a2bf9baeb09 58
+  s_d380c7b2242ded::t_fc1c647a03a374 263,581-584,607-609,611-616
+  s_d380c7b2242ded::t_adaccda619a0da 124-130,291,531
+  s_d380c7b2242ded::t_94ec60e4dae437 250,364-394,546-558,562,564,566-573
+  s_d380c7b2242ded::t_aca9a3d50b58a3 467
+  s_d380c7b2242ded::t_e50b4d827414af 501-503,506
+  s_d380c7b2242ded::t_e93a79397052dd 587-603
+  s_d380c7b2242ded::t_871951ab2819e1 266-270
+  s_d380c7b2242ded::t_fdde80c7fc62ad 222,477-482,505,507-510
+  s_d380c7b2242ded::t_1bf4ab6bc98841 178-180,191
+  s_d380c7b2242ded::t_4f063e4085267b 174-177,181,183-184,187,189-190,192-205,221,231,252,272-290,295,331-363
+  s_d380c7b2242ded::t_dcf2d1a7be2431 8,67-70,185-186,188
+  s_d380c7b2242ded::t_4693653e324104 77-78,112,240-241,244,255,395-409,412-442,456-464,511-527,577-580,585-586,604-606,610
+  s_d380c7b2242ded::t_5b43307ac94651 465-466,468-476,483,528-530,532-534
+  s_d380c7b2242ded::t_3df67a3ccf9237 1-7,9,11-32,46-52,54-57,59-66,71-76,79-98,100-111,113-123,131-132,217-220,223-230,232-239,242-243,245-249,251,253,256-262,264-265,271,410,574-576,617-618
+packages/views/issues/components/use-comment-scroll-spy.test.tsx
+  s_d860ac0b32959b::t_3d289959046eb0 91,102-106,130-146,148-153
+  s_d380c7b2242ded::t_a08693312557ba 317
+  s_d380c7b2242ded::t_ca722708565291 83-84,116-117,154,172,191,219-220,241,302-316,318-331
+  s_d380c7b2242ded::t_30b91d1866708d 147,155,202,272,296
+packages/views/issues/components/use-comment-scroll-spy.ts
+  s_d380c7b2242ded::t_a5bae83fe95070 67,139
+  s_d860ac0b32959b::t_bbfd6d273fb0f9 87-90
+  s_d380c7b2242ded::t_b040bb1b22be02 19,56-57,61-62,64-65,70-76,145-148,150,152-154,157
+  s_d380c7b2242ded::t_95a72cc5195d61 69
+  s_d380c7b2242ded::t_0986278e9a5dc2 12-13,35-36
+packages/views/issues/components/coordination-messages.tsx
+  s_d380c7b2242ded::t_95a72cc5195d61 1-6,8-22,27-30
+  s_d380c7b2242ded::t_7dbe7fa1f32b0e 7,23-26
+packages/views/issues/components/issue-detail.test.tsx
+  s_d860ac0b32959b::t_842af368007d78 1615,1635-1638
+  s_d380c7b2242ded::t_5b90cfc9b75c84 902,904,977,995,1616,1624,1640,1688,1727,1797,7049,7066
+  s_d860ac0b32959b::t_c3fb22488f2d04 1821-1824,1842-1854
+  s_d380c7b2242ded::t_a924bd519cd4a1 808
+  s_d860ac0b32959b::t_b55811ad89571b 1456-1457
+  s_d380c7b2242ded::t_e242fda0959a31 5420,5422
+  s_d860ac0b32959b::t_e8a49cbfecf425 1695-1726,1728-1733,1736-1755
+  s_d380c7b2242ded::t_92cf00b86a1efd 703-704,716,733,736-739,746,762-763,6761-6767,6891-6901
+  s_d380c7b2242ded::t_7b5f9b47218bb5 1473-1474,1515,1560-1561,1563,1572,1646,1648-1650,1694,1734-1735
+  s_d860ac0b32959b::t_b07c25604b902d 1573-1614,1617-1623,1625-1634,1639,1641-1645,1647,1651-1652,1819
+  s_d380c7b2242ded::t_c9a5893f035419 1,4,896,903,905-906,6348
+  s_d860ac0b32959b::t_7df254b2b3169c 249,253,265-270
+  s_d860ac0b32959b::t_3a8d2d0727024b 1516-1559,1562,1564-1571
+  s_d860ac0b32959b::t_79177955f6e203 1788
+  s_d380c7b2242ded::t_4f063e4085267b 6941
+  s_d860ac0b32959b::t_517ef1bcabdf54 271-272
+  s_d860ac0b32959b::t_5ae55a4c5fd34a 1820
+packages/views/issues/components/reply-input.tsx
+  s_d380c7b2242ded::t_e50b4d827414af 132-140
+server/internal/service/workflow_v2_notifications.go
+  s_d860ac0b32959b::t_dde7da5c5856e4 110,236
+packages/core/package.json
+  s_d380c7b2242ded::t_8191d8087648f5 41
+  s_d380c7b2242ded::t_26659ff113b287 42
+packages/views/issues/components/coordination-messages.test.tsx
+  s_d380c7b2242ded::t_2a228f32ba6683 20-21,24,37-38
+  s_d380c7b2242ded::t_d3c0f150d03cc5 39-41
+  s_d380c7b2242ded::t_13e8643b3059e1 1-19,22-23,25-36,42-44
+packages/views/issues/actions/__tests__/use-issue-actions.test.tsx
+  s_d380c7b2242ded::t_13e8643b3059e1 493-508
+server/internal/handler/comment.go
+  s_d380c7b2242ded::t_dbe56d2bd57383 1712,1717-1719,1731-1732
+  s_d380c7b2242ded::t_d5e17d559d9a24 1733,1931-1933,1937,2009-2012,3330-3336,4017-4020,4321-4324,4332
+e2e/fixtures.ts
+  s_d380c7b2242ded::t_fc1c647a03a374 408-409
+packages/core/issues/mutations.test.tsx
+  s_d380c7b2242ded::t_52f1719fb21392 885,904,910-916
+  s_d380c7b2242ded::t_d3c0f150d03cc5 873-884
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_d380c7b2242ded::t_dbe56d2bd57383 41-44
+apps/web/platform/navigation.test.tsx
+  s_d380c7b2242ded::t_998ecca5e86656 196-208
+  s_d380c7b2242ded::t_428895483a27c8 172-195
+packages/views/issues/components/issue-peek.tsx
+  s_d380c7b2242ded::t_e5a416f0fc3630 192
+apps/docs/content/docs/squads.mdx
+  s_d380c7b2242ded::t_566ce0f3868a32 306
+  s_d380c7b2242ded::t_43aebc959e1f81 308,326-328
+  s_d380c7b2242ded::t_47c3ea7cee35b4 329
+packages/core/issues/activity-target.ts
+  s_d380c7b2242ded::t_5afba7365e1664 10-13
+  s_d380c7b2242ded::t_26659ff113b287 1-9,14-49,51-68,70-71,73,76-79
+apps/web/platform/navigation.tsx
+  s_d380c7b2242ded::t_fce08498ffde9a 3,55-69,71-72
+  s_d380c7b2242ded::t_9f719730a5879c 73-76,96-97
+  s_d380c7b2242ded::t_26659ff113b287 80-91
+packages/views/workflows/components/workflow-run-banner.tsx
+  s_d860ac0b32959b::t_c1874d9be8aca6 18,24,34
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_d380c7b2242ded::t_05c0cf1729b975 220-222
+  s_d860ac0b32959b::t_1bebd703d6d35a 233
+  s_d380c7b2242ded::t_95a72cc5195d61 3,25,55,74,103,217-219,223-225,228-231,234,236,238-239,241,243-244
+  s_d860ac0b32959b::t_1db463b37dc2df 67,87,97
+apps/desktop/src/renderer/src/platform/navigation.test.tsx
+  s_d380c7b2242ded::t_428895483a27c8 314-326
+server/internal/handler/workflow_ordinary_comment_test.go
+  s_d380c7b2242ded::t_a53049b6934af4 112-114
+  s_d380c7b2242ded::t_8ed139fd01e0ab 1-36,44-69,82-111,115-119
+  s_d380c7b2242ded::t_dbe56d2bd57383 37-43,70-81
+packages/views/locales/zh-Hans/issues.json
+  s_d380c7b2242ded::t_95a72cc5195d61 549-551
+packages/views/locales/en/issues.json
+  s_d380c7b2242ded::t_95a72cc5195d61 559-561
+packages/core/issues/activity-target-thread.test.ts
+  s_d380c7b2242ded::t_4305f11c2d522a 1-57
+packages/core/inbox/queries.ts
+  s_d860ac0b32959b::t_59c665e7aecbb2 196-198,201-205,207
+  s_d860ac0b32959b::t_34b7a80fa804d8 200,206
+  s_d380c7b2242ded::t_b96b2c6310c7ce 199
+packages/views/inbox/components/inbox-page.test.tsx
+  s_d860ac0b32959b::t_6f3de4c89b09c3 565,572,574
+  s_d380c7b2242ded::t_55ed60808c7bae 514-516
+  s_d380c7b2242ded::t_5b90cfc9b75c84 568,576
+  s_39861f7d39b6c8::t_a0a9f5122d04da 566,575,578,602-619,621-623,625,627-628,630-631,633,635-636
+  s_d860ac0b32959b::t_787e32d4812b24 580-593,596-597,599-601
+  s_d380c7b2242ded::t_9a4ce137c68f23 1090-1097
+  s_d860ac0b32959b::t_a5bc08c4813b91 637-650,652-655,657-658,660
+  s_d860ac0b32959b::t_6546362dbed7d2 567,570
+  s_d380c7b2242ded::t_fb8dbc1588d2c9 130,133,283,464,569,573,577,598,620,624,626,632,659,675,685
+  s_d860ac0b32959b::t_7f08026205faf6 571
+packages/core/issues/mutations.ts
+  s_d380c7b2242ded::t_622b9bbb5f6a04 52,885-894,905-906,910,912-913
+  s_d380c7b2242ded::t_dc1a2bf9baeb09 865-874,879-883,902,908-909,915
+  s_d380c7b2242ded::t_1809e9efb329e8 895,973,1021,1088,1125,1134,1148
+packages/core/api/client.ts
+  s_d380c7b2242ded::t_88ebeb4f8380fa 2013-2018,2028,2039
+server/internal/handler/inbox_archive.go
+  s_d380c7b2242ded::t_4de99f4924de38 152,160-170
+server/internal/handler/inbox_archive_test.go
+  s_d380c7b2242ded::t_8bf30c5c978ee8 4,148-176
+server/pkg/db/generated/inbox_archive.sql.go
+  s_d380c7b2242ded::t_8e87b1222f78c0 149,153,181,223
+server/pkg/db/queries/inbox_archive.sql
+  s_d380c7b2242ded::t_1bc35bf9d1acf6 45,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fd18d7a9cc610f697e238893ce4a6a264bfb23ad",
+  "prompts": {},
+  "sessions": {
+    "s_39861f7d39b6c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17d42-1fc1-7f71-b7d4-e032b093f77f",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    },
+    "s_d380c7b2242ded": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18074-170e-73a0-bb1b-34da6c3b0531",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_d860ac0b32959b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a162c3-7aee-7721-b1d5-b6143921ec16",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    }
+  }
+}

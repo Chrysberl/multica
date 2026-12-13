@@ -1,0 +1,74 @@
+apps/docs/content/docs/github-integration.mdx
+  h_dd9f7e963c6b73 46,64-65
+apps/docs/content/docs/github-integration.zh.mdx
+  h_dd9f7e963c6b73 48,62-63
+apps/docs/content/docs/workspaces.mdx
+  h_dd9f7e963c6b73 41
+apps/docs/content/docs/workspaces.zh.mdx
+  h_dd9f7e963c6b73 46
+docs/upstream-sync.md
+  h_dd9f7e963c6b73 44-57
+packages/views/locales/en/issues.json
+  h_dd9f7e963c6b73 1570
+packages/views/locales/zh-Hans/issues.json
+  h_dd9f7e963c6b73 1521
+packages/views/settings/ant-settings-policy.ts
+  h_dd9f7e963c6b73 1-13
+packages/views/settings/components/settings-page.test.tsx
+  h_dd9f7e963c6b73 27,211-261,277,398,401
+packages/views/settings/components/settings-page.tsx
+  h_dd9f7e963c6b73 16,42,55,138,258,287-294,463,466-468
+packages/views/settings/components/use-settings-search-index.test.tsx
+  h_dd9f7e963c6b73 1-24
+packages/views/settings/components/use-settings-search-index.ts
+  h_dd9f7e963c6b73 7,205
+server/internal/handler/antcode_checks.go
+  h_dd9f7e963c6b73 5-6,9,14-16,22,43,50-58,65,71,74,76,84,101-109,115-117,121-139
+server/internal/handler/antcode_checks_test.go
+  h_dd9f7e963c6b73 11,13,20-21,28,55-75,79,83,95,99,101-103,105,108,110,116,119,122-153,156,159,166-177,181,184-186
+server/internal/handler/antcode_pull_request.go
+  h_dd9f7e963c6b73 1-59
+server/internal/handler/antcode_pull_request_test.go
+  h_dd9f7e963c6b73 1-53
+server/internal/handler/pr_auto_complete.go
+  h_dd9f7e963c6b73 447
+server/internal/integrations/antcode/check_suites.go
+  h_dd9f7e963c6b73 6-7,11
+server/internal/integrations/antcode/check_suites_test.go
+  h_dd9f7e963c6b73 8,10,12-13,16-23,25,27-45,77-101
+server/internal/integrations/antcode/client.go
+  h_dd9f7e963c6b73 146,148-152,157-162,164,184-188
+server/internal/integrations/antcode/pull_request.go
+  h_dd9f7e963c6b73 1-109
+server/internal/integrations/antcode/pull_request_test.go
+  h_dd9f7e963c6b73 1-61
+server/internal/integrations/antcode/webhook.go
+  h_dd9f7e963c6b73 66-97
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_dd9f7e963c6b73 24
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_dd9f7e963c6b73 5
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_dd9f7e963c6b73 534-545
+server/internal/service/issue_wakeup_condition.go
+  h_dd9f7e963c6b73 208,278-279,281,284-286,290,301,313,399,406-410,435,437
+server/internal/service/issue_wakeup_condition_test.go
+  h_dd9f7e963c6b73 197,201,213-220,258-359
+server/internal/service/issue_wakeup_system.go
+  h_dd9f7e963c6b73 488
+server/pkg/db/generated/vcs.sql.go
+  h_dd9f7e963c6b73 394-396
+server/pkg/db/queries/vcs.sql
+  h_dd9f7e963c6b73 126-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "c01c42d6e0b2e3a4cbcc64890d89d8d0b076483a",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

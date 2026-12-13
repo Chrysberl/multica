@@ -1,0 +1,32 @@
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_2328bb477f0aa2::t_ee57fbcdd0b724 116
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_2328bb477f0aa2::t_ee57fbcdd0b724 4-5,19-20,30-44,87-88,90-92,96-97,100-102
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_edfe7e166bc26b 139
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_2328bb477f0aa2::t_edfe7e166bc26b 11,13,17,257-265,267-268,270-284
+  s_2328bb477f0aa2::t_f3bdafc56bbefc 20,250,266,269
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_5f2afeda67b5d4 138
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_3c82351fc2034c 47-48
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  s_2328bb477f0aa2::t_53a6b3503d5b4f 121,126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a15b884363a8489070eb6498bf6d1c6474a3dfbf",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

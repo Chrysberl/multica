@@ -1,0 +1,166 @@
+apps/docs/content/docs/aci-pipeline-integration.mdx
+  h_33a1bf155b9880 10,44-45,91
+apps/docs/content/docs/aci-pipeline-integration.zh.mdx
+  h_33a1bf155b9880 10,44-45,91
+apps/docs/content/docs/issues.mdx
+  h_33a1bf155b9880 35
+apps/docs/content/docs/issues.zh.mdx
+  h_33a1bf155b9880 36
+apps/docs/content/docs/members-roles.mdx
+  h_33a1bf155b9880 37
+apps/docs/content/docs/members-roles.zh.mdx
+  h_33a1bf155b9880 38
+apps/docs/content/docs/self-host-quickstart.mdx
+  h_33a1bf155b9880 510-513,519-523,537-538,543-544,556,593
+apps/docs/content/docs/self-host-quickstart.zh.mdx
+  h_33a1bf155b9880 479-481,485-491,505-506,511-512,523,554
+apps/docs/content/docs/squads.mdx
+  h_33a1bf155b9880 253-255
+apps/docs/content/docs/squads.zh.mdx
+  h_33a1bf155b9880 266-268
+conf/docker/Dockerfile
+  h_33a1bf155b9880 128
+docs/workflow-design-philosophy.md
+  h_33a1bf155b9880 216-219
+docs/workflow-skill-source-map.md
+  h_33a1bf155b9880 5-7,11-16,18-19,22,27,29-30,32,38,42-43,51,57,62-91
+e2e/workflow-inputs.spec.ts
+  h_33a1bf155b9880 67,91-96,101-105,133,135-136,159-160,174,183
+packages/core/announcements/schema.test.ts
+  h_33a1bf155b9880 9-26
+packages/core/announcements/schema.ts
+  h_33a1bf155b9880 4-5,30
+packages/core/api/announcement.test.ts
+  h_33a1bf155b9880 12-19
+packages/core/workflows/source.test.ts
+  h_33a1bf155b9880 71
+packages/core/workflows/source.ts
+  h_33a1bf155b9880 18
+packages/views/layout/announcement-html.test.tsx
+  h_33a1bf155b9880 1-30
+packages/views/layout/announcement-html.tsx
+  h_33a1bf155b9880 1-48
+packages/views/layout/platform-announcement.test.tsx
+  h_33a1bf155b9880 33-69
+packages/views/layout/platform-announcement.tsx
+  h_33a1bf155b9880 4,22,53-54,58-68,77,86,89
+packages/views/locales/en/layout.json
+  h_33a1bf155b9880 51
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 2100,2104-2107
+packages/views/locales/zh-Hans/layout.json
+  h_33a1bf155b9880 51
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 2086,2090-2093
+packages/views/settings/components/announcement-settings-section.test.tsx
+  h_33a1bf155b9880 31-58,62,75-76,78,81,88
+packages/views/settings/components/announcement-settings-section.tsx
+  h_33a1bf155b9880 14-15,20,22-25,36,83-99,105,108-110,122,124-126
+packages/views/workflows/components/workflow-editor.test.tsx
+  h_33a1bf155b9880 223,241-260
+server/internal/announcement/config.go
+  h_33a1bf155b9880 13,36-39
+server/internal/announcement/config_test.go
+  h_33a1bf155b9880 28,40-60
+server/internal/handler/aci_pipeline.go
+  h_33a1bf155b9880 20,182,417
+server/internal/handler/aci_pipeline_url.go
+  h_33a1bf155b9880 1-29
+server/internal/handler/aci_pipeline_url_test.go
+  h_33a1bf155b9880 1-88
+server/internal/handler/announcement.go
+  h_33a1bf155b9880 17,27-28,60,76,81-86
+server/internal/handler/announcement_admin_test.go
+  h_33a1bf155b9880 70-71,98-106,115,159-182
+server/internal/handler/runtime_default_test.go
+  h_33a1bf155b9880 12,14,96-97,103-106,108-111,123-147,293-347
+server/internal/handler/workflow_authoring_test.go
+  h_33a1bf155b9880 7,11-48
+server/internal/handler/workflow_input_authoring_test.go
+  h_33a1bf155b9880 1-64
+server/internal/integrations/aci/client.go
+  h_33a1bf155b9880 12,22,54,91,95-98,101-114,118,125-167,215,217,220
+server/internal/integrations/aci/linke_test.go
+  h_33a1bf155b9880 1-156
+server/internal/service/agent_ready.go
+  h_33a1bf155b9880 167-174
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_33a1bf155b9880 3,18-20,25-28,33-35,42,53,63,74-79
+server/internal/service/builtin_skills/multica-antinternal/references/align-source-map.md
+  h_33a1bf155b9880 1-7
+server/internal/service/builtin_skills/multica-antinternal/references/align.md
+  h_33a1bf155b9880 1-8
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_33a1bf155b9880 1-72
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_33a1bf155b9880 33-38,43,50-84
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  h_33a1bf155b9880 9-26,35,41-42,53-87,117,138-144,147-172,177-179
+server/internal/service/builtin_skills/multica-antinternal/references/issues-source-map.md
+  h_33a1bf155b9880 1-24
+server/internal/service/builtin_skills/multica-antinternal/references/issues.md
+  h_33a1bf155b9880 1-42
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 3,20-23,26-28,30-33,63-66,72-74,80-87,91-97
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_33a1bf155b9880 1-68
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_33a1bf155b9880 17-59,118-123,125-155,159-164,373-406,538-558,592-593,598-614
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  h_33a1bf155b9880 1-32
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  h_33a1bf155b9880 23-56,84-88,104-132,177-183
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  h_33a1bf155b9880 1-14
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_33a1bf155b9880 5,7,13,16-39,49,52,55-70,82,84-89,92-95,98-99,110-112,115-116,133,136-137,161-190,264-278,304,309-316,339-349,406-421,435-437,444-452,458-490,497,514-577
+server/internal/service/builtin_skills/multica-platform/references/mentions-source-map.md
+  h_33a1bf155b9880 1-7
+server/internal/service/builtin_skills/multica-platform/references/mentions.md
+  h_33a1bf155b9880 80-82,109-110,126-133,152-160,164-167,210-223,246-249,265-274
+server/internal/service/builtin_skills/multica-platform/references/projects.md
+  h_33a1bf155b9880 156-161
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 25-32,43,49-58,77-103,120,138-151
+server/internal/service/builtin_skills/multica-platform/references/skill-import-source-map.md
+  h_33a1bf155b9880 1-18
+server/internal/service/builtin_skills/multica-platform/references/skill-import.md
+  h_33a1bf155b9880 72-91,298-299,304-320,366-376
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  h_33a1bf155b9880 25-26,33-41,101,195,206-210
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_33a1bf155b9880 13,15-26,30-32,38-40,56-80
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_33a1bf155b9880 3-30,39-41,53-55,57-63,65-66,68-73,79-111,113,115,119-123,126-153,155-156,167-251
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  h_33a1bf155b9880 1-178
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_33a1bf155b9880 13-22,26-29,47-50,54,62-98,124-128,132-138,141-146,158-192,209-210,234-305
+server/internal/service/issue_wakeup_aci_poll.go
+  h_33a1bf155b9880 7,65,72,152-156
+server/internal/service/issue_wakeup_aci_poll_test.go
+  h_33a1bf155b9880 5,21-47
+server/internal/service/runtime_health_test.go
+  h_33a1bf155b9880 1-32
+server/internal/service/workflow_def.go
+  h_33a1bf155b9880 61-69,103-108,642,1036,1038-1048
+server/internal/service/workflow_def_test.go
+  h_33a1bf155b9880 485,507,512-564
+server/internal/service/workflow_v2_execute_test.go
+  h_33a1bf155b9880 133,185-242
+specs/workflow-input-defaults/PRODUCT.md
+  h_33a1bf155b9880 1-17
+specs/workflow-input-defaults/TECH.md
+  h_33a1bf155b9880 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7c0a2bc5b1c20580f44400306123e52e3fa66336",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

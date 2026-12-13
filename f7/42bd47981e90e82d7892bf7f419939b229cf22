@@ -1,0 +1,28 @@
+.aci/dev-deploy.yml
+  h_dd9f7e963c6b73 28
+.aci/stable-deploy.yml
+  h_dd9f7e963c6b73 27
+apps/docs/content/docs/environment-variables.mdx
+  h_dd9f7e963c6b73 12-13
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_dd9f7e963c6b73 12-13
+conf/docker/Dockerfile
+  h_dd9f7e963c6b73 138-139,141,176
+conf/docker/scripts/admin/bin/start.sh
+  h_dd9f7e963c6b73 278-290,293-294
+scripts/build-docs-runtime.sh
+  h_dd9f7e963c6b73 1-19
+scripts/build-docs-runtime.test.sh
+  h_dd9f7e963c6b73 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f742bd47981e90e82d7892bf7f419939b229cf22",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 58-59
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 93-94
+docs/design-docs/active/2026-09-16-antcode-pr-webhook-task-continuity.md
+  h_d9dee50117b31f 156,164-170
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 1644-1651,1657-1662,1818-1822,1828-1832,2893-2898,2983-2988
+server/internal/handler/autopilot_antcode.go
+  h_d9dee50117b31f 82-84
+server/internal/handler/autopilot_antcode_hooks.go
+  h_d9dee50117b31f 12,24-48,55-56,59-70,74-82,85-86,88-89,91,99-124,127-136,140-141,143-148,151-158,172,206-208,214-219,222,224,229,240
+server/internal/handler/autopilot_antcode_hooks_test.go
+  h_d9dee50117b31f 5,7-10,13,15,20,23-77,109-110,154-323
+server/internal/handler/autopilot_antcode_webhook_test.go
+  h_d9dee50117b31f 234,241
+server/internal/scheduler/jobs_antcode_checks.go
+  h_d9dee50117b31f 24-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "d1b7bc0bcd2817ea96057ff352f075e6830a2526",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

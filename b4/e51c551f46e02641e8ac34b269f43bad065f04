@@ -1,0 +1,63 @@
+packages/views/locales/en/settings.json
+  s_0bdbb27d9ddf0b::t_67ea02fef0e8ad 2014-2018
+packages/views/runtime-pools/pool-settings.tsx
+  s_0bdbb27d9ddf0b::t_67ea02fef0e8ad 142,237,268,285,348-349,356
+  s_0bdbb27d9ddf0b::t_2df479f5839be1 91
+server/pkg/db/queries/runtime_pool.sql
+  s_0bdbb27d9ddf0b::t_bfa8962691a8f0 62
+server/pkg/db/generated/runtime_pool_admin.sql.go
+  s_0bdbb27d9ddf0b::t_65c8035cbc19ca 15,31,37,59
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_0bdbb27d9ddf0b::t_67ea02fef0e8ad 7,22,115-117
+server/pkg/db/generated/runtime_pool.sql.go
+  s_0bdbb27d9ddf0b::t_65c8035cbc19ca 17,49,119,141,171,195,282-285,289-295,303,319
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  s_0bdbb27d9ddf0b::t_65c8035cbc19ca 568,573
+server/migrations/ant_20261201_002_pool_quota_sync_issues.down.sql
+  s_0bdbb27d9ddf0b::t_bfa8962691a8f0 1
+server/migrations/ant_20261201_002_pool_quota_sync_issues.up.sql
+  s_0bdbb27d9ddf0b::t_bfa8962691a8f0 1
+server/pkg/db/generated/models.go
+  s_0bdbb27d9ddf0b::t_65c8035cbc19ca 2157
+packages/views/locales/zh-Hans/settings.json
+  s_0bdbb27d9ddf0b::t_67ea02fef0e8ad 2002-2006
+packages/views/runtime-pools/pool-settings.test.tsx
+  s_0bdbb27d9ddf0b::t_67ea02fef0e8ad 283,344,357
+  s_0bdbb27d9ddf0b::t_a5d16f36a02e6a 233-265
+server/pkg/db/queries/runtime_pool_launch.sql
+  s_0bdbb27d9ddf0b::t_bfa8962691a8f0 168,173
+packages/core/api/runtime-pool-schema.ts
+  s_0bdbb27d9ddf0b::t_67ea02fef0e8ad 21,48
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_275a35198b832d 214
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_876fe11d300282 214
+packages/core/api/runtime-pool-schema.test.ts
+  s_0bdbb27d9ddf0b::t_30998a2c1833d3 19-24
+server/internal/handler/runtime_pool.go
+  s_0bdbb27d9ddf0b::t_ef7b8c7d09d6e6 9,37,63-71,276-277,280-299,334-361,364,388-397
+server/internal/handler/runtime_pool_workspace_quota.go
+  s_0bdbb27d9ddf0b::t_9689a0b431b49a 7,20-40,44,48,52,55,58-59,63,69,72,75,78-80,82,85,89,92,96,99,106-107,121,123,126-129,131-133,135-179,181-182
+server/internal/handler/runtime_pool_workspace_quota_test.go
+  s_0bdbb27d9ddf0b::t_bad0c0641b5164 5,38-55,75,105,108-112,118-119,122,157-169,174,182,186,205,215-216,223
+server/migrations/ant_20261201_003_pool_quota_pending_grants.down.sql
+  s_0bdbb27d9ddf0b::t_62df7c0211d894 1-2
+server/migrations/ant_20261201_003_pool_quota_pending_grants.up.sql
+  s_0bdbb27d9ddf0b::t_d0d20cc82cd7fd 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b4e51c551f46e02641e8ac34b269f43bad065f04",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+docs/analysis/2026-10-28-agent-loop-antcc-discovery.md
+  s_05e05da9bc5ad3::t_094ee23818b0d8 1-2,4-6,8,12-14,70-120,122,127-129
+  s_05e05da9bc5ad3::t_c38fddb2ff8ca5 10
+  s_05e05da9bc5ad3::t_3e54fc14498b69 3,7,9,11,15-69,121,123-126,130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1db32f9a271a9f9ff21db0d5ccfe73c9dbc617a8",
+  "prompts": {},
+  "sessions": {
+    "s_05e05da9bc5ad3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1804b-ff04-7e73-89be-8e9510f293b2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

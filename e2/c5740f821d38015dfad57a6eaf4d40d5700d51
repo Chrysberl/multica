@@ -1,0 +1,52 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 20-23,26,62,110,159,301,328
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 50,83-86,89,101,147,201,253,280
+packages/core/types/agent.ts
+  h_33a1bf155b9880 813
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_33a1bf155b9880 119,127,139
+packages/views/agents/components/agent-detail-inspector.tsx
+  h_33a1bf155b9880 46,100,327-329,371-372
+packages/views/agents/components/pool-routing-settings.test.tsx
+  h_33a1bf155b9880 8,13,15-16,26-29,32,50,58-80
+packages/views/agents/components/pool-routing-settings.tsx
+  h_33a1bf155b9880 12-13,27-28,30,32,38,43,48-49,57-70
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  h_33a1bf155b9880 90
+packages/views/agents/create/pool-runtime-fields.tsx
+  h_33a1bf155b9880 33,62,65,72,85
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 557-559,561
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 2128
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 546-548,550
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 2114
+packages/views/settings/components/codefuse-authorization.tsx
+  h_33a1bf155b9880 8,24,26,50
+packages/views/settings/components/settings-page.test.tsx
+  h_33a1bf155b9880 19,502-518
+packages/views/settings/components/settings-page.tsx
+  h_33a1bf155b9880 46,162
+packages/views/settings/components/use-settings-search-index.ts
+  h_33a1bf155b9880 39
+server/internal/handler/agent.go
+  h_33a1bf155b9880 2172-2173,2176-2177,2183-2184,2191-2192,2589
+server/internal/handler/runtime_pool_agent_test.go
+  h_33a1bf155b9880 360-369,405,421-423
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 210-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e2c5740f821d38015dfad57a6eaf4d40d5700d51",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

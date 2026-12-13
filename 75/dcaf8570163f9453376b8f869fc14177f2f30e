@@ -1,0 +1,16 @@
+server/internal/service/autopilot_workflow_squad_test.go
+  h_736e25de75185c 43,59-61,97-98,143-145
+specs/multica-ad-245/TECH.md
+  h_736e25de75185c 83-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "75dcaf8570163f9453376b8f869fc14177f2f30e",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

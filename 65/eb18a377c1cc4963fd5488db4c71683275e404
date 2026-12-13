@@ -1,0 +1,202 @@
+packages/views/issues/components/workflow-activity-scope.test.ts
+  s_d860ac0b32959b::t_6633462bf82961 1-49
+packages/views/locales/en/workflows.json
+  s_d860ac0b32959b::t_292232eac84a31 113
+docs/analysis/2026-10-27-jg-602-theta/run-1/turn-user-prompt.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-30
+docs/analysis/2026-10-27-jg-602-theta/run-3/input-context-before-failure.jsonl
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-156
+packages/core/workflows/mutations.ts
+  s_d860ac0b32959b::t_2eb62564de491c 81-86
+docs/analysis/2026-10-27-jg-602-theta/trace-index.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-128
+packages/core/issues/mutations.test.tsx
+  s_d860ac0b32959b::t_65b0227840d4c5 874-878
+  s_d860ac0b32959b::t_6d8fffb3b22c1c 872-873,879-899,903-927
+  s_d860ac0b32959b::t_6969afe3d0cb0f 900-902
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  s_d860ac0b32959b::t_85b0aff2c0a59b 547-559
+docs/analysis/2026-10-27-jg-602-theta/run-1/metadata.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-50
+docs/analysis/2026-10-27-jg-602-theta/trace-index.csv
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-7
+docs/analysis/2026-10-27-jg-602-theta/run-1/input-context-before-failure.jsonl
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-60
+docs/analysis/2026-10-27-jg-602-theta/run-2/last-tool-input-output.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-97
+docs/analysis/2026-10-27-jg-602-theta/run-3/failed-response-2.raw.txt
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+docs/analysis/2026-10-27-jg-602-theta/run-1/failed-response-1.raw.txt
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+docs/analysis/2026-10-27-jg-602-theta/run-1/failed-response-1.body.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+docs/analysis/2026-10-27-jg-602-theta/run-2/failed-response-1.body.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+docs/analysis/2026-10-27-jg-602-theta/run-3/failed-response-1.raw.txt
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+docs/analysis/2026-10-27-jg-602-theta/README.md
+  s_3cf1d30e4680b2::t_b9381a46f091cf 1-72
+packages/views/locales/zh-Hans/workflows.json
+  s_d860ac0b32959b::t_292232eac84a31 108-109,113
+docs/analysis/2026-10-27-jg-602-theta/run-1/last-tool-input-output.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-103
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_d860ac0b32959b::t_9fe0ed1b108a0d 54,104,215-219,223
+  s_d860ac0b32959b::t_3035958f385b89 3,23,238-245,247-252,254-263
+docs/analysis/2026-10-27-jg-602-theta/run-1/failed-response-2.body.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+docs/analysis/2026-10-26-workflow-visual-validation/chat-history.md
+  s_e146e4a4f85cae::t_d4b35aae12c256 1-4,6-98
+  s_e146e4a4f85cae::t_bcdd0cfc985355 5
+packages/views/inbox/components/inbox-page.tsx
+  s_d860ac0b32959b::t_d71d693b396139 334-336,338-341
+docs/analysis/2026-10-26-dev-verification-5725c8185/run-summary.json
+  s_47813f0efd09ef::t_af9d2b49121318 1-107
+docs/analysis/2026-10-27-jg-602-theta/run-3/last-tool-input-output.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-103
+server/internal/integrations/wecom/inbox_message_test.go
+  s_d860ac0b32959b::t_c05a71649d3ca1 30-44
+packages/views/issues/components/workflow-activity-scope.ts
+  s_d860ac0b32959b::t_6633462bf82961 1-44
+server/internal/integrations/dingtalk/inbox_notifier.go
+  s_d860ac0b32959b::t_51a01b00a2e10f 542-547,554-565
+  s_d860ac0b32959b::t_554fde10945f9c 566
+docs/analysis/2026-10-27-jg-602-theta/run-3/failed-response-2.body.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+packages/views/issues/components/issue-detail.test.tsx
+  s_d860ac0b32959b::t_fe4291ff11ac4d 1437-1446
+  s_d860ac0b32959b::t_69ccc8942f1fde 1535-1585,1597-1615
+  s_d860ac0b32959b::t_c0515811648703 1586-1596
+  s_d860ac0b32959b::t_65b0227840d4c5 65,234,1016,1448-1454
+  s_d860ac0b32959b::t_b05cbcc9707d98 1749,1808
+docs/analysis/2026-10-27-jg-602-theta/run-2/api-errors.jsonl
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-3
+docs/analysis/2026-10-27-jg-602-theta/evidence/session.jsonl
+  s_3cf1d30e4680b2::t_7303d289146503 1-161
+docs/analysis/2026-10-27-jg-602-theta/run-2/turn-user-prompt.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-30
+server/internal/integrations/wecom/inbox_message.go
+  s_d860ac0b32959b::t_51a01b00a2e10f 189-195,205-211
+  s_d860ac0b32959b::t_d4481e4a05afe0 212-213
+docs/analysis/2026-10-27-jg-602-theta/run-2/failed-response-2.body.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+docs/analysis/2026-10-26-dev-verification-5725c8185/README.md
+  s_47813f0efd09ef::t_af9d2b49121318 1-14
+apps/docs/content/docs/squads.zh.mdx
+  s_d860ac0b32959b::t_b94196896d6af0 324
+docs/analysis/2026-10-27-jg-602-theta/run-2/metadata.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-50
+docs/analysis/2026-10-27-jg-602-theta/run-3/api-errors.jsonl
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-3
+packages/views/issues/components/issue-detail.tsx
+  s_d860ac0b32959b::t_ff496f50bb0584 1849-1854,1857-1860,2399,5827-5828
+  s_d860ac0b32959b::t_3d930d4e1d0be4 2563-2570,2589
+  s_d860ac0b32959b::t_4cf9d87c6ef6b2 2557-2559,2571-2573
+  s_d860ac0b32959b::t_34898e95ca23dd 227,1842,1848,1856,1861-1862,2478-2481,2504,2509,2536,2556,2560-2562,2594,2610,4946,4950,4993,5816-5821,5824-5826,5829-5836,5846-5847
+  s_d860ac0b32959b::t_4925ce624e7f08 2505-2508
+  s_d860ac0b32959b::t_241b61ef18fd67 5848
+docs/analysis/2026-10-27-stl-125-session-stall/evidence.json
+  s_45b43a788829cb::t_7ef577d4f62396 1-766
+docs/analysis/2026-10-27-jg-602-theta/SHA256SUMS
+  s_3cf1d30e4680b2::t_f0f981df0ecdb9 1-35
+docs/analysis/2026-10-27-jg-602-theta/run-2/failed-response-1.raw.txt
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+apps/docs/content/docs/squads.mdx
+  s_d860ac0b32959b::t_b94196896d6af0 321
+packages/core/issues/mutations.ts
+  s_d860ac0b32959b::t_9fe0ed1b108a0d 876,885-886,888-889,891-910,937-941,943-944,946,956-961
+  s_d860ac0b32959b::t_ff496f50bb0584 54,890
+docs/analysis/2026-10-27-jg-602-theta/run-1/api-errors.jsonl
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-3
+docs/analysis/2026-10-27-jg-602-theta/run-2/input-context-before-failure.jsonl
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-87
+docs/analysis/2026-10-27-jg-602-theta/run-2/failed-response-2.raw.txt
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+packages/views/inbox/components/inbox-page.test.tsx
+  s_d860ac0b32959b::t_a47022e286ec0d 1
+  s_d860ac0b32959b::t_d71d693b396139 533,544-546,549
+docs/analysis/2026-10-27-jg-602-theta/run-3/metadata.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-50
+docs/analysis/2026-10-27-jg-602-theta/run-1/failed-response-2.raw.txt
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+docs/analysis/2026-10-27-jg-602-theta/evidence/loaded-context-snapshots.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-1279
+docs/analysis/2026-10-27-stl-125-session-stall.md
+  s_45b43a788829cb::t_494be594512741 1-2,4-6,8,10,34-56,58-60,63,65,67,71,73-75
+  s_45b43a788829cb::t_39625d4be74378 3,7,9,11-33,57,61-62,64,66,68-70,72,76
+docs/analysis/2026-10-27-jg-602-theta/run-3/failed-response-1.body.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1
+docs/analysis/2026-10-27-jg-602-theta/theta-handoff.md
+  s_3cf1d30e4680b2::t_b9381a46f091cf 1-25
+docs/analysis/2026-10-27-jg-602-theta/evidence/state-generation.json
+  s_3cf1d30e4680b2::t_47d506d341224a 1-985
+docs/analysis/2026-10-26-workflow-visual-validation/report.md
+  s_e146e4a4f85cae::t_83197852865bbe 1-15,18-118,120-155,157-158
+  s_e146e4a4f85cae::t_a8d1a08298aacf 16-17,156,159-202
+  s_e146e4a4f85cae::t_8a2c4fd2943d17 119
+docs/analysis/2026-10-27-jg-602-theta/run-3/turn-user-prompt.json
+  s_3cf1d30e4680b2::t_d5147041be28eb 1-30
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_d860ac0b32959b::t_e8054b9c968686 166-170
+  s_d860ac0b32959b::t_d64d4f73b725cc 316,645,647
+  s_d860ac0b32959b::t_b05cbcc9707d98 704,723,725,727,729
+  s_d860ac0b32959b::t_5854c99d6a303d 665
+docs/analysis/2026-10-26-workflow-visual-validation/reproduction-backend_test.go.txt
+  s_e146e4a4f85cae::t_8d08e8fc29bc7b 1-20
+docs/analysis/2026-10-26-workflow-visual-validation/reproduction-board.test.tsx.txt
+  s_e146e4a4f85cae::t_06ccfc089477f9 1-15
+docs/analysis/2026-10-26-workflow-visual-validation/reproduction-editor-save.test.tsx.txt
+  s_e146e4a4f85cae::t_c3f69eaf06e93b 1-917
+docs/analysis/2026-10-26-workflow-visual-validation/reproduction-execution_test.go.txt
+  s_e146e4a4f85cae::t_c236261babacaa 1-34
+docs/analysis/2026-10-26-workflow-visual-validation/reproduction-frontend.test.ts.txt
+  s_e146e4a4f85cae::t_961a1054dfb750 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "65eb18a377c1cc4963fd5488db4c71683275e404",
+  "prompts": {},
+  "sessions": {
+    "s_3cf1d30e4680b2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17b67-4d95-7c12-b770-139170c96fa9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_45b43a788829cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17beb-77ed-75c2-b541-9a7cd12e4ebb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_47813f0efd09ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a16807-cba5-74b0-8512-3196d3c8405d",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_d860ac0b32959b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a162c3-7aee-7721-b1d5-b6143921ec16",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_e146e4a4f85cae": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17604-888d-7781-83a7-262eb92d2db7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+apps/web/spa/vite.config.ts
+  s_6f8d6988fa401d::t_09ee65d8ddaf52 3-4,7-8,24,27-29,36-37,58,67
+apps/web/proxy.ts
+  s_6f8d6988fa401d::t_09ee65d8ddaf52 9,112,116,118,120-123
+  s_6f8d6988fa401d::t_17706af3af9bac 119,143-146
+apps/web/platform/spa-link.tsx
+  s_6f8d6988fa401d::t_09ee65d8ddaf52 1-8
+apps/web/platform/spa-hooks.ts
+  s_6f8d6988fa401d::t_09ee65d8ddaf52 1,3-17
+  s_6f8d6988fa401d::t_1660947e6aac2d 2
+apps/web/platform/spa-routes.ts
+  s_6f8d6988fa401d::t_09ee65d8ddaf52 1-97
+.aci/dev-deploy.yml
+  s_6f8d6988fa401d::t_248023a53179ef 5,30
+.aci/harness/dev-deploy.yml
+  s_6f8d6988fa401d::t_f52753c77b99d8 5,30
+CONTRIBUTING.md
+  s_6f8d6988fa401d::t_d61a3ba36c73df 318-332,335
+apps/web/platform/spa-image.tsx
+  s_6f8d6988fa401d::t_41d26e92c03b10 1-8
+apps/web/platform/spa-navigation.test.tsx
+  s_6f8d6988fa401d::t_e2dd344b2060cb 4,7,11,17,21
+apps/web/platform/spa-navigation.tsx
+  s_6f8d6988fa401d::t_c6ee41c637ca95 1,4,24,27,41,43,46,48,79-80
+apps/web/platform/spa-routes.test.ts
+  s_6f8d6988fa401d::t_55c34667b89566 1-19
+apps/web/proxy.test.ts
+  s_6f8d6988fa401d::t_fea63520f23a1d 315-316,322,324-333
+apps/web/spa/fonts.css
+  s_6f8d6988fa401d::t_5cce29e0bd768b 28-37
+apps/web/spa/index.html
+  s_6f8d6988fa401d::t_2c82a8897b178d 2,7-8,11-12
+apps/web/spa/main.tsx
+  s_6f8d6988fa401d::t_25f3a38abd6257 1,19-26,40,47-68,70-71,79,81,86-94,100
+apps/web/spa/pages.tsx
+  s_6f8d6988fa401d::t_e224600a97f271 1-29
+conf/docker/Dockerfile
+  s_6f8d6988fa401d::t_25c90a412e1f0f 126,138-143,148-153,163-164
+e2e/web-spa.spec.ts
+  s_6f8d6988fa401d::t_7b9f77e5ad02cc 3,6,9,86-91,94-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e17dea252fbb048f30efaf0cfc2d6d8c29220bb9",
+  "prompts": {},
+  "sessions": {
+    "s_6f8d6988fa401d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ede4-6025-76c1-b120-717bf5c97524",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

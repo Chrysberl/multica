@@ -1,0 +1,29 @@
+apps/mobile/lib/markdown/lightbox-provider.tsx
+  s_a643084374cc80::t_0e19dfba940ada 112,114,122-129,143,147,151
+apps/mobile/lib/markdown/image-sequence.test.ts
+  s_a643084374cc80::t_a554af337f47ea 2-3,235-297
+  s_a643084374cc80::t_0e19dfba940ada 191,199,218
+  s_a643084374cc80::t_65532aebc5ca92 221-230
+apps/mobile/lib/markdown/markdown-image.tsx
+  s_a643084374cc80::t_0e19dfba940ada 128-131,136-137,142,151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "475784a37ff2efca541678e51f7676fed6d3921a",
+  "prompts": {},
+  "sessions": {
+    "s_a643084374cc80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f39-e189-7353-916e-1301656a3b4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7d9ac1353ee49b": 52,
+    "t_80499a1d5a82ce": 51
+  }
+}

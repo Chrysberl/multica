@@ -1,0 +1,26 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 54-55
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 89-90
+server/internal/integrations/antcode/automation_event.go
+  h_d9dee50117b31f 110-111
+server/internal/integrations/antcode/automation_facts_test.go
+  h_d9dee50117b31f 7,59-96
+server/internal/migrations/autopilot_reuse_retirement_test.go
+  h_d9dee50117b31f 5,10,63-105
+server/migrations/ant_20261021_002_retire_antcode_pr_provider.down.sql
+  h_d9dee50117b31f 1-10
+server/migrations/ant_20261021_002_retire_antcode_pr_provider.up.sql
+  h_d9dee50117b31f 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "999ecc17806eab3bd826a4328d08d2c02be0d1fc",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

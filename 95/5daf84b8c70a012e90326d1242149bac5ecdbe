@@ -1,0 +1,18 @@
+server/internal/integrations/antcode/client.go
+  h_d9dee50117b31f 19-20
+server/internal/integrations/antcode/pull_request.go
+  h_d9dee50117b31f 184
+server/internal/integrations/antcode/repository_url.go
+  h_d9dee50117b31f 8-9,26,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "955daf84b8c70a012e90326d1242149bac5ecdbe",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

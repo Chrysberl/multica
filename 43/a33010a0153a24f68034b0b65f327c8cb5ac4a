@@ -1,0 +1,66 @@
+server/pkg/agent/builtin_runtimes.go
+  s_4c5ba332d4d33f::t_34cca48d9c243a 88-98,159-163
+  s_4c5ba332d4d33f::t_11707ca70bb363 87,164-165
+packages/core/types/agent.ts
+  s_4c5ba332d4d33f::t_34cca48d9c243a 145
+packages/core/runtimes/display.ts
+  s_4c5ba332d4d33f::t_34cca48d9c243a 55
+server/internal/daemon/daemon.go
+  s_4c5ba332d4d33f::t_34cca48d9c243a 2410-2411,2433,2616-2628,3165-3184
+packages/core/agents/mcp-support.ts
+  s_4c5ba332d4d33f::t_34cca48d9c243a 35
+server/internal/daemon/muse_desktop_probe.go
+  s_4c5ba332d4d33f::t_f58d5c0f2ca967 1-97
+server/internal/daemon/remote_mcp_broker.go
+  s_4c5ba332d4d33f::t_34cca48d9c243a 161
+packages/views/runtimes/components/runtime-profile-catalog.ts
+  s_4c5ba332d4d33f::t_34cca48d9c243a 38-39
+packages/views/runtimes/components/provider-logo.tsx
+  s_4c5ba332d4d33f::t_34cca48d9c243a 8,446-447
+scripts/agent-cli-command-names.txt
+  s_4c5ba332d4d33f::t_34cca48d9c243a 19
+server/pkg/agent/mcode.go
+  s_4c5ba332d4d33f::t_f58d5c0f2ca967 41
+  s_4c5ba332d4d33f::t_34cca48d9c243a 42,80-83,89,94,119,124,126,130,134,137,144,184-191,233,241,252,263,278,293,302,310,319,329,343,402,404,409,412
+server/internal/daemon/agents_probe.go
+  s_4c5ba332d4d33f::t_34cca48d9c243a 234-240,282
+packages/views/runtimes/components/runtime-profiles-dialog.tsx
+  s_4c5ba332d4d33f::t_34cca48d9c243a 760-762
+server/pkg/agent/mcode_test.go
+  s_4c5ba332d4d33f::t_34cca48d9c243a 364
+  s_4c5ba332d4d33f::t_5c9fcd5ca4bc1b 11,375-421
+apps/docs/content/docs/install-agent-runtime.mdx
+  s_4c5ba332d4d33f::t_06dff449ef2498 40,129-142
+apps/docs/content/docs/install-agent-runtime.zh.mdx
+  s_4c5ba332d4d33f::t_501527ba2522e7 40,123-136
+apps/docs/content/docs/providers.mdx
+  s_4c5ba332d4d33f::t_9cd41670d81567 40,86
+apps/docs/content/docs/providers.zh.mdx
+  s_4c5ba332d4d33f::t_09d8a0a342f23b 40,86
+apps/web/features/landing/i18n/en.ts
+  s_4c5ba332d4d33f::t_a61c43eb824a75 125,145,202
+apps/web/features/landing/i18n/zh.ts
+  s_4c5ba332d4d33f::t_12a185ca7c3f1f 125,145,202
+packages/views/runtimes/components/runtime-profiles-dialog.test.tsx
+  s_4c5ba332d4d33f::t_4c62df691f96f7 208-226
+server/internal/daemon/muse_desktop_probe_test.go
+  s_4c5ba332d4d33f::t_c86e1cd7ddb929 1-96
+server/pkg/agent/models.go
+  s_4c5ba332d4d33f::t_f374ae50902c7f 461-463
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "43a33010a0153a24f68034b0b65f327c8cb5ac4a",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  }
+}

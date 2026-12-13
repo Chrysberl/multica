@@ -1,0 +1,27 @@
+server/internal/integrations/dima/tags_test.go
+  s_20dbe81cfb171b::t_dc53cb0384a222 77-97
+server/internal/integrations/dima/tags.go
+  s_20dbe81cfb171b::t_4f0d74d7bd4a7f 51-54
+apps/docs/content/docs/autopilots.zh.mdx
+  s_20dbe81cfb171b::t_e9a479a208bfdd 277
+apps/docs/content/docs/autopilots.mdx
+  s_20dbe81cfb171b::t_e9a479a208bfdd 264
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  s_20dbe81cfb171b::t_e9a479a208bfdd 47-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6c2d100d41a1bfc14a415c6e5274e2fa120358f1",
+  "prompts": {},
+  "sessions": {
+    "s_20dbe81cfb171b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c23-4b1d-7e51-8cd6-f68ddbf7c12d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

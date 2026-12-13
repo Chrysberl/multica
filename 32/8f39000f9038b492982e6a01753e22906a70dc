@@ -1,0 +1,21 @@
+apps/docs/package.json
+  s_b6468d73ff32b8::t_8cdf61643ce6d1 8,22
+pnpm-lock.yaml
+  s_b6468d73ff32b8::t_eadf22c462178c 303,306,309,317-318,19860,19888,19921,19928,19946,19952,19968,19980
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "328f39000f9038b492982e6a01753e22906a70dc",
+  "prompts": {},
+  "sessions": {
+    "s_b6468d73ff32b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19bbd-b974-70c3-b221-91294e826835",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+docs/engineering/agent-storage-cleanup-validation.md
+  s_2328bb477f0aa2::t_bee9fa576e3142 166-192
+docs/design-docs/active/2026-11-08-agent-storage-cleanup-ux.md
+  s_2328bb477f0aa2::t_6207a892477588 3,42,44,46-52,58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cf2a30e43b64d262672b03431a153ad5f683c73d",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

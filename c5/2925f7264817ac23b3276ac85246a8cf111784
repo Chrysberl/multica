@@ -1,0 +1,21 @@
+server/internal/service/workflow_v2_task_failure.go
+  s_bafcab004f4684::t_25bec5596d2c56 146-158
+server/internal/service/workflow_v2_execute_test.go
+  s_bafcab004f4684::t_25bec5596d2c56 1100-1112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c52925f7264817ac23b3276ac85246a8cf111784",
+  "prompts": {},
+  "sessions": {
+    "s_bafcab004f4684": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e91a-ab83-78e1-af03-05879942e54e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+packages/views/locales/en/market.json
+  s_f5990153f650b8::t_20c8a5cbc5eec3 283
+packages/views/locales/zh-Hans/market.json
+  s_f5990153f650b8::t_20c8a5cbc5eec3 283
+server/internal/handler/market.go
+  s_f5990153f650b8::t_6ac30614b0e38e 1086-1088,1154-1158,1180-1186
+  s_f5990153f650b8::t_7da839a767e148 1084-1085,1187-1188,2343,2485
+server/internal/handler/market_personal_squad_test.go
+  s_f5990153f650b8::t_20c8a5cbc5eec3 354,367,371-372,408,421-422
+  s_f5990153f650b8::t_623f36f7e6f20d 491
+apps/docs/content/docs/skills.zh.mdx
+  s_f5990153f650b8::t_6ac30614b0e38e 13,15
+packages/views/market/market-capabilities.ts
+  s_f5990153f650b8::t_20c8a5cbc5eec3 42
+server/internal/handler/market_personal_squad_atc_test.go
+  s_f5990153f650b8::t_20c8a5cbc5eec3 83-85
+  s_f5990153f650b8::t_6ac30614b0e38e 86-87
+packages/core/api/index.ts
+  s_f5990153f650b8::t_20c8a5cbc5eec3 18
+server/internal/handler/market_personal_organization_test.go
+  s_f5990153f650b8::t_20c8a5cbc5eec3 65
+packages/views/market/market-squad-detail.tsx
+  s_f5990153f650b8::t_20c8a5cbc5eec3 9,72,156,189,192
+server/internal/handler/market_squad_test.go
+  s_f5990153f650b8::t_20c8a5cbc5eec3 20-21,39-97,117,176-177,457,461
+apps/docs/content/docs/skills.mdx
+  s_f5990153f650b8::t_089968a1acbef2 13,15
+apps/docs/content/docs/squads.mdx
+  s_f5990153f650b8::t_021812aae9a578 196
+apps/docs/content/docs/squads.zh.mdx
+  s_f5990153f650b8::t_4cba6b46ace878 96
+packages/views/market/market-detail-page.render.test.tsx
+  s_f5990153f650b8::t_57040ad9a9f6e7 49,666-667,718-727
+packages/views/market/market-squad-agent-page.tsx
+  s_f5990153f650b8::t_9c95a83486cab1 38
+server/internal/handler/market_personal_squad.go
+  s_f5990153f650b8::t_9db8484ec0e2a9 541-546,578
+server/internal/handler/market_squad.go
+  s_bc2f51ffe432d3::t_198ec60c63f6f1 34,46,69-70,74,84
+server/internal/handler/market_upgrade_worker.go
+  s_bc2f51ffe432d3::t_3a703ff9856411 257,366,372
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_f5990153f650b8::t_df89ce64f3ddd5 46
+server/internal/service/builtin_skills/multica-platform/references/squads-source-map.md
+  s_f5990153f650b8::t_414eb246aa522b 38
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  s_f5990153f650b8::t_75ffe830da5b7d 289-294,310
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "49847a151c3a8181dd9abb19484f6f29d037d255",
+  "prompts": {},
+  "sessions": {
+    "s_bc2f51ffe432d3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0bf-f6e1-7952-a46c-e4825d8eb99c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

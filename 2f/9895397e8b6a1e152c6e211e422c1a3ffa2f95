@@ -1,0 +1,16 @@
+docs/references/default-runtime-source-map.md
+  h_cd64ed651130b8 19
+docs/references/multica-platform/issues-source-map.md
+  h_cd64ed651130b8 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2f9895397e8b6a1e152c6e211e422c1a3ffa2f95",
+  "prompts": {},
+  "humans": {
+    "h_cd64ed651130b8": {
+      "author": "lss396312 <lss396312@digital-engine.com>"
+    }
+  }
+}

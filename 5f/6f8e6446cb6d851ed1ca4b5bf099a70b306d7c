@@ -1,0 +1,52 @@
+docs/ui-design-contract.md
+  s_de4af68daf04fb::t_c22ddc59ada4aa 170,189-190
+packages/core/workflows/board-store.test.ts
+  s_de4af68daf04fb::t_af49ec9e194200 9,49-72
+packages/views/workflows/components/use-workflow-board-display.ts
+  s_de4af68daf04fb::t_d5225a650a6600 16,19-22
+  s_de4af68daf04fb::t_1f09722c8bc652 1-15,17-18,23-38
+packages/views/workflows/components/workflow-step-history.test.tsx
+  s_de4af68daf04fb::t_4a0418f1d43f16 188-191
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  s_de4af68daf04fb::t_d5225a650a6600 257-266
+  s_de4af68daf04fb::t_4a0418f1d43f16 202-203,211-212,233,244,246,249-251,253-255
+  s_de4af68daf04fb::t_6138408c3d4b68 256
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_de4af68daf04fb::t_c581962bcadb2c 10,56,114,348,380
+packages/core/workflows/board-store.ts
+  s_de4af68daf04fb::t_c581962bcadb2c 25-26,51-60
+apps/docs/content/docs/squads.mdx
+  s_de4af68daf04fb::t_fb9084c53333b6 317
+  s_de4af68daf04fb::t_c22ddc59ada4aa 343,345,357,381
+  s_de4af68daf04fb::t_1bfac93937df0b 382
+packages/views/workflows/components/workflow-step-history.tsx
+  s_de4af68daf04fb::t_c581962bcadb2c 5,96,125
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  s_de4af68daf04fb::t_c581962bcadb2c 147,231,247,355
+  s_de4af68daf04fb::t_fb9084c53333b6 240,254-256
+  s_de4af68daf04fb::t_c501ea1daf60f4 236
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_de4af68daf04fb::t_d5225a650a6600 20-21
+packages/views/workflows/components/use-workflow-board-display.test.tsx
+  s_de4af68daf04fb::t_c22ddc59ada4aa 36,38-39
+  s_de4af68daf04fb::t_9887d2ea86d04e 1-35,37,40-42,44,47-48
+  s_de4af68daf04fb::t_5d01f0e0bc02ee 43,45-46
+apps/docs/content/docs/squads.zh.mdx
+  s_de4af68daf04fb::t_c22ddc59ada4aa 318,328,350,352,364
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5f6f8e6446cb6d851ed1ca4b5bf099a70b306d7c",
+  "prompts": {},
+  "sessions": {
+    "s_de4af68daf04fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a13-392c-7123-9a7e-3a939a6c234b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 42-45,572-588
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 42-46,470-482
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_33a1bf155b9880 108-142
+packages/views/agents/components/agent-detail-inspector.tsx
+  h_33a1bf155b9880 438,444-445,454-459,468-469
+packages/views/agents/components/dynamic-execution-fields.test.tsx
+  h_33a1bf155b9880 72,135-136,150
+packages/views/agents/components/dynamic-execution-fields.tsx
+  h_33a1bf155b9880 109,115
+packages/views/issues/components/pickers/property-picker.tsx
+  h_33a1bf155b9880 269
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 660
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 643
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 290-307
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_33a1bf155b9880 180-182
+packages/views/settings/components/use-auto-save.test.tsx
+  h_33a1bf155b9880 2,104-139
+packages/views/settings/components/use-auto-save.ts
+  h_33a1bf155b9880 65-66,71,87,92-93,116-120
+server/internal/handler/runtime_pool_dispatch_safety_test.go
+  h_33a1bf155b9880 353-450
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_33a1bf155b9880 31-32,79,84-87
+server/internal/poolab/worker_command.go
+  h_33a1bf155b9880 67-70,77-90
+server/internal/poolab/worker_command_test.go
+  h_33a1bf155b9880 4,89-218
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 28
+server/internal/service/builtin_skills/multica-platform/references/runtime-pools-source-map.md
+  h_33a1bf155b9880 30,38
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 340-351
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 82-86,148,325-345,349-364
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "62aeb9c5a2fe9494c11fadd03eb1896c7e6ead57",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

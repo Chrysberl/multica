@@ -1,0 +1,66 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 642-668
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 613-635
+docs/workflow-design-philosophy.md
+  h_736e25de75185c 33-34
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 92-105
+packages/core/api/schemas.test.ts
+  h_736e25de75185c 1710-1727
+packages/core/api/schemas.ts
+  h_736e25de75185c 2971
+packages/core/squads/clone.test.ts
+  h_736e25de75185c 82
+packages/core/types/squad.ts
+  h_736e25de75185c 15,57
+packages/views/locales/en/squads.json
+  h_736e25de75185c 2-4
+packages/views/locales/zh-Hans/squads.json
+  h_736e25de75185c 2-4
+packages/views/squads/components/squad-detail-page.tsx
+  h_736e25de75185c 75,280
+packages/views/squads/components/squad-profile-card.tsx
+  h_736e25de75185c 18,81
+packages/views/squads/components/squads-page.test.tsx
+  h_736e25de75185c 335,339-351
+packages/views/squads/components/squads-page.tsx
+  h_736e25de75185c 82,178,317
+packages/views/squads/components/temporary-squad-badge.tsx
+  h_736e25de75185c 1-10
+server/cmd/multica/cmd_squad.go
+  h_736e25de75185c 162-166,171-173,643
+server/cmd/multica/cmd_squad_test.go
+  h_736e25de75185c 7,94-151
+server/internal/handler/squad.go
+  h_736e25de75185c 27,79-82,84,429,482-485,487
+server/internal/handler/squad_assign_trigger_test.go
+  h_736e25de75185c 75-79,140-144
+server/internal/handler/squad_temporary_test.go
+  h_736e25de75185c 1-110
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  h_736e25de75185c 108-115
+server/internal/service/builtin_skills/multica-workflow-planning/SKILL.md
+  h_736e25de75185c 1-52
+server/internal/service/builtin_skills_test.go
+  h_736e25de75185c 1002-1020
+server/pkg/db/generated/squad.sql.go
+  h_736e25de75185c 92-93,104,115
+server/pkg/db/queries/squad.sql
+  h_736e25de75185c 2-3
+specs/dynamic-workflow-lightweight/PRODUCT.md
+  h_736e25de75185c 1-13
+specs/dynamic-workflow-lightweight/TECH.md
+  h_736e25de75185c 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3bebc65507771b30fc990cfd205db3645a0e7837",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+apps/desktop/src/main/index.ts
+  h_1c1b5bd8cd69f3 484
+apps/desktop/src/renderer/src/components/tab-bar.tsx
+  h_1c1b5bd8cd69f3 593-601,610-620,640,667,673-692,694-695,700-701
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "babf7337891d32275fb679318d09763f78cea316",
+  "prompts": {},
+  "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

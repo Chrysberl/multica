@@ -1,0 +1,80 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 27,30,64-94,142,169
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 25,29,56-86,131,137
+packages/core/api/client.ts
+  h_33a1bf155b9880 1-2,2365-2381
+packages/core/api/codefuse-authorization.test.ts
+  h_33a1bf155b9880 1-29
+packages/core/api/codefuse-authorization.ts
+  h_33a1bf155b9880 1-33
+packages/core/api/pool-credential-schema.ts
+  h_33a1bf155b9880 1-19
+packages/core/api/pool-credentials.test.ts
+  h_33a1bf155b9880 1-26
+packages/core/runtime-pools/index.ts
+  h_33a1bf155b9880 43-82
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 2000-2031
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 2-33
+packages/views/runtime-pools/pool-credentials.test.tsx
+  h_33a1bf155b9880 1-98
+packages/views/runtime-pools/pool-credentials.tsx
+  h_33a1bf155b9880 1-107
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 11-13,25,123-137
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_33a1bf155b9880 13-14,25-27,66-70
+server/cmd/server/main.go
+  h_33a1bf155b9880 789
+server/cmd/server/router.go
+  h_33a1bf155b9880 2612-2614
+server/cmd/server/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 105-116
+server/internal/handler/handler.go
+  h_33a1bf155b9880 46,484-487
+server/internal/handler/runtime_pool_credentials.go
+  h_33a1bf155b9880 1-144
+server/internal/handler/runtime_pool_credentials_test.go
+  h_33a1bf155b9880 1-124
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_33a1bf155b9880 113,118-127,204-210
+server/internal/handler/runtime_pool_test.go
+  h_33a1bf155b9880 95
+server/internal/handler/runtime_pool_workspace_test.go
+  h_33a1bf155b9880 40-43,73-76
+server/internal/handler/workspace.go
+  h_33a1bf155b9880 1714-1717
+server/internal/poolab/credentials.go
+  h_33a1bf155b9880 1-72
+server/internal/poolab/credentials_test.go
+  h_33a1bf155b9880 1-91
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 220-231,238
+server/migrations/ant_20261020_001_workspace_pool_credential.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261020_001_workspace_pool_credential.up.sql
+  h_33a1bf155b9880 1-7
+server/migrations/ant_20261020_002_workspace_pool_credential_unique.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261020_002_workspace_pool_credential_unique.up.sql
+  h_33a1bf155b9880 1
+server/pkg/db/generated/models.go
+  h_33a1bf155b9880 2567-2574
+server/pkg/db/generated/workspace_pool_credential.sql.go
+  h_33a1bf155b9880 1-110
+server/pkg/db/queries/workspace_pool_credential.sql
+  h_33a1bf155b9880 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ed22957260b2bad4af8866369d549fdc2840e186",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

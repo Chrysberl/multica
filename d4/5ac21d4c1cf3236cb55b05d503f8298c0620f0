@@ -1,0 +1,22 @@
+apps/desktop/src/renderer/src/components/desktop-layout.tsx
+  s_bd5a5dfb6b88c3::t_2a3d487315d185 67,95-99
+apps/desktop/src/renderer/src/components/desktop-layout.test.tsx
+  s_bd5a5dfb6b88c3::t_948be8cb7ea77f 147
+  s_bd5a5dfb6b88c3::t_36e91a731f378e 139-146,148-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d45ac21d4c1cf3236cb55b05d503f8298c0620f0",
+  "prompts": {},
+  "sessions": {
+    "s_bd5a5dfb6b88c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8e7-424f-77b2-a8e5-e0a709c8c7dc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

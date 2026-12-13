@@ -1,0 +1,25 @@
+packages/views/skills/components/skill-market-dialog.test.tsx
+  s_66c9d815a55e4c::t_a4599b4792fe28 308-309
+server/cmd/multica/cmd_agent.go
+  s_66c9d815a55e4c::t_b80b74cd5d2d1d 1181
+server/cmd/multica/cmd_agent_skill_url.go
+  s_66c9d815a55e4c::t_a8394c12e44ff6 4-5,7,10-11,14-44
+server/cmd/multica/cmd_agent_skill_url_test.go
+  s_66c9d815a55e4c::t_550073709e07ec 5,12,16-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "bc234fb9dd9cce24712f64c66c27b36493b884a6",
+  "prompts": {},
+  "sessions": {
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

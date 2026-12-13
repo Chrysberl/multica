@@ -1,0 +1,25 @@
+apps/mobile/app/(app)/[workspace]/more/settings.tsx
+  s_83cd4bbb7bb394::t_666e589819c85c 15-16,56,108
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_83cd4bbb7bb394::t_b94e214287132f 27-30
+apps/mobile/app/(app)/[workspace]/switch-workspace.tsx
+  s_83cd4bbb7bb394::t_666e589819c85c 24,30,44,72
+apps/docs/content/docs/mobile-app.mdx
+  s_83cd4bbb7bb394::t_b94e214287132f 27-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f113fa0eff7685f4c7331a7a5d0d018dd30642aa",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

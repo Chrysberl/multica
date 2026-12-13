@@ -1,0 +1,174 @@
+packages/core/api/schemas.ts
+  s_f5990153f650b8::t_17879db19f2dd8 3384,3693-3704
+  s_f5990153f650b8::t_65502d80114543 3705
+apps/docs/content/docs/agents-create.zh.mdx
+  s_f5990153f650b8::t_17879db19f2dd8 258-267
+packages/core/autopilots/dima-queries.ts
+  s_f5990153f650b8::t_17879db19f2dd8 96-106
+packages/core/types/index.ts
+  s_f5990153f650b8::t_17879db19f2dd8 369
+packages/views/autopilots/components/autopilot-token-usage.test.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 1-169
+server/cmd/multica/cmd_autopilot_dima_test.go
+  s_f5990153f650b8::t_17879db19f2dd8 135-139,167,185,197-198
+  s_f5990153f650b8::t_a8dd1d0a8a689e 199
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  s_f5990153f650b8::t_17879db19f2dd8 43-54
+packages/views/autopilots/components/autopilot-token-usage.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 1-88
+apps/desktop/src/preload/index.d.ts
+  s_f5990153f650b8::t_17879db19f2dd8 163
+docs/desktop-update-validation.md
+  s_f5990153f650b8::t_17879db19f2dd8 1-172
+docs/ui-design-contract.md
+  s_f5990153f650b8::t_17879db19f2dd8 95,104
+packages/views/autopilots/components/autopilot-dialog.validation.test.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 193
+packages/views/locales/en/runtimes.json
+  s_f5990153f650b8::t_17879db19f2dd8 420
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_f5990153f650b8::t_17879db19f2dd8 224-225
+apps/desktop/scripts/notarize-partner.test.mjs
+  s_f5990153f650b8::t_17879db19f2dd8 67-85,176-185,187
+  s_f5990153f650b8::t_0d9b147c775a89 186
+packages/views/runtimes/components/runtime-alert-entry.test.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 97,102-153
+  s_f5990153f650b8::t_5e551f5e8cce9b 154
+server/cmd/multica/cmd_agent_routing_test.go
+  s_f5990153f650b8::t_17879db19f2dd8 1-128
+server/cmd/server/router.go
+  s_f5990153f650b8::t_17879db19f2dd8 2396,2628
+packages/core/types/autopilot.ts
+  s_f5990153f650b8::t_17879db19f2dd8 1-2,165,359-360
+  s_f5990153f650b8::t_1a878ec072c642 361-362
+server/internal/handler/dima_msgbroker.go
+  s_f5990153f650b8::t_17879db19f2dd8 215-218,301-305,353-368,445-447,548-550
+server/internal/handler/dima_msgbroker_test.go
+  s_f5990153f650b8::t_17879db19f2dd8 33-36,101-108
+  s_f5990153f650b8::t_1802cbc6fad6bf 109
+server/internal/handler/autopilot_usage.go
+  s_f5990153f650b8::t_17879db19f2dd8 1-40
+apps/desktop/src/renderer/src/components/update-notification.test.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 2,9-10,20,25-26,30,37-41,48-126
+  s_f5990153f650b8::t_82d79c542406b3 127
+packages/views/autopilots/components/dima-trigger-section.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 13,23,60,331-332,421-429,440-447
+server/cmd/multica/cmd_agent.go
+  s_f5990153f650b8::t_17879db19f2dd8 196,796-802,832-848
+apps/docs/content/docs/squads.zh.mdx
+  s_f5990153f650b8::t_17879db19f2dd8 316
+server/internal/handler/autopilot_usage_test.go
+  s_f5990153f650b8::t_17879db19f2dd8 1-195
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_f5990153f650b8::t_17879db19f2dd8 225-226
+apps/docs/content/docs/desktop-app.zh.mdx
+  s_f5990153f650b8::t_17879db19f2dd8 78-79
+packages/core/autopilots/index.ts
+  s_f5990153f650b8::t_17879db19f2dd8 31
+server/internal/integrations/dima/types.go
+  s_f5990153f650b8::t_17879db19f2dd8 309,463,537,668-669
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_f5990153f650b8::t_17879db19f2dd8 12-13
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_f5990153f650b8::t_17879db19f2dd8 6-26
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_f5990153f650b8::t_17879db19f2dd8 45,47
+apps/docs/content/docs/squads.mdx
+  s_f5990153f650b8::t_17879db19f2dd8 312
+server/internal/handler/dima_directory.go
+  s_f5990153f650b8::t_17879db19f2dd8 140-167,294-299
+server/internal/integrations/dima/tags.go
+  s_f5990153f650b8::t_17879db19f2dd8 1-67
+packages/views/autopilots/components/dima-trigger-activity.test.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 23,63,84-117,194
+packages/views/runtimes/components/runtime-alert.updates.test.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 252,255,258-284,303-307
+apps/desktop/src/renderer/src/components/update-notification.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 2,9-10,17,20,26,28-67,76,84-89,92-93,95-98,100-140
+server/internal/integrations/dima/tags_test.go
+  s_f5990153f650b8::t_17879db19f2dd8 1-126
+packages/core/autopilots/queries.ts
+  s_f5990153f650b8::t_17879db19f2dd8 12-13,57-63
+  s_f5990153f650b8::t_1ff7c81193bdb0 64-66
+packages/views/locales/en/autopilots.json
+  s_f5990153f650b8::t_17879db19f2dd8 2-16,414-415
+apps/docs/content/docs/autopilots.mdx
+  s_f5990153f650b8::t_17879db19f2dd8 19-30,288-290
+  s_f5990153f650b8::t_8b8e53139723b1 291
+server/pkg/db/generated/autopilot_usage.sql.go
+  s_f5990153f650b8::t_17879db19f2dd8 1-89
+apps/desktop/src/main/updater.test.ts
+  s_f5990153f650b8::t_17879db19f2dd8 7-9,50,143-144,146-147,158,163-164,170-305,413-417,433,439-440,448,458,471,481,512-591,611
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_f5990153f650b8::t_17879db19f2dd8 27
+server/pkg/db/queries/autopilot_usage.sql
+  s_f5990153f650b8::t_17879db19f2dd8 1-30
+apps/desktop/src/main/updater.ts
+  s_f5990153f650b8::t_17879db19f2dd8 2-8,71-72,132-151,253-254,273-277,294-302,305,307-320,330-335,338-350
+apps/desktop/scripts/updater-flow.test.mjs
+  s_f5990153f650b8::t_17879db19f2dd8 1-227
+packages/core/api/client.test.ts
+  s_f5990153f650b8::t_17879db19f2dd8 345-358
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 18,1198,1207
+packages/core/api/client.ts
+  s_f5990153f650b8::t_17879db19f2dd8 188,427,3798-3806,5892-5897
+  s_f5990153f650b8::t_5bbed9521c6bb9 5898
+packages/views/runtimes/components/runtime-alert-entry.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 122-133
+packages/core/api/autopilot-token-usage.test.ts
+  s_f5990153f650b8::t_17879db19f2dd8 1-38
+packages/views/autopilots/components/dima-trigger-section.test.ts
+  s_f5990153f650b8::t_17879db19f2dd8 88
+apps/docs/content/docs/autopilots.zh.mdx
+  s_f5990153f650b8::t_17879db19f2dd8 19-30,302-304
+  s_f5990153f650b8::t_0edda6a9a3c581 305
+server/cmd/multica/cmd_autopilot_dima.go
+  s_f5990153f650b8::t_17879db19f2dd8 29,72,226-232
+  s_f5990153f650b8::t_81dba18db4bf05 233
+server/internal/handler/dima_tags_test.go
+  s_f5990153f650b8::t_17879db19f2dd8 1-141
+apps/docs/content/docs/agents-create.mdx
+  s_f5990153f650b8::t_17879db19f2dd8 260-269
+packages/views/locales/zh-Hans/autopilots.json
+  s_f5990153f650b8::t_17879db19f2dd8 2-16,414-415
+packages/core/api/dima-activity.test.ts
+  s_f5990153f650b8::t_17879db19f2dd8 31
+docs/desktop-oss-distribution.md
+  s_f5990153f650b8::t_17879db19f2dd8 193,196-210
+  s_f5990153f650b8::t_ce4d20003752b4 211
+apps/desktop/scripts/package.mjs
+  s_f5990153f650b8::t_17879db19f2dd8 401-403,557-560,565
+apps/desktop/src/preload/index.ts
+  s_f5990153f650b8::t_17879db19f2dd8 323-327
+server/internal/integrations/dima/client.go
+  s_f5990153f650b8::t_17879db19f2dd8 39-40
+packages/views/workflows/components/workflow-output-references.tsx
+  s_f5990153f650b8::t_17879db19f2dd8 65-66,90
+apps/desktop/scripts/notarize-partner.mjs
+  s_f5990153f650b8::t_17879db19f2dd8 12-21,73-77
+apps/desktop/scripts/package.test.mjs
+  s_f5990153f650b8::t_17879db19f2dd8 615-640,652,661
+apps/docs/content/docs/desktop-app.mdx
+  s_f5990153f650b8::t_17879db19f2dd8 78-79
+packages/views/locales/zh-Hans/runtimes.json
+  s_f5990153f650b8::t_17879db19f2dd8 404
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  s_f5990153f650b8::t_17879db19f2dd8 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a9106d000e6128e0dcb7ae4d0f814765236be332",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

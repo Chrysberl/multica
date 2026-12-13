@@ -1,0 +1,47 @@
+apps/docs/content/docs/aci-pipeline-integration.mdx
+  s_a9abc5d19518ad::t_2a4a4d5584b224 29-61
+  s_a9abc5d19518ad::t_46b6ea6b806320 10
+  s_a9abc5d19518ad::t_27967ea547d024 62
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_a9abc5d19518ad::t_77b460bab600d6 25
+apps/docs/content/docs/aci-pipeline-integration.zh.mdx
+  s_a9abc5d19518ad::t_2a4a4d5584b224 29-61
+  s_a9abc5d19518ad::t_46b6ea6b806320 10
+  s_a9abc5d19518ad::t_7d684db3dbfaac 62
+packages/views/issues/components/pipeline-run-list.test.tsx
+  s_a9abc5d19518ad::t_a8341a63fd2926 61-62,71
+  s_a9abc5d19518ad::t_12915f027d8950 69-70,72,77
+  s_a9abc5d19518ad::t_83d0f2e6f13c40 52-60,63-64
+server/internal/service/builtin_skills/multica-antinternal/references/issues.md
+  s_a9abc5d19518ad::t_77b460bab600d6 35-87,89-92
+  s_a9abc5d19518ad::t_2a4a4d5584b224 88
+packages/views/issues/components/wakeup-create.tsx
+  s_a9abc5d19518ad::t_4390ad764ab1da 574
+apps/docs/content/docs/issues.mdx
+  s_a9abc5d19518ad::t_a8341a63fd2926 218
+packages/views/issues/components/pipeline-run-list.tsx
+  s_a9abc5d19518ad::t_12915f027d8950 53-54,71-73
+  s_a9abc5d19518ad::t_4390ad764ab1da 74
+packages/views/issues/components/wakeup-create.test.tsx
+  s_a9abc5d19518ad::t_a8341a63fd2926 182-184
+apps/docs/content/docs/issues.zh.mdx
+  s_a9abc5d19518ad::t_a8341a63fd2926 173
+server/internal/service/builtin_skills/multica-antinternal/references/issues-source-map.md
+  s_a9abc5d19518ad::t_77b460bab600d6 10-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "362bd4665bc506b015d33b6dd5a4d903402be49d",
+  "prompts": {},
+  "sessions": {
+    "s_a9abc5d19518ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a075-baf0-7b41-af57-b804c37f9f14",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

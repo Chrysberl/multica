@@ -1,0 +1,204 @@
+packages/core/agents/stored-draft.ts
+  s_8093d302556105::t_f7e94076bd11d7 20-23,51-54
+server/internal/handler/market_agent_restore_test.go
+  s_4dbade46321df1::t_be1a7accba5843 210-213,219,236
+  s_4dbade46321df1::t_697c1772a9075e 223
+  s_4dbade46321df1::t_d16a0dddc8895b 48
+  s_4dbade46321df1::t_584beb9e4c25fa 131-132,204-209,214-218,220-222,224-235
+  s_4dbade46321df1::t_822befc5ed0238 237
+packages/views/skills/components/skill-detail-page.tsx
+  s_4dbade46321df1::t_c71c64882003c6 1051-1055
+packages/views/agents/create/use-create-agent-submit.ts
+  s_8093d302556105::t_5fe0efc57878d6 87
+  s_8093d302556105::t_9c09efe433bc4b 88-105,131-132
+packages/views/market/market-page.render.test.tsx
+  s_891b0856717359::t_46a6468ff4c78a 318,325
+  s_891b0856717359::t_7f5df51e40e5a7 175-180
+  s_8093d302556105::t_72a680997fb45a 29,76-83,85-91
+  s_8093d302556105::t_35202314ff6509 239-242
+  s_4dbade46321df1::t_1dfa1dc4b7c072 11,19,22-23,94,133
+  s_891b0856717359::t_69a8a1e5ae2a23 174,181
+  s_8093d302556105::t_ae3c81dcb1e4be 84
+packages/views/skills/components/skill-market-dialog.test.tsx
+  s_8093d302556105::t_2a6f30fff979ce 303
+  s_4dbade46321df1::t_5a6ff31842c1a5 236-237
+  s_8093d302556105::t_b0050179f5b008 341,345-347
+  s_4dbade46321df1::t_9ccaf267526c11 207
+  s_4dbade46321df1::t_c06707717ec869 85,103,123,141,147,158,173,184,342,361
+  s_8093d302556105::t_bd222f4d608b51 90,376,395-396
+  s_8093d302556105::t_0d218cb552bda4 51,93,337-340,343-344
+  s_4dbade46321df1::t_3479f01074ac88 77,96,249,256,267,330,377,385,401,411,427
+  s_4dbade46321df1::t_bb7540f287f555 235,243,245
+  s_4dbade46321df1::t_796fe8e5ae153c 74-76
+  s_4dbade46321df1::t_1e646f37aad78b 78-80,82-84
+  s_8093d302556105::t_0d1a4d1ad37aa5 91-92
+  s_4dbade46321df1::t_cef5c2dc35a94d 97-98
+packages/views/agents/components/skill-multi-select.tsx
+  s_8093d302556105::t_ffee2d8e2b8cdd 14,37
+  s_4dbade46321df1::t_b73c9a0eaf8320 4,89-90,100,104
+  s_8093d302556105::t_ea82d3ce33098f 22-23,30-31,40,42-45
+  s_4dbade46321df1::t_1b745128c05658 82,94-99,101-103,105-108
+  s_8093d302556105::t_5a3348562b3641 51,60-61,70-71
+  s_4dbade46321df1::t_8b549b9c866fda 113-114,117-132
+  s_4dbade46321df1::t_878813d93af45c 48
+  s_4dbade46321df1::t_7d3a592947fd05 83-88,91-93
+  s_4dbade46321df1::t_2ac00b44b3be56 9,76-81,109
+  s_4dbade46321df1::t_b0c6c88bab347c 20,50,52-54,57-58,62-63,65,67-68,72-74,110-112,115-116,133-147
+  s_4dbade46321df1::t_3c8a36f97c4404 6,11-12,26,36,49
+packages/core/api/schemas.ts
+  s_8093d302556105::t_f7e94076bd11d7 2683-2686
+packages/views/agents/components/skill-picker-list.tsx
+  s_4dbade46321df1::t_448b1db26b4e89 98
+  s_4dbade46321df1::t_50a2b2c8b2cfd1 106
+packages/views/agents/create/use-create-agent-submit.test.tsx
+  s_8093d302556105::t_5fe0efc57878d6 104-126
+  s_8093d302556105::t_9c09efe433bc4b 15,45,100
+packages/views/market/market-visibility-badge.tsx
+  s_4dbade46321df1::t_d33441b3c1b784 29,31-32
+  s_8093d302556105::t_ae3c81dcb1e4be 3,17,28,33-34
+packages/views/market/market-install-dialog.test.ts
+  s_4dbade46321df1::t_d16a0dddc8895b 75
+  s_4dbade46321df1::t_9883d86c3dc1ab 34,42
+  s_4dbade46321df1::t_1dfa1dc4b7c072 53-58
+apps/docs/content/docs/skills.zh.mdx
+  s_4dbade46321df1::t_1af1a6be7fd6c2 68
+  s_4dbade46321df1::t_c71c64882003c6 16
+apps/docs/content/docs/agents.zh.mdx
+  s_4dbade46321df1::t_697c1772a9075e 161
+  s_4dbade46321df1::t_1dfa1dc4b7c072 291
+  s_891b0856717359::t_69a8a1e5ae2a23 228
+  s_891b0856717359::t_46a6468ff4c78a 226,232
+  s_8093d302556105::t_9c79e36bccc572 12,163,169,230
+  s_8093d302556105::t_39a535834046b1 139
+  s_4dbade46321df1::t_e261a1c88c8348 141
+apps/docs/content/docs/agents.mdx
+  s_4dbade46321df1::t_697c1772a9075e 157,293
+  s_8093d302556105::t_9c79e36bccc572 12,159,165,226
+  s_8093d302556105::t_39a535834046b1 137
+  s_891b0856717359::t_46a6468ff4c78a 228
+packages/views/locales/zh-Hans/market.json
+  s_891b0856717359::t_46a6468ff4c78a 30
+  s_8093d302556105::t_23eee2deab15fc 54
+  s_4dbade46321df1::t_0abf2ddecce4db 193
+packages/views/agents/create/agent-configuration-panel.tsx
+  s_8093d302556105::t_f7e94076bd11d7 200-201
+packages/views/market/market-page.tsx
+  s_8093d302556105::t_1dff0403e8d63a 539,541,544
+  s_891b0856717359::t_7f5df51e40e5a7 478-484
+  s_8093d302556105::t_4ede56497e0991 508,520,522-523
+  s_8093d302556105::t_b8e9aca356cbfe 540
+  s_8093d302556105::t_23eee2deab15fc 503-505
+packages/views/market/market-card.tsx
+  s_8093d302556105::t_e826525d6411bf 5,66,103-111,113
+  s_8093d302556105::t_ae3c81dcb1e4be 112
+apps/docs/content/docs/agents-create.zh.mdx
+  s_4dbade46321df1::t_7d3a592947fd05 83
+apps/docs/content/docs/agents-create.mdx
+  s_4dbade46321df1::t_7d3a592947fd05 83
+packages/views/skills/components/skill-market-dialog.tsx
+  s_8093d302556105::t_bd222f4d608b51 199-216
+  s_8093d302556105::t_4337fd5fe6dee4 67
+  s_8093d302556105::t_54a785929a29ec 5,183
+  s_8093d302556105::t_3d2ff5762ad84a 217,224
+  s_8093d302556105::t_29e0fca5190b9f 59,72,173-175
+  s_8093d302556105::t_45f2aa662f76de 109,198
+  s_8093d302556105::t_2a6f30fff979ce 180
+  s_4dbade46321df1::t_a450b9eb00bc86 247
+  s_4dbade46321df1::t_125d035df2a57f 249
+  s_4dbade46321df1::t_3cb7e51553d3fa 182
+  s_4dbade46321df1::t_25d9b36f21d153 248
+  s_4dbade46321df1::t_aaf9009e1e0653 250
+packages/views/locales/en/skills.json
+  s_4dbade46321df1::t_9ccaf267526c11 67
+  s_4dbade46321df1::t_3479f01074ac88 76
+  s_4dbade46321df1::t_724c2258bc86de 62
+  s_8093d302556105::t_29e0fca5190b9f 64
+  s_4dbade46321df1::t_c06707717ec869 77
+  s_4dbade46321df1::t_c71c64882003c6 341
+packages/views/agents/components/create-agent-dialog.tsx
+  s_8093d302556105::t_7e8aed4fa6228b 155,304-318,521-522
+packages/views/market/market-install-dialog.tsx
+  s_4dbade46321df1::t_9883d86c3dc1ab 118,124,430
+packages/views/locales/en/market.json
+  s_4dbade46321df1::t_0abf2ddecce4db 193
+  s_8093d302556105::t_23eee2deab15fc 54
+packages/views/locales/zh-Hans/agents.json
+  s_8093d302556105::t_ffee2d8e2b8cdd 511,515
+  s_4dbade46321df1::t_2ac00b44b3be56 513-514
+  s_8093d302556105::t_ea82d3ce33098f 516
+  s_4dbade46321df1::t_3660f765293c6d 825
+  s_4dbade46321df1::t_3c8a36f97c4404 512
+packages/core/types/agent.ts
+  s_8093d302556105::t_f7e94076bd11d7 728
+packages/views/agents/components/skill-multi-select.test.tsx
+  s_8093d302556105::t_4337fd5fe6dee4 12-13,20-21,29
+  s_8093d302556105::t_e92f6394c2ff01 2-6,9-11,14-19,22,27-28,97-98
+  s_4dbade46321df1::t_438396c1b87842 70-74,76-79,83-86
+  s_4dbade46321df1::t_55864a93fe69f9 1,30,39,41,44-53,55-68,87-89,91-96
+  s_4dbade46321df1::t_878813d93af45c 31-38,40,42
+  s_4dbade46321df1::t_7d3a592947fd05 80-82
+  s_8093d302556105::t_6a71b8a33ba8fb 23-26
+  s_8093d302556105::t_aa940811a581f1 43,54,69,90
+  s_4dbade46321df1::t_8d036da5b2f8a4 75
+  s_8093d302556105::t_ced8318dc8a39f 7-8
+  s_8093d302556105::t_30b6a4f1155b5b 99
+packages/core/agents/stored-draft.test.ts
+  s_8093d302556105::t_57c4e8d9829251 22
+packages/views/skills/components/skill-detail-page.test.tsx
+  s_4dbade46321df1::t_c71c64882003c6 523-535
+packages/views/market/market-page.test.ts
+  s_8093d302556105::t_e826525d6411bf 19
+packages/views/locales/en/agents.json
+  s_8093d302556105::t_ea82d3ce33098f 526
+  s_4dbade46321df1::t_3c8a36f97c4404 522
+  s_8093d302556105::t_ffee2d8e2b8cdd 521,525
+  s_4dbade46321df1::t_2ac00b44b3be56 523-524
+  s_4dbade46321df1::t_3660f765293c6d 837
+packages/views/locales/zh-Hans/skills.json
+  s_8093d302556105::t_29e0fca5190b9f 64
+  s_4dbade46321df1::t_9ccaf267526c11 67
+  s_4dbade46321df1::t_c71c64882003c6 324
+  s_4dbade46321df1::t_724c2258bc86de 62
+  s_4dbade46321df1::t_3479f01074ac88 76
+  s_4dbade46321df1::t_c06707717ec869 77
+apps/docs/content/docs/skills.mdx
+  s_4dbade46321df1::t_1af1a6be7fd6c2 70
+  s_4dbade46321df1::t_c71c64882003c6 16
+server/internal/handler/market.go
+  s_4dbade46321df1::t_584beb9e4c25fa 1867-1874
+  s_4dbade46321df1::t_9883d86c3dc1ab 1793-1801
+packages/core/agents/draft.ts
+  s_8093d302556105::t_f7e94076bd11d7 39,57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "3ed982f710658a3ef39a1c7a614e5b368d8f50e3",
+  "prompts": {},
+  "sessions": {
+    "s_4dbade46321df1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a152d7-84c9-7fa1-8d96-b58c3c2329ca",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_8093d302556105": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a151ed-5c9f-73a2-af90-370d319dbf1d",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_891b0856717359": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14e16-fd6a-73a1-be93-2872090176a0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

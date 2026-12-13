@@ -1,0 +1,23 @@
+packages/views/personal/personal-avatar-crop-dialog.tsx
+  s_a309811e803e9c::t_a5219a26ddcd2b 34,54,128-129
+packages/views/personal/personal-avatar-picker.test.tsx
+  s_a309811e803e9c::t_f959b789e00f85 1-58
+packages/views/personal/personal-avatar-picker.tsx
+  s_a309811e803e9c::t_61a516993246df 42,46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "43e5147f33f189ae517b4e6eb588df639173cfc7",
+  "prompts": {},
+  "sessions": {
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

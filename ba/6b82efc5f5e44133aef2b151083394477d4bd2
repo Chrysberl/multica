@@ -1,0 +1,82 @@
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_a63d07c8640304::t_31d20194234c9e 353-354
+  s_0b645f14c27651::t_0a89aab49fd446 355
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  s_a63d07c8640304::t_31d20194234c9e 94-97
+server/internal/daemon/execenv/envlock_unix.go
+  s_a63d07c8640304::t_1bf8fba8cf6e07 23-31
+server/internal/daemon/workflow_resources_process_test.go
+  s_a63d07c8640304::t_38bb2a9128e254 274-277,791,799,809-811
+  s_a63d07c8640304::t_24c5a4f6ed7627 28,31-57,255-256,258
+  s_a63d07c8640304::t_1076614ffd67d1 61-62,249-250,259-260,271,735-737,739-745
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_a63d07c8640304::t_31d20194234c9e 353-354
+  s_0b645f14c27651::t_4933306fd68960 355
+server/internal/daemon/daemon.go
+  s_a63d07c8640304::t_17369b826502c0 8187-8191
+  s_a63d07c8640304::t_3fc04b10d2ff14 8460-8466
+server/internal/daemon/health.go
+  s_a63d07c8640304::t_0508ef6191fa1e 558
+  s_a63d07c8640304::t_c6becd7961e6e3 553-556,559
+server/internal/daemon/workflow_resources_test.go
+  s_a63d07c8640304::t_c6becd7961e6e3 102-103
+  s_a63d07c8640304::t_38bb2a9128e254 802-830
+  s_a63d07c8640304::t_1076614ffd67d1 101,105-106,120-122,142-144,166,452-453,468-470,473-486,496,520,660-731
+  s_a63d07c8640304::t_2b23a6bf0c65b8 222,224,306-325,732-801
+  s_a63d07c8640304::t_0508ef6191fa1e 104
+server/internal/daemon/workflow_resources.go
+  s_a63d07c8640304::t_c6becd7961e6e3 353,570
+  s_a63d07c8640304::t_c8d7f235f4839b 283,442,517-519,563,815
+  s_a63d07c8640304::t_09a797ae333d52 276-280,344-348
+  s_a63d07c8640304::t_38bb2a9128e254 290,470-472
+  s_a63d07c8640304::t_31d20194234c9e 98-100,676-677
+  s_a63d07c8640304::t_0508ef6191fa1e 589-591
+  s_a63d07c8640304::t_17369b826502c0 291-294,418-421,475,510,643,719-724
+  s_a63d07c8640304::t_9dd192456566c2 352,443-444,476-481,565,795
+  s_a63d07c8640304::t_33f2c9c59f0cfd 54,69,122,225-226,340-343,351,380-381,391,393,395-397,399-400,402-406,409,417,422-441,445-450,466,512,553-559,561,564,566,626,639-642,704
+server/internal/daemon/workflow_resources_three_modes_test.go
+  s_a63d07c8640304::t_2b23a6bf0c65b8 83-84,99-101,158-159,194,202-205,209,220-221,227,238,253,308,358-359
+server/internal/daemon/gc.go
+  s_a63d07c8640304::t_9dd192456566c2 354-357
+server/internal/daemon/workflow_checkout_path.go
+  s_a63d07c8640304::t_31d20194234c9e 284-294
+  s_a63d07c8640304::t_33f2c9c59f0cfd 1-27,32-47,70,72-73,83-141,143-171,252
+  s_a63d07c8640304::t_9dd192456566c2 48-54,172-198,200-251
+  s_a63d07c8640304::t_c8d7f235f4839b 28-31,55-69,142,199,274
+  s_a63d07c8640304::t_0508ef6191fa1e 77,81-82
+  s_a63d07c8640304::t_17369b826502c0 253-273,275-283,295-301
+  s_a63d07c8640304::t_c6becd7961e6e3 71,74-76,78-80
+server/internal/daemon/repocache/cache.go
+  s_a63d07c8640304::t_c6becd7961e6e3 997-998
+server/internal/daemon/execenv/execenv.go
+  s_a63d07c8640304::t_17369b826502c0 1452-1457,1470-1476,1478
+  s_a63d07c8640304::t_1bf8fba8cf6e07 1519-1522,1549
+server/internal/daemon/execenv/resource_lock.go
+  s_a63d07c8640304::t_1bf8fba8cf6e07 21-30
+server/internal/daemon/execenv/envlock_windows.go
+  s_a63d07c8640304::t_1bf8fba8cf6e07 47-54,58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ba6b82efc5f5e44133aef2b151083394477d4bd2",
+  "prompts": {},
+  "sessions": {
+    "s_0b645f14c27651": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212a0-46e0-7d40-9fb4-45692f864962",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    },
+    "s_a63d07c8640304": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c58-a180-77c3-86b8-640b104eaec4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+apps/docs/lib/runtime-facts-coverage.test.ts
+  s_4c5ba332d4d33f::t_674461e82fa6a2 5
+apps/docs/components/demos/provider-picker-tools.test.ts
+  s_4c5ba332d4d33f::t_674461e82fa6a2 5,16,26
+apps/docs/lib/ant-internal-tool-names.ts
+  s_4c5ba332d4d33f::t_674461e82fa6a2 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "af4544f1ad411a132c5100df49b3b081a4073181",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  }
+}

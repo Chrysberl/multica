@@ -1,0 +1,59 @@
+docs/validation/pool-success-settlement-20261108/callback.json
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-46,49-53,56-83,88,91-93,96-98,106
+  s_8ebb69de74a6a8::t_c49726a2308eef 47-48,54-55,84-87,89-90,94-95,99-105
+docs/validation/pool-success-settlement-20261108/verify_evidence.py
+  s_8ebb69de74a6a8::t_df040c5fdd113c 1-18,21-52,54-77
+  s_8ebb69de74a6a8::t_581d032495bc42 53
+  s_8ebb69de74a6a8::t_cd2db172640779 19-20
+docs/validation/pool-success-settlement-20261108/manifest.json
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-51,58-61,63,65,70,77,79
+  s_8ebb69de74a6a8::t_18bff25046dda7 52-57,62,64,66-69,71-76,78
+docs/validation/pool-success-settlement-20261108/normal-timeline.jsonl
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-11
+docs/validation/pool-success-settlement-20261108/callback-fault-commands.json
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-44
+docs/validation/pool-success-settlement-20261108/regression-race.txt
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-52
+docs/validation/pool-success-settlement-20261108/callback-timeline.jsonl
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-21
+docs/validation/pool-success-settlement-20261108.md
+  s_8ebb69de74a6a8::t_8c6fb7e401bf97 28-30,36-39,41
+  s_8ebb69de74a6a8::t_35d1252ef78afb 70-71
+  s_8ebb69de74a6a8::t_47fb7e7a791f30 1-4,6-23,31-33,35,42-43,67-69,72-74
+  s_8ebb69de74a6a8::t_edd8692c493e5d 5,34,54
+  s_8ebb69de74a6a8::t_bef1d96b1060c2 24-27
+  s_8ebb69de74a6a8::t_581d032495bc42 49
+  s_8ebb69de74a6a8::t_5b288a6070287b 40,44-48,50-53,55-66
+docs/validation/pool-success-settlement-20261108/closed-fault-commands.json
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-32
+docs/validation/pool-success-settlement-20261108/deployment.yaml
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-49
+docs/validation/pool-success-settlement-20261108/closed-timeline.jsonl
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-41
+docs/validation/pool-success-settlement-20261108/closed.json
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-46,49-53,56-83,88,91-93,96-98,106
+  s_8ebb69de74a6a8::t_669a254bb6a04c 47-48,54-55,84-87,89-90,94-95,99-105
+docs/validation/pool-success-settlement-20261108/normal.json
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-40,43-47,50-51,56,61,65-66,74
+  s_8ebb69de74a6a8::t_ddab11e716b09d 41-42,48-49,52-55,57-60,62-64,67-73
+docs/validation/pool-success-settlement-20261108/callback-process-proof.json
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-12
+docs/validation/pool-success-settlement-20261108/workflow.yaml
+  s_8ebb69de74a6a8::t_97ae001bd923b3 1-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6d8575d4488bf494f9729bcab28d05202d521d8d",
+  "prompts": {},
+  "sessions": {
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

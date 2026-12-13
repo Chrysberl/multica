@@ -1,0 +1,50 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 356-358
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 359-361
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 38
+packages/core/api/workflow-schemas.test.ts
+  h_736e25de75185c 218-253
+packages/core/api/workflow-schemas.ts
+  h_736e25de75185c 265
+server/cmd/multica/cmd_workflow_test.go
+  h_736e25de75185c 230-272
+server/internal/handler/workflow_v2.go
+  h_736e25de75185c 258,275-289,311-327,371-386,426,428,430,521-526,724-727
+server/internal/handler/workflow_v2_legacy_test.go
+  h_736e25de75185c 1-171
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_736e25de75185c 16
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_736e25de75185c 126-136
+server/internal/service/workflow_v2_api.go
+  h_736e25de75185c 64,369-373
+server/internal/service/workflow_v2_completed_retry.go
+  h_736e25de75185c 11-15
+server/internal/service/workflow_v2_control.go
+  h_736e25de75185c 143,146-150
+server/internal/service/workflow_v2_eject.go
+  h_736e25de75185c 136,139-145
+server/internal/service/workflow_v2_execute_test.go
+  h_736e25de75185c 1348-1349,1413-1414,1571-1588,1590-1616
+server/internal/service/workflow_v2_legacy.go
+  h_736e25de75185c 1-50
+server/internal/service/workflow_v2_legacy_test.go
+  h_736e25de75185c 1-161
+specs/multica-cfo-133/CHANGE_GUIDE.zh.md
+  h_736e25de75185c 1-113
+specs/multica-cfo-133/TECH.md
+  h_736e25de75185c 1-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.3",
+  "base_commit_sha": "e450a6f71ea232117c59611128215324d1ed0201",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+server/internal/poolab/template_upload.go
+  s_0bdbb27d9ddf0b::t_2b6db3b7ed6a07 1-3,7-26
+  s_0bdbb27d9ddf0b::t_e12266fbb4976c 4-6
+server/internal/poolab/workspace_templates.go
+  s_0bdbb27d9ddf0b::t_2b6db3b7ed6a07 21-31,33-52,76-85,87-90,154-161,257-282,299-307,477-478,503-507,623
+  s_0bdbb27d9ddf0b::t_4065b5b1e43820 20,86,325,396,476,479-481,496-502,621-622
+server/internal/poolab/client.go
+  s_0bdbb27d9ddf0b::t_2b6db3b7ed6a07 383-385,391-397,411
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_429e2293d3bdcd 100-102
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_c8de5c630e332e 96-98
+packages/core/api/client.ts
+  s_0bdbb27d9ddf0b::t_9c52ce2bd3fcd2 4,2560-2565
+packages/core/api/workspace-pool-template-schema.ts
+  s_0bdbb27d9ddf0b::t_d8331c0077349b 10-15,20-21
+packages/core/api/workspace-pool-templates.test.ts
+  s_0bdbb27d9ddf0b::t_e19c492d91e4e7 75-84
+packages/core/runtime-pools/index.ts
+  s_0bdbb27d9ddf0b::t_4c10d7469d3518 197-200
+packages/views/locales/en/runtimes.json
+  s_0bdbb27d9ddf0b::t_2fd66f07a3dabe 736-745
+packages/views/locales/zh-Hans/runtimes.json
+  s_0bdbb27d9ddf0b::t_54f8e294d33c5d 716-725
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  s_0bdbb27d9ddf0b::t_b3d659a80baaa7 18,313-334
+packages/views/runtime-pools/pool-template-dialog.tsx
+  s_0bdbb27d9ddf0b::t_ce9fa325383f94 29,161-162,339-342,490,492-493
+packages/views/runtime-pools/pool-template-form.tsx
+  s_0bdbb27d9ddf0b::t_1db20eab347c86 13,27,29-31,44-46,52,140,150,169-172,199,213,249-272
+server/cmd/server/router.go
+  s_0bdbb27d9ddf0b::t_3ed08c8d4ac032 2793
+server/internal/handler/runtime_pool_templates.go
+  s_0bdbb27d9ddf0b::t_a7f8f1331ec0b5 141-155,271-330
+server/internal/handler/runtime_pool_templates_test.go
+  s_0bdbb27d9ddf0b::t_ad7db046f7067b 8,11,128-184
+server/internal/poolab/workspace_templates_test.go
+  s_0bdbb27d9ddf0b::t_c0809af3176bea 4,8,326-366
+server/migrations/ant_20261126_001_pool_template_upload.down.sql
+  s_0bdbb27d9ddf0b::t_ef5328950fa839 1
+server/migrations/ant_20261126_001_pool_template_upload.up.sql
+  s_0bdbb27d9ddf0b::t_b5ffabc4341f1c 1-5
+server/migrations/ant_20261126_002_pool_template_upload_scope.down.sql
+  s_0bdbb27d9ddf0b::t_6d48db3c2b5b11 1
+server/migrations/ant_20261126_002_pool_template_upload_scope.up.sql
+  s_0bdbb27d9ddf0b::t_4332ee4ae2e4ff 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2f7ce2155749629ffb6179bcd55b6b37acd24c93",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

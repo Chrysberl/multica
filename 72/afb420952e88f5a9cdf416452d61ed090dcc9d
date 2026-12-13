@@ -1,0 +1,86 @@
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  s_e6c23a677a8921::t_000050403cb411 31,38,56,78
+  s_e6c23a677a8921::t_e81be164f1eb5e 81
+  s_e6c23a677a8921::t_1610f1421157f5 57
+  s_e6c23a677a8921::t_629cbcf31a0e16 63
+  s_e6c23a677a8921::t_e577508d369bb7 40-42,75
+  s_e6c23a677a8921::t_c58ef6deb6135e 4,37,46
+  s_e6c23a677a8921::t_44fc13a750e488 39,43-45,47-48,55
+  s_e6c23a677a8921::t_ffc42c541476f2 77
+packages/views/locales/en/autopilots.json
+  s_e6c23a677a8921::t_afa0bfd7c0e7fb 824
+  s_e6c23a677a8921::t_e577508d369bb7 813,840-843,846-847
+  s_e6c23a677a8921::t_629cbcf31a0e16 829
+  s_e6c23a677a8921::t_c402a15e519927 844-845
+packages/core/autopilots/antcode-config.ts
+  s_e6c23a677a8921::t_98172f0335ed4f 63-65
+packages/views/autopilots/components/antcode-trigger-section.test.tsx
+  s_e6c23a677a8921::t_97724bcd434d4e 9,14,16-22
+  s_e6c23a677a8921::t_f556af4d735112 13
+  s_e6c23a677a8921::t_bb3b506bbaa298 15
+apps/docs/content/docs/autopilots.zh.mdx
+  s_e6c23a677a8921::t_e81be164f1eb5e 112
+  s_e6c23a677a8921::t_78953cdb179bd3 107-108,174
+  s_e6c23a677a8921::t_1610f1421157f5 109
+  s_e6c23a677a8921::t_dd48185fdabf7c 111
+  s_e6c23a677a8921::t_bb3b506bbaa298 110
+  s_e6c23a677a8921::t_62b431c639b84f 398
+packages/core/autopilots/antcode-config.test.ts
+  s_e6c23a677a8921::t_a875c42cf7881d 7-14
+packages/views/autopilots/components/antcode-event-filters.test.tsx
+  s_e6c23a677a8921::t_a875c42cf7881d 42-46,73,76
+  s_e6c23a677a8921::t_afa0bfd7c0e7fb 108
+  s_e6c23a677a8921::t_f556af4d735112 74
+  s_e6c23a677a8921::t_4994c319934b30 63-72,75,77-81
+  s_e6c23a677a8921::t_91f4da423a0eac 47,56
+packages/views/autopilots/components/trigger-condition-controls.tsx
+  s_e6c23a677a8921::t_647405119fb48c 18,24,38
+  s_e6c23a677a8921::t_d725dcacff6083 175,185,200,203
+packages/views/autopilots/components/antcode-pr-actions.test.tsx
+  s_e6c23a677a8921::t_a875c42cf7881d 13,28,41
+apps/docs/content/docs/autopilots.mdx
+  s_e6c23a677a8921::t_1610f1421157f5 70
+  s_e6c23a677a8921::t_bb3b506bbaa298 71
+  s_e6c23a677a8921::t_e81be164f1eb5e 73
+  s_e6c23a677a8921::t_6e19e4301553f6 68-69,135,384
+  s_e6c23a677a8921::t_dd48185fdabf7c 72
+packages/views/locales/zh-Hans/autopilots.json
+  s_e6c23a677a8921::t_629cbcf31a0e16 825
+  s_e6c23a677a8921::t_e81be164f1eb5e 810
+  s_e6c23a677a8921::t_44fc13a750e488 811,824
+  s_e6c23a677a8921::t_e577508d369bb7 809,836-839,842-843
+  s_e6c23a677a8921::t_afa0bfd7c0e7fb 820
+  s_e6c23a677a8921::t_c402a15e519927 840-841
+packages/views/autopilots/components/antcode-event-filters.tsx
+  s_e6c23a677a8921::t_98172f0335ed4f 61-65,75,106,110
+  s_e6c23a677a8921::t_f6fa0905ed7b90 85,87,153
+  s_e6c23a677a8921::t_000050403cb411 56
+  s_e6c23a677a8921::t_d725dcacff6083 77,84,88,96-97,121,123,126-129,131
+  s_e6c23a677a8921::t_647405119fb48c 120,143
+  s_e6c23a677a8921::t_afa0bfd7c0e7fb 151
+apps/web/next.config.ts
+  s_e6c23a677a8921::t_92a02a20fa095e 51
+  s_e6c23a677a8921::t_7ca481f1b295b3 49,53-59
+  s_e6c23a677a8921::t_1da178173bc2d5 50,52
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_e6c23a677a8921::t_91f4da423a0eac 1461,1463
+packages/views/autopilots/components/dima-multi-select.tsx
+  s_e6c23a677a8921::t_1610f1421157f5 45,66,124-125,131-133,135
+  s_e6c23a677a8921::t_000050403cb411 44,65,152,157,174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "72afb420952e88f5a9cdf416452d61ed090dcc9d",
+  "prompts": {},
+  "sessions": {
+    "s_e6c23a677a8921": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216fa-cd0c-7a30-bdd5-df46857e4b1a",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

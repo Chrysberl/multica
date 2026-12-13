@@ -1,0 +1,232 @@
+apps/docs/content/docs/cli.mdx
+  h_33a1bf155b9880 220-225
+apps/docs/content/docs/cli.zh.mdx
+  h_33a1bf155b9880 202-205
+apps/docs/content/docs/meta.json
+  h_33a1bf155b9880 36
+apps/docs/content/docs/meta.zh.json
+  h_33a1bf155b9880 37
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 1-218
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 1-181
+packages/core/api/runtime-pool-schema.test.ts
+  h_33a1bf155b9880 1-55
+packages/core/api/runtime-pool-schema.ts
+  h_33a1bf155b9880 1-58
+scripts/pool-worker-bootstrap.sh
+  h_33a1bf155b9880 1-48
+scripts/pool-worker-bootstrap.test.sh
+  h_33a1bf155b9880 1-85
+server/cmd/migrate/main.go
+  h_33a1bf155b9880 219-225
+server/cmd/multica/cmd_worker.go
+  h_33a1bf155b9880 1-62
+server/cmd/multica/cmd_worker_test.go
+  h_33a1bf155b9880 1-17
+server/cmd/server/main.go
+  h_33a1bf155b9880 849
+server/cmd/server/router.go
+  h_33a1bf155b9880 1774-1775,1808-1809,2591-2597
+server/cmd/server/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 1-69
+server/cmd/server/runtime_pool_dispatcher_test.go
+  h_33a1bf155b9880 1-31
+server/internal/auth/jwt.go
+  h_33a1bf155b9880 116-125
+server/internal/daemon/pool_worker.go
+  h_33a1bf155b9880 1-180
+server/internal/daemon/pool_worker_test.go
+  h_33a1bf155b9880 1-142
+server/internal/featureflags/keys.go
+  h_33a1bf155b9880 15,91-95
+server/internal/featureflags/runtime_pools_test.go
+  h_33a1bf155b9880 1-19
+server/internal/handler/agent.go
+  h_33a1bf155b9880 217,1564-1571,1582,1616-1619,1653,2132-2146,2223-2225
+server/internal/handler/autopilot.go
+  h_33a1bf155b9880 21,2246,2316,2343-2364
+server/internal/handler/comment.go
+  h_33a1bf155b9880 1607,2239,2614,3390,3589,3666
+server/internal/handler/daemon.go
+  h_33a1bf155b9880 106-109,144-148,167-170,440-443,1840-1842,2579,2593,2612,4025-4028
+server/internal/handler/daemon_ws.go
+  h_33a1bf155b9880 73-76
+server/internal/handler/handler_test.go
+  h_33a1bf155b9880 45-47
+server/internal/handler/issue.go
+  h_33a1bf155b9880 4435
+server/internal/handler/issue_child_done.go
+  h_33a1bf155b9880 665,727
+server/internal/handler/mika_onboarding.go
+  h_33a1bf155b9880 111
+server/internal/handler/native_channel.go
+  h_33a1bf155b9880 689
+server/internal/handler/runtime.go
+  h_33a1bf155b9880 915,1001-1005
+server/internal/handler/runtime_pool.go
+  h_33a1bf155b9880 1-203
+server/internal/handler/runtime_pool_agent.go
+  h_33a1bf155b9880 1-51
+server/internal/handler/runtime_pool_agent_test.go
+  h_33a1bf155b9880 1-278
+server/internal/handler/runtime_pool_autopilot_test.go
+  h_33a1bf155b9880 1-54
+server/internal/handler/runtime_pool_dispatch.go
+  h_33a1bf155b9880 1-83
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_33a1bf155b9880 1-364
+server/internal/handler/runtime_pool_execution_test.go
+  h_33a1bf155b9880 1-297
+server/internal/handler/runtime_pool_test.go
+  h_33a1bf155b9880 1-114
+server/internal/handler/runtime_pool_worker.go
+  h_33a1bf155b9880 1-117
+server/internal/handler/runtime_pool_workspace_test.go
+  h_33a1bf155b9880 1-123
+server/internal/handler/squad.go
+  h_33a1bf155b9880 122,716
+server/internal/handler/workspace.go
+  h_33a1bf155b9880 1710-1716
+server/internal/middleware/runtime_pool_worker.go
+  h_33a1bf155b9880 1-94
+server/internal/middleware/runtime_pool_worker_test.go
+  h_33a1bf155b9880 1-72
+server/internal/poolab/client.go
+  h_33a1bf155b9880 1-246
+server/internal/poolab/client_test.go
+  h_33a1bf155b9880 1-223
+server/internal/poolab/command.go
+  h_33a1bf155b9880 1-30
+server/internal/poolab/command_test.go
+  h_33a1bf155b9880 1-56
+server/internal/poolab/config.go
+  h_33a1bf155b9880 1-59
+server/internal/poolab/worker_command.go
+  h_33a1bf155b9880 1-54
+server/internal/poolab/worker_command_test.go
+  h_33a1bf155b9880 1-69
+server/internal/service/agent_ready.go
+  h_33a1bf155b9880 140
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 28
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 159-189,208-231
+server/internal/service/issue_trigger.go
+  h_33a1bf155b9880 150
+server/internal/service/runtime_pool_delivery.go
+  h_33a1bf155b9880 1-91
+server/internal/service/runtime_pool_delivery_test.go
+  h_33a1bf155b9880 1-38
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 1-436
+server/internal/service/runtime_pool_dispatcher_test.go
+  h_33a1bf155b9880 1-23
+server/internal/service/runtime_pool_selector.go
+  h_33a1bf155b9880 1-214
+server/internal/service/runtime_pool_selector_test.go
+  h_33a1bf155b9880 1-205
+server/internal/service/runtime_pool_workflow_test.go
+  h_33a1bf155b9880 1-98
+server/internal/service/runtime_selector.go
+  h_33a1bf155b9880 11,24-29,40-41,45,50-52,71-73
+server/internal/service/task.go
+  h_33a1bf155b9880 1324,1499,1653,1815,1954,2094,2506,3671-3674,3962-3988,3993,4010-4014,4038-4042,6539
+server/internal/service/task_workflow_v2.go
+  h_33a1bf155b9880 101,198,201,283,295-296
+server/internal/service/workflow_delegated_recovery.go
+  h_33a1bf155b9880 22,35
+server/internal/service/workflow_v2_leader.go
+  h_33a1bf155b9880 133
+server/internal/service/workflow_v2_task_failure.go
+  h_33a1bf155b9880 26-33,193-202
+server/migrations/ant_20261011_001_runtime_pool.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_001_runtime_pool.up.sql
+  h_33a1bf155b9880 1-11
+server/migrations/ant_20261011_002_runtime_pool_id.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_002_runtime_pool_id.up.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_003_runtime_pool_claim.down.sql
+  h_33a1bf155b9880 1-18
+server/migrations/ant_20261011_003_runtime_pool_claim.up.sql
+  h_33a1bf155b9880 1-34
+server/migrations/ant_20261011_004_runtime_pool_run.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_004_runtime_pool_run.up.sql
+  h_33a1bf155b9880 1-16
+server/migrations/ant_20261011_005_runtime_pool_run_claim.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_005_runtime_pool_run_claim.up.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_006_runtime_pool_run_token.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_006_runtime_pool_run_token.up.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_007_runtime_pool_agent_token.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_007_runtime_pool_agent_token.up.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_008_runtime_pool_agent_token_index.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_008_runtime_pool_agent_token_index.up.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_009_runtime_pool_launch.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_009_runtime_pool_launch.up.sql
+  h_33a1bf155b9880 1-19
+server/migrations/ant_20261011_010_runtime_pool_launch_id.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_010_runtime_pool_launch_id.up.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_011_runtime_pool_launch_active.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_011_runtime_pool_launch_active.up.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_012_runtime_pool_launch_due.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261011_012_runtime_pool_launch_due.up.sql
+  h_33a1bf155b9880 1
+server/pkg/db/generated/default_runtime.sql.go
+  h_33a1bf155b9880 19,102
+server/pkg/db/generated/models.go
+  h_33a1bf155b9880 1968-2013
+server/pkg/db/generated/runtime.sql.go
+  h_33a1bf155b9880 600,790
+server/pkg/db/generated/runtime_pool.sql.go
+  h_33a1bf155b9880 1-273
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  h_33a1bf155b9880 1-472
+server/pkg/db/generated/runtime_pool_run.sql.go
+  h_33a1bf155b9880 1-159
+server/pkg/db/generated/task_token.sql.go
+  h_33a1bf155b9880 73-84
+server/pkg/db/queries/default_runtime.sql
+  h_33a1bf155b9880 6,24
+server/pkg/db/queries/runtime.sql
+  h_33a1bf155b9880 518,545
+server/pkg/db/queries/runtime_pool.sql
+  h_33a1bf155b9880 1-64
+server/pkg/db/queries/runtime_pool_launch.sql
+  h_33a1bf155b9880 1-120
+server/pkg/db/queries/runtime_pool_run.sql
+  h_33a1bf155b9880 1-48
+server/pkg/db/queries/task_token.sql
+  h_33a1bf155b9880 7-18
+server/pkg/redact/multica_token_test.go
+  h_33a1bf155b9880 1-15
+server/pkg/redact/redact.go
+  h_33a1bf155b9880 17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "610e1b2742c233224344f49ead6f04aa1a64ab89",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

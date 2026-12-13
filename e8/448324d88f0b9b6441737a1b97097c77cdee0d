@@ -1,0 +1,36 @@
+apps/desktop/src/renderer/src/components/desktop-runtimes-page.tsx
+  h_47ba07107010da 23
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_47ba07107010da 137
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_47ba07107010da 142
+apps/web/app/(auth)/onboarding/page.tsx
+  h_47ba07107010da 89
+apps/web/app/(auth)/workspaces/new/page.tsx
+  h_47ba07107010da 64
+apps/web/app/[workspaceSlug]/(dashboard)/runtimes/page.tsx
+  h_47ba07107010da 10
+docs/design-docs/active/2026-10-08-poolab-container-upgrade.md
+  h_47ba07107010da 48
+packages/views/runtimes/components/poolab-runtime-step.test.tsx
+  h_47ba07107010da 98-99,103-106
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  h_47ba07107010da 64,71-72,75,77,136,150,222,297,341,392,410-413,418-419,425,428,434-438,440-445,447,449-453
+server/internal/featureflags/keys.go
+  h_47ba07107010da 14,66-68,148,152
+server/internal/featureflags/keys_test.go
+  h_47ba07107010da 6-7,10-16
+server/internal/handler/poolab_test.go
+  h_47ba07107010da 30,34-38,44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e8448324d88f0b9b6441737a1b97097c77cdee0d",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

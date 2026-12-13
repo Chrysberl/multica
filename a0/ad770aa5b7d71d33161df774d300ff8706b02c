@@ -1,0 +1,226 @@
+server/pkg/db/generated/market.sql.go
+  s_f5990153f650b8::t_43693d74cb5e06 358-407,718-749,1958-2018,3325-3377,3524
+server/internal/hrorg/department.go
+  s_f5990153f650b8::t_43693d74cb5e06 8,17-50,60,66-70,73,78-127
+packages/views/market/department-search-tree.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 1-50
+packages/core/api/client.test.ts
+  s_f5990153f650b8::t_43693d74cb5e06 13-48,3657-3695
+  s_f5990153f650b8::t_b7b9a894386091 3696
+packages/views/market/personal-market-agent-metadata-dialog.tsx
+  s_f5990153f650b8::t_d0afbb18bc7942 77,84-99,106,111-122,126-135,165-167,169,183-184,187-189,278
+  s_f5990153f650b8::t_43693d74cb5e06 279-322
+  s_f5990153f650b8::t_dc6c288de2a653 4-6,9,46,57,69
+packages/views/market/market-official-icon.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 1-17,19-38
+  s_f5990153f650b8::t_22db3c2fcfef80 18
+packages/views/locales/en/market.json
+  s_f5990153f650b8::t_95ba3c6a7c0abe 24,63
+  s_f5990153f650b8::t_d0afbb18bc7942 414
+  s_f5990153f650b8::t_c25e883d928151 7-9,194-195,197,199,345-346,367,371,440
+packages/views/market/personal-market-agent-dialog.test.ts
+  s_f5990153f650b8::t_43693d74cb5e06 122,137-138,152-160,164-165
+packages/views/market/market-squad-card.tsx
+  s_f5990153f650b8::t_a7d0dba5aa9666 95
+  s_f5990153f650b8::t_ff37f73d4adbd2 100-105,107
+packages/views/market/market-card.tsx
+  s_f5990153f650b8::t_46e39e69166500 68
+  s_f5990153f650b8::t_392656cf454cd9 7,69-78
+  s_f5990153f650b8::t_ba6f866d9e84cc 107-108
+packages/core/workspace/alignment.test.ts
+  s_f5990153f650b8::t_43693d74cb5e06 12,30-81
+  s_f5990153f650b8::t_90aebbe6e87889 82
+packages/views/market/department-search-tree.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 1-52
+packages/views/market/market-squad-detail-header.tsx
+  s_f5990153f650b8::t_f8df85e31dfda2 43
+  s_f5990153f650b8::t_8cca65b3c29e48 46
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_f5990153f650b8::t_95ba3c6a7c0abe 21
+  s_f5990153f650b8::t_9a9e01c5b7c633 23
+  s_f5990153f650b8::t_29114d1526c797 24
+packages/views/market/market-squad-detail.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 83,86,100,102,121
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_f5990153f650b8::t_9a9e01c5b7c633 17-35
+  s_f5990153f650b8::t_b8f0f466bb587e 38-43
+packages/views/locales/zh-Hans/market.json
+  s_f5990153f650b8::t_95ba3c6a7c0abe 24,63
+  s_f5990153f650b8::t_d0afbb18bc7942 414
+  s_f5990153f650b8::t_69d07c1c0f1d09 7-9,194-195,197,199,345-346,367,371,439
+packages/views/market/personal-market-agent-metadata-dialog.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 10-14,91-110,129-158
+  s_f5990153f650b8::t_3710d96bd9ca2b 159
+apps/docs/content/docs/squads.mdx
+  s_f5990153f650b8::t_22db3c2fcfef80 81,120,179
+  s_f5990153f650b8::t_585a9e9127af89 114
+  s_f5990153f650b8::t_95ba3c6a7c0abe 62
+  s_f5990153f650b8::t_05e133c96aaafc 181
+  s_f5990153f650b8::t_02192b16297d8f 73
+  s_f5990153f650b8::t_497e2ff5d79c1f 42-44,58,83,94,96,98,110,118,180
+packages/views/market/market-squad-card.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 1,5,15,27-71
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  s_f5990153f650b8::t_95ba3c6a7c0abe 166-167,172-187
+  s_f5990153f650b8::t_9a25a6dd7ff69e 144-147,149-150,153
+packages/views/market/market-logo.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 9,60,69,79
+packages/views/workflows/components/workflow-canvas.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 87,106,428-429,673
+server/internal/handler/market_personal_squad.go
+  s_f5990153f650b8::t_4aed17afc9e4ec 460,463,471,474,477,481,484,487,491-505
+  s_f5990153f650b8::t_9eef7264514e2a 155-156,197,326,371,383,386-387,389-390,392-393,395-396,398,400,402-410,415-423,428,430,451,455-459,461-462,464-470,472-473,475-476,478-480,482-483,485-486,488-490,506-509,512,514,517,519-521,523,527,529-533
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  s_f5990153f650b8::t_9a9e01c5b7c633 17
+  s_f5990153f650b8::t_38a3baecb84100 15-16,18
+packages/views/market/market-page.test.ts
+  s_f5990153f650b8::t_43693d74cb5e06 47
+packages/views/workflows/components/workflow-dag-routing.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 106-132
+packages/views/market/market-page.render.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 83,86,104-110,333,427
+server/internal/handler/market.go
+  s_f5990153f650b8::t_43693d74cb5e06 92,145
+packages/views/market/market-visibility-badge.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 28,33,49
+packages/views/market/market-squad-detail-header.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 36-53
+packages/views/market/market-detail-page.tsx
+  s_f5990153f650b8::t_d0afbb18bc7942 1756-1759
+  s_f5990153f650b8::t_9d055fba612f16 141,490-500,1135,1666,1680,1755,1808,1810,1829,1846-1849,1854,1862,1869,1888-1889,2208,2210
+server/internal/hrorg/department_test.go
+  s_f5990153f650b8::t_43693d74cb5e06 5,10,14,17-18,23,28,37-156
+  s_f5990153f650b8::t_cf7aeeef27f92b 157
+server/pkg/db/queries/market.sql
+  s_f5990153f650b8::t_520edf3bea4711 276
+  s_f5990153f650b8::t_c140d770418a2e 49-90
+packages/core/api/client.ts
+  s_f5990153f650b8::t_43693d74cb5e06 288-289,577,6556-6591
+  s_f5990153f650b8::t_38574bb391785a 6592
+server/internal/service/builtin_skills/multica-platform/references/squads-source-map.md
+  s_f5990153f650b8::t_9a9e01c5b7c633 7
+  s_f5990153f650b8::t_95ba3c6a7c0abe 8-9
+  s_f5990153f650b8::t_10d5aba8a2054e 34
+server/internal/handler/market_personal_squad_test.go
+  s_f5990153f650b8::t_43693d74cb5e06 487
+  s_f5990153f650b8::t_659d67c43f729f 189,220,280-291,336,339-351,365,394-395,456-470,480-486
+  s_f5990153f650b8::t_f776c2556fa533 48
+apps/docs/content/docs/squads.zh.mdx
+  s_f5990153f650b8::t_585a9e9127af89 116
+  s_f5990153f650b8::t_22db3c2fcfef80 81,122,181
+  s_f5990153f650b8::t_95ba3c6a7c0abe 62
+  s_f5990153f650b8::t_05e133c96aaafc 183
+  s_f5990153f650b8::t_02192b16297d8f 73
+  s_f5990153f650b8::t_f04b5debc63cc6 42-44,60,83,96,98,112,120,182
+packages/core/types/market.ts
+  s_f5990153f650b8::t_d0afbb18bc7942 121
+  s_f5990153f650b8::t_cb20417efb9076 45,49-68,122,131,182
+server/internal/handler/market_personal_organization_test.go
+  s_f5990153f650b8::t_43693d74cb5e06 1-119
+packages/core/types/index.ts
+  s_f5990153f650b8::t_43693d74cb5e06 440-441
+packages/views/market/personal-market-agent-dialog.tsx
+  s_f5990153f650b8::t_d0afbb18bc7942 90,105,188,192,213-214,217,227-229,231-232,359,368,416-418,446,457-458,461-465,469,496-505,542-543,545-549,555,558-565,622-623,625-626,630-633,650-651,653-654,676-680,682,700,706-711,714,716-717,720,737-739,741,746-749,752-758,760,767-768,775-777,779,947,984-985,988,1004,1012-1013
+  s_f5990153f650b8::t_43693d74cb5e06 1018,1082,1084,1089-1110
+  s_f5990153f650b8::t_ba4ddb4c79fb7a 4-5,10,59,89,1014,1017,1019-1022,1024-1036,1038-1040,1043,1046-1058
+apps/docs/content/docs/developers/contributing.mdx
+  s_f5990153f650b8::t_43693d74cb5e06 137-138,172-195
+  s_f5990153f650b8::t_201b51554da3fb 196
+packages/core/api/schemas.ts
+  s_f5990153f650b8::t_43693d74cb5e06 193
+packages/views/market/market-card.render.test.tsx
+  s_f5990153f650b8::t_eeeed2d27fa71b 1,3-5,15-18,22-25,49-55,96,100-121,124-125
+  s_f5990153f650b8::t_43693d74cb5e06 68,77,91-92,122-123,126-127,130,136-138
+  s_f5990153f650b8::t_de9314b3805572 61-67,69-76,78,82-88
+packages/views/market/market-visibility-badge.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 14,16,44,57,60,62-63,65,70,73,77,83-84,88,90-91,96
+packages/views/workflows/components/editor-strip.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 25,38,71
+packages/core/workspace/department-tree.ts
+  s_f5990153f650b8::t_43693d74cb5e06 1-48
+packages/views/market/personal-market-agent-dialog.render.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 102,111-112,114,159-160,166,206,218,259,262,276
+  s_f5990153f650b8::t_bbecf5d91ecdb8 161
+  s_f5990153f650b8::t_8c1e143d160021 90-93,217
+  s_f5990153f650b8::t_2d7aeeccea7a7b 214
+  s_f5990153f650b8::t_5024a4ef34cdcc 7,44,65,69-72,94,99-101,103-110,113,115-118,137-148,150-151,158,163,167,200-205,207-213,215-216,219-221
+server/internal/handler/workspace_team.go
+  s_f5990153f650b8::t_43693d74cb5e06 7,62-71
+packages/views/market/market-logo.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 5,59-81
+server/internal/handler/market_personal.go
+  s_f5990153f650b8::t_43693d74cb5e06 115,118,623,648-649,652-653,656-657,659,661-662,668,674,676,727,1103,1109-1119
+  s_f5990153f650b8::t_d0afbb18bc7942 35,615,748-753,755
+  s_f5990153f650b8::t_520edf3bea4711 36,616-618,621-622,754,756-758,772,939-945,1028-1064,1066,1072-1077,1099
+  s_f5990153f650b8::t_9970f24d4146d0 37-47,61-68,100,113-114,116-117,119-120,619-620,624,633,644-647,650-651,654-655,658,660,663-667,669-673,675,677,720,725-726
+server/internal/handler/market_personal_squad_atc_test.go
+  s_f5990153f650b8::t_6bf417d9600c6d 70,85-86,113-117
+  s_f5990153f650b8::t_4aed17afc9e4ec 65-69,82-84,89-91,102-104,124-126
+  s_f5990153f650b8::t_43693d74cb5e06 1-64,71-81,87-88,92-101,105-112,118-123,127-154
+packages/views/market/personal-market-squad-dialog.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 7,12-14,38,42,58,71-91,107-117,154,191,194-195,201,208-212,216,254-263,270,286-287,324,440
+server/cmd/server/router.go
+  s_f5990153f650b8::t_43693d74cb5e06 1892-1895
+server/internal/handler/market_category_admin.go
+  s_f5990153f650b8::t_43693d74cb5e06 1-311
+apps/docs/content/docs/agents.mdx
+  s_f5990153f650b8::t_05e133c96aaafc 211
+  s_f5990153f650b8::t_585a9e9127af89 244
+  s_f5990153f650b8::t_22db3c2fcfef80 12,152,209
+  s_f5990153f650b8::t_dacce101cee72a 181
+  s_f5990153f650b8::t_b302bbd971a819 210,215-221,227
+packages/views/market/market-official-icon.test.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 1-19,21,24-35
+  s_f5990153f650b8::t_4af70f591be0ac 20
+  s_f5990153f650b8::t_05e133c96aaafc 22-23
+apps/docs/content/docs/developers/contributing.zh.mdx
+  s_f5990153f650b8::t_43693d74cb5e06 123-125,158-181
+  s_f5990153f650b8::t_a81afea641f5c8 182
+server/internal/handler/market_personal_tags_test.go
+  s_f5990153f650b8::t_1f0ad92c258fad 1-9,11-25,27-32,36-39,41-84,88-106,108-109,121-130
+  s_f5990153f650b8::t_43693d74cb5e06 10,26,33-35,40,85-87,107,110-120
+packages/views/market/market-detail-page.render.test.tsx
+  s_f5990153f650b8::t_d0afbb18bc7942 140
+  s_f5990153f650b8::t_43693d74cb5e06 132,134,694,703,707,712-714,716
+  s_f5990153f650b8::t_3d06c856593e4e 14,16,42-43,106,111,126-131,133,135-139,141-152,463,469-478
+packages/ui/styles/tokens.css
+  s_f5990153f650b8::t_22db3c2fcfef80 261-262,340,402,457
+  s_f5990153f650b8::t_f8df85e31dfda2 49
+  s_f5990153f650b8::t_3421906bf54e21 50
+apps/docs/content/docs/agents.zh.mdx
+  s_f5990153f650b8::t_585a9e9127af89 230,245
+  s_f5990153f650b8::t_46e39e69166500 12
+  s_f5990153f650b8::t_22db3c2fcfef80 156,180,212
+  s_f5990153f650b8::t_05e133c96aaafc 214
+  s_f5990153f650b8::t_dacce101cee72a 186
+  s_f5990153f650b8::t_e2acc77bac0b8d 213,218-222,228,246-247
+packages/core/workspace/alignment.ts
+  s_f5990153f650b8::t_43693d74cb5e06 9,14-16,39,42,44
+packages/views/workflows/components/workflow-definition-view.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 9,14-16,20-21,23-26,48-50
+server/internal/handler/market_category_admin_test.go
+  s_f5990153f650b8::t_43693d74cb5e06 1-123
+server/internal/handler/workspace_alignment_test.go
+  s_f5990153f650b8::t_43693d74cb5e06 23-26,30-32,42-75
+  s_f5990153f650b8::t_e9db3fcfc9f69d 76-77
+packages/views/market/personal-market-squad-dialog.tsx
+  s_f5990153f650b8::t_43693d74cb5e06 24,30,36,56-57,62,98,119-120,163,227-232,243,261
+packages/views/market/market-page.tsx
+  s_f5990153f650b8::t_d246c2617659e6 589,601
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a0ad770aa5b7d71d33161df774d300ff8706b02c",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

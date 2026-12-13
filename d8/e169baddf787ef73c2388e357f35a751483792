@@ -1,0 +1,23 @@
+packages/views/inbox/components/inbox-page.tsx
+  s_546ae3daa94f25::t_b597b09c3fea30 1531-1532,1534,1539-1553
+  s_546ae3daa94f25::t_81b31064ef6d23 1554-1555
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d8e169baddf787ef73c2388e357f35a751483792",
+  "prompts": {},
+  "sessions": {
+    "s_546ae3daa94f25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e46-7543-79e3-9aaf-59308faee9fe",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b597b09c3fea30": 12
+  }
+}

@@ -1,0 +1,214 @@
+apps/docs/content/docs/agents.mdx
+  h_d9dee50117b31f 164,188
+apps/docs/content/docs/agents.zh.mdx
+  h_d9dee50117b31f 169,193
+apps/docs/content/docs/antcode-integration.mdx
+  h_d9dee50117b31f 76-80
+apps/docs/content/docs/antcode-integration.zh.mdx
+  h_d9dee50117b31f 76-80
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 32-64,248,290-297
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 67-99,261,303-310
+apps/docs/content/docs/skills.mdx
+  h_d9dee50117b31f 82,90,212
+apps/docs/content/docs/skills.zh.mdx
+  h_d9dee50117b31f 80,88,210
+docs/verification/2026-10-21-issue-event-automation/current-local/PR-INTEGRATION.md
+  h_d9dee50117b31f 1-20
+docs/verification/2026-10-21-issue-event-automation/current-local/pr-integration-go.log
+  h_d9dee50117b31f 1-4
+docs/verification/2026-10-21-issue-event-automation/current-local/pr-integration-locale.log
+  h_d9dee50117b31f 1-5
+docs/verification/2026-10-21-issue-event-automation/current-local/pr-integration-migrations.log
+  h_d9dee50117b31f 1-842
+docs/verification/2026-10-21-issue-event-automation/current-local/pr-integration-schema.log
+  h_d9dee50117b31f 1-13
+docs/verification/2026-10-21-issue-event-automation/current-local/pr-integration-views.log
+  h_d9dee50117b31f 1-13
+packages/core/api/client.test.ts
+  h_d9dee50117b31f 2050-2051
+packages/core/api/client.ts
+  h_d9dee50117b31f 1-2,5548-5564,5568-5572,5576-5580
+packages/core/api/schemas.ts
+  h_d9dee50117b31f 695,3374-3391,3473
+packages/core/autopilots/antcode-queries.ts
+  h_d9dee50117b31f 1-24
+packages/core/autopilots/antcode-schema.test.ts
+  h_d9dee50117b31f 1-36
+packages/core/autopilots/index.ts
+  h_d9dee50117b31f 38
+packages/core/types/autopilot.ts
+  h_d9dee50117b31f 295-317,346,392,439,441,456
+packages/core/types/index.ts
+  h_d9dee50117b31f 327-330
+packages/views/autopilots/components/add-trigger-dialog-state.test.ts
+  h_d9dee50117b31f 11-27,33
+packages/views/autopilots/components/add-trigger-dialog-state.ts
+  h_d9dee50117b31f 8,12,15-20
+packages/views/autopilots/components/antcode-event-filters.tsx
+  h_d9dee50117b31f 1-114
+packages/views/autopilots/components/antcode-trigger-section.test.tsx
+  h_d9dee50117b31f 1-34
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  h_d9dee50117b31f 1-65
+packages/views/autopilots/components/autopilot-detail-page.dima-trigger.test.tsx
+  h_d9dee50117b31f 13
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_d9dee50117b31f 27,69,82,367,386,435,441-442,470,623,631,644,646-649,682-683,714-720,766-767,772,780,790,802,848-849,879,882,1272,1357,1360
+packages/views/autopilots/components/autopilot-dialog.project.test.tsx
+  h_d9dee50117b31f 6,8-9,70-75,140,142,157,160,170-172,183,195-196,201-234,305-339
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 60-62,246-249,252,260,278,444-451,459,461,466,491-492,514-521,534-538,547,565-568,953-954,1394-1395,1409-1411
+packages/views/autopilots/components/autopilots-page.test.tsx
+  h_d9dee50117b31f 4,252
+packages/views/autopilots/components/autopilots-page.tsx
+  h_d9dee50117b31f 327
+packages/views/autopilots/components/dima-multi-select.tsx
+  h_d9dee50117b31f 57,156
+packages/views/autopilots/components/dima-trigger-section.tsx
+  h_d9dee50117b31f 19,639,758-764
+packages/views/autopilots/components/issue-event-add-trigger.test.tsx
+  h_d9dee50117b31f 28-31
+packages/views/autopilots/components/trigger-condition-controls.tsx
+  h_d9dee50117b31f 1-222
+packages/views/locales/en/autopilots.json
+  h_d9dee50117b31f 302-303,848-921
+packages/views/locales/zh-Hans/autopilots.json
+  h_d9dee50117b31f 302-303,844-917
+packages/views/skills/components/skill-market-dialog.test.tsx
+  h_d9dee50117b31f 536-555
+packages/views/skills/lib/origin.test.ts
+  h_d9dee50117b31f 243-244
+server/cmd/server/main.go
+  h_d9dee50117b31f 995-997
+server/cmd/server/router.go
+  h_d9dee50117b31f 2529-2530
+server/internal/handler/antcode.go
+  h_d9dee50117b31f 732-742
+server/internal/handler/antcode_webhook.go
+  h_d9dee50117b31f 16-17,44,53-55,67-79
+server/internal/handler/antcode_webhook_test.go
+  h_d9dee50117b31f 906-929
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 190-191,320-325,427,489-490,532-533,968-975,1101,1554-1561,1567-1572,1727-1731,1737-1741,1975-1991,2060-2073,2295,2568-2591,2684-2691,2750-2766,2788-2789,2807-2812,2817-2821,2883-2890,2900-2905,2910-2914,2954,3026
+server/internal/handler/autopilot_antcode.go
+  h_d9dee50117b31f 1-147
+server/internal/handler/autopilot_antcode_filters.go
+  h_d9dee50117b31f 1-102
+server/internal/handler/autopilot_antcode_filters_test.go
+  h_d9dee50117b31f 1-78
+server/internal/handler/autopilot_antcode_hooks.go
+  h_d9dee50117b31f 1-251
+server/internal/handler/autopilot_antcode_hooks_test.go
+  h_d9dee50117b31f 1-501
+server/internal/handler/autopilot_antcode_members_test.go
+  h_d9dee50117b31f 1-77
+server/internal/handler/autopilot_antcode_webhook.go
+  h_d9dee50117b31f 1-99
+server/internal/handler/autopilot_antcode_webhook_test.go
+  h_d9dee50117b31f 1-221
+server/internal/handler/autopilot_staged_creation_test.go
+  h_d9dee50117b31f 1-62
+server/internal/handler/market.go
+  h_d9dee50117b31f 1408,1418,1431,1558
+server/internal/handler/market_skill_conflicts.go
+  h_d9dee50117b31f 73
+server/internal/handler/market_skill_latest_test.go
+  h_d9dee50117b31f 156
+server/internal/handler/market_skill_pinned_test.go
+  h_d9dee50117b31f 1-143
+server/internal/handler/market_skill_refresh_worker.go
+  h_d9dee50117b31f 140,258,337-340
+server/internal/handler/market_unit_test.go
+  h_d9dee50117b31f 291-296
+server/internal/handler/project.go
+  h_d9dee50117b31f 693-703,711-716
+server/internal/handler/project_resource.go
+  h_d9dee50117b31f 598-610,792-801,895-897,1074-1093
+server/internal/handler/skill_market.go
+  h_d9dee50117b31f 653-654
+server/internal/handler/skill_refresh_market_test.go
+  h_d9dee50117b31f 8,12,302,306-316,318-322,324-343,345-371
+server/internal/handler/webhook_delivery_ownership_test.go
+  h_d9dee50117b31f 1-52
+server/internal/handler/webhook_delivery_worker.go
+  h_d9dee50117b31f 167-168,203-215
+server/internal/integrations/antcode/automation_event.go
+  h_d9dee50117b31f 1-147
+server/internal/integrations/antcode/automation_event_test.go
+  h_d9dee50117b31f 1-38
+server/internal/integrations/antcode/automation_facts.go
+  h_d9dee50117b31f 1-187
+server/internal/integrations/antcode/automation_facts_test.go
+  h_d9dee50117b31f 1-96
+server/internal/integrations/antcode/automation_hook.go
+  h_d9dee50117b31f 1-46
+server/internal/integrations/antcode/members.go
+  h_d9dee50117b31f 1-56
+server/internal/integrations/antcode/members_test.go
+  h_d9dee50117b31f 1-58
+server/internal/migrations/antcode_repository_events_migration_test.go
+  h_d9dee50117b31f 1-69
+server/internal/scheduler/jobs_antcode_checks.go
+  h_d9dee50117b31f 9,23-38
+server/internal/service/autopilot_antcode_filters.go
+  h_d9dee50117b31f 1-148
+server/internal/service/autopilot_antcode_filters_test.go
+  h_d9dee50117b31f 1-159
+server/internal/service/autopilot_antcode_scope.go
+  h_d9dee50117b31f 1-151
+server/internal/service/autopilot_antcode_scope_test.go
+  h_d9dee50117b31f 1-14
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_d9dee50117b31f 3,28,33-34,84
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_d9dee50117b31f 3-10,55-61
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_d9dee50117b31f 71-84
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_d9dee50117b31f 28,33
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_d9dee50117b31f 13-14,19
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_d9dee50117b31f 44-48
+server/internal/service/builtin_skills/multica-platform/references/skill-import-source-map.md
+  h_d9dee50117b31f 4,17-18
+server/internal/service/builtin_skills/multica-platform/references/skill-import.md
+  h_d9dee50117b31f 84-86,308-310
+server/migrations/ant_20261015_001_antcode_repository_events.down.sql
+  h_d9dee50117b31f 1-11
+server/migrations/ant_20261015_001_antcode_repository_events.up.sql
+  h_d9dee50117b31f 1-11
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 452,462-465,482,505,537,1168,1199,1206,1252,1259,1290,1327,1354,1404,1449,1667,1708,1727-1728,2175,2213,2355,2395,2406,2446,2989-2990,2993,3008,3025,3053
+server/pkg/db/generated/autopilot_antcode.sql.go
+  h_d9dee50117b31f 1-101
+server/pkg/db/generated/autopilot_counted.sql.go
+  h_d9dee50117b31f 48,78,146,196,253,283,291,333
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  h_d9dee50117b31f 191,227
+server/pkg/db/generated/autopilot_once.sql.go
+  h_d9dee50117b31f 35,65,205,250,264,294,310,342,359,395
+server/pkg/db/generated/market.sql.go
+  h_d9dee50117b31f 1489,1533
+server/pkg/db/generated/models.go
+  h_d9dee50117b31f 730
+server/pkg/db/queries/autopilot.sql
+  h_d9dee50117b31f 18-19,200,209,253
+server/pkg/db/queries/autopilot_antcode.sql
+  h_d9dee50117b31f 1-9
+server/pkg/db/queries/market.sql
+  h_d9dee50117b31f 731,749
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "57ff7ecdc17210ed30626d9e3ca673987a4a7a51",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

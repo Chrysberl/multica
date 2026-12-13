@@ -1,0 +1,45 @@
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_0e3fb1dad7cbda::t_7ec88dcb93b3a8 45
+server/pkg/db/generated/workflow_run.sql.go
+  s_0e3fb1dad7cbda::t_236f0047ec878c 2544-2568
+server/internal/handler/workflow_comment_mutation_test.go
+  s_0e3fb1dad7cbda::t_866379bba25501 26-28,99-107,137
+  s_0e3fb1dad7cbda::t_f4d5a39b785718 29-30
+server/internal/service/workflow_v2_leader.go
+  s_0e3fb1dad7cbda::t_b7144d80722c4b 134-136
+  s_0e3fb1dad7cbda::t_95e8d2099596a4 187-220
+server/internal/handler/comment.go
+  s_0e3fb1dad7cbda::t_dcd8658097df75 2305-2309
+  s_0e3fb1dad7cbda::t_a907d51965049a 1829-1832
+apps/docs/content/docs/workflows.mdx
+  s_0e3fb1dad7cbda::t_95e230f0b7c998 144
+docs/workflow-design-philosophy.md
+  s_0e3fb1dad7cbda::t_70c0b5502b1d10 373,378
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_0e3fb1dad7cbda::t_c0938e01b17fa9 162-164
+apps/docs/content/docs/workflows.zh.mdx
+  s_0e3fb1dad7cbda::t_9cefbfd17d152b 139
+server/internal/handler/workflow_leader_agent_reply_db_test.go
+  s_0e3fb1dad7cbda::t_f4d5a39b785718 356
+  s_0e3fb1dad7cbda::t_828f762556fd88 259
+  s_0e3fb1dad7cbda::t_35d8d7a190670a 54,69,134,143,174,186,279
+  s_0e3fb1dad7cbda::t_b3c9d356f79969 18-33,339-355,357-401
+server/pkg/db/queries/workflow_run.sql
+  s_0e3fb1dad7cbda::t_8de7c2c8b08016 476-486
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b358d443abc04fc965f0cb18b03fa06798fa3255",
+  "prompts": {},
+  "sessions": {
+    "s_0e3fb1dad7cbda": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a22b8e-5b96-77e4-acc0-814f3acf4e3a",
+        "model": "glm-5.4"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

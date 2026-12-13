@@ -1,0 +1,21 @@
+server/internal/handler/workflow_planning_assignment_test.go
+  s_69f73da3a7b6f1::t_c294eb033b5885 1-103
+server/internal/handler/workflow_planning_test.go
+  s_69f73da3a7b6f1::t_66aa3f8a7cdb0e 20,71,230-249,358,419,452,463-488
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "9058e8aff09f12ec9cdc77693d8eefd535b87de7",
+  "prompts": {},
+  "sessions": {
+    "s_69f73da3a7b6f1": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "8d455be9-3fb2-4e81-bdb9-2c403653148b",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

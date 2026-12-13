@@ -1,0 +1,41 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "660d3caa3854b2e6e2965fedce39d799bc7c490b",
+  "prompts": {},
+  "sessions": {
+    "s_333925286eecf3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c323-4ff1-7372-aed9-2b32208f7e0b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_4fd2b1157368f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c893-7467-74c0-bef3-d1d9cd85ae7d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_8e52b30e1c0381": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c471-373e-7ee3-9840-523004b107c6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_9fe9c924ae0424": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c860-d9dc-72b3-ae27-9026e14ba54c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

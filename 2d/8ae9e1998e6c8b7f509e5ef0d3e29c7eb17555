@@ -1,0 +1,36 @@
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 2750-2751
+server/internal/handler/autopilot_antcode_webhook.go
+  h_d9dee50117b31f 26-28,32-65,72
+server/internal/handler/autopilot_event_lock_safety_test.go
+  h_d9dee50117b31f 1-120
+server/internal/service/autopilot_issue_event.go
+  h_d9dee50117b31f 263,268-272,275,278,281-284,298-300,308-335
+server/internal/service/autopilot_issue_event_safety_test.go
+  h_d9dee50117b31f 1-123
+server/migrations/ant_20261023_001_autopilot_issue_event_retry.down.sql
+  h_d9dee50117b31f 1-2
+server/migrations/ant_20261023_001_autopilot_issue_event_retry.up.sql
+  h_d9dee50117b31f 1-38
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 615-618
+server/pkg/db/generated/autopilot_antcode.sql.go
+  h_d9dee50117b31f 14-76
+server/pkg/db/generated/models.go
+  h_d9dee50117b31f 621-637
+server/pkg/db/queries/autopilot.sql
+  h_d9dee50117b31f 899-902
+server/pkg/db/queries/autopilot_antcode.sql
+  h_d9dee50117b31f 10-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2d8ae9e1998e6c8b7f509e5ef0d3e29c7eb17555",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

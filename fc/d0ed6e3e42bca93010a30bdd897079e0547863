@@ -1,0 +1,56 @@
+apps/docs/content/docs/squads.zh.mdx
+  s_cac04b8f37c333::t_180de8ec771e13 43
+  s_cac04b8f37c333::t_ec074bc23ab09b 44
+  s_cac04b8f37c333::t_81e57cea3b8557 45-46
+packages/views/common/actor-avatar-profile-link.test.tsx
+  s_cac04b8f37c333::t_1d0cd4ea3f4024 64,132-151,153-154,156,158-161,163-168,173
+  s_cac04b8f37c333::t_219f0f9b42326d 152
+  s_cac04b8f37c333::t_a2521462df7b05 155
+  s_cac04b8f37c333::t_4032170d7df4de 157
+  s_cac04b8f37c333::t_2d63744e49c3eb 162
+  s_cac04b8f37c333::t_1b29b744a367b1 169-172
+  s_cac04b8f37c333::t_c6a69f3683b9f0 174
+packages/views/squads/components/squad-detail-page.tsx
+  s_cac04b8f37c333::t_ec074bc23ab09b 8,63,107,116,121,144-162,263-277,293,332-339,353-354,387-389,404-410,652-663,673-676,682-685,722-723,793,893-894,905-908,977,1004,1298-1300,1323-1326,1401-1403,1565-1567,1584-1587,1609-1611,1642-1643,1672-1673
+packages/views/common/actor-avatar.tsx
+  s_cac04b8f37c333::t_ec074bc23ab09b 286
+apps/docs/content/docs/squads.mdx
+  s_cac04b8f37c333::t_ec074bc23ab09b 43-44
+  s_cac04b8f37c333::t_c524ee93652609 45-46
+packages/views/squads/components/squad-detail-page.loading.test.tsx
+  s_cac04b8f37c333::t_1d0cd4ea3f4024 6-162,166,170,173,176,179,181,183-185,189,191,195,198,205,207
+  s_cac04b8f37c333::t_b6c860fa2a49d5 3-5
+  s_cac04b8f37c333::t_168515d62214f0 163-165
+  s_cac04b8f37c333::t_af532bb50e9916 167-169
+  s_cac04b8f37c333::t_cf5dcf772a7202 171-172
+  s_cac04b8f37c333::t_45ea46fb4ec92e 174-175
+  s_cac04b8f37c333::t_b35551c13da330 177-178
+  s_cac04b8f37c333::t_6a9229857f8d04 180
+  s_cac04b8f37c333::t_32df67460e9a30 182
+  s_cac04b8f37c333::t_b335fe27f2eb56 186-188
+  s_cac04b8f37c333::t_bc970d8f38cd8f 190
+  s_cac04b8f37c333::t_843a3320aba689 192-194
+  s_cac04b8f37c333::t_7afb15b5020c9a 196-197
+  s_cac04b8f37c333::t_68b38bc14948e7 199-204
+  s_cac04b8f37c333::t_09aae7194db9c4 206
+  s_cac04b8f37c333::t_553c5ca07453d9 208
+packages/core/agents/use-agent-presence.ts
+  s_cac04b8f37c333::t_ec074bc23ab09b 13,32-57
+  s_cac04b8f37c333::t_63575d593a0a33 58-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fcd0ed6e3e42bca93010a30bdd897079e0547863",
+  "prompts": {},
+  "sessions": {
+    "s_cac04b8f37c333": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef06-0122-75f3-ae34-b76eab675d07",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yaoling <yaoling.yao@antgroup.com>"
+    }
+  }
+}

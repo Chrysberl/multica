@@ -1,0 +1,16 @@
+server/internal/handler/ant_dingtalk_group_setup.go
+  h_dd9f7e963c6b73 48,86,145,202
+server/internal/handler/workspace_join_request.go
+  h_dd9f7e963c6b73 206,366,413,485
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5dd64498b8dfa2f123c2fbae8f2e538944874200",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+server/internal/handler/workflow_comment_preview_test.go
+  s_19849290e9bdd6::t_e0273a77dcdeca 1-220
+docs/workflow-skill-source-map.md
+  s_19849290e9bdd6::t_5928dcbd82bba0 91
+server/internal/handler/workflow_comment_preview.go
+  s_19849290e9bdd6::t_1fd5177effcde2 1-123
+server/internal/handler/comment.go
+  s_19849290e9bdd6::t_1fd5177effcde2 11,88-89,1514,1714-1721,1723-1732,1735-1741,1743,1746,1748,1750,2211,2220-2232,2238,2240-2250,2490-2502,2504,2516,2520,2523-2533,2560,2574,2593,2750-2753,4266,4292,4297-4298,4319
+  s_19849290e9bdd6::t_b24af1ea1414b0 1722
+packages/core/api/schemas.ts
+  s_19849290e9bdd6::t_d463f4afa0f572 1548
+  s_19849290e9bdd6::t_5c70a700e95d90 1523-1528,1594-1612,1615
+packages/core/api/schemas.test.ts
+  s_19849290e9bdd6::t_7d2b66e97756f4 40,126-149,3254-3275
+packages/views/issues/hooks/use-comment-trigger-preview.ts
+  s_19849290e9bdd6::t_1fd5177effcde2 8,14,115,137
+apps/docs/content/docs/squads.zh.mdx
+  s_19849290e9bdd6::t_e885545d9a7b07 304-313
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  s_19849290e9bdd6::t_e885545d9a7b07 179-194
+apps/docs/content/docs/squads.mdx
+  s_19849290e9bdd6::t_e885545d9a7b07 289-298
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_1e4064f283e57e::t_ebb4c225df8f60 123
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  s_1e4064f283e57e::t_1c88fb73dcc9f2 32,38,58,65,76
+server/internal/service/workflow_v2_confirmation.go
+  s_1e4064f283e57e::t_0c7f3b5c70a37e 434-453
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f543170e65699d3718a0fb61235e8267a40b118c",
+  "prompts": {},
+  "sessions": {
+    "s_19849290e9bdd6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c37c-624a-79c3-baba-dbeb77ea3fa0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "s_1e4064f283e57e": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "207850ba-2463-43ae-8004-587cd9ebe312",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+scripts/start-local-config.test.sh
+  s_bdcb73fc50ba23::t_860cfa888ecc7c 46
+scripts/aci-cli-release.test.py
+  s_bdcb73fc50ba23::t_860cfa888ecc7c 9,14,27-28
+  s_bdcb73fc50ba23::t_5beea85ffa39bb 15-26,165
+.aci/cli-release-formal.yml
+  s_bdcb73fc50ba23::t_860cfa888ecc7c 67-70
+.aci/pipeline.md
+  s_bdcb73fc50ba23::t_860cfa888ecc7c 12
+CONTRIBUTING.md
+  s_bdcb73fc50ba23::t_860cfa888ecc7c 18-24,380-391
+  s_bdcb73fc50ba23::t_b5d8cae4d53816 392
+docs/antmultica-internal-features.md
+  s_bdcb73fc50ba23::t_860cfa888ecc7c 1-49
+docs/upstream-sync.md
+  s_bdcb73fc50ba23::t_860cfa888ecc7c 30-47,107-110,115,118-119,168,263
+AGENTS.md
+  s_bdcb73fc50ba23::t_860cfa888ecc7c 1,3,5,7-11,13,17,19,21,23,25,27,29,31-34,36,38-47,49-53,55,57,59-62,64,66,68-73,75,77,79-90,92,94,96-98,100,102-106,108,110,112-114,138,143,154-155,158-168
+  s_bdcb73fc50ba23::t_607dfac9cb4336 26
+docs/antmultica-development.md
+  s_bdcb73fc50ba23::t_860cfa888ecc7c 1-223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b1b2b5bb6ccef916db64cae7d3ae181eb8e85fb8",
+  "prompts": {},
+  "sessions": {
+    "s_bdcb73fc50ba23": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21261-b91b-7a00-beaa-fb8972acd80e",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

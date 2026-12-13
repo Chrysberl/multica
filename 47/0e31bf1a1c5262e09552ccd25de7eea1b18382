@@ -1,0 +1,65 @@
+.env.example
+  s_5b43d5add2734b::t_f7ea1cdac2e67f 607
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_5b43d5add2734b::t_e8fc87c450549c 13-17,81,83
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_5b43d5add2734b::t_f48263944048ea 13-17,81,83
+apps/web/app/(auth)/onboarding/page.tsx
+  s_5b43d5add2734b::t_705e1561af1788 43-44,90
+apps/web/app/(auth)/workspaces/new/page.tsx
+  s_5b43d5add2734b::t_f0f429d8010751 30-31,65
+apps/web/app/[workspaceSlug]/(dashboard)/runtimes/page.tsx
+  s_5b43d5add2734b::t_3c337ae32edd42 5,11
+conf/docker/Dockerfile
+  s_5b43d5add2734b::t_08ac74236f8b57 114
+docs/design-docs/active/2026-08-18-poolab-runtime-reconnect.md
+  s_5b43d5add2734b::t_3471c6073e6fd2 19,90-93,108-109
+packages/core/runtimes/poolab.test.ts
+  s_5b43d5add2734b::t_39204c6a44110d 1
+packages/core/runtimes/poolab.ts
+  s_5b43d5add2734b::t_4460743fdfd5b0 31-34,36-39,68-69,93,107-116,171,202,210-211
+packages/views/locales/en/runtimes.json
+  s_5b43d5add2734b::t_dd32eddd6202e5 497,509
+packages/views/locales/en/settings.json
+  s_5b43d5add2734b::t_ade6ea0e8d9b84 704
+packages/views/locales/zh-Hans/runtimes.json
+  s_5b43d5add2734b::t_1139205a16296b 481,493
+packages/views/locales/zh-Hans/settings.json
+  s_5b43d5add2734b::t_1210e97790322a 702
+packages/views/onboarding/onboarding-flow.tsx
+  s_5b43d5add2734b::t_3f281cffc9d504 125-126,140,426
+packages/views/onboarding/steps/step-platform-fork.test.tsx
+  s_5b43d5add2734b::t_404c1e4d8da309 42-44,112-116,123,125,139,148
+packages/views/onboarding/steps/step-platform-fork.tsx
+  s_5b43d5add2734b::t_3c481726cb2bcc 3,64,74-75,90-92,95,104,109,121,143,191-202,243,358,375,382-385,431,451-452,471-484
+packages/views/runtimes/components/connect-remote-dialog.test.tsx
+  s_5b43d5add2734b::t_8b5f3d9338a094 54,63-66,77,84-85,132
+packages/views/runtimes/components/connect-remote-dialog.tsx
+  s_5b43d5add2734b::t_530d5731281202 110,113,124-128,134-135,139,164,207-208,228,242
+packages/views/runtimes/components/poolab-runtime-step.test.tsx
+  s_5b43d5add2734b::t_d2453062c65cf9 2,25,49-51,54,56
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  s_5b43d5add2734b::t_fe65b0bff2d2fe 3-4,35-39,41,70-72,80-82,93,217,318-340,493,499,504,510-511,520
+packages/views/runtimes/components/runtimes-page.tsx
+  s_5b43d5add2734b::t_cb916ca457d75a 82-83,101,288
+packages/views/settings/components/settings-page.tsx
+  s_5b43d5add2734b::t_98ba870f128c4a 86
+server/internal/middleware/auth.go
+  s_5b43d5add2734b::t_8424309a236d4b 139,199,216,251,290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "470e31bf1a1c5262e09552ccd25de7eea1b18382",
+  "prompts": {},
+  "sessions": {
+    "s_5b43d5add2734b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a485-c6ba-7570-955e-48288fcf1ab7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

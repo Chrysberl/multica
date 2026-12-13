@@ -1,0 +1,38 @@
+packages/views/issues/hooks/use-dima-issue-import.ts
+  s_9336ea05e4f97c::t_5e7c543ca8f7c6 50
+server/pkg/db/generated/member.sql.go
+  s_9336ea05e4f97c::t_5e7c543ca8f7c6 15-17,27,95,114,179,213,293
+server/internal/handler/workspace.go
+  s_9336ea05e4f97c::t_5e7c543ca8f7c6 850-854,865
+server/pkg/db/queries/member.sql
+  s_9336ea05e4f97c::t_5e7c543ca8f7c6 48-49,62
+server/pkg/db/generated/workspace_join_request.sql.go
+  s_9336ea05e4f97c::t_5e7c543ca8f7c6 163,376
+packages/views/issues/components/issues-page.test.tsx
+  s_9336ea05e4f97c::t_5e7c543ca8f7c6 856
+server/internal/handler/auth_buc_test.go
+  s_9336ea05e4f97c::t_8d289345e560d2 19,148-154,156-189,291,295
+  s_9336ea05e4f97c::t_719656a095a146 155,190-191,270-290,292-294,296
+apps/docs/content/docs/issues.mdx
+  s_9336ea05e4f97c::t_52a1fc03799a11 100-101
+apps/docs/content/docs/issues.zh.mdx
+  s_9336ea05e4f97c::t_aa1780f2094d60 44-45
+server/internal/handler/auth_buc.go
+  s_9336ea05e4f97c::t_1040d945cf94c8 106,111-119,124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0ac0086e4cb441d7abab64db03404d973e82c608",
+  "prompts": {},
+  "sessions": {
+    "s_9336ea05e4f97c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215b4-2d5d-7090-bf86-7950e1a21e8c",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

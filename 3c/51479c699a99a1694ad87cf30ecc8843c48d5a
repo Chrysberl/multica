@@ -1,0 +1,96 @@
+apps/docs/content/docs/agents.mdx
+  h_33a1bf155b9880 25
+apps/docs/content/docs/agents.zh.mdx
+  h_33a1bf155b9880 31
+apps/docs/content/docs/cli.mdx
+  h_33a1bf155b9880 171-187,381
+apps/docs/content/docs/cli.zh.mdx
+  h_33a1bf155b9880 167-183,352
+apps/docs/content/docs/comments.mdx
+  h_33a1bf155b9880 18-19
+apps/docs/content/docs/comments.zh.mdx
+  h_33a1bf155b9880 18-19
+apps/docs/content/docs/issues.mdx
+  h_33a1bf155b9880 188-189
+apps/docs/content/docs/issues.zh.mdx
+  h_33a1bf155b9880 191-192
+docs/workflow-skill-source-map.md
+  h_33a1bf155b9880 15
+e2e/iframe-external-link-bridge.spec.ts
+  h_33a1bf155b9880 1-69
+packages/core/types/agent.ts
+  h_33a1bf155b9880 860-864
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_33a1bf155b9880 97-100,108,217-228
+packages/views/agents/components/agent-detail-inspector.tsx
+  h_33a1bf155b9880 26-32,34-43,117,184-204,348-371,412-427
+packages/views/attachments/attachment-preview-page.test.tsx
+  h_33a1bf155b9880 1,132,140,159
+packages/views/attachments/attachment-preview-page.tsx
+  h_33a1bf155b9880 42,142,146,148-149
+packages/views/editor/attachment-preview-modal.test.tsx
+  h_33a1bf155b9880 1,363-364,366,385,410
+packages/views/editor/code-block-iframe.test.tsx
+  h_33a1bf155b9880 1-80
+packages/views/editor/code-block-iframe.tsx
+  h_33a1bf155b9880 16-17,25,27-28,52-72,75,80
+packages/views/editor/extensions/code-block-view.test.tsx
+  h_33a1bf155b9880 23-24
+packages/views/editor/utils/iframe-external-link-bridge.ts
+  h_33a1bf155b9880 1-38
+packages/views/issues/components/issue-detail.test.tsx
+  h_33a1bf155b9880 12,3145-3240
+packages/views/issues/components/issue-detail.tsx
+  h_33a1bf155b9880 2528-2530,2542,2571,2654-2662
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 260-264
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 251-255
+server/cmd/multica/cmd_issue.go
+  h_33a1bf155b9880 709-710,2612-2615,2636-2638,2771
+server/cmd/multica/cmd_issue_comment_steer.go
+  h_33a1bf155b9880 1-136
+server/cmd/multica/cmd_issue_comment_steer_test.go
+  h_33a1bf155b9880 1-211
+server/cmd/multica/cmd_issue_test.go
+  h_33a1bf155b9880 564-565
+server/cmd/server/comment_steer_integration_test.go
+  h_33a1bf155b9880 1-43
+server/cmd/server/router.go
+  h_33a1bf155b9880 2407
+server/internal/handler/agent.go
+  h_33a1bf155b9880 1925,2162-2182,2196,2200,2271-2274,2421,2626,2763-2780
+server/internal/handler/agent_owner_transfer_test.go
+  h_33a1bf155b9880 1-73
+server/internal/handler/comment.go
+  h_33a1bf155b9880 663,669,1504-1506,1850-1853,1995-2002,2119,2185-2190
+server/internal/handler/comment_steer.go
+  h_33a1bf155b9880 1-104
+server/internal/handler/comment_steer_auto_test.go
+  h_33a1bf155b9880 1-274
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 33
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  h_33a1bf155b9880 15-22
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_33a1bf155b9880 350-379
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_33a1bf155b9880 15
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_33a1bf155b9880 67-79
+server/pkg/db/generated/agent.sql.go
+  h_33a1bf155b9880 10983-10994,11011,11043
+server/pkg/db/queries/agent.sql
+  h_33a1bf155b9880 151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3c51479c699a99a1694ad87cf30ecc8843c48d5a",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

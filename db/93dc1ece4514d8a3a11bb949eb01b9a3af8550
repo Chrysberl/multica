@@ -1,0 +1,101 @@
+server/internal/handler/comment_submission_test.go
+  s_3590c57316e0cd::t_5181249842a786 167-168,169-170
+packages/core/types/index.ts
+  s_3590c57316e0cd::t_9c755ed0f0c530 170
+apps/docs/content/docs/cli.zh.mdx
+  s_3590c57316e0cd::t_9c755ed0f0c530 191,512
+server/cmd/multica/cmd_issue_comment_submission_test.go
+  s_3590c57316e0cd::t_9c755ed0f0c530 42,49,118,129
+server/internal/handler/comment_submission.go
+  s_3590c57316e0cd::t_9c755ed0f0c530 151
+packages/core/types/activity.ts
+  s_3590c57316e0cd::t_9c755ed0f0c530 1
+server/pkg/db/generated/comment.sql.go
+  s_3590c57316e0cd::t_c3fd766f6ed441 239-240,1167,1704,1999,2119,2227,2234,2243,2256,2261,2268,2814,2832
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_3590c57316e0cd::t_9c755ed0f0c530 394
+server/pkg/db/queries/comment.sql
+  s_3590c57316e0cd::t_9c755ed0f0c530 111,157,198,205,214,227,232,239,304,491-492,712,730,977
+server/internal/handler/comment.go
+  s_3590c57316e0cd::t_69065fe96fa29c 1012,1044
+apps/docs/content/docs/cli.mdx
+  s_3590c57316e0cd::t_5181249842a786 195
+  s_3590c57316e0cd::t_9c755ed0f0c530 547
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_3590c57316e0cd::t_9c755ed0f0c530 33
+server/internal/handler/activity.go
+  s_3590c57316e0cd::t_69065fe96fa29c 38-42
+apps/mobile/data/realtime/issue-ws-updaters.test.ts
+  s_3590c57316e0cd::t_303d00a1e67cae 345
+server/internal/service/autopilot.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 1230
+server/internal/inboxmsgbroker/worker.go
+  s_3590c57316e0cd::t_e6d8b0bb234594 91-101
+  s_3590c57316e0cd::t_cbd2105f51c7fa 90,102
+server/internal/service/workflow_v2_eject.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 47
+server/internal/integrations/wecom/outbound.go
+  s_3590c57316e0cd::t_06574c8d9c4005 1015
+server/internal/integrations/wecom/outbound_test.go
+  s_3590c57316e0cd::t_06574c8d9c4005 914
+server/internal/inboxmsgbroker/event.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 37-47
+server/internal/service/autopilot_quota_notifications.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 64,124,158,179,184
+server/internal/handler/runtime.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 18,1094
+server/internal/service/workflow_v2_notifications.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 12,26,48,192,242,258,268,273
+apps/docs/content/docs/inbox.mdx
+  s_3590c57316e0cd::t_e6d8b0bb234594 92-93,93
+apps/docs/content/docs/inbox.zh.mdx
+  s_3590c57316e0cd::t_e6d8b0bb234594 88-89,89
+server/cmd/server/autopilot_failure_monitor.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 276
+server/cmd/server/autopilot_failure_notification.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 93
+server/cmd/server/notification_listeners.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 523-525,585,696
+server/internal/events/bus.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 32-34
+server/internal/service/issue_wakeup_system.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 590,874,878
+server/internal/service/task.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 7105,7219,8776,8880
+server/cmd/server/inbox_msgbroker_test.go
+  s_3590c57316e0cd::t_e6d8b0bb234594 51-53
+  s_3590c57316e0cd::t_06574c8d9c4005 79-82,86-87,89-91
+  s_3590c57316e0cd::t_853ded7659383d 21,26,33-42,46,49-50,61,75-78,83-85,88,92,103-106,119
+server/internal/inboxmsgbroker/worker_test.go
+  s_3590c57316e0cd::t_e6d8b0bb234594 52,69-70
+  s_3590c57316e0cd::t_a31994850180aa 71
+server/internal/inbox/event.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 1-36,41-44
+  s_3590c57316e0cd::t_e6d8b0bb234594 37-40
+server/pkg/db/queries/inbox.sql
+  s_3590c57316e0cd::t_11587294f8dba9 106-109
+server/internal/service/workflow_v2_execute.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 81
+server/internal/inbox/create.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 14,17,20
+server/internal/service/workflow_v2_activation.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 66
+server/pkg/db/generated/inbox.sql.go
+  s_3590c57316e0cd::t_1c10120b22925d 271-274,292-310,313,328,345
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "db93dc1ece4514d8a3a11bb949eb01b9a3af8550",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

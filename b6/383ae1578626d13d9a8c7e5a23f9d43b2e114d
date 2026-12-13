@@ -1,0 +1,34 @@
+packages/views/chat/components/chat-input.tsx
+  h_33a1bf155b9880 374,558-560,562,640
+packages/views/editor/content-editor.tsx
+  h_33a1bf155b9880 846,849-866
+packages/views/editor/upload-submit-race.ant.test.tsx
+  h_33a1bf155b9880 1-230
+packages/views/editor/use-coordinated-uploads.ts
+  h_33a1bf155b9880 64,104-106,110-111,209,211-217,284-292,438,465,498,520,535,537,540-547,564
+packages/views/editor/use-lazy-editor.ts
+  h_33a1bf155b9880 84,95,145,151,157,163-165
+packages/views/issues/components/comment-card.tsx
+  h_33a1bf155b9880 490,596
+packages/views/issues/components/comment-file-submit.ant.test.tsx
+  h_33a1bf155b9880 1-356
+packages/views/issues/components/comment-input.tsx
+  h_33a1bf155b9880 99,101-117,231
+packages/views/issues/components/reply-input.tsx
+  h_33a1bf155b9880 140,142-158,270
+packages/views/modals/create-issue.tsx
+  h_33a1bf155b9880 436,612
+packages/views/modals/quick-create-issue.tsx
+  h_33a1bf155b9880 453,505,508,517
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b6383ae1578626d13d9a8c7e5a23f9d43b2e114d",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

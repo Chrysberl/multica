@@ -1,0 +1,27 @@
+packages/views/squads/components/squad-detail-page.tsx
+  s_a3f69dce374f3e::t_77af929469417a 87,232,524,541,547,555
+  s_a3f69dce374f3e::t_4c3e442528d786 28
+  s_a3f69dce374f3e::t_50e099105eec36 1437,1440,1442-1447
+apps/docs/content/docs/squads.mdx
+  s_a3f69dce374f3e::t_a4b8016070581b 35-36,342
+packages/views/squads/components/squad-detail-page.test.tsx
+  s_a3f69dce374f3e::t_a4b8016070581b 308-330
+apps/docs/content/docs/squads.zh.mdx
+  s_a3f69dce374f3e::t_a4b8016070581b 350-351
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bc31af81604f90ed698d64167e1dce637055ec87",
+  "prompts": {},
+  "sessions": {
+    "s_a3f69dce374f3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fbf-4290-7382-ab9e-ac6fac9bb48d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

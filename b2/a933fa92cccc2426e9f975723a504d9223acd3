@@ -1,0 +1,46 @@
+packages/views/locales/en/runtimes.json
+  s_e304e5bf3b1ae0::t_3047937ec23fe4 17
+packages/views/locales/zh-Hans/runtimes.json
+  s_e304e5bf3b1ae0::t_3047937ec23fe4 17
+packages/views/runtimes/components/connect-remote-dialog.test.tsx
+  s_e304e5bf3b1ae0::t_d54e0f2abac3fd 139,151,161-170
+packages/views/runtimes/components/runtimes-page.pools.test.tsx
+  s_e304e5bf3b1ae0::t_3011f15151308e 30,34,49-70,146
+  s_e304e5bf3b1ae0::t_b3b05beb28b5b8 173
+  s_e304e5bf3b1ae0::t_5050deb90b97c6 35-37,95-96,156-162,166,168-172,174-176
+docs/ui-design-contract.md
+  s_e304e5bf3b1ae0::t_18a889445768d7 3-4
+packages/views/runtimes/components/runtimes-page.tsx
+  s_e304e5bf3b1ae0::t_0e24bd815f1a99 389
+  s_e304e5bf3b1ae0::t_de0cad461a9ad4 4,25,330,415-428,430,475-478
+  s_e304e5bf3b1ae0::t_d7f5b0de3b4e0c 29,32-33,331,344,532-533,537,540-544,548,551-557,860-861,863,866,870,960-967,976-981,987-994
+packages/views/runtimes/components/connect-remote-dialog.tsx
+  s_e304e5bf3b1ae0::t_0e24bd815f1a99 64,68,235,288,371,440-444
+  s_e304e5bf3b1ae0::t_10ff969e072760 233,246,257
+packages/views/runtimes/components/default-runtime-settings.tsx
+  s_e304e5bf3b1ae0::t_d7f5b0de3b4e0c 37,42,68-69,79
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_e304e5bf3b1ae0::t_bad17de1b4a300 11
+  s_e304e5bf3b1ae0::t_0f0b091302d4b1 8-9
+  s_e304e5bf3b1ae0::t_18a889445768d7 10
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_e304e5bf3b1ae0::t_18a889445768d7 10
+  s_e304e5bf3b1ae0::t_bad17de1b4a300 11
+  s_e304e5bf3b1ae0::t_0f0b091302d4b1 8-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b2a933fa92cccc2426e9f975723a504d9223acd3",
+  "prompts": {},
+  "sessions": {
+    "s_e304e5bf3b1ae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec8f-dbd9-7cb3-b22f-5198d48eaeaa",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_a309811e803e9c::t_e4527789919a8e 24
+server/internal/personal/worker_test.go
+  s_a309811e803e9c::t_e4527789919a8e 64
+packages/views/locales/en/personal.json
+  s_a309811e803e9c::t_e4527789919a8e 85,89,139-141
+packages/views/personal/personal-assistant-settings.tsx
+  s_a309811e803e9c::t_e4527789919a8e 63-65,90,115,117
+  s_a309811e803e9c::t_54298f97d0030b 118
+server/internal/handler/personal_test.go
+  s_a309811e803e9c::t_e4527789919a8e 87
+server/internal/personal/service.go
+  s_a309811e803e9c::t_e4527789919a8e 230,334-361,366
+apps/docs/content/docs/personal-assistant.mdx
+  s_a309811e803e9c::t_e4527789919a8e 24
+server/internal/personal/service_test.go
+  s_a309811e803e9c::t_e4527789919a8e 280,282-283,285,329-331,366-379
+  s_a309811e803e9c::t_f531a682fb9d42 380-381
+packages/views/locales/zh-Hans/personal.json
+  s_a309811e803e9c::t_e4527789919a8e 85,89,139-141
+packages/views/personal/personal-assistant-settings.test.tsx
+  s_a309811e803e9c::t_02d44d22c4690a 20,22,26,105,107-112,114-121,141-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "981d13a287bdb6393a42c953b3747b62c32631f0",
+  "prompts": {},
+  "sessions": {
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+server/internal/issuecompletion/config.go
+  h_dd9f7e963c6b73 13-15,56
+server/internal/issuecompletion/config_test.go
+  h_dd9f7e963c6b73 18,24-26,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f51f21ccd18898e743529d2ba3f36c3a6c86679c",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

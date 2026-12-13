@@ -1,0 +1,54 @@
+apps/docs/content/docs/squads.mdx
+  h_9bd5a639df3eb2 340-341
+apps/docs/content/docs/squads.zh.mdx
+  h_9bd5a639df3eb2 343-344
+docs/workflow-skill-source-map.md
+  h_9bd5a639df3eb2 12
+e2e/issue-activity-routing.spec.ts
+  h_9bd5a639df3eb2 4,111-153,184,217-224
+packages/core/api/client.test.ts
+  h_9bd5a639df3eb2 4557-4565
+packages/core/api/schemas.ts
+  h_9bd5a639df3eb2 1537
+packages/core/realtime/use-realtime-sync-comment.test.tsx
+  h_9bd5a639df3eb2 92-103
+packages/core/realtime/use-realtime-sync.ts
+  h_9bd5a639df3eb2 1249-1253,1258-1262
+packages/views/issues/components/issue-detail.test.tsx
+  h_9bd5a639df3eb2 530-532,1055,1708-1765,4506-4514,4566,4574,4590-4591,4594
+packages/views/issues/components/issue-detail.tsx
+  h_9bd5a639df3eb2 1847,2044-2047,2049-2059,2380-2381,2385,2387-2402,2408-2411,2448-2452,2458,2485-2488,2625-2629,2632,2637-2638,2800,2995,3002,3022,3030,3038,3063,3074,3084,3101,4653,4656
+packages/views/issues/components/use-issue-activity-navigation.test.tsx
+  h_9bd5a639df3eb2 54-91
+packages/views/issues/components/use-issue-activity-navigation.ts
+  h_9bd5a639df3eb2 37-48,51
+packages/views/issues/hooks/use-issue-timeline.test.tsx
+  h_9bd5a639df3eb2 114-120
+packages/views/issues/hooks/use-issue-timeline.ts
+  h_9bd5a639df3eb2 513,516
+packages/views/workflows/components/workflow-dag-routing.test.tsx
+  h_9bd5a639df3eb2 100,103
+server/internal/handler/comment.go
+  h_9bd5a639df3eb2 819-836,915-932
+server/internal/handler/comment_list_test.go
+  h_9bd5a639df3eb2 1503-1533
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_9bd5a639df3eb2 13
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  h_9bd5a639df3eb2 39-44
+server/pkg/db/generated/comment.sql.go
+  h_9bd5a639df3eb2 2208,2215,2224,2237,2242,2249,2266-2283,2336
+server/pkg/db/queries/comment.sql
+  h_9bd5a639df3eb2 198,205,214,227,232,239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "60cd64406db9660f6bc0eb9e56c8b7ba8a5bb26a",
+  "prompts": {},
+  "humans": {
+    "h_9bd5a639df3eb2": {
+      "author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

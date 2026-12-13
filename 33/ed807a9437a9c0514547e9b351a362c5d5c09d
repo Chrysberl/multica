@@ -1,0 +1,42 @@
+docs/dingtalk-group-reply-card.md
+  h_dd9f7e963c6b73 29-30
+docs/dingtalk-source-map.md
+  h_dd9f7e963c6b73 4-6
+server/internal/antdingtalk/card_template_config.go
+  h_dd9f7e963c6b73 1-55
+server/internal/antdingtalk/card_template_config_test.go
+  h_dd9f7e963c6b73 1-45
+server/internal/antdingtalk/dingtalk/group_card.go
+  h_dd9f7e963c6b73 25-30,149-162,211
+server/internal/antdingtalk/dingtalk/group_notification_card.go
+  h_dd9f7e963c6b73 1-468
+server/internal/antdingtalk/dingtalk/group_notification_card_test.go
+  h_dd9f7e963c6b73 1-316
+server/internal/antdingtalk/install.go
+  h_dd9f7e963c6b73 14,24,34-44,57-58,73-79,388-392
+server/internal/antdingtalk/notification.go
+  h_dd9f7e963c6b73 125-148,176
+server/internal/antdingtalk/notification_test.go
+  h_dd9f7e963c6b73 228-276
+server/internal/handler/dingtalk_notification_channel.go
+  h_dd9f7e963c6b73 645-648,654-660
+server/internal/handler/dingtalk_project_notification.go
+  h_dd9f7e963c6b73 8,23,27,34-35,395,408-412,423-429,544-872
+server/internal/handler/dingtalk_project_notification_test.go
+  h_dd9f7e963c6b73 12,248-332
+server/migrations/ant_20261130_001_dingtalk_group_notification_card_template.down.sql
+  h_dd9f7e963c6b73 1-4
+server/migrations/ant_20261130_001_dingtalk_group_notification_card_template.up.sql
+  h_dd9f7e963c6b73 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "33ed807a9437a9c0514547e9b351a362c5d5c09d",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

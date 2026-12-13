@@ -1,0 +1,63 @@
+server/pkg/autopilotscript/limits.go
+  s_76d78db2ea5df5::t_585511b9b19a3c 1-36
+apps/docs/content/docs/autopilots.mdx
+  s_76d78db2ea5df5::t_62324fd079d740 44
+server/internal/service/autopilot.go
+  s_76d78db2ea5df5::t_1c3a1d1a7d6a11 29,1184-1193
+server/internal/handler/autopilot_script_runtime_test.go
+  s_76d78db2ea5df5::t_71adccaa1dd28a 8,10-11,14-29
+  s_76d78db2ea5df5::t_c10a968a87b77b 30
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_76d78db2ea5df5::t_4186c9f0493567 60-63
+  s_76d78db2ea5df5::t_4db2ef5a02de4c 404-410
+server/cmd/multica/cmd_autopilot.go
+  s_76d78db2ea5df5::t_1b083066a0110b 19,444-448,600-604
+server/internal/daemon/daemon_script.go
+  s_76d78db2ea5df5::t_9b52b40c02fd36 16,47-52
+  s_76d78db2ea5df5::t_2fe23709f8a6b0 53
+server/internal/service/autopilot_script_limit_test.go
+  s_76d78db2ea5df5::t_71adccaa1dd28a 1-26
+server/internal/handler/daemon.go
+  s_76d78db2ea5df5::t_fbd7d1abfa09e8 36,2198-2213
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_76d78db2ea5df5::t_62324fd079d740 14-15
+packages/views/locales/zh-Hans/autopilots.json
+  s_76d78db2ea5df5::t_ee6be13569b145 428
+  s_76d78db2ea5df5::t_4186c9f0493567 429
+server/pkg/autopilotscript/limits_test.go
+  s_76d78db2ea5df5::t_585511b9b19a3c 1-27
+server/internal/handler/autopilot.go
+  s_76d78db2ea5df5::t_ea4052ec1047fe 26,32-36,929,963-968,1273,1350-1353,1355-1359,1361-1369
+  s_76d78db2ea5df5::t_f356a418e90a5c 50-55,417-420
+packages/views/locales/en/autopilots.json
+  s_76d78db2ea5df5::t_ee6be13569b145 430
+  s_76d78db2ea5df5::t_4186c9f0493567 431
+packages/core/autopilots/constants.ts
+  s_76d78db2ea5df5::t_4186c9f0493567 1
+packages/core/autopilots/index.ts
+  s_76d78db2ea5df5::t_4db2ef5a02de4c 34
+apps/docs/content/docs/autopilots.zh.mdx
+  s_76d78db2ea5df5::t_62324fd079d740 57
+packages/views/autopilots/components/autopilot-dialog.validation.test.tsx
+  s_76d78db2ea5df5::t_51a3d1ed6c0177 3,16,77,157,342-365
+  s_76d78db2ea5df5::t_6538c1658c83fc 24-27
+  s_76d78db2ea5df5::t_29693593fd1d9c 366
+server/internal/daemon/daemon_script_test.go
+  s_76d78db2ea5df5::t_86de86713cbd3d 14-15,190-205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "43a36baa7db8dcdaddfaf224dcb1aa67716ba470",
+  "prompts": {},
+  "sessions": {
+    "s_76d78db2ea5df5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c246-5c1e-7c71-9915-d7e519a1f826",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
+  s_fd07d99b2a3ea0::t_796fe2e4e5b6a0 171-174,176
+  s_fd07d99b2a3ea0::t_85dd37789cb5de 53,120-122,141-145,156-157,163-169,177-178,255,373,462,467,476-477,495
+apps/mobile/data/queries/chat.test.ts
+  s_fd07d99b2a3ea0::t_d34b2d994ee509 1-29
+server/internal/handler/chat_dingtalk_owner_test.go
+  s_fd07d99b2a3ea0::t_796fe2e4e5b6a0 32,34-38,84-86
+apps/mobile/app/(app)/[workspace]/chat-sessions.tsx
+  s_fd07d99b2a3ea0::t_dfb6ea533a019f 13,19,32-38
+apps/mobile/data/queries/chat.ts
+  s_fd07d99b2a3ea0::t_2ac745689a1d86 13-14,49-54,58-65,68-77,81,84,88
+server/pkg/db/generated/chat.sql.go
+  s_fd07d99b2a3ea0::t_3f5d85ea0ef537 1730-1739,1752,1761,1805-1806,2332-2341,2352,2361,2402-2403
+server/pkg/db/queries/chat.sql
+  s_fd07d99b2a3ea0::t_f4aab0ca5efd45 46-57,68,77,89-100,113,122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bc382b8334e530a2e0a4a69f0593dd8358dde324",
+  "prompts": {},
+  "sessions": {
+    "s_fd07d99b2a3ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e835-9961-71b3-bcd0-e1a0a35adb83",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

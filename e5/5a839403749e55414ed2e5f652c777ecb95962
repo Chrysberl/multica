@@ -1,0 +1,56 @@
+server/cmd/migrate/main.go
+  h_d9dee50117b31f 175-178
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 43-50,247,415-420,436-443,1022-1025,1088,1426-1434,1614
+server/internal/handler/autopilot_continuity_test.go
+  h_d9dee50117b31f 1-65
+server/internal/service/autopilot.go
+  h_d9dee50117b31f 72-76,88-92,404,407,416,419,848-858,873-875,877
+server/internal/service/autopilot_continuity.go
+  h_d9dee50117b31f 1-18
+server/internal/service/autopilot_continuity_test.go
+  h_d9dee50117b31f 1-168
+server/migrations/ant_20261013_002_autopilot_continuity.down.sql
+  h_d9dee50117b31f 1-3
+server/migrations/ant_20261013_002_autopilot_continuity.up.sql
+  h_d9dee50117b31f 1-30
+server/migrations/ant_20261013_003_autopilot_binding_identity.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261013_003_autopilot_binding_identity.up.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261013_004_autopilot_input_identity.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261013_004_autopilot_input_identity.up.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261013_005_autopilot_input_pending.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261013_005_autopilot_input_pending.up.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261013_006_autopilot_input_id.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261013_006_autopilot_input_id.up.sql
+  h_d9dee50117b31f 1
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 100,105-106,123,141,163,782,808,814,845,1692,1773,1863,1898,1972,2007,2027,2061,2422,2451,2487-2491,2494,2506,2523,2549
+server/pkg/db/generated/autopilot_continuity.sql.go
+  h_d9dee50117b31f 1-464
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  h_d9dee50117b31f 362,392
+server/pkg/db/generated/models.go
+  h_d9dee50117b31f 602,613-643
+server/pkg/db/queries/autopilot.sql
+  h_d9dee50117b31f 65,70,88
+server/pkg/db/queries/autopilot_continuity.sql
+  h_d9dee50117b31f 1-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e55a839403749e55414ed2e5f652c777ecb95962",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

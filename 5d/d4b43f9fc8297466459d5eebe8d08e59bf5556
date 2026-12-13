@@ -1,0 +1,108 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 12,79,81,127-128,133,135,137,139,141,143,149,155-156,158,160,162,173,259,275,403-406,494,500-505,517,556-567,569,572,588-620,761-768
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 48-49,63,65,120,123,125,127,129,131,133,139,145-146,148,150,152,163,229,240,341-342,421,426-430,442,475-483,485,488,501-524,624-628
+packages/core/api/runtime-pool-schema.test.ts
+  h_33a1bf155b9880 2,83-108
+packages/core/api/runtime-pool-schema.ts
+  h_33a1bf155b9880 6-7,13,25,38,41,47,49,82,94
+packages/core/runtime-pools/index.ts
+  h_33a1bf155b9880 3
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 711-712
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 1956,2031-2040
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 691-692
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 1943,2017-2026
+packages/views/runtime-pools/pool-capacity.test.tsx
+  h_33a1bf155b9880 66
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 1,5,54,56-57,64-65,168-233
+packages/views/runtime-pools/pool-settings.tsx
+  h_33a1bf155b9880 9,70-71,120,126,128,133-134,137-156,174-176,189,227,254-255,271,285-286
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  h_33a1bf155b9880 2,4,8-12,14-35
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  h_33a1bf155b9880 5,10-11,14-15,19-22,27-29,31-84
+scripts/pool-home-setup.sh
+  h_33a1bf155b9880 1-70
+scripts/pool-home-setup.test.sh
+  h_33a1bf155b9880 1-86
+scripts/pool-worker-bootstrap.sh
+  h_33a1bf155b9880 2,27,29-31,42
+server/cmd/migrate/main.go
+  h_33a1bf155b9880 175
+server/internal/daemon/daemon.go
+  h_33a1bf155b9880 5874-5883
+server/internal/daemon/daemon_test.go
+  h_33a1bf155b9880 5641-5685
+server/internal/handler/agent.go
+  h_33a1bf155b9880 1791-1793,2618-2620,3005-3008
+server/internal/handler/runtime_pool.go
+  h_33a1bf155b9880 31,203-210,247-251,325-333
+server/internal/handler/runtime_pool_agent_limit.go
+  h_33a1bf155b9880 1-90
+server/internal/handler/runtime_pool_capacity.go
+  h_33a1bf155b9880 5,12,55-57,60,62,65-68,71
+server/internal/handler/runtime_pool_capacity_test.go
+  h_33a1bf155b9880 5,18,34,58-70,73-74,91-92,94,131,133
+server/internal/handler/runtime_pool_dispatch_safety_test.go
+  h_33a1bf155b9880 228,351
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_33a1bf155b9880 43,199-204,214-216,245-246,259
+server/internal/handler/runtime_pool_shared_binding_test.go
+  h_33a1bf155b9880 19,38-41,84-85,93
+server/internal/handler/runtime_pool_workspace_test.go
+  h_33a1bf155b9880 6,9,20-127,140,154-157,191-194,207-208,211
+server/internal/handler/workspace_delete_manifest_test.go
+  h_33a1bf155b9880 134
+server/internal/poolab/codefuse_init.sh
+  h_33a1bf155b9880 12
+server/internal/poolab/codefuse_init_test.go
+  h_33a1bf155b9880 13,33,38
+server/internal/poolab/config.go
+  h_33a1bf155b9880 4-5,7-8,16-46,48-56,82-89
+server/internal/poolab/spec.go
+  h_33a1bf155b9880 39,101,116-120,126,143,170,189
+server/internal/poolab/spec_test.go
+  h_33a1bf155b9880 10,17,22,39,41,45,52-57,79,114-116
+server/internal/poolab/workspace_limits_test.go
+  h_33a1bf155b9880 1-24
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 233-238,241,254-259,275,284-285,426,430,538
+server/internal/service/runtime_pool_workspace.go
+  h_33a1bf155b9880 1-179
+server/internal/service/runtime_pool_workspace_test.go
+  h_33a1bf155b9880 1-23
+server/migrations/ant_20261027_002_runtime_pool_workspace_binding.down.sql
+  h_33a1bf155b9880 1-2
+server/migrations/ant_20261027_002_runtime_pool_workspace_binding.up.sql
+  h_33a1bf155b9880 1-9
+server/migrations/ant_20261027_003_runtime_pool_workspace_binding_unique.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261027_003_runtime_pool_workspace_binding_unique.up.sql
+  h_33a1bf155b9880 1
+server/pkg/db/generated/models.go
+  h_33a1bf155b9880 2075,2091-2099
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  h_33a1bf155b9880 70-102,210,235,375,399,405,437,500,504-505
+server/pkg/db/generated/runtime_pool_workspace.sql.go
+  h_33a1bf155b9880 1-234
+server/pkg/db/queries/runtime_pool_launch.sql
+  h_33a1bf155b9880 41-46,141,145-146
+server/pkg/db/queries/runtime_pool_workspace.sql
+  h_33a1bf155b9880 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5dd4b43f9fc8297466459d5eebe8d08e59bf5556",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

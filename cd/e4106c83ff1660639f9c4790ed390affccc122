@@ -1,0 +1,23 @@
+server/internal/poolab/startup_scripts.go
+  s_0bdbb27d9ddf0b::t_4512d2638692c4 95,149,168-172,198
+  s_0bdbb27d9ddf0b::t_3e4d80739153b4 199-202
+server/internal/poolab/startup_scripts_test.go
+  s_0bdbb27d9ddf0b::t_4512d2638692c4 289-291,294-295,298-299,308-324
+  s_0bdbb27d9ddf0b::t_fa46d7a96dd408 285-288,292-293,296-297,300-307
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cde4106c83ff1660639f9c4790ed390affccc122",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

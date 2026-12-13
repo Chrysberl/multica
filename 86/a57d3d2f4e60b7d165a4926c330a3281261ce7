@@ -1,0 +1,18 @@
+server/cmd/migrate/inbox_preference_defaults_test.go
+  h_dd9f7e963c6b73 4-5,8-10,27-32,40,44,46,53-54,66-128
+server/cmd/migrate/main.go
+  h_dd9f7e963c6b73 1332,1337-1338,1370-1386
+server/migrations/ant_20261201_001_inbox_preference_defaults.up.sql
+  h_dd9f7e963c6b73 7,17-24,26-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "86a57d3d2f4e60b7d165a4926c330a3281261ce7",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

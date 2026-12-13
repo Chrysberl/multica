@@ -1,0 +1,20 @@
+apps/docs/content/docs/providers.mdx
+  h_33a1bf155b9880 69-70
+apps/docs/content/docs/providers.zh.mdx
+  h_33a1bf155b9880 69-70
+server/internal/daemon/daemon.go
+  h_33a1bf155b9880 4749-4751
+server/internal/daemon/model_list_binary_test.go
+  h_33a1bf155b9880 182-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "40be2d1f22dbae039d7e84dcef2baf505e422a66",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

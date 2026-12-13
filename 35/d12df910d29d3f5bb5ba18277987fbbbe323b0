@@ -1,0 +1,26 @@
+server/cmd/multica/cmd_issue_comment_submission_test.go
+  s_3590c57316e0cd::t_b5dc6b0b3e2429 9,19-75
+  s_3590c57316e0cd::t_26a2409bb3b073 76
+server/cmd/multica/cmd_issue.go
+  s_3590c57316e0cd::t_5a7dff764040fc 2819
+apps/docs/content/docs/cli.mdx
+  s_3590c57316e0cd::t_5a7dff764040fc 217
+apps/docs/content/docs/cli.zh.mdx
+  s_3590c57316e0cd::t_5a7dff764040fc 209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "35d12df910d29d3f5bb5ba18277987fbbbe323b0",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

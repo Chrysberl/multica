@@ -1,0 +1,20 @@
+apps/desktop/electron.vite.config.ts
+  s_a6b7ae0aaf389b::t_37d4a577cc7f29 21-23
+  s_a6b7ae0aaf389b::t_eecc645abdc604 20,24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bd5304fa6a098976190cbb62000b66e3731e336d",
+  "prompts": {},
+  "sessions": {
+    "s_a6b7ae0aaf389b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e397-29c8-7c72-b360-30befd5a13f3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

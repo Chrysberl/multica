@@ -1,0 +1,36 @@
+server/internal/daemon/workflow_resources_three_modes_test.go
+  s_a63d07c8640304::t_f463946e11b085 159,164,187,207,215,218,241,318
+server/internal/daemon/workflow_resources_process_test.go
+  s_a63d07c8640304::t_629891828c48eb 200
+  s_a63d07c8640304::t_691e357328846b 201
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_a63d07c8640304::t_a3a4d6361f7a69 337
+apps/docs/content/docs/environment-variables.mdx
+  s_a63d07c8640304::t_a3a4d6361f7a69 365
+server/internal/daemon/workflow_resources.go
+  s_a63d07c8640304::t_629891828c48eb 76-78,84,92-101,106
+server/internal/daemon/types.go
+  s_a63d07c8640304::t_fd6fa7f73797ad 107
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_a63d07c8640304::t_a3a4d6361f7a69 337
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_a63d07c8640304::t_a3a4d6361f7a69 359
+server/internal/daemon/workflow_resources_test.go
+  s_a63d07c8640304::t_629891828c48eb 40-43,54-60,174-209,297
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8dcb30fa35bde8250ffc5d315af28a170c1669c0",
+  "prompts": {},
+  "sessions": {
+    "s_a63d07c8640304": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c58-a180-77c3-86b8-640b104eaec4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 76
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 72
+packages/views/agents/components/agent-detail-page.test.tsx
+  h_33a1bf155b9880 35,42-45,441-475
+packages/views/agents/components/agent-detail-page.tsx
+  h_33a1bf155b9880 165-170,204-213,223,230
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  h_33a1bf155b9880 99-117
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  h_33a1bf155b9880 24-25,29,31-34,37,62,76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "264289cef0a74eb73940c853bf30f5101e123b4c",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

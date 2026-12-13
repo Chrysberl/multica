@@ -1,0 +1,33 @@
+apps/docs/content/docs/issues.mdx
+  s_bb9514a503f79d::t_b3f087f9ef1a57 231-237
+server/internal/service/builtin_skills/multica-troubleshooting/references/failure-paths.md
+  s_bb9514a503f79d::t_25d81272dacd1e 1-139
+server/internal/service/builtin_skills_test.go
+  s_bb9514a503f79d::t_b3f087f9ef1a57 884-888
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_bb9514a503f79d::t_81bcf5d3afa100 12
+  s_bb9514a503f79d::t_b3f087f9ef1a57 3-11,13-16
+server/internal/service/builtin_skills/multica-troubleshooting/references/evidence.md
+  s_bb9514a503f79d::t_25d81272dacd1e 1-20,23-105,114-139
+  s_bb9514a503f79d::t_81bcf5d3afa100 21-22,106-113
+apps/docs/content/docs/issues.zh.mdx
+  s_bb9514a503f79d::t_b3f087f9ef1a57 181-185
+server/internal/service/builtin_skills/multica-troubleshooting/SKILL.md
+  s_bb9514a503f79d::t_25d81272dacd1e 3,8-79,81-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9196ed0c1f7c70ac43f781e42c7ba1af65bea9c7",
+  "prompts": {},
+  "sessions": {
+    "s_bb9514a503f79d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ac-ca3d-7a33-8f5a-03bc8cb967ed",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

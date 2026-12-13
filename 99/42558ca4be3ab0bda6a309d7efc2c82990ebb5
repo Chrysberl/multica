@@ -1,0 +1,63 @@
+packages/views/autopilots/components/dima-trigger-activity.test.tsx
+  s_e4ecd34f8706ed::t_04de66a42dd95e 99,104-106,123,125,133,145,155
+packages/core/autopilots/dima-queries.ts
+  s_e4ecd34f8706ed::t_910666ec92205d 69-79
+packages/core/api/schemas.ts
+  s_e4ecd34f8706ed::t_910666ec92205d 2994-3012
+packages/views/autopilots/components/autopilot-dialog-i18n.test.ts
+  s_e4ecd34f8706ed::t_f7a6bccdc05277 6-7,12,26,33,40-41,46-47,60,67,74-92
+  s_e4ecd34f8706ed::t_ac3cdd7f8e8c11 93
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_e4ecd34f8706ed::t_d34912a3a1c0eb 89,412,488-489,585
+server/internal/handler/dima_architect_test.go
+  s_e4ecd34f8706ed::t_9dcaaf0d2f825a 6,222-224
+  s_e4ecd34f8706ed::t_ea23f1adb57f02 251-272,274-287,290-298,302-305
+  s_e4ecd34f8706ed::t_ea9b0942ab8ff8 219-221,225-250
+  s_e4ecd34f8706ed::t_e04f6a73312675 273,288-289,299-301
+packages/views/autopilots/components/dima-reply-account-picker.tsx
+  s_e4ecd34f8706ed::t_7f70bda5f58e54 1-18,20-74
+  s_e4ecd34f8706ed::t_79405ca86e39e6 19
+packages/core/api/hrorg-search.test.ts
+  s_e4ecd34f8706ed::t_04de66a42dd95e 1-22
+server/internal/handler/autopilot.go
+  s_e4ecd34f8706ed::t_7524ed9629159a 1933,2473,2551
+server/internal/handler/dima_directory.go
+  s_e4ecd34f8706ed::t_4aaf8cef2c0c0d 12,20-21,182,185-191
+  s_e4ecd34f8706ed::t_7524ed9629159a 292-302
+packages/core/api/client.ts
+  s_e4ecd34f8706ed::t_910666ec92205d 1,3534,3537-3539
+packages/views/autopilots/components/dima-trigger-section.tsx
+  s_e4ecd34f8706ed::t_7f70bda5f58e54 45,442-444,446
+packages/views/autopilots/components/autopilot-dialog-toast.ts
+  s_e4ecd34f8706ed::t_d34912a3a1c0eb 2,9,23-34
+  s_e4ecd34f8706ed::t_6246ad1eada6a8 35
+packages/views/locales/zh-Hans/autopilots.json
+  s_e4ecd34f8706ed::t_d34912a3a1c0eb 297-298,301-302,374-382
+packages/views/autopilots/components/dima-reply-account-picker.test.tsx
+  s_e4ecd34f8706ed::t_04de66a42dd95e 1-21,23-73
+  s_e4ecd34f8706ed::t_6fe7c16f0b0593 22
+packages/views/locales/en/autopilots.json
+  s_e4ecd34f8706ed::t_d34912a3a1c0eb 297-298,301-302,374-382
+apps/docs/content/docs/autopilots.mdx
+  s_e4ecd34f8706ed::t_f7a6bccdc05277 167-170
+packages/core/autopilots/index.ts
+  s_e4ecd34f8706ed::t_910666ec92205d 30
+apps/docs/content/docs/autopilots.zh.mdx
+  s_e4ecd34f8706ed::t_f7a6bccdc05277 186-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "9942558ca4be3ab0bda6a309d7efc2c82990ebb5",
+  "prompts": {},
+  "sessions": {
+    "s_e4ecd34f8706ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c875-9735-76d1-a50d-dcd01afa033b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

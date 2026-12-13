@@ -1,0 +1,64 @@
+apps/mobile/lib/markdown/lightbox-provider.tsx
+  s_a643084374cc80::t_9d583c6b078612 25,28-31,39,54,66-76,78,87-94,98-110,112,114-122,124-134,136-150
+  s_a643084374cc80::t_de184d4498dcb8 111,113,123,135,151-152
+apps/mobile/lib/markdown/attachment-image.test.ts
+  s_a643084374cc80::t_7ad77852402a33 60-70
+  s_a643084374cc80::t_8b7c6cf61f3638 5,34,36-37
+  s_a643084374cc80::t_4830babc6a5f06 1-2,4,6-32,35,38-43,47-48,50-59
+  s_a643084374cc80::t_9a881b18bbf3da 33,44
+  s_a643084374cc80::t_a293485634115c 3,45-46,49
+apps/mobile/lib/markdown/attachment-image.ts
+  s_a643084374cc80::t_a293485634115c 1-6,8,10-25,29-32,35,38,40
+  s_a643084374cc80::t_35f5171ac9d1df 26-28
+  s_a643084374cc80::t_5429263c0368ff 7,9
+  s_a643084374cc80::t_8b7c6cf61f3638 33
+  s_a643084374cc80::t_a2996a695a67e3 34,36-37,39
+package.json
+  s_a643084374cc80::t_0bc5afccd89354 75
+apps/mobile/lib/markdown/image-sequence.test.ts
+  s_a643084374cc80::t_cde572860e993b 35-36,169-187
+  s_a643084374cc80::t_9d583c6b078612 102,104-107,111,133-134,138
+  s_a643084374cc80::t_9a881b18bbf3da 9-10,13-14,24-26,28,32,34,54,103,188-223
+  s_a643084374cc80::t_175e9e38d26a65 5-8
+apps/mobile/lib/markdown/use-attachment-image.ts
+  s_a643084374cc80::t_a2996a695a67e3 1-8,10-16
+  s_a643084374cc80::t_35f5171ac9d1df 9
+apps/mobile/lib/markdown/markdown-image.tsx
+  s_a643084374cc80::t_5429263c0368ff 73
+  s_a643084374cc80::t_e27ffb6c1a0f8c 28,33-36,46,51,70,75,93,95-104,118-150
+  s_a643084374cc80::t_03456e96982775 151-154
+apps/mobile/data/api.ts
+  s_a643084374cc80::t_35f5171ac9d1df 764,767
+apps/mobile/patches/react-native-image-viewing@0.2.2.patch
+  s_a643084374cc80::t_0bc5afccd89354 1-27,29-84
+  s_a643084374cc80::t_9b26409f938aa5 28
+apps/mobile/lib/markdown/image-sequence.tsx
+  s_a643084374cc80::t_e27ffb6c1a0f8c 32,35-37,43,66,68-69
+  s_a643084374cc80::t_5429263c0368ff 67
+pnpm-lock.yaml
+  s_a643084374cc80::t_ea72804e772cbc 241-243,692,24644
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0f63d059239462b5b8739fa5c44657de90d7e127",
+  "prompts": {},
+  "sessions": {
+    "s_a643084374cc80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f39-e189-7353-916e-1301656a3b4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0bc5afccd89354": 1,
+    "t_3b6b3b4841e4ad": 50,
+    "t_9b26409f938aa5": 1,
+    "t_a09629bf3df47d": 50,
+    "t_c26fb43ae1a06a": 49,
+    "t_dacc0694f98bf2": 49
+  }
+}

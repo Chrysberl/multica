@@ -1,0 +1,23 @@
+docs/ui-design-contract.md
+  s_1c41dc065e2e94::t_85d3c13a05230a 300-301
+packages/views/workflows/components/workflow-retry-impact.tsx
+  s_1c41dc065e2e94::t_85d3c13a05230a 69
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_1c41dc065e2e94::t_85d3c13a05230a 356
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c95d71cb67320734d998230e825ba3ccdc2d85f0",
+  "prompts": {},
+  "sessions": {
+    "s_1c41dc065e2e94": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f80b-e093-7b42-bb7a-d38949eeea16",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

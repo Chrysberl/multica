@@ -1,0 +1,29 @@
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_3a11a09c3c9bf5::t_2489b84124a2e8 136-137
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_3a11a09c3c9bf5::t_0b773234d4f641 141-142
+packages/views/locales/en/runtimes.json
+  s_3a11a09c3c9bf5::t_f0aaff72eeb596 496-509
+packages/views/locales/zh-Hans/runtimes.json
+  s_3a11a09c3c9bf5::t_542900fabdfa92 480-493
+packages/views/runtimes/components/connect-remote-dialog.tsx
+  s_3a11a09c3c9bf5::t_e506a606da9f58 227,232,243,245
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  s_3a11a09c3c9bf5::t_36034f5e1f8e84 3,21-22,38,43,49-58,89-94,96,99-101,108-112,175-178,195-270,360-364,384,408,410,418-419,433,437-441,445-450,453-513
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "89944f96a2cfd70268cc6140003e23ee12925b12",
+  "prompts": {},
+  "sessions": {
+    "s_3a11a09c3c9bf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0bcc7-5402-7173-87e0-f3020d85cb40",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+docs/workflow-skill-source-map.md
+  h_33a1bf155b9880 11
+docs/workflow-wakeup-compatibility-audit.md
+  h_33a1bf155b9880 11,14-15
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_33a1bf155b9880 22
+server/internal/service/issue_wakeup_join.go
+  h_33a1bf155b9880 131-147
+server/internal/service/issue_wakeup_workflow_compatibility_test.go
+  h_33a1bf155b9880 99-146
+server/pkg/db/generated/wakeup.sql.go
+  h_33a1bf155b9880 706,717
+server/pkg/db/generated/workflow_wakeup.sql.go
+  h_33a1bf155b9880 1-37
+server/pkg/db/queries/wakeup.sql
+  h_33a1bf155b9880 243,245
+server/pkg/db/queries/workflow_wakeup.sql
+  h_33a1bf155b9880 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "7ef09624b1855bcdae5a16ea3678f4640ff1f577",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

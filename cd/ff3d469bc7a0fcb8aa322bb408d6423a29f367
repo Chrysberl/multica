@@ -1,0 +1,32 @@
+apps/docs/content/docs/squads.mdx
+  h_47ba07107010da 40-41
+apps/docs/content/docs/squads.zh.mdx
+  h_47ba07107010da 40-41
+packages/core/squads/stores/view-store.test.ts
+  h_47ba07107010da 38-66
+packages/core/squads/stores/view-store.ts
+  h_47ba07107010da 12-13,48,51-52,60
+packages/views/locales/en/squads.json
+  h_47ba07107010da 163
+packages/views/locales/zh-Hans/squads.json
+  h_47ba07107010da 160
+packages/views/squads/components/squad-list-toolbar.test.tsx
+  h_47ba07107010da 1,24-25,42-77
+packages/views/squads/components/squad-list-toolbar.tsx
+  h_47ba07107010da 4,60,63,88-89,105-106,117,132-135,177-202
+packages/views/squads/components/squads-page.test.tsx
+  h_47ba07107010da 15,23,77,227,233,237-278
+packages/views/squads/components/squads-page.tsx
+  h_47ba07107010da 660-673,677-683,711,755-756
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "cdff3d469bc7a0fcb8aa322bb408d6423a29f367",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

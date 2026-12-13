@@ -1,0 +1,53 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_f5e10941c31cab 96
+  s_0bdbb27d9ddf0b::t_f3b76b67aa088d 76
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_f5e10941c31cab 92
+  s_0bdbb27d9ddf0b::t_d31c520e0b674f 69
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  s_0bdbb27d9ddf0b::t_06c35e43103fdc 145
+packages/views/runtime-pools/pool-template-dialog.tsx
+  s_0bdbb27d9ddf0b::t_992f3b24d00029 98-99,269,288,296,324
+  s_0bdbb27d9ddf0b::t_fcd32598f1e226 271
+  s_0bdbb27d9ddf0b::t_08f13fe24ba9cf 69,73
+packages/core/api/runtime-pool-schema.test.ts
+  s_0bdbb27d9ddf0b::t_197885ca5e5e0f 114,118-119
+packages/core/api/runtime-pool-schema.ts
+  s_0bdbb27d9ddf0b::t_5d86d4c41dd76c 88
+packages/core/paths/paths.ts
+  s_0bdbb27d9ddf0b::t_3ba82d96b3d110 86
+packages/views/locales/en/settings.json
+  s_0bdbb27d9ddf0b::t_5b7560418d7aec 2129-2131
+packages/views/locales/zh-Hans/settings.json
+  s_0bdbb27d9ddf0b::t_098978b97be8c6 2114-2116
+packages/views/runtime-pools/pool-settings.test.tsx
+  s_0bdbb27d9ddf0b::t_0f7cee541a2d57 13,16,379,381-385
+packages/views/runtime-pools/pool-settings.tsx
+  s_0bdbb27d9ddf0b::t_cd263957e42593 9,183,347
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  s_0bdbb27d9ddf0b::t_c460515dfff9b7 185,190-192,194
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_0bdbb27d9ddf0b::t_cece371ca8a449 7-9,21-22,122-125,153-154,165-168,172
+packages/views/runtime-pools/workspace-environment-settings.tsx
+  s_0bdbb27d9ddf0b::t_11aa814c5a2cc1 1-26
+packages/views/settings/components/settings-page.tsx
+  s_0bdbb27d9ddf0b::t_18309333dbdd4c 80-81,218
+server/internal/handler/runtime_pool_templates_test.go
+  s_0bdbb27d9ddf0b::t_1a7f77efd865e8 47,49,63,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d26a8a51ea63a8e7dda21113e8dd432a8afaa54f",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

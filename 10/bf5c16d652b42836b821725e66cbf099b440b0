@@ -1,0 +1,21 @@
+apps/desktop/scripts/anc-build-all.mjs
+  s_d68b2c97880c2f::t_551d002598db19 21,247
+apps/desktop/scripts/anc-build-all.test.mjs
+  s_d68b2c97880c2f::t_cd51dcc55206c6 68-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "10bf5c16d652b42836b821725e66cbf099b440b0",
+  "prompts": {},
+  "sessions": {
+    "s_d68b2c97880c2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8b7-fcb3-7893-a8cc-8e470f9c0dd6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

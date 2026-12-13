@@ -1,0 +1,239 @@
+server/cmd/server/main.go
+  h_dd9f7e963c6b73 878-880
+server/pkg/db/generated/ant_dingtalk_runtime.sql.go
+  h_dd9f7e963c6b73 65,67,86,109,699-703,774-778,931-960,1710,1731
+server/migrations/ant_20260909_019_channel_context_attachment_attachment_uidx.up.sql
+  h_dd9f7e963c6b73 1
+packages/core/chat/preparation-progress.ts
+  h_dd9f7e963c6b73 1-29
+server/internal/daemon/prompt.go
+  h_dd9f7e963c6b73 255-259,808-809
+packages/views/locales/en/chat.json
+  h_dd9f7e963c6b73 217
+server/internal/daemon/client.go
+  h_dd9f7e963c6b73 206
+tools/mist-db-url/main.go
+  h_dd9f7e963c6b73 23-29
+server/pkg/db/queries/ant_dingtalk_runtime.sql
+  h_dd9f7e963c6b73 106-110,294-298,815-818
+server/internal/handler/daemon_comment_delivery_test.go
+  h_dd9f7e963c6b73 1006,1059
+server/pkg/db/generated/channel_context.sql.go
+  h_dd9f7e963c6b73 1-548
+packages/core/types/dingtalk.ts
+  h_dd9f7e963c6b73 21,121,136,164-166,187
+server/internal/daemon/group_history_test.go
+  h_dd9f7e963c6b73 1-155
+packages/core/types/chat.ts
+  h_dd9f7e963c6b73 295-297
+server/internal/handler/chat_history.go
+  h_dd9f7e963c6b73 16,65-71,76-89,221-234,238,253-255,271-273,313-316,321-331,386
+server/internal/handler/dingtalk_notification_channel_test.go
+  h_dd9f7e963c6b73 86,114
+server/internal/handler/workspace_labs.go
+  h_dd9f7e963c6b73 15-16,25,85-87,98-99,108-115,123-127,133-134,164
+packages/views/locales/en/settings.json
+  h_dd9f7e963c6b73 952-954,1116,1129-1144,1321-1323
+conf/docker/scripts/admin/bin/start.sh
+  h_dd9f7e963c6b73 117,214-229
+server/internal/handler/runtime_fixed_conversion_test.go
+  h_dd9f7e963c6b73 87
+server/internal/antdingtalk/history_window.go
+  h_dd9f7e963c6b73 1-79
+server/internal/handler/agent.go
+  h_dd9f7e963c6b73 381,484-504
+server/internal/handler/daemon.go
+  h_dd9f7e963c6b73 1721,1855-1862,1865-1868,1885,1887-1890,1892-1894,1947-1948,2112,3583,3998,4067-4069
+packages/core/dingtalk/index.ts
+  h_dd9f7e963c6b73 10-11
+packages/core/api/schemas.ts
+  h_dd9f7e963c6b73 3629,4354,4371,4440,4459,4474
+server/internal/handler/dingtalk_project_notification.go
+  h_dd9f7e963c6b73 156-160,163
+packages/views/assets.d.ts
+  h_dd9f7e963c6b73 23-27
+server/pkg/db/queries/channel_context.sql
+  h_dd9f7e963c6b73 1-196
+server/internal/antdingtalk/history_test.go
+  h_dd9f7e963c6b73 1-526
+server/internal/antdingtalk/history_window_test.go
+  h_dd9f7e963c6b73 1-80
+server/internal/handler/dws_group_context.go
+  h_dd9f7e963c6b73 1-256
+server/migrations/ant_20260909_018_channel_context_attachment_id_uidx.down.sql
+  h_dd9f7e963c6b73 1
+server/migrations/ant_20260909_020_channel_context_attachment_expiry_idx.up.sql
+  h_dd9f7e963c6b73 1
+server/cmd/server/router.go
+  h_dd9f7e963c6b73 554,1086-1102,1817-1818,2169
+server/pkg/db/queries/workspace_delete.sql
+  h_dd9f7e963c6b73 518-523
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  h_dd9f7e963c6b73 8,60,73-92
+server/internal/handler/dws_group_context_test.go
+  h_dd9f7e963c6b73 1-566
+packages/core/realtime/use-realtime-sync.ts
+  h_dd9f7e963c6b73 4,1459-1463,1821
+packages/core/ant-dingtalk/client.ts
+  h_dd9f7e963c6b73 167-179
+server/pkg/db/generated/dingtalk.sql.go
+  h_dd9f7e963c6b73 89-93
+packages/views/locales/zh-Hans/settings.json
+  h_dd9f7e963c6b73 948-950,1103,1155,1168-1183,1359-1361
+scripts/dws-group-history-deploy-config.test.sh
+  h_dd9f7e963c6b73 1-84
+server/pkg/db/generated/channel.sql.go
+  h_dd9f7e963c6b73 1213,1255-1260,2862-2867
+packages/core/ant-dingtalk/types.ts
+  h_dd9f7e963c6b73 21,121,136,164-166,187
+server/internal/handler/workspace_delete_manifest_test.go
+  h_dd9f7e963c6b73 162
+server/internal/handler/daemon_group_history_test.go
+  h_dd9f7e963c6b73 1-188
+packages/views/ant-dingtalk/group-configuration.tsx
+  h_dd9f7e963c6b73 1-135
+packages/core/dingtalk/mutations.ts
+  h_dd9f7e963c6b73 1-24
+server/cmd/migrate/main.go
+  h_dd9f7e963c6b73 497-499
+packages/core/chat/preparation-progress.test.ts
+  h_dd9f7e963c6b73 1-24
+server/internal/daemon/types.go
+  h_dd9f7e963c6b73 153-165
+server/pkg/db/queries/workspace.sql
+  h_dd9f7e963c6b73 48-57,246-251
+server/internal/antdingtalk/history_context_test.go
+  h_dd9f7e963c6b73 1-112
+server/internal/service/task_group_history.go
+  h_dd9f7e963c6b73 1-38
+packages/views/chat/components/task-status-pill.tsx
+  h_dd9f7e963c6b73 31,66,102,127-131,147,150-151,216
+server/internal/antdingtalk/history.go
+  h_dd9f7e963c6b73 1-776
+server/pkg/db/queries/dingtalk_issue_notification.sql
+  h_dd9f7e963c6b73 1-17
+server/pkg/db/queries/dingtalk.sql
+  h_dd9f7e963c6b73 565-569
+packages/views/settings/components/labs-tab.tsx
+  h_dd9f7e963c6b73 72-80,169-182
+server/internal/service/task_dingtalk_history_test.go
+  h_dd9f7e963c6b73 1-143
+packages/core/ant-dingtalk/client.test.ts
+  h_dd9f7e963c6b73 52-54,56,58-64
+  h_dd9f7e963c6b73 51,55,57,65-66
+server/pkg/db/generated/dingtalk_notification_channel.sql.go
+  h_dd9f7e963c6b73 94,140,256,306,420,464,470,510,626,669,727,764,809,855,897,941,959,1015,1032,1082
+conf/docker/scripts/admin/bin/resolve-dws-group-history-token.sh
+  h_dd9f7e963c6b73 1-10
+server/migrations/ant_20260909_018_channel_context_attachment_id_uidx.up.sql
+  h_dd9f7e963c6b73 1
+packages/views/locales/zh-Hans/chat.json
+  h_dd9f7e963c6b73 213
+server/internal/service/runtime_claim_boundaries_test.go
+  h_dd9f7e963c6b73 195,261
+packages/core/ant-dingtalk/mutations.ts
+  h_dd9f7e963c6b73 136-146
+packages/views/settings/components/dingtalk-tab.test.tsx
+  h_dd9f7e963c6b73 69-70,75,78-79,89,133,154-157,186-187,198,235-236,270-271,352-379,987-1015,1056-1057,1201-1247
+packages/core/api/client.ts
+  h_dd9f7e963c6b73 6141-6153
+server/migrations/ant_20260909_002_dingtalk_group_history.down.sql
+  h_dd9f7e963c6b73 1-5
+server/internal/daemon/group_history.go
+  h_dd9f7e963c6b73 1-108
+server/pkg/db/generated/dingtalk_issue_notification.sql.go
+  h_dd9f7e963c6b73 1-92
+packages/core/ant-dingtalk/schemas.ts
+  h_dd9f7e963c6b73 25,42,111,130,145
+server/internal/handler/chat_history_test.go
+  h_dd9f7e963c6b73 19,35-37,50-52,114-149,167-200,206,243,266
+packages/core/api/schema.test.ts
+  h_dd9f7e963c6b73 74-81,140-145,888-893
+tools/mist-db-url/main_test.go
+  h_dd9f7e963c6b73 23-24,48
+server/internal/handler/daemon_group_history.go
+  h_dd9f7e963c6b73 1-168
+server/internal/daemon/daemon.go
+  h_dd9f7e963c6b73 5851-5863
+server/pkg/db/generated/workspace.sql.go
+  h_dd9f7e963c6b73 113-118,643-679
+server/migrations/ant_20260909_020_channel_context_attachment_expiry_idx.down.sql
+  h_dd9f7e963c6b73 1
+server/migrations/ant_20260909_019_channel_context_attachment_attachment_uidx.down.sql
+  h_dd9f7e963c6b73 1
+packages/views/settings/components/dingtalk-tab.tsx
+  h_dd9f7e963c6b73 7,25,59,62,552,606,706-719,789,870,874,990-991,1180-1181,1188-1189,1241,1311,1315,1322,1326,1335-1348,1370-1374,1396-1408,1430,1444,1450,1626-1649
+server/internal/service/task.go
+  h_dd9f7e963c6b73 61,2245-2248,3962,4018-4022,4065-4069,4076-4082,4089-4090,4627-4631
+server/internal/handler/history_attachment_cleanup_test.go
+  h_dd9f7e963c6b73 1-142
+packages/views/settings/components/dingtalk-group-configuration.tsx
+  h_dd9f7e963c6b73 1-36
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 93,99-126
+server/internal/service/task_ant_dingtalk_test.go
+  h_dd9f7e963c6b73 7,159
+.env.example
+  h_dd9f7e963c6b73 87-90
+server/pkg/protocol/group_history.go
+  h_dd9f7e963c6b73 1-20
+packages/core/dingtalk/mutations.test.tsx
+  h_dd9f7e963c6b73 1-33
+server/pkg/db/generated/workspace_delete.sql.go
+  h_dd9f7e963c6b73 527-532
+server/internal/service/runtime_conversion_lock_test.go
+  h_dd9f7e963c6b73 158
+server/migrations/ant_20260909_002_dingtalk_group_history.up.sql
+  h_dd9f7e963c6b73 1-33
+server/pkg/protocol/messages.go
+  h_dd9f7e963c6b73 6-11
+server/internal/migrations/dingtalk_notification_channel_migration_test.go
+  h_dd9f7e963c6b73 5,8,13,15-16,205-396
+server/internal/handler/dingtalk.go
+  h_dd9f7e963c6b73 29-42,98-110,747-750,788-791
+packages/views/ant-dingtalk/installation-panel.test.tsx
+  h_dd9f7e963c6b73 6,42-45,63,81,107,147,149-150,176-177,193,727-729,781-936
+server/internal/handler/runtime_review_roundtrip_test.go
+  h_dd9f7e963c6b73 93
+packages/core/types/workspace.ts
+  h_dd9f7e963c6b73 164
+server/internal/handler/dingtalk_notification_channel.go
+  h_dd9f7e963c6b73 23-39,53-57,59-69,124,278,312-324,358,459,518-557,581-627
+server/internal/handler/handler.go
+  h_dd9f7e963c6b73 249-252,415-421
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 10-35,235-244
+packages/views/chat/components/task-status-pill.test.ts
+  h_dd9f7e963c6b73 3,82-98
+packages/views/settings/components/labs-tab.test.tsx
+  h_dd9f7e963c6b73 125-137
+packages/views/ant-dingtalk/installation-panel.tsx
+  h_dd9f7e963c6b73 59,61,252,659-660,851-852,859-860,912
+server/internal/integrations/channel/history.go
+  h_dd9f7e963c6b73 3-4,58-68,74-77,89-91,97-101,117-124
+server/internal/service/task_finalize_failure_test.go
+  h_dd9f7e963c6b73 46,63-65,67,145-174
+packages/views/locales/en/ant-dingtalk.json
+  h_dd9f7e963c6b73 60,73-92
+server/pkg/db/generated/models.go
+  h_dd9f7e963c6b73 334,452,720-739
+server/pkg/db/queries/channel.sql
+  h_dd9f7e963c6b73 251-256,431-436,1058
+server/internal/daemon/prompt_test.go
+  h_dd9f7e963c6b73 503-510,2376-2408
+docs/review/pr348-split/C/README.md
+  h_dd9f7e963c6b73 1-9
+docs/review/pr348-split/verification.md
+  h_dd9f7e963c6b73 1-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "42ccfe49780073024205d88ec5b15d7132cfa47e",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+server/third_party/antoneid-go/helper/utils.go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-84
+server/third_party/antoneid-go/identity_context.go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-306
+Dockerfile
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 10
+server/go.mod
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 88
+server/third_party/antoneid-go/antoneid.go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-337
+docs/workspace-join-requests.md
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 77-80
+conf/docker/Dockerfile.base-go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 17
+server/third_party/antoneid-go/go.mod
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-15
+server/third_party/antoneid-go/helper/spiffe.go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-239
+server/third_party/antoneid-go/helper/jwt.go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-282
+server/third_party/antoneid-go/LEGAL.md
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-7
+server/third_party/antoneid-go/context_holder.go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-201
+server/third_party/antoneid-go/README.md
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-9
+server/third_party/antoneid-go/constants/constants.go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-39
+server/third_party/antoneid-go/types/idp.go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-27
+server/third_party/antoneid-go/types/subject.go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-48
+server/third_party/antoneid-go/client/client.go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-497
+conf/docker/Dockerfile
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 16
+server/third_party/antoneid-go/types/jwt.go
+  s_e69756f3c1cbfe::t_ae5625cf59dd74 1-24
+server/third_party/antoneid-go/go.sum
+  s_e69756f3c1cbfe::t_8b4217e924153a 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f9b9bf0e3024f63a6076835e8bdbd1456ec2bee2",
+  "prompts": {},
+  "sessions": {
+    "s_e69756f3c1cbfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1b4-94a2-7343-9b83-cd06cd8ec422",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

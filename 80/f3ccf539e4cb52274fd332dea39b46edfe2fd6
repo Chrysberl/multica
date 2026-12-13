@@ -1,0 +1,23 @@
+server/internal/daemon/muse_admission_ant_test.go
+  s_4c5ba332d4d33f::t_515c76553ca733 7,12,16,189-241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "80f3ccf539e4cb52274fd332dea39b46edfe2fd6",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_205aaba2523b07": 187,
+    "t_674461e82fa6a2": 187
+  }
+}

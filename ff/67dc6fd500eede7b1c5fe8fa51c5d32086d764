@@ -1,0 +1,148 @@
+server/internal/daemon/personal_runtime.go
+  s_a309811e803e9c::t_faabf4e2f30563 74,136-138
+  s_a309811e803e9c::t_f4eb8b72415cd5 63
+server/internal/daemon/personal_capabilities.go
+  s_a309811e803e9c::t_f4eb8b72415cd5 37-38,40-44
+  s_a309811e803e9c::t_f167c69ac6118f 39,45-47
+  s_a309811e803e9c::t_6e13b41a1f9ab7 79,83,88-93,112-115
+  s_a309811e803e9c::t_faabf4e2f30563 1-36,48,50-78,80-82,84-87,94-111,116-143
+  s_a309811e803e9c::t_a83882e2a59ec1 49
+server/internal/personal/capabilities_test.go
+  s_a309811e803e9c::t_38a0c0c4f35cf4 1-143
+packages/core/api/schema.ts
+  s_a309811e803e9c::t_39c6597f3a6e93 17-18,50-52
+apps/docs/content/docs/personal-assistant.mdx
+  s_a309811e803e9c::t_5304fb8a92eaa0 34
+  s_a309811e803e9c::t_f167c69ac6118f 36
+  s_a309811e803e9c::t_73c948b22850b4 28-33,35,37
+packages/views/locales/en/personal.json
+  s_a309811e803e9c::t_5304fb8a92eaa0 166-167
+  s_a309811e803e9c::t_73c948b22850b4 139-161
+  s_a309811e803e9c::t_f167c69ac6118f 168
+  s_a309811e803e9c::t_1d55106c85dc2a 169-171
+  s_a309811e803e9c::t_44c88f625a0cea 162-165
+  s_a309811e803e9c::t_da71883ef00c9b 172-174
+server/internal/daemon/execenv/personal_skills.go
+  s_a309811e803e9c::t_f4eb8b72415cd5 71-78
+  s_a309811e803e9c::t_faabf4e2f30563 1-20,22-25,28-39,42,46,50-70
+  s_a309811e803e9c::t_53d2e906fbfda2 21,26-27,40-41,43-45,47-49
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_a309811e803e9c::t_f167c69ac6118f 36
+  s_a309811e803e9c::t_73c948b22850b4 28-33,35,37
+  s_a309811e803e9c::t_5304fb8a92eaa0 34
+server/internal/handler/personal.go
+  s_a309811e803e9c::t_faabf4e2f30563 37,137-142,152,311-312,315-316
+  s_a309811e803e9c::t_f167c69ac6118f 313-314
+  s_a309811e803e9c::t_1d55106c85dc2a 48,105
+server/internal/handler/personal_capabilities_test.go
+  s_a309811e803e9c::t_38a0c0c4f35cf4 1-3,6,10-11,14-44,164-165
+  s_a309811e803e9c::t_d6e5108792ea41 4,7,9,12-13,80-163
+  s_a309811e803e9c::t_1d55106c85dc2a 5,8,45-79
+server/internal/personal/catalog.go
+  s_a309811e803e9c::t_0049b8c60edee7 15,32,44-49
+  s_a309811e803e9c::t_adca7e33e500ce 50
+packages/views/personal/personal-mcp-server-dialog.tsx
+  s_a309811e803e9c::t_aea6801eefcc37 1-853
+packages/views/personal/personal-assistant-settings.test.tsx
+  s_a309811e803e9c::t_f167c69ac6118f 16
+  s_a309811e803e9c::t_a0e2a7cf991d43 20,127
+server/internal/personal/service.go
+  s_a309811e803e9c::t_aea6801eefcc37 148-149,155-157,211-212
+  s_a309811e803e9c::t_0049b8c60edee7 8,69,71-72,154,177-180,213,228-235,260-263
+  s_a309811e803e9c::t_f4eb8b72415cd5 66-68,70,152-153
+server/cmd/multica/cmd_personal_test.go
+  s_a309811e803e9c::t_5304fb8a92eaa0 125-135
+packages/views/personal/personal-mcp-settings.tsx
+  s_a309811e803e9c::t_1d55106c85dc2a 12-17,20
+  s_a309811e803e9c::t_f167c69ac6118f 30
+  s_a309811e803e9c::t_5304fb8a92eaa0 37
+  s_a309811e803e9c::t_6c125470d85a51 9-11
+  s_a309811e803e9c::t_d3aec135570fd1 18-19
+  s_a309811e803e9c::t_30a38f987f72d2 21-23,27-29
+  s_a309811e803e9c::t_481d06e057fd36 31-36
+  s_a309811e803e9c::t_b53318f8682e77 38-40
+packages/views/personal/personal-skills-settings.tsx
+  s_a309811e803e9c::t_f167c69ac6118f 29
+  s_a309811e803e9c::t_adabb849c33c46 1-28,30-44
+server/internal/personal/capabilities.go
+  s_a309811e803e9c::t_f4eb8b72415cd5 69-71,74,76,79-121,123-127,193-196,204-206,220
+  s_a309811e803e9c::t_f167c69ac6118f 18,72-73,75,77-78,122,219,221
+  s_a309811e803e9c::t_6e13b41a1f9ab7 161-169
+  s_a309811e803e9c::t_0049b8c60edee7 1-17,19-68,128-139,143-153,155-156,158-160,170-192,197-203,207-218,222-273
+  s_a309811e803e9c::t_aea6801eefcc37 140-142
+  s_a309811e803e9c::t_530ca98a21ed05 154,157
+packages/views/personal/personal-mcp-config-model.ts
+  s_a309811e803e9c::t_aea6801eefcc37 1-95
+server/internal/personal/runtime.go
+  s_a309811e803e9c::t_f4eb8b72415cd5 55,68
+  s_a309811e803e9c::t_f167c69ac6118f 13-19
+  s_a309811e803e9c::t_0049b8c60edee7 51-54
+server/internal/handler/personal_capabilities.go
+  s_a309811e803e9c::t_1d55106c85dc2a 6-7,80-87,112,114-135
+  s_a309811e803e9c::t_faabf4e2f30563 1-5,9,11-32,38-39,43-45,47-55,64,66-67,69-79,88-111,113,136
+  s_a309811e803e9c::t_6e13b41a1f9ab7 8,10,33-37,40-42,46
+  s_a309811e803e9c::t_1572e428ff72ca 56-63,65,68
+server/internal/personal/worker.go
+  s_a309811e803e9c::t_faabf4e2f30563 23-30,46,116-125
+  s_a309811e803e9c::t_e2a423a58dc1bb 132
+packages/core/personal/index.ts
+  s_a309811e803e9c::t_1d55106c85dc2a 86
+  s_a309811e803e9c::t_f167c69ac6118f 35
+  s_a309811e803e9c::t_aea6801eefcc37 9-13,15-24,80-85
+  s_a309811e803e9c::t_6e13b41a1f9ab7 14
+  s_a309811e803e9c::t_39c6597f3a6e93 50
+  s_a309811e803e9c::t_12856b79d384fd 87-89
+packages/views/locales/zh-Hans/personal.json
+  s_a309811e803e9c::t_73c948b22850b4 139-161
+  s_a309811e803e9c::t_5304fb8a92eaa0 166-167
+  s_a309811e803e9c::t_1d55106c85dc2a 169-171
+  s_a309811e803e9c::t_f167c69ac6118f 168
+  s_a309811e803e9c::t_8c8ea9e830a92c 162-165
+  s_a309811e803e9c::t_e93409c6c8e92a 172-174
+server/cmd/multica/cmd_personal.go
+  s_a309811e803e9c::t_5304fb8a92eaa0 44,120-131
+  s_a309811e803e9c::t_faabf4e2f30563 15,111-113
+  s_a309811e803e9c::t_f4eb8b72415cd5 102
+  s_a309811e803e9c::t_36bb6e17fbba70 132
+packages/views/personal/personal-capabilities.test.tsx
+  s_a309811e803e9c::t_5304fb8a92eaa0 25,36,47-83,89
+  s_a309811e803e9c::t_73c948b22850b4 45
+  s_a309811e803e9c::t_f167c69ac6118f 11
+  s_a309811e803e9c::t_62492aea2d231c 8-10
+  s_a309811e803e9c::t_9e31d6b362b687 12-14,22-24
+  s_a309811e803e9c::t_86b7ab0f9ef974 26-28,33-35
+  s_a309811e803e9c::t_46a83d6ab3c421 37-39,42-44
+  s_a309811e803e9c::t_1a355cb2ee787e 46
+  s_a309811e803e9c::t_b55c0e051e9a15 84-88
+server/internal/daemon/personal_capabilities_test.go
+  s_a309811e803e9c::t_11e775318b73be 16,100-150,202,209
+  s_a309811e803e9c::t_f4eb8b72415cd5 82,88,222
+  s_a309811e803e9c::t_38a0c0c4f35cf4 1-3,5,11-15,17-81,83-87,89-99,152,156,160,203,206,210,213-214,221,224-225
+  s_a309811e803e9c::t_3773b24d0f900b 4,6-10,151,153-155,157-159,161-201,204-205,207-208,211-212,215-220,223
+packages/core/personal/personal.test.ts
+  s_a309811e803e9c::t_39c6597f3a6e93 4-6,47-66
+server/internal/daemon/personal_runtime_test.go
+  s_a309811e803e9c::t_aa5782451fe49d 24
+server/migrations/ant_20261110_002_personal_capability_settings.down.sql
+  s_a309811e803e9c::t_90605bfd258200 1-3
+server/migrations/ant_20261110_002_personal_capability_settings.up.sql
+  s_a309811e803e9c::t_7313401c608766 1-3
+server/pkg/db/queries/personal.sql
+  s_a309811e803e9c::t_0dd9883267e99c 111-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ff67dc6fd500eede7b1c5fe8fa51c5d32086d764",
+  "prompts": {},
+  "sessions": {
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

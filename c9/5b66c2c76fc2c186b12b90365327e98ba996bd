@@ -1,0 +1,37 @@
+server/internal/antdingtalk/iam.go
+  s_e69756f3c1cbfe::t_beaa78211c5fbe 1-20,22-28,30-39,45-57,61,76-78,82-99,103-112,116-119,123,127-132,135,139-144,148,152,156,160-161,173-178,180-182,184-186
+  s_e69756f3c1cbfe::t_6e84cf7957abe0 21,29,40-44,58-60,62,74-75,79-81,100-102,113-115,120-122,124-126,133-134,136-138,145-147,149-151,153-155,157-159,162-172,179,183
+  s_e69756f3c1cbfe::t_a82bb52c6b16ec 63-73
+server/internal/handler/workspace_join_request_test.go
+  s_e69756f3c1cbfe::t_6d77e91cce69ed 47-49,51,352,358-361,363-367,377,403,405,441-443
+server/internal/antdingtalk/iam_test.go
+  s_e69756f3c1cbfe::t_492c9efcae22a2 1-3,17,19-21,103
+  s_e69756f3c1cbfe::t_6e84cf7957abe0 4-16,18,22-102
+server/internal/handler/handler.go
+  s_e69756f3c1cbfe::t_6d77e91cce69ed 272
+apps/docs/content/docs/members-roles.mdx
+  s_e69756f3c1cbfe::t_07c4ca341ef096 68
+docs/workspace-join-requests.md
+  s_e69756f3c1cbfe::t_07c4ca341ef096 81-86
+  s_e69756f3c1cbfe::t_d1160bd7d82383 107-108
+server/internal/handler/workspace_join_request.go
+  s_e69756f3c1cbfe::t_6d77e91cce69ed 598,603,605,607-611,618-619,623,630,637-639,645
+apps/docs/content/docs/members-roles.zh.mdx
+  s_e69756f3c1cbfe::t_07c4ca341ef096 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c95b66c2c76fc2c186b12b90365327e98ba996bd",
+  "prompts": {},
+  "sessions": {
+    "s_e69756f3c1cbfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1b4-94a2-7343-9b83-cd06cd8ec422",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

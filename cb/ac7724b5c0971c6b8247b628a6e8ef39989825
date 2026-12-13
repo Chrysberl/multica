@@ -1,0 +1,34 @@
+server/internal/service/autopilot.go
+  s_2efeea0206881f::t_b20f277cd8e767 871-880,901,905
+  s_2efeea0206881f::t_c7a691ee3078b7 881-900
+apps/docs/content/docs/autopilots.mdx
+  s_2efeea0206881f::t_6834519f2db5a1 165-167,252,468
+apps/docs/content/docs/autopilots.zh.mdx
+  s_2efeea0206881f::t_6834519f2db5a1 179,264,472
+server/internal/handler/autopilot_dima_dedupe_test.go
+  s_2efeea0206881f::t_0d67e38fc2717e 1-5,7-84,161-162
+  s_2efeea0206881f::t_fe2264a6d481f2 6,85-114,120-124,130-131,134-147,149-160
+  s_2efeea0206881f::t_917009df3232c4 128-129,132-133
+  s_2efeea0206881f::t_ba85cd8e0e63b8 148
+  s_2efeea0206881f::t_d8b3201d02085e 115-119,125-127
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_2efeea0206881f::t_6834519f2db5a1 56-58
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  s_2efeea0206881f::t_6834519f2db5a1 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cbac7724b5c0971c6b8247b628a6e8ef39989825",
+  "prompts": {},
+  "sessions": {
+    "s_2efeea0206881f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17bee-5ece-7f90-bd39-ce657573394c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

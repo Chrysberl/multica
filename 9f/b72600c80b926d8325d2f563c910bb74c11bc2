@@ -1,0 +1,28 @@
+server/cmd/server/autopilot_failure_monitor.go
+  h_d9dee50117b31f 73,99,109,116,137
+server/cmd/server/autopilot_failure_monitor_test.go
+  h_d9dee50117b31f 120,189,216,257,294
+server/cmd/server/main.go
+  h_d9dee50117b31f 857
+server/internal/service/autopilot.go
+  h_d9dee50117b31f 87-94
+server/internal/service/autopilot_admission_consistency_test.go
+  h_d9dee50117b31f 6-8,137,156-319
+server/internal/service/autopilot_continuity.go
+  h_d9dee50117b31f 4,7,96-121
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 171,175-176,743,2455,2462,2467,2472,2498-2500
+server/pkg/db/queries/autopilot.sql
+  h_d9dee50117b31f 154,158-159,169,815,826,831
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "9fb72600c80b926d8325d2f563c910bb74c11bc2",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

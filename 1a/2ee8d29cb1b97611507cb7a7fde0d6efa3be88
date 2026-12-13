@@ -1,0 +1,24 @@
+docs/antmultica-internal-features.md
+  h_302ffad9615063 65
+server/internal/daemon/ant_prompt_test.go
+  h_302ffad9615063 24,34,47,73,137,139-142,146,151-153,157-164,167-179,182-183,186-192,195-196,198-205,208-209,211-218,221-232,236,241-243,245-260,266-282
+server/internal/daemon/chat_skills_runtime_test.go
+  h_302ffad9615063 114
+server/internal/daemon/prompt.go
+  h_302ffad9615063 434
+server/internal/daemon/prompt_test.go
+  h_302ffad9615063 2133
+server/internal/daemon/workflow_prompt_test.go
+  h_302ffad9615063 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1a2ee8d29cb1b97611507cb7a7fde0d6efa3be88",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

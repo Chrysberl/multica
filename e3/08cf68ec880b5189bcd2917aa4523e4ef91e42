@@ -1,0 +1,37 @@
+server/internal/handler/market_personal_dependency_scope_test.go
+  s_f5990153f650b8::t_876bdb478c8d8f 1-268,273,277,286,290,295-297,300-301,303,319-320,323,330-331,333-335,339,341-342,346,348-349,351-352,357,361,364-368,371-374
+  s_f5990153f650b8::t_05597339f63da3 269-272,274-276,278-285,287-289,291-294,298-299,302,304-318,321-322,324-329,332,336-338,340,343-345,347,350,353-356,358-360,362-363,369-370
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  s_f5990153f650b8::t_5f4366cf47932b 243-246
+  s_f5990153f650b8::t_69c3454bd777fc 247
+apps/docs/content/docs/agents.mdx
+  s_f5990153f650b8::t_5f4366cf47932b 18
+apps/docs/content/docs/agents.zh.mdx
+  s_f5990153f650b8::t_5f4366cf47932b 18
+apps/docs/content/docs/squads.mdx
+  s_f5990153f650b8::t_8ab37a6535bd5c 96-97
+apps/docs/content/docs/squads.zh.mdx
+  s_f5990153f650b8::t_169b5e3c57874c 96-97
+server/internal/handler/market_personal.go
+  s_f5990153f650b8::t_e9f0d0dafba680 983-984,992-999,1087-1095
+server/internal/handler/market_personal_squad.go
+  s_f5990153f650b8::t_5a596883494432 264-268,275-277,337-349,357-377,383,388,391,420-422
+server/internal/service/builtin_skills/multica-platform/references/squads-source-map.md
+  s_f5990153f650b8::t_82e8c4424aad72 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e308cf68ec880b5189bcd2917aa4523e4ef91e42",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

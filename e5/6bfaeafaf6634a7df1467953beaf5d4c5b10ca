@@ -1,0 +1,19 @@
+docs/antmultica-development.md
+  s_09f9031a2f7f78::t_4854292f932f65 162-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e56bfaeafaf6634a7df1467953beaf5d4c5b10ca",
+  "prompts": {},
+  "sessions": {
+    "s_09f9031a2f7f78": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a49a-eefc-7023-a6c7-222fd6fb81e7",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

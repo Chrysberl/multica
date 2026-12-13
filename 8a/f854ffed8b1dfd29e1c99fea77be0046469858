@@ -1,0 +1,22 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 478,481
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 483,486
+server/internal/service/autopilot_issue_event_test.go
+  h_d9dee50117b31f 10-13,320-324,430-639
+server/migrations/ant_20261021_002_autopilot_issue_event.down.sql
+  h_d9dee50117b31f 1-2
+server/migrations/ant_20261021_002_autopilot_issue_event.up.sql
+  h_d9dee50117b31f 66,74-81,83,85-87,113,141-147,222-257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "8af854ffed8b1dfd29e1c99fea77be0046469858",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

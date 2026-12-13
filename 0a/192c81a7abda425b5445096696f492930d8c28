@@ -1,0 +1,20 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 111
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 85
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  h_33a1bf155b9880 1951-1960
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  h_33a1bf155b9880 445-451
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0a192c81a7abda425b5445096696f492930d8c28",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

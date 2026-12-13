@@ -1,0 +1,31 @@
+specs/antcode-member-pagination/TECH.md
+  s_f3428f5ac89180::t_6522db5687a46e 1-35
+server/internal/integrations/antcode/members_test.go
+  s_f3428f5ac89180::t_a087cae4b675d5 7,21,24-30,33-42,45,48-52,54
+  s_f3428f5ac89180::t_e028257f6922cc 75-77,82-125
+  s_f3428f5ac89180::t_156274196d2503 78-81
+apps/docs/content/docs/autopilots.mdx
+  s_f3428f5ac89180::t_6522db5687a46e 294
+packages/views/autopilots/components/dima-multi-select.test.ts
+  s_f3428f5ac89180::t_a087cae4b675d5 22-32
+server/internal/integrations/antcode/members.go
+  s_f3428f5ac89180::t_6522db5687a46e 22
+apps/docs/content/docs/autopilots.zh.mdx
+  s_f3428f5ac89180::t_6522db5687a46e 307
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "339ba60147e4a30f11e30d2409d02dca4b91f271",
+  "prompts": {},
+  "sessions": {
+    "s_f3428f5ac89180": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18087-af46-7420-91f0-be896b25ac45",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

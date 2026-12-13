@@ -1,0 +1,18 @@
+packages/core/api/runtime-pool-schema.test.ts
+  h_33a1bf155b9880 27,33-39,41-43
+packages/core/api/runtime-pool-schema.ts
+  h_33a1bf155b9880 65
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 18,116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9a53494a6c77535bcbac14b1ecb39c0c3d4f40a7",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

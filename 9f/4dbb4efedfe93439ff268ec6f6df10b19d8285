@@ -1,0 +1,41 @@
+docs/memory/next-generation/skill-source-map.md
+  s_c5c7b679d34842::t_83123d9031159e 9
+server/internal/daemon/client.go
+  s_c5c7b679d34842::t_ef2160a2a61a59 224
+server/internal/daemon/client_test.go
+  s_c5c7b679d34842::t_bf025af409796a 70-71
+server/internal/daemon/memory_kernel.go
+  s_c5c7b679d34842::t_fdf288ca943c7d 4,63,66-69,72,86,111-112
+server/internal/daemon/memory_kernel_test.go
+  s_c5c7b679d34842::t_22f0d73b0838ca 123-124,128,149,182,227,230-231,263-266
+server/internal/handler/daemon.go
+  s_c5c7b679d34842::t_d59f1e54e9fbd2 3022
+server/internal/handler/memory_kernel_test.go
+  s_c5c7b679d34842::t_2ec3c0f4604969 8,119-154
+server/internal/service/builtin_skills/multica-memory-kernel/SKILL.md
+  s_c5c7b679d34842::t_69431b2b044535 27
+server/internal/service/builtin_skills/multica-memory-kernel/scripts/kernel_state.py
+  s_c5c7b679d34842::t_93ae50045a3d27 11,70-71
+server/internal/service/builtin_skills/multica-memory-kernel/scripts/workflow.py
+  s_c5c7b679d34842::t_02cb1a63219b68 414,416-421
+server/internal/service/testdata/memory_kernel_workflow_test.py
+  s_c5c7b679d34842::t_d66f57058e941e 361,366-389
+server/pkg/protocol/messages.go
+  s_c5c7b679d34842::t_85bf90464ec15f 51-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "9f4dbb4efedfe93439ff268ec6f6df10b19d8285",
+  "prompts": {},
+  "sessions": {
+    "s_c5c7b679d34842": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21144-85be-7561-811a-23c28fdb4e97",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

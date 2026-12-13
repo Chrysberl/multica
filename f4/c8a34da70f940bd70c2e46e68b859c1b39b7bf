@@ -1,0 +1,20 @@
+server/internal/service/task_workflow_comment_delivery_test.go
+  s_79313fc9a54b97::t_c7c50c8c87a6c8 5
+  s_79313fc9a54b97::t_caa882bd99f57f 74-77,193-195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f4c8a34da70f940bd70c2e46e68b859c1b39b7bf",
+  "prompts": {},
+  "sessions": {
+    "s_79313fc9a54b97": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1f197-2431-77de-b6ef-7a5a284b963e",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

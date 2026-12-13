@@ -1,0 +1,25 @@
+server/internal/service/workflow_v2_agent_retry_budget_test.go
+  s_0e3fb1dad7cbda::t_36678d06aa6fed 10
+  s_0e3fb1dad7cbda::t_58a228958ab97b 16-25,47-48,50-51,53-54,56-59,61,63,66-73,75-76,78-80,82-83,85,87-98,100-104,106-111,113-115,117-118,142-147,149,152-160,173,181,213
+  s_0e3fb1dad7cbda::t_d8e014df5aec7e 36-38,60,62,64,74,121,128,141,148,167,170,175,178,183,186,192-193,196-197,200-203,205-206,209
+  s_0e3fb1dad7cbda::t_aea171314d0e80 52
+  s_0e3fb1dad7cbda::t_959b0af5711bea 120,122-126,129-134,137-140,161-166,168-169,171-172,174,176-177,179-180,182,184-185,187-191,194-195,198-199,204,207-208,210-212
+  s_0e3fb1dad7cbda::t_a0ba147e31ca00 6,14-15
+  s_0e3fb1dad7cbda::t_26a9cc8487173c 150-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "16791b4321225b28fa79ed349a14bf2933677d6b",
+  "prompts": {},
+  "sessions": {
+    "s_0e3fb1dad7cbda": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a22b8e-5b96-77e4-acc0-814f3acf4e3a",
+        "model": "glm-5.4"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

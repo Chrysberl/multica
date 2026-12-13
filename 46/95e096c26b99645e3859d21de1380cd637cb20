@@ -1,0 +1,23 @@
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_3a11a09c3c9bf5::t_aceced57b801f7 138-139
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_3a11a09c3c9bf5::t_6bf6a6306ab56c 143-144
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  s_3a11a09c3c9bf5::t_06fcb4761d0cd9 34-39,101-103,184-187,283-285,374-378,451-452,464-467,474-482,507,513-516
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "4695e096c26b99645e3859d21de1380cd637cb20",
+  "prompts": {},
+  "sessions": {
+    "s_3a11a09c3c9bf5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0bcc7-5402-7173-87e0-f3020d85cb40",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

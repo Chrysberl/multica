@@ -1,0 +1,30 @@
+scripts/check-docs-contract.mjs
+  s_bba2a0a128bd77::t_3277fd8a54b355 12-15
+scripts/check-docs-contract.test.mjs
+  s_bba2a0a128bd77::t_dd907951b37417 24
+  s_bba2a0a128bd77::t_1eb131abad01ed 20-23,25-27
+packages/views/settings/components/messaging-channels.ant.test.tsx
+  s_bba2a0a128bd77::t_dd907951b37417 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1ede5524ec4b2b3ecf73cced09aa2b9cd5e5570b",
+  "prompts": {},
+  "sessions": {
+    "s_bba2a0a128bd77": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f48-81bd-70f3-abda-e3274e0a51b6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "lss396312 <lss396312@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1eb131abad01ed": 7,
+    "t_23f10be4e7d503": 8,
+    "t_3277fd8a54b355": 7,
+    "t_dd907951b37417": 8
+  }
+}

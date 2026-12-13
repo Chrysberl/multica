@@ -1,0 +1,25 @@
+.aci/harness/stable-deploy.yml
+  s_d2e125c5fb7a92::t_6464b81f820e8b 5
+.aci/stable-deploy.yml
+  s_d2e125c5fb7a92::t_6464b81f820e8b 5
+.aci/harness/pipeline.md
+  s_d2e125c5fb7a92::t_6464b81f820e8b 3,16,47
+.aci/pipeline.md
+  s_d2e125c5fb7a92::t_6464b81f820e8b 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7f7dcf86b6caffbd262a4270e06ceb777d4ad9ad",
+  "prompts": {},
+  "sessions": {
+    "s_d2e125c5fb7a92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a9-7123-7472-a915-918b4a5c04e5",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

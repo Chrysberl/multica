@@ -1,0 +1,22 @@
+server/internal/handler/dima_msgbroker.go
+  s_2d1ad9e8015d36::t_bdbcf5462464ee 214
+  s_2d1ad9e8015d36::t_3a8bec110d2c49 215
+server/internal/handler/dima_sync_test.go
+  s_2d1ad9e8015d36::t_3a8bec110d2c49 136-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "35ac20edeb905b74f50723fe9cb498511129782f",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

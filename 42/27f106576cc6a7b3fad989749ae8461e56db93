@@ -1,0 +1,32 @@
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_e1d75063dca3e0::t_df461f47554513 146
+server/internal/service/builtin_skills/multica-antinternal/references/dingtalk-attachments.md
+  s_e1d75063dca3e0::t_d2741cd1f7ce60 15-16
+  s_e1d75063dca3e0::t_df461f47554513 17-22
+server/internal/antdingtalk/dingtalk/outbound.go
+  s_e1d75063dca3e0::t_d2741cd1f7ce60 172-174
+  s_e1d75063dca3e0::t_df461f47554513 161,171,175-176,182-184
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_e1d75063dca3e0::t_df461f47554513 110
+server/internal/antdingtalk/dingtalk/outbound_test.go
+  s_e1d75063dca3e0::t_d2741cd1f7ce60 237,311-313,325-326
+  s_e1d75063dca3e0::t_ac5cfebe3d9eec 224-225,227-236,306-310,314,322-324,327-330
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_e1d75063dca3e0::t_df461f47554513 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4227f106576cc6a7b3fad989749ae8461e56db93",
+  "prompts": {},
+  "sessions": {
+    "s_e1d75063dca3e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e7a1-5859-7913-8677-3a25c1e76061",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

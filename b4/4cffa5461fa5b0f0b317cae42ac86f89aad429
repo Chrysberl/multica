@@ -1,0 +1,16 @@
+packages/views/chat/components/use-chat-controller.test.tsx
+  h_dd9f7e963c6b73 2-5,69,123-124,177,193-196,200-202,209,313-424
+packages/views/chat/components/use-chat-controller.ts
+  h_dd9f7e963c6b73 232-250,257-260,265-268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "b44cffa5461fa5b0f0b317cae42ac86f89aad429",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

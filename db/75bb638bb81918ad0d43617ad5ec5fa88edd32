@@ -1,0 +1,401 @@
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 81-90
+server/internal/service/workflow_v2_signal.go
+  s_e60fac5fe3a650::t_ec98345c85c881 775
+packages/core/api/workflow-schemas.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 80-85
+packages/views/agents/components/agents-page.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 1707
+packages/core/agents/draft.test.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 422-429
+server/internal/handler/squad_workflow_autojoin_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 42
+packages/core/api/me-response.test.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 38-43
+server/internal/service/workflow_v2_context.go
+  s_e60fac5fe3a650::t_ec98345c85c881 28-29,388-390
+  s_e60fac5fe3a650::t_e8e5756386be37 391
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 27,61,81,85,116
+docs/ui-design-contract.md
+  s_e60fac5fe3a650::t_ec98345c85c881 298-299
+  s_e60fac5fe3a650::t_77dd3364d70a1b 47-48,58
+packages/views/workflows/components/workflow-step-properties.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 22-28,36,38
+apps/docs/content/docs/members-roles.zh.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 42-43
+apps/docs/content/docs/squads.zh.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 57,71,208,355-361,374-378
+packages/core/global-admins/index.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 3-5
+apps/docs/content/docs/autopilots.zh.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 90-100
+apps/docs/content/docs/cli.zh.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 264,267
+  s_e60fac5fe3a650::t_c75559d8979995 268
+apps/docs/content/docs/squads.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 57,206,351-357,370-374,430
+packages/core/api/client.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 592-593,1391-1412,7079,7125
+packages/views/market/market-page.render.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 104-129,190,194-197,277,290,294-295,310,312,330,347
+packages/views/runtime-pools/pool-settings.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 9,99,183,218,221-222
+  s_e60fac5fe3a650::t_f764a7c7556927 223
+server/internal/handler/market.go
+  s_e60fac5fe3a650::t_ec98345c85c881 378,391,405,410-417,446,486,834-836
+server/internal/integrations/antcode/automation_summary.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-111
+server/internal/handler/admission.go
+  s_e60fac5fe3a650::t_ec98345c85c881 124,126
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 7,17,105,112-113,115,135-136,147-152,155
+packages/views/market/market-install-dialog.render.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 179,192-201
+server/internal/service/workflow_v2_confirmation.go
+  s_e60fac5fe3a650::t_ec98345c85c881 356
+packages/views/locales/zh-Hans/autopilots.json
+  s_e60fac5fe3a650::t_ec98345c85c881 474-478
+server/cmd/multica/cmd_squad.go
+  s_e60fac5fe3a650::t_ec98345c85c881 239,551-553
+server/internal/handler/market_skill_conflicts.go
+  s_e60fac5fe3a650::t_ec98345c85c881 27-30,33
+.aci/dev-deploy.yml
+  s_e60fac5fe3a650::t_ec98345c85c881 24,29
+packages/views/workflows/components/editor-step-inspector.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 24,214,216-225,227-237,239-252
+server/internal/integrations/antcode/automation_summary_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-285
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  s_e60fac5fe3a650::t_ec98345c85c881 117,126-132
+server/pkg/db/queries/market.sql
+  s_e60fac5fe3a650::t_ec98345c85c881 13,29,115,131
+packages/core/types/squad.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 73
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 3-5,19-20,24-26,30-44,84-105
+  s_e60fac5fe3a650::t_57f8e380b8c15e 106
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 42,48,52,180-197
+  s_e60fac5fe3a650::t_d27cacc56226a5 198
+packages/views/locales/zh-Hans/market.json
+  s_e60fac5fe3a650::t_ec98345c85c881 24,75,185,380-381,503,506,523
+packages/views/settings/components/global-admins-tab.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 3,5-13,17-19,52-197,342-344,351-354,356,375-376,394-395,434,445,453-456,462-464,474,479,483,489-497,501,503-505,524,529-537,548-551,558-598
+packages/views/locales/en/market.json
+  s_e60fac5fe3a650::t_ec98345c85c881 24,75,185,380-381,504,507,524-525
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  s_e60fac5fe3a650::t_ec98345c85c881 105-111
+conf/docker/scripts/admin/bin/start.sh
+  s_e60fac5fe3a650::t_ec98345c85c881 117,241-243
+packages/views/locales/en/settings.json
+  s_e60fac5fe3a650::t_ec98345c85c881 1691-1698,1999,2024-2029,2112-2114,2211,2242,2252
+server/internal/handler/runtime_pool_agent_credentials.go
+  s_e60fac5fe3a650::t_ec98345c85c881 47,119
+server/internal/service/workflow_confirmation_sources.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-178
+server/internal/service/runtime_admission.go
+  s_e60fac5fe3a650::t_ec98345c85c881 105
+server/internal/service/runtime_pool_binding_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 33,45
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 11-12,109,118-127
+  s_e60fac5fe3a650::t_ba55a9ad77ca3a 128
+server/internal/handler/agent.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1641,2290,2320,2323,2846,2991
+packages/views/market/market-detail-page.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 8,1586
+packages/views/runtime-pools/pool-settings.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 32-33,38-39,230,237,245,259,270,274,301,309,377-387
+  s_e60fac5fe3a650::t_cc507c407db32e 388
+packages/core/types/agent.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 778
+server/internal/handler/runtime_pool_agent.go
+  s_e60fac5fe3a650::t_ec98345c85c881 12,15-18,29-37,48-62
+server/internal/service/runtime_pool_selector.go
+  s_e60fac5fe3a650::t_ec98345c85c881 22-24,77-82,159
+packages/core/api/global-admins.test.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 1-47
+server/internal/migrations/pool_latest_worker_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-88
+server/cmd/multica/cmd_agent.go
+  s_e60fac5fe3a650::t_ec98345c85c881 248,1166-1187,1189
+server/cmd/multica/cmd_agent_skill_url.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-70
+server/internal/service/runtime_pool_identity_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-181
+server/internal/service/runtime_pool_git_binding_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 165,185,203,230,248
+packages/views/autopilots/components/script-examples.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 1-93
+packages/views/issues/components/issue-detail.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 3180-3182,3220-3229,3231-3246,4244-4246
+server/migrations/ant_20261110_001_pool_latest_worker.down.sql
+  s_e60fac5fe3a650::t_ec98345c85c881 1-3
+packages/views/agents/components/agents-page.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 22,139,177,289,317-323
+packages/views/autopilots/components/script-examples.test.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 1-165
+packages/views/locales/en/autopilots.json
+  s_e60fac5fe3a650::t_ec98345c85c881 476-480
+server/internal/daemon/autopilot_summary_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-60
+packages/views/issues/components/comment-card-deleted.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 2-3,59-67,71,73,98,100-102,106,108-109,114-116,118-125,152-276
+  s_e60fac5fe3a650::t_e297f8fce702c9 277
+server/pkg/db/generated/workspace.sql.go
+  s_e60fac5fe3a650::t_ec98345c85c881 32-45,519-565,567-568
+  s_e60fac5fe3a650::t_901eaabe441d71 566,569-570
+.aci/stable-deploy.yml
+  s_e60fac5fe3a650::t_ec98345c85c881 5-6
+apps/docs/content/docs/agents.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 22-23,231-233,235
+server/internal/handler/global_admin_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 462-604
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 19-20
+conf/docker/nginx.conf
+  s_e60fac5fe3a650::t_ec98345c85c881 3
+server/internal/service/runtime_pool_dispatcher_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 155,170,175,180
+server/pkg/db/queries/runtime_pool_launch.sql
+  s_e60fac5fe3a650::t_ec98345c85c881 4-5
+server/internal/handler/market_publication_admin_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-103
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_e60fac5fe3a650::t_ec98345c85c881 31-37
+server/internal/handler/market_personal_squad.go
+  s_e60fac5fe3a650::t_ec98345c85c881 72,179,376
+packages/core/api/schema.test.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 254-259
+server/internal/service/workflow_v2_activation.go
+  s_e60fac5fe3a650::t_ec98345c85c881 176,403-411,511-521
+server/internal/handler/auth_buc_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1185-1187
+packages/views/issues/components/reply-input.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 40,68,136-142
+packages/views/issues/components/issue-detail.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 3936-3937,5511-5553
+packages/views/locales/en/agents.json
+  s_e60fac5fe3a650::t_ec98345c85c881 641
+server/internal/poolab/agents.go
+  s_e60fac5fe3a650::t_ec98345c85c881 9,49-54,76-79,89,100-101,108-119
+apps/docs/content/docs/members-roles.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 41-42
+packages/views/squads/components/squad-detail-page.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 1419
+apps/docs/content/docs/comments.zh.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 23-28,79
+server/internal/service/runtime_pool_binding.go
+  s_e60fac5fe3a650::t_ec98345c85c881 72,113,136,149-150,153
+packages/views/market/personal-market-squad-dialog.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 74-89,396
+server/internal/service/autopilot.go
+  s_e60fac5fe3a650::t_ec98345c85c881 24,396,1001,2423-2424,2434-2438,2445,2456,2459,2471-2473
+packages/views/skills/components/market-skill-conflict-dialog.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 78-82
+packages/views/locales/zh-Hans/workflows.json
+  s_e60fac5fe3a650::t_ec98345c85c881 331-342
+server/internal/handler/market_authorization.go
+  s_e60fac5fe3a650::t_ec98345c85c881 23-30
+server/internal/handler/squad.go
+  s_e60fac5fe3a650::t_ec98345c85c881 9,16,111,116-119,136,148-162,579-587,611-614,623,638,685-692
+  s_e60fac5fe3a650::t_b7927e6b8156c1 693
+packages/core/workflows/source.test.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 487-510
+server/internal/handler/market_admin_browse_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-159
+server/internal/service/runtime_pool_workspace.go
+  s_e60fac5fe3a650::t_ec98345c85c881 19,39-42,45-62,93,115
+apps/docs/content/docs/cli.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 268,271
+  s_e60fac5fe3a650::t_ab2c9496d3e22f 272
+server/internal/handler/runtime_pool.go
+  s_e60fac5fe3a650::t_ec98345c85c881 221-236
+server/internal/service/workflow_source_convert.go
+  s_e60fac5fe3a650::t_ec98345c85c881 68-69
+server/internal/service/runtime_pool_authorization.go
+  s_e60fac5fe3a650::t_ec98345c85c881 7,13,19,24-28,32-46,48-56,60,64,70-72
+packages/core/issues/stores/resolved-expand-store.test.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 6,75-86
+  s_e60fac5fe3a650::t_318c971f55f365 87-88
+server/pkg/db/generated/user.sql.go
+  s_e60fac5fe3a650::t_ec98345c85c881 14-30,392-428,440,442-443,445
+  s_e60fac5fe3a650::t_fdfa5ee62cede2 429-439,441,444,446
+server/pkg/db/generated/workflow_run.sql.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1561-1563
+server/internal/handler/agent_execution_identity_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-82
+packages/core/issues/stores/resolved-expand-store.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 14-15,25-26,35,52-55,59-63
+apps/docs/content/docs/skills.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 87,89
+server/internal/service/autopilot_summary_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-61
+server/internal/daemon/prompt.go
+  s_e60fac5fe3a650::t_ec98345c85c881 8,1010-1012,1014-1018
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_e60fac5fe3a650::t_ec98345c85c881 80-81
+packages/views/common/task-transcript/transcript-button.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 107-153
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 9-11,13,17,20,245-284
+server/internal/handler/squad_creator_scope_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 341,363
+apps/docs/content/docs/runtime-pools.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 39,46,48,58,66-67,82,134,138,142-143,177,209,211,227,238-248,291-292,322-323,327,344,347,387,389,424-425,431-432,439,447,449,505,656,689,727
+server/pkg/db/generated/market.sql.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1994,2006,2010,2013,2019,2022,2030,2057,2398,2410,2414,2417,2423,2426-2429,2446,2493
+server/internal/handler/runtime_pool_dispatch_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 52,57
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  s_e60fac5fe3a650::t_ec98345c85c881 183-184
+apps/docs/content/docs/autopilots.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 51-61
+server/pkg/db/queries/user.sql
+  s_e60fac5fe3a650::t_ec98345c85c881 212-232
+apps/docs/content/docs/agents.zh.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 22-23,236-238,240
+packages/views/locales/en/issues.json
+  s_e60fac5fe3a650::t_ec98345c85c881 732-733,769-770
+packages/views/locales/zh-Hans/issues.json
+  s_e60fac5fe3a650::t_ec98345c85c881 708-709,744-745
+packages/views/market/market-squad-detail-header.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 18-19,177
+server/internal/service/workflow_def.go
+  s_e60fac5fe3a650::t_ec98345c85c881 155,157-161,166,168-169,171-179,182,187,190-195,1072-1074
+packages/views/market/market-page.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 32,146-147,188,193,386-394
+packages/views/autopilots/components/autopilot-dialog.validation.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 6,125-129,140,251-279
+  s_e60fac5fe3a650::t_2c668e93b97065 280
+server/cmd/multica/cmd_agent_skill_url_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-158
+apps/docs/content/docs/skills.zh.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 85,87
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 95,815-823,1226,1233,1243-1260,1284,1289
+packages/views/locales/zh-Hans/settings.json
+  s_e60fac5fe3a650::t_ec98345c85c881 1724-1731,1987,2010-2015,2097-2099,2196,2227,2237
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 28,30,40,46-56,59-60,69,76,127,135,139,169,175,207,209,224,271-272,289,302,305,333-334,362,366,375-376,423,552,581,607
+packages/views/workflows/components/workflow-editor.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 24,27-28,31,763,766,771
+server/internal/handler/agent_workflow_import.go
+  s_e60fac5fe3a650::t_ec98345c85c881 144
+server/internal/handler/global_admin.go
+  s_e60fac5fe3a650::t_ec98345c85c881 108-111,161-165,179-262
+  s_e60fac5fe3a650::t_95ba658d306b0f 263
+packages/core/agents/draft.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 37,105,289
+packages/views/market/personal-market-agent-dialog.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 45-50,197,199,304-341,519-520,841
+  s_e60fac5fe3a650::t_098796077b879e 44
+server/internal/poolab/config.go
+  s_e60fac5fe3a650::t_ec98345c85c881 17-20,25-28,38-42,46-52,57-59
+apps/docs/content/docs/antcode-integration.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 81-90
+docs/workflow-skill-source-map.md
+  s_e60fac5fe3a650::t_ec98345c85c881 41
+packages/core/api/schemas.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 2975-2978,3846,3893-3896,3928-3933
+packages/views/locales/en/workflows.json
+  s_e60fac5fe3a650::t_ec98345c85c881 331-342
+server/internal/handler/auth.go
+  s_e60fac5fe3a650::t_ec98345c85c881 62,99
+server/internal/handler/market_skill_conflicts_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 58,67-68
+  s_e60fac5fe3a650::t_57585c39de636b 69
+server/migrations/ant_20261110_001_pool_latest_worker.up.sql
+  s_e60fac5fe3a650::t_ec98345c85c881 1-224
+packages/core/workflows/source.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 298-306
+packages/views/common/task-transcript/transcript-button.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 19,78-83,97-103,160,165,170-172
+packages/core/api/runtime-pool-schema.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 6-10,88
+packages/core/api/runtime-pool-schema.test.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 2,87,110-122
+packages/views/market/personal-market-agent-dialog.test.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 129
+packages/views/workflows/components/workflow-assignee-picker.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 8-10,132-134,137-142,148-153,155-175,177-180,189,191,193-194,196-228
+server/internal/service/workflow_def_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 193
+server/pkg/db/queries/workspace.sql
+  s_e60fac5fe3a650::t_ec98345c85c881 436-452
+server/internal/poolab/workspace_limits_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 25-41
+packages/core/types/workspace.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 79
+packages/views/market/personal-market-squad-dialog.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 69
+apps/docs/content/docs/issues.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 252
+server/pkg/db/queries/workflow_run.sql
+  s_e60fac5fe3a650::t_ec98345c85c881 131-133
+packages/views/market/personal-market-agent-dialog.render.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 100-136
+packages/core/types/market.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 2
+server/internal/handler/antcode_summary_replay_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-127
+server/internal/service/workflow_confirmation_sources_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 1-109
+server/internal/integrations/antcode/testdata/automation-summary-synthetic.json
+  s_e60fac5fe3a650::t_ec98345c85c881 1-422
+packages/views/issues/components/comment-card-boundaries.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 1-177
+apps/docs/content/docs/comments.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 21-26,79
+packages/core/global-admins/queries.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 9-10,13-33
+  s_e60fac5fe3a650::t_13854a2be591a5 34
+packages/views/settings/components/global-admins-tab.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 1-2,4,14-22,31-32,62-63,71-85,88,91,127-128,138,152-293
+apps/docs/content/docs/issues.zh.mdx
+  s_e60fac5fe3a650::t_ec98345c85c881 207
+server/internal/poolab/agents_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 84,92,95,105,111-152
+  s_e60fac5fe3a650::t_3e40e63fd82c57 153
+packages/core/api/market-managed.test.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 1,9-33
+server/internal/service/workflow_v2_source_rebind_test.go
+  s_e60fac5fe3a650::t_ec98345c85c881 68,103-107,133
+packages/views/market/market-install-dialog.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 6,330,342-366,371-378,382,384,386,388-389,392,525-529,545,560-566,569-572,574,625,629
+server/internal/service/workflow_v2_execute.go
+  s_e60fac5fe3a650::t_ec98345c85c881 33-37,117-127,162,575,578-582,584-590,600,608
+packages/views/issues/components/comment-card.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 14,163-165,175,697-727,810-813,1129-1130,1134,1144-1148,1267-1290,1292-1293,1299-1328,1343-1392,1410-1418,1457-1474,1482-1485,1501,1503-1514,1543-1547,1613,1734,1736
+server/internal/service/workflow_execution_source.go
+  s_e60fac5fe3a650::t_ec98345c85c881 27,87-91,93-97,209-215,217-227
+packages/core/runtime-pools/index.ts
+  s_e60fac5fe3a650::t_ec98345c85c881 6-7
+packages/views/skills/components/skill-market-dialog.test.tsx
+  s_e60fac5fe3a650::t_ec98345c85c881 308-309
+server/internal/handler/market_squad_workflow.go
+  s_e60fac5fe3a650::t_ec98345c85c881 96-98
+server/internal/service/runtime_pool_dispatcher.go
+  s_e60fac5fe3a650::t_ec98345c85c881 30-31,381-385,388,439,460-464,476-478,483,494-497,505
+server/internal/service/workflow_v2_api.go
+  s_e60fac5fe3a650::t_ec98345c85c881 82-86,109,116,149
+packages/views/locales/zh-Hans/agents.json
+  s_e60fac5fe3a650::t_ec98345c85c881 627
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "db75bb638bb81918ad0d43617ad5ec5fa88edd32",
+  "prompts": {},
+  "sessions": {
+    "s_e60fac5fe3a650": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c59e-6dcd-7723-810b-444c05434c8e",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

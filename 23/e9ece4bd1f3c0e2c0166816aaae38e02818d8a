@@ -1,0 +1,21 @@
+server/pkg/memorykernel/platform_test.py
+  s_336ed7f66708ed::t_bd5346440676f0 89-92
+server/pkg/memorykernel/kernel.py
+  s_336ed7f66708ed::t_26b45a61a91728 342
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "23e9ece4bd1f3c0e2c0166816aaae38e02818d8a",
+  "prompts": {},
+  "sessions": {
+    "s_336ed7f66708ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22759-950e-7ae3-a395-fc20b4ea0b8a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

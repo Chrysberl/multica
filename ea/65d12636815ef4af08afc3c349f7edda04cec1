@@ -1,0 +1,37 @@
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_c469700d300d04::t_6caf26f6765be6 6,8
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_c469700d300d04::t_a2c8d909604234 6,8
+packages/views/layout/collection-list/collection-list.tsx
+  s_c469700d300d04::t_b84b443468c3a9 88-89,175,606,658,664,679
+packages/views/runtimes/components/runtimes-grid.test.tsx
+  s_8e3fcfeb5b55a5::t_661b2f20495523 18,22,24,48-54,58-64,145-147,149-153,159-160,166,170,173-174,200,203,225-226
+packages/views/runtimes/components/runtimes-page.test.tsx
+  s_c469700d300d04::t_302ce0b9a42d41 7,42,150-179,183-184
+packages/views/runtimes/components/runtimes-page.tsx
+  s_c469700d300d04::t_2ffb5ecf5e85c6 33,50,301-307,360-402,474,524-525,539-567,569,735-741,744-746,812
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ea65d12636815ef4af08afc3c349f7edda04cec1",
+  "prompts": {},
+  "sessions": {
+    "s_8e3fcfeb5b55a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24017-17d4-7872-bc1a-674f15ac7a98",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_c469700d300d04": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ef0-4c27-75a0-98af-bb4af9a1b965",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

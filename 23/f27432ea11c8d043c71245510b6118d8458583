@@ -1,0 +1,21 @@
+.aci/cli-release-runner-inspect.yml
+  s_158807af2b6563::t_f32fa6a97f5ebc 1-21
+scripts/check-cli-release-runner.sh
+  s_158807af2b6563::t_f32fa6a97f5ebc 1-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "23f27432ea11c8d043c71245510b6118d8458583",
+  "prompts": {},
+  "sessions": {
+    "s_158807af2b6563": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1a9-5713-78e1-b179-a81348c7025e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

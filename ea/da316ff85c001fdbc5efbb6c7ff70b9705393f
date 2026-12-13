@@ -1,0 +1,21 @@
+server/internal/handler/dima_sync_test.go
+  s_2d1ad9e8015d36::t_5e5bcd5c2bdea6 210-212
+server/internal/handler/dima_sync_worker.go
+  s_2d1ad9e8015d36::t_ccc98147fe49cd 86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eada316ff85c001fdbc5efbb6c7ff70b9705393f",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

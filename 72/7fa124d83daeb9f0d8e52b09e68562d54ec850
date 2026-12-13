@@ -1,0 +1,16 @@
+server/cmd/migrate/dev_bootstrap.go
+  h_33a1bf155b9880 419-422
+server/migrations/ant_20261130_003_upstream013_mixed_version_guard.up.sql
+  h_33a1bf155b9880 8,47,68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "727fa124d83daeb9f0d8e52b09e68562d54ec850",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

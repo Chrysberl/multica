@@ -1,0 +1,54 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 718-719
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 582-583
+packages/core/api/schemas.test.ts
+  h_33a1bf155b9880 1362-1367
+packages/core/api/schemas.ts
+  h_33a1bf155b9880 2531
+packages/core/types/agent.ts
+  h_33a1bf155b9880 472-473
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_33a1bf155b9880 119
+packages/views/agents/components/agent-detail-inspector.tsx
+  h_33a1bf155b9880 326
+packages/views/agents/components/agent-detail-page.tsx
+  h_33a1bf155b9880 649
+packages/views/agents/components/agent-overview-summary.test.tsx
+  h_33a1bf155b9880 55-56
+packages/views/agents/components/agent-overview-summary.tsx
+  h_33a1bf155b9880 77
+packages/views/agents/components/tabs/activity-tab.tsx
+  h_33a1bf155b9880 3-5,574-575,653-654
+packages/views/agents/components/tabs/task-failure.test.ts
+  h_33a1bf155b9880 240-253
+packages/views/agents/components/tabs/task-failure.ts
+  h_33a1bf155b9880 73,75-77,98,101
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  h_33a1bf155b9880 1990-2000
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  h_33a1bf155b9880 442,497,499-500,1274-1276,1278,1283,1422,1425,1434-1435,1498,1503
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 554-555,1212-1218
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 543-544,1191-1197
+server/internal/handler/task_context.go
+  h_33a1bf155b9880 7,9,15,108-114,116
+server/internal/handler/task_context_test.go
+  h_33a1bf155b9880 5,11,14,238-288
+server/internal/service/builtin_skills/multica-platform/references/runtime-pools-source-map.md
+  h_33a1bf155b9880 55-56
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 414-415
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ecb09de8e4d5607cef78e7db5e9eb976c87689e8",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

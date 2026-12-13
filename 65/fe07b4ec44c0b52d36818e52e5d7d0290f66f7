@@ -1,0 +1,110 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 408-472
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 421-447
+docs/dynamic-workflow-lightweight.md
+  h_736e25de75185c 1-53
+docs/workflow-design-philosophy.md
+  h_736e25de75185c 33-34,55-56,78-79,133-134,258-259
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 67-74
+packages/core/api/client.ts
+  h_736e25de75185c 1,5447-5474
+packages/core/api/schemas.ts
+  h_736e25de75185c 3651
+packages/core/types/workspace.ts
+  h_736e25de75185c 160
+packages/core/workflows/index.ts
+  h_736e25de75185c 44-46
+packages/core/workflows/planning-schema.test.ts
+  h_736e25de75185c 1-16
+packages/core/workflows/planning-schema.ts
+  h_736e25de75185c 1-38
+packages/core/workflows/planning.ts
+  h_736e25de75185c 1-33
+packages/views/issues/components/issue-detail.tsx
+  h_736e25de75185c 2,4260
+packages/views/locales/en/settings.json
+  h_736e25de75185c 949-951
+packages/views/locales/en/workflows.json
+  h_736e25de75185c 273-301
+packages/views/locales/zh-Hans/settings.json
+  h_736e25de75185c 945-947
+packages/views/locales/zh-Hans/workflows.json
+  h_736e25de75185c 273-301
+packages/views/settings/components/labs-tab.tsx
+  h_736e25de75185c 70-74
+packages/views/workflows/components/workflow-planning.test.tsx
+  h_736e25de75185c 1-87
+packages/views/workflows/components/workflow-planning.tsx
+  h_736e25de75185c 1-159
+server/cmd/server/router.go
+  h_736e25de75185c 2533-2542
+server/internal/daemon/client.go
+  h_736e25de75185c 206
+server/internal/daemon/daemon.go
+  h_736e25de75185c 7815-7821
+server/internal/daemon/types.go
+  h_736e25de75185c 83-84
+server/internal/daemon/workflow_planning.go
+  h_736e25de75185c 1-134
+server/internal/daemon/workflow_planning_test.go
+  h_736e25de75185c 1-88
+server/internal/handler/agent.go
+  h_736e25de75185c 381-382
+server/internal/handler/daemon.go
+  h_736e25de75185c 1956-1958,2460-2483,4121-4123,4325,4341-4350
+server/internal/handler/issue.go
+  h_736e25de75185c 4464-4468
+server/internal/handler/squad.go
+  h_736e25de75185c 539-545,784-790,1089-1095,1188-1194,1258-1264
+server/internal/handler/squad_creator_scope_test.go
+  h_736e25de75185c 14,342,364-375
+server/internal/handler/workflow_planning.go
+  h_736e25de75185c 1-306
+server/internal/handler/workflow_planning_test.go
+  h_736e25de75185c 1-118
+server/internal/handler/workspace_labs.go
+  h_736e25de75185c 12-15,60-62,142
+server/internal/service/builtin_skills.go
+  h_736e25de75185c 94-96
+server/internal/service/builtin_skills/multica-workflow-planning/SKILL.md
+  h_736e25de75185c 1-41
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_736e25de75185c 77-98
+server/internal/service/builtin_skills_test.go
+  h_736e25de75185c 98-124
+server/internal/service/issue.go
+  h_736e25de75185c 260-266
+server/internal/service/task.go
+  h_736e25de75185c 4014-4017,7641-7652
+server/internal/service/workflow_planning.go
+  h_736e25de75185c 1-918
+server/internal/service/workflow_planning_test.go
+  h_736e25de75185c 1-451
+server/internal/service/workflow_v2_api.go
+  h_736e25de75185c 123-127
+server/internal/service/workflow_v2_execute.go
+  h_736e25de75185c 212-225
+server/pkg/db/generated/squad.sql.go
+  h_736e25de75185c 92-93,104,115
+server/pkg/db/queries/squad.sql
+  h_736e25de75185c 2-3
+server/pkg/protocol/messages.go
+  h_736e25de75185c 6
+specs/dynamic-workflow-lightweight/PRODUCT.md
+  h_736e25de75185c 1-35
+specs/dynamic-workflow-lightweight/TECH.md
+  h_736e25de75185c 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "65fe07b4ec44c0b52d36818e52e5d7d0290f66f7",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

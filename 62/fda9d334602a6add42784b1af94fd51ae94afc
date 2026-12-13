@@ -1,0 +1,39 @@
+apps/docs/content/docs/workspaces.mdx
+  s_c469700d300d04::t_cab7cd42ad13cc 59-60
+apps/docs/content/docs/workspaces.zh.mdx
+  s_c469700d300d04::t_ebaa9c3ffac004 64-65
+packages/ui/components/ui/dropdown-menu.tsx
+  s_f620515e49b56c::t_ad24b68da7fa36 133-134,136,139,141-143,163-175,181-182,201
+packages/views/autopilots/components/autopilot-list-toolbar.tsx
+  s_f620515e49b56c::t_3cbca24778319d 80,94,127,139,183
+packages/views/projects/components/projects-page.tsx
+  s_f620515e49b56c::t_3baad1d5687469 850
+packages/views/skills/components/skill-list-controls.tsx
+  s_f620515e49b56c::t_d1fa092cd1f26a 116,173,179,197,225
+packages/views/squads/components/squads-page.tsx
+  s_f620515e49b56c::t_548c85cb1ae266 483,506
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "62fda9d334602a6add42784b1af94fd51ae94afc",
+  "prompts": {},
+  "sessions": {
+    "s_c469700d300d04": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ef0-4c27-75a0-98af-bb4af9a1b965",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_f620515e49b56c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f22-871f-7571-a752-6b2f6275f574",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

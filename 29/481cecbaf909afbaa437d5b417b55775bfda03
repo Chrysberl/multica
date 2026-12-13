@@ -1,0 +1,40 @@
+server/internal/dispatch/reason.go
+  s_c4fcfe79d85253::t_a5b1816278c67f 93
+packages/views/locales/en/autopilots.json
+  s_c4fcfe79d85253::t_a5b1816278c67f 252
+packages/views/autopilots/components/webhook-deliveries-section.tsx
+  s_c4fcfe79d85253::t_a5b1816278c67f 60,393,423-425,428-429,443-445
+  s_c4fcfe79d85253::t_8d289c3135b5fa 426-427,430-442
+apps/docs/content/docs/autopilots.zh.mdx
+  s_c4fcfe79d85253::t_a5b1816278c67f 398
+apps/docs/content/docs/autopilots.mdx
+  s_c4fcfe79d85253::t_a5b1816278c67f 384
+server/internal/service/autopilot_antcode_pr.go
+  s_c4fcfe79d85253::t_a5b1816278c67f 472-473
+server/internal/service/autopilot.go
+  s_c4fcfe79d85253::t_a5b1816278c67f 217-219,672
+packages/views/autopilots/components/webhook-deliveries-section.test.tsx
+  s_c4fcfe79d85253::t_8d289c3135b5fa 22,25-26,34,37,43,51-52,58-59,62-63
+packages/views/locales/zh-Hans/autopilots.json
+  s_c4fcfe79d85253::t_a5b1816278c67f 252
+server/internal/handler/autopilot_antcode_pr_test.go
+  s_c4fcfe79d85253::t_a5b1816278c67f 45,59,239,244-245,258
+server/internal/handler/webhook_delivery_worker.go
+  s_c4fcfe79d85253::t_a5b1816278c67f 210-214,347-356,359
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "29481cecbaf909afbaa437d5b417b55775bfda03",
+  "prompts": {},
+  "sessions": {
+    "s_c4fcfe79d85253": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215c5-5fad-7f80-9c5e-d836e0d6b39f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

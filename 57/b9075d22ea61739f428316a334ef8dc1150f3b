@@ -1,0 +1,36 @@
+apps/mobile/components/chat/chat-session-actions.test.ts
+  s_a643084374cc80::t_3614f2bd4a9eb7 2,27,52-62
+  s_f620515e49b56c::t_be1fda079ac86f 63-64
+apps/mobile/components/chat/chat-session-actions.tsx
+  s_a643084374cc80::t_bf20b44ccaf29e 54
+apps/mobile/components/chat/chat-title-button.tsx
+  s_a643084374cc80::t_bf20b44ccaf29e 43,46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "57b9075d22ea61739f428316a334ef8dc1150f3b",
+  "prompts": {},
+  "sessions": {
+    "s_a643084374cc80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f39-e189-7353-916e-1301656a3b4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_f620515e49b56c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f22-871f-7571-a752-6b2f6275f574",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3614f2bd4a9eb7": 14,
+    "t_bf20b44ccaf29e": 14
+  }
+}

@@ -1,0 +1,94 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 694-715
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 631-637
+docs/dynamic-workflow-lightweight.md
+  h_736e25de75185c 46-51,72-97,112
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 108-109
+packages/core/api/client.test.ts
+  h_736e25de75185c 4546-4556
+packages/core/api/client.ts
+  h_736e25de75185c 1,5603-5606
+packages/core/api/schemas.test.ts
+  h_736e25de75185c 1710-1717
+packages/core/api/schemas.ts
+  h_736e25de75185c 4,2972
+packages/core/api/workflow-schemas.test.ts
+  h_736e25de75185c 59-64
+packages/core/api/workflow-schemas.ts
+  h_736e25de75185c 2,263
+packages/core/types/squad.ts
+  h_736e25de75185c 15-16
+packages/core/workflows/planning-schema.test.ts
+  h_736e25de75185c 3,9
+packages/core/workflows/planning-schema.ts
+  h_736e25de75185c 2-4,58-66
+packages/core/workflows/planning.ts
+  h_736e25de75185c 7,11-13
+packages/views/issues/components/pickers/assignee-picker.tsx
+  h_736e25de75185c 144
+packages/views/locales/en/squads.json
+  h_736e25de75185c 217-222
+packages/views/locales/en/workflows.json
+  h_736e25de75185c 432-440
+packages/views/locales/zh-Hans/squads.json
+  h_736e25de75185c 213-218
+packages/views/locales/zh-Hans/workflows.json
+  h_736e25de75185c 432-440
+packages/views/squads/components/squad-detail-page.tsx
+  h_736e25de75185c 66,169,280,293
+packages/views/squads/components/squad-planning.tsx
+  h_736e25de75185c 1-32
+packages/views/squads/components/squad-profile-card.tsx
+  h_736e25de75185c 18,81,104
+packages/views/squads/components/squads-page.test.tsx
+  h_736e25de75185c 3,86,348-369
+packages/views/squads/components/squads-page.tsx
+  h_736e25de75185c 75-76,178,185,317,332,449,483-484,506,517
+packages/views/workflows/components/workflow-planning-history.test.tsx
+  h_736e25de75185c 1-45
+packages/views/workflows/components/workflow-planning-history.tsx
+  h_736e25de75185c 1-67
+packages/views/workflows/components/workflow-planning.test.tsx
+  h_736e25de75185c 5,48-68
+packages/views/workflows/components/workflow-planning.tsx
+  h_736e25de75185c 11,30,34,42,44,53,177,192-193,221
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  h_736e25de75185c 169-179
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  h_736e25de75185c 5,295-298
+server/cmd/server/router.go
+  h_736e25de75185c 2576
+server/internal/handler/squad.go
+  h_736e25de75185c 27-44,331-335,407-411,415
+server/internal/handler/workflow_planning.go
+  h_736e25de75185c 336-354
+server/internal/handler/workflow_planning_test.go
+  h_736e25de75185c 12,83-134
+server/internal/handler/workflow_v2.go
+  h_736e25de75185c 125,196-202
+server/internal/service/builtin_skills/multica-workflow-planning/references/candidate.md
+  h_736e25de75185c 82-89
+server/internal/service/workflow_planning_history.go
+  h_736e25de75185c 1-93
+server/pkg/db/generated/activity.sql.go
+  h_736e25de75185c 207-258
+server/pkg/db/queries/activity.sql
+  h_736e25de75185c 29-42
+specs/dynamic-workflow-lightweight/TECH.md
+  h_736e25de75185c 125-140
+specs/dynamic-workflow-lightweight/VALIDATION.md
+  h_736e25de75185c 160-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "d093437784e2a7392c4d5d17e62cc2608121e013",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

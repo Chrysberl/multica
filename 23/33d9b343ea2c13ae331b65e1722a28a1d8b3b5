@@ -1,0 +1,30 @@
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  h_33a1bf155b9880 83
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  h_33a1bf155b9880 107
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  h_33a1bf155b9880 77
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 48
+server/internal/handler/runtime_pool_agent_test.go
+  h_33a1bf155b9880 173-178
+server/internal/handler/runtime_pool_dispatch_safety_test.go
+  h_33a1bf155b9880 457
+server/internal/poolab/client.go
+  h_33a1bf155b9880 213
+server/internal/service/runtime_pool_delivery.go
+  h_33a1bf155b9880 26-28,80-89
+server/internal/service/runtime_pool_delivery_test.go
+  h_33a1bf155b9880 18,24,31-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2333d9b343ea2c13ae331b65e1722a28a1d8b3b5",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

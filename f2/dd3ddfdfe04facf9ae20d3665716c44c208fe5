@@ -1,0 +1,21 @@
+server/internal/daemon/daemon_test.go
+  s_a9abc5d19518ad::t_8aa2054f21bd73 1093,1103,1108-1109
+docs/design-docs/active/2026-08-11-antcode-repositories-and-pull-requests.md
+  s_a9abc5d19518ad::t_5092640db2cf1d 25-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f2dd3ddfdfe04facf9ae20d3665716c44c208fe5",
+  "prompts": {},
+  "sessions": {
+    "s_a9abc5d19518ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a075-baf0-7b41-af57-b804c37f9f14",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

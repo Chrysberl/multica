@@ -1,0 +1,19 @@
+AGENTS.md
+  s_71cced798717e2::t_52c898a75e05fe 353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "65d6fa6cc826eda3b172aa6595856af754d7a678",
+  "prompts": {},
+  "sessions": {
+    "s_71cced798717e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a968-95bb-7151-949b-2ee0fa105ec8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

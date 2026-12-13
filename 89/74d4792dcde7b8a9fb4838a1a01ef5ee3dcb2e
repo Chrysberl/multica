@@ -1,0 +1,26 @@
+server/internal/issuecompletion/publish.go
+  s_812b7f4b8d9f52::t_4e5cc0c27048b7 1-42
+server/internal/issuecompletion/publish_test.go
+  s_812b7f4b8d9f52::t_16e7aa90623869 9-10,13-14,16-17,23,45-50,52-54,58-60,77-82
+  s_812b7f4b8d9f52::t_b6268955659c52 1-8,11-12,15,18-22,24-44,51,55-57,61-76,83-84
+server/internal/integrations/msgbroker/publisher.go
+  s_812b7f4b8d9f52::t_4e5cc0c27048b7 77-79,97-108
+server/internal/integrations/msgbroker/publisher_test.go
+  s_812b7f4b8d9f52::t_e8689fe422ae8f 6,87-88,90,109-112,117-121,123,126,129,150,156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "8974d4792dcde7b8a9fb4838a1a01ef5ee3dcb2e",
+  "prompts": {},
+  "sessions": {
+    "s_812b7f4b8d9f52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c314-d0f2-7671-b4fa-9973d1ebb115",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

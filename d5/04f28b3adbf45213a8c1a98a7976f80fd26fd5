@@ -1,0 +1,25 @@
+server/internal/service/task.go
+  s_4fd2b1157368f2::t_7372e6a8dbaf29 4229-4240,4242,4253
+  s_4fd2b1157368f2::t_8ddc1a6b3216f0 4241,4243-4252,4254-4259
+server/internal/service/autopilot.go
+  s_4fd2b1157368f2::t_f881ad868841f0 801
+server/internal/service/runtime_pool_delivery_test.go
+  s_4fd2b1157368f2::t_cbe4bfea142ecc 4,6,10,17-36
+  s_4fd2b1157368f2::t_d509dc9d7c8d69 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d504f28b3adbf45213a8c1a98a7976f80fd26fd5",
+  "prompts": {},
+  "sessions": {
+    "s_4fd2b1157368f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c893-7467-74c0-bef3-d1d9cd85ae7d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

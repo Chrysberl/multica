@@ -1,0 +1,26 @@
+packages/views/issues/components/issue-detail.tsx
+  s_03e7f3fe0c14cc::t_040522b2399664 2161-2171,2188,2209-2211,2213-2215,2222,3127,3134,3149,3331-3332,4260,4311
+  s_03e7f3fe0c14cc::t_5fef2b25ba5008 2212,2216
+packages/views/issues/components/comment-card.tsx
+  s_03e7f3fe0c14cc::t_040522b2399664 177,1141,1289-1290,1292-1296,1298,1308,1310,1327
+  s_03e7f3fe0c14cc::t_1694141c422f46 1309,1312
+packages/views/issues/components/comment-card-deleted.test.tsx
+  s_03e7f3fe0c14cc::t_4ef11278803d80 23,64,92,103,142-151
+  s_03e7f3fe0c14cc::t_b8e2c937dec1bc 152-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5bdfda0e875f0682b7a57dd0ce9b5c4544ef5610",
+  "prompts": {},
+  "sessions": {
+    "s_03e7f3fe0c14cc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bf3a-3701-7b10-8c04-c740a7687c25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    }
+  }
+}

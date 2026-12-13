@@ -1,0 +1,59 @@
+packages/views/workflows/components/workflow-step-terminate.tsx
+  s_1c41dc065e2e94::t_af4e6e451b67af 88,91
+packages/views/locales/en/workflows.json
+  s_1c41dc065e2e94::t_af4e6e451b67af 525
+  s_1c41dc065e2e94::t_ba7a7b9f02c7af 562-574
+packages/views/workflows/components/workflow-step-retry.test.tsx
+  s_1c41dc065e2e94::t_fd9b23791fd165 13,616-637
+  s_1c41dc065e2e94::t_45da7c71a3e998 594-615
+  s_1c41dc065e2e94::t_36b7132930c2dc 402,485,489,495-499,501,503-517,519,542,548,566-567,571,587
+  s_1c41dc065e2e94::t_af4e6e451b67af 480
+packages/views/locales/zh-Hans/workflows.json
+  s_1c41dc065e2e94::t_af4e6e451b67af 525
+  s_1c41dc065e2e94::t_ba7a7b9f02c7af 562-574
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_1c41dc065e2e94::t_e3f28d1df3cf90 197-207
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_1c41dc065e2e94::t_45da7c71a3e998 485-492
+docs/workflow-design-philosophy.md
+  s_1c41dc065e2e94::t_a417814ebd82c9 196-198,401-402
+apps/docs/content/docs/workflows.mdx
+  s_1c41dc065e2e94::t_36e4aaefd525e4 121,125,127,133,137
+apps/docs/content/docs/workflows.zh.mdx
+  s_1c41dc065e2e94::t_36e4aaefd525e4 121,125,127,133,137
+packages/views/workflows/components/workflow-dag-board.tsx
+  s_1c41dc065e2e94::t_e3f28d1df3cf90 38,138,247,793,809
+  s_1c41dc065e2e94::t_ba7a7b9f02c7af 240
+e2e/workflow-rerun-design.spec.ts
+  s_1c41dc065e2e94::t_e72ef6c9553198 1-129
+docs/ui-design-contract.md
+  s_1c41dc065e2e94::t_36e4aaefd525e4 300,302-304
+packages/views/workflows/components/workflow-retry-impact.tsx
+  s_1c41dc065e2e94::t_670338f4beb6ce 238,240,400
+  s_1c41dc065e2e94::t_af4e6e451b67af 133-134,137,147,167,170,181,395
+  s_1c41dc065e2e94::t_ba7a7b9f02c7af 11,40-89
+  s_1c41dc065e2e94::t_0f64626ceae3ba 90
+packages/views/workflows/components/workflow-step-retry.tsx
+  s_1c41dc065e2e94::t_d0e86804f81efe 324
+  s_1c41dc065e2e94::t_9dc995dbd61fba 345
+  s_1c41dc065e2e94::t_670338f4beb6ce 39,58,132-136,139,146,148,156-157,211,268,289,291-293,317,321,337,339,358,362
+  s_1c41dc065e2e94::t_36b7132930c2dc 101
+packages/views/workflows/components/workflow-step-terminate.test.tsx
+  s_1c41dc065e2e94::t_d0e86804f81efe 65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b94219eccaf2b046aa45a4801dcfdcb2c97d4acf",
+  "prompts": {},
+  "sessions": {
+    "s_1c41dc065e2e94": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f80b-e093-7b42-bb7a-d38949eeea16",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

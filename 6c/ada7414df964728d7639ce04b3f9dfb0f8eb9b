@@ -1,0 +1,25 @@
+server/internal/handler/chat_dingtalk_owner_test.go
+  s_fd07d99b2a3ea0::t_f98543a7d77d9c 6,12-15,137-242
+server/pkg/db/generated/ant_dingtalk_runtime.sql.go
+  s_fd07d99b2a3ea0::t_412f81f002b4c4 1427-1441,1448
+server/internal/handler/chat.go
+  s_fd07d99b2a3ea0::t_4c7bf867adbbf6 2074-2075
+server/pkg/db/queries/ant_dingtalk_runtime.sql
+  s_fd07d99b2a3ea0::t_56f481a74b5750 960-974,981,986
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6cada7414df964728d7639ce04b3f9dfb0f8eb9b",
+  "prompts": {},
+  "sessions": {
+    "s_fd07d99b2a3ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e835-9961-71b3-bcd0-e1a0a35adb83",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+packages/views/locales/zh-Hans/skills.json
+  s_6d3ed73126ae58::t_d9c2a77c8823b5 3-5
+  s_6d3ed73126ae58::t_5ae39ca00ccda6 19
+  s_6d3ed73126ae58::t_54084d0ccb6c3e 7-8,14-18,21-27
+  s_6d3ed73126ae58::t_14a3d024ce6084 20
+  s_6d3ed73126ae58::t_de5d590c2b2c30 11
+  s_6d3ed73126ae58::t_c8ad6f4ecf87fa 6
+  s_6d3ed73126ae58::t_c5ea75f47d44ea 10,12
+  s_6d3ed73126ae58::t_71c9a0fad3ff95 9,13
+  s_6d3ed73126ae58::t_1e1871afe49a20 66,81,84-85,87
+packages/views/skills/components/skills-page.source-link.test.tsx
+  s_6d3ed73126ae58::t_ad642542e71841 127,137-143,198-208
+  s_6d3ed73126ae58::t_879ec75dc4ca96 291-292,295
+server/internal/handler/skill_atc_test.go
+  s_6d3ed73126ae58::t_bdeab180b73046 394-406
+  s_6d3ed73126ae58::t_5a34fcc6e8ab47 359-379
+  s_6d3ed73126ae58::t_57df1324d638e9 380,382
+  s_6d3ed73126ae58::t_005eef150af24f 381,383-393
+  s_6d3ed73126ae58::t_f398a1bfe41980 36,131
+server/internal/skillatc/client_test.go
+  s_6d3ed73126ae58::t_36bafbb367ef26 78-98
+packages/views/skills/components/skills-page.tsx
+  s_6d3ed73126ae58::t_0f4a245c4d223e 100-102,194,197,201,892-893,1149
+  s_6d3ed73126ae58::t_c5ea75f47d44ea 1337
+  s_6d3ed73126ae58::t_350521b7a4f812 1336
+apps/docs/content/docs/skills.zh.mdx
+  s_6d3ed73126ae58::t_eb16a8929fcb90 29-30
+  s_6d3ed73126ae58::t_4b0fa1bbaec0fd 32
+  s_6d3ed73126ae58::t_41d57c93da01d2 25
+  s_6d3ed73126ae58::t_1e0aba4e5fa02f 17,19,21
+  s_6d3ed73126ae58::t_1fc4a6f8c21612 27-28
+  s_6d3ed73126ae58::t_5da35938f0e807 31
+  s_6d3ed73126ae58::t_5c87b9ee1d015d 33
+  s_6d3ed73126ae58::t_4008e8ad8b3431 26
+packages/views/common/avatar-upload-control.tsx
+  s_6d3ed73126ae58::t_a577578c8911a1 74,367,369
+packages/views/market/personal-market-squad-dialog.tsx
+  s_6d3ed73126ae58::t_2b0ce21a33e133 146-147,151-152,156-157
+  s_6d3ed73126ae58::t_28929ac3263f63 150,155
+packages/views/skills/components/skill-atc-dialog.test.tsx
+  s_6d3ed73126ae58::t_de5d590c2b2c30 85
+  s_6d3ed73126ae58::t_621e2814dc38fd 753-755
+  s_6d3ed73126ae58::t_14a3d024ce6084 716
+  s_6d3ed73126ae58::t_46eae38274169c 92-93,96-97,99
+  s_6d3ed73126ae58::t_d8df0434cccde9 102,106
+  s_6d3ed73126ae58::t_305efa961473b6 74-84,86-90,164
+  s_6d3ed73126ae58::t_5970583762a82b 105
+  s_6d3ed73126ae58::t_57df1324d638e9 91,95,98
+  s_6d3ed73126ae58::t_4b0fa1bbaec0fd 717-720
+  s_6d3ed73126ae58::t_bbd18d34ab18f8 564
+  s_6d3ed73126ae58::t_5f578834fa32e6 36,39,43,126,135-136,140,162,176,253-255,261,280,296,302-303,318,349,365,373,384,387,391,396,409,412,414,431,436,447,530-531,539,541-542,550-551,559,563,571,577,585-587,622,635,643,656,669,671,688,691-692,730,742,767-769,814,816,835
+  s_6d3ed73126ae58::t_56617b1612b513 103
+  s_6d3ed73126ae58::t_71b2a8e383a464 155,454,461,791,796,807,818
+  s_6d3ed73126ae58::t_7c8bfaf7cef058 50,94
+  s_6d3ed73126ae58::t_c8ad6f4ecf87fa 100-101,104
+  s_6d3ed73126ae58::t_bb4f7c477e5a83 690,764-765,783-784
+  s_6d3ed73126ae58::t_fb029a5eee7f01 107-118
+  s_6d3ed73126ae58::t_f0708ec151679e 689
+packages/core/api/skill-atc.test.ts
+  s_6d3ed73126ae58::t_36bafbb367ef26 13-20
+packages/core/types/skill-atc.ts
+  s_6d3ed73126ae58::t_b266b48fe4c019 12-13,30,70-71
+  s_6d3ed73126ae58::t_461280bf14b623 72-73
+docs/ui-design-contract.md
+  s_6d3ed73126ae58::t_c0880bac056956 66-67
+  s_6d3ed73126ae58::t_ef4766b23ac23a 78
+  s_6d3ed73126ae58::t_470558abdeda6a 79
+  s_6d3ed73126ae58::t_632dea13677e92 77
+apps/web/components/web-providers.tsx
+  s_6d3ed73126ae58::t_9f84183e7ef3c9 8,101,104
+server/internal/handler/skill_atc.go
+  s_6d3ed73126ae58::t_a7b720ea39c435 525-527
+  s_6d3ed73126ae58::t_05e627aeca035d 757-760,762
+  s_6d3ed73126ae58::t_36c45fc810cc57 9,31-32,69-70,83,229,502-503
+  s_6d3ed73126ae58::t_94e7d6f695242e 727
+  s_6d3ed73126ae58::t_61e0d1c38e87cd 518-524,528-534
+  s_6d3ed73126ae58::t_8e754e39d30a57 500-501,509-517,751-756,761
+  s_6d3ed73126ae58::t_f399d97397b34d 497-499
+output/skill-publish-prototype/index.html
+  s_6d3ed73126ae58::t_12f93cdc708e13 28,68
+packages/views/skills/components/skill-publish-picker.tsx
+  s_6d3ed73126ae58::t_758dcd38a98744 19-31,35,38,64
+  s_6d3ed73126ae58::t_71c9a0fad3ff95 3-6,33,39-40,45-59,61,63
+  s_6d3ed73126ae58::t_959976c9fdc943 1-2,7-18,32,34,36-37,60,62,65
+  s_6d3ed73126ae58::t_37bcf0614751f9 41-42,44
+  s_6d3ed73126ae58::t_e4ea25c9bf4888 43
+server/internal/skillatc/client.go
+  s_6d3ed73126ae58::t_d41811d1b7f44e 59-60,74-77,80,146-148
+packages/views/skills/components/skill-atc-dialog.tsx
+  s_6d3ed73126ae58::t_5ae39ca00ccda6 252-253
+  s_6d3ed73126ae58::t_db7c2f44bb6484 259
+  s_6d3ed73126ae58::t_724fdd67998a53 261,269,328
+  s_6d3ed73126ae58::t_c8ad6f4ecf87fa 329
+  s_6d3ed73126ae58::t_0e40475a1d1f10 27
+  s_6d3ed73126ae58::t_c5ea75f47d44ea 5,26,28,248,340,342-344,354-356,358-364,366-368
+  s_6d3ed73126ae58::t_6b9040f9c19795 13,257-258,266
+  s_6d3ed73126ae58::t_638b34722223d8 236
+  s_6d3ed73126ae58::t_689e6b1d1943f9 254-256
+  s_6d3ed73126ae58::t_bdeab180b73046 282
+  s_6d3ed73126ae58::t_9aa2ef812a295e 331
+  s_6d3ed73126ae58::t_04eca9343e022c 3,14-17,120,133-135,224,235,249,260,263-265,267-268,299,304,308,332,347
+  s_6d3ed73126ae58::t_305efa961473b6 357
+  s_6d3ed73126ae58::t_688210d57b53f6 262
+  s_6d3ed73126ae58::t_de5d590c2b2c30 365
+  s_6d3ed73126ae58::t_c9f71637664dff 251
+  s_6d3ed73126ae58::t_c2267095a8dacf 137-138
+  s_6d3ed73126ae58::t_b6e44cbd0936d1 25,136,139-140
+  s_6d3ed73126ae58::t_02c21cafffb952 21
+  s_6d3ed73126ae58::t_944c9224577f9d 330
+packages/views/locales/en/skills.json
+  s_6d3ed73126ae58::t_de5d590c2b2c30 11
+  s_6d3ed73126ae58::t_79b791048f83c3 66,81,84-85,87
+  s_6d3ed73126ae58::t_5ae39ca00ccda6 19
+  s_6d3ed73126ae58::t_37d67c96d29e4f 3-5
+  s_6d3ed73126ae58::t_57df1324d638e9 6
+  s_6d3ed73126ae58::t_14a3d024ce6084 20
+  s_6d3ed73126ae58::t_c5ea75f47d44ea 10,12
+  s_6d3ed73126ae58::t_71c9a0fad3ff95 9,13
+  s_6d3ed73126ae58::t_fa2d2921c42a4c 7-8,14-18,21-27
+apps/docs/content/docs/skills.mdx
+  s_6d3ed73126ae58::t_b80407067511a4 43
+  s_6d3ed73126ae58::t_ad33b26431221b 29
+  s_6d3ed73126ae58::t_1fc4a6f8c21612 23-24
+  s_6d3ed73126ae58::t_4b0fa1bbaec0fd 28
+  s_6d3ed73126ae58::t_467cbef09b62aa 27
+  s_6d3ed73126ae58::t_eb16a8929fcb90 25-26
+  s_6d3ed73126ae58::t_f269ecd96b990f 45,49
+  s_6d3ed73126ae58::t_7a884af64bc402 47
+  s_6d3ed73126ae58::t_1a7f8acfce665e 30
+  s_6d3ed73126ae58::t_89404250d7d23d 44
+packages/views/market/personal-market-agent-dialog.tsx
+  s_6d3ed73126ae58::t_6e8a05732db2a7 778
+  s_6d3ed73126ae58::t_73286cf6544911 759,764
+apps/web/platform/skill-atc-owner-preview.ts
+  s_6d3ed73126ae58::t_9f84183e7ef3c9 1-2,7-11,35-42
+  s_6d3ed73126ae58::t_868c4df584e64e 3-6,12-34,43
+apps/web/platform/skill-atc-owner-preview.test.ts
+  s_6d3ed73126ae58::t_2d760120375390 1-33
+packages/views/skills/components/skill-publish-picker.test.tsx
+  s_6d3ed73126ae58::t_71c9a0fad3ff95 16-19,21
+  s_6d3ed73126ae58::t_d5218299fe40f5 1-15,20,22-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ba9686d116c79b5328392ac397418b51ab6dd521",
+  "prompts": {},
+  "sessions": {
+    "s_6d3ed73126ae58": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2085a-b1af-7de1-aff3-23f1b32431b1",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

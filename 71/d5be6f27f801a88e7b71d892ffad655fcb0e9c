@@ -1,0 +1,95 @@
+packages/core/api/issue-event-config-schema.test.ts
+  s_9841e825bb547b::t_cb797656a9289d 2,5-12
+server/internal/handler/autopilot_cross_workspace_test.go
+  s_9841e825bb547b::t_013df97b9c805b 4-7,9,13-76
+  s_9841e825bb547b::t_d99c5fb585b969 1-3,8,10-12,77
+server/internal/handler/autopilot_issue_event.go
+  s_9841e825bb547b::t_14323ca7791caa 28,33-47,50-62
+  s_9841e825bb547b::t_49d9534d408e66 48-49
+  s_9841e825bb547b::t_d99c5fb585b969 29-32
+apps/docs/content/docs/autopilots.mdx
+  s_9841e825bb547b::t_20d1e6d40c705b 476-479
+packages/views/locales/zh-Hans/settings.json
+  s_9841e825bb547b::t_72e82264be2948 936-937
+packages/views/locales/en/settings.json
+  s_9841e825bb547b::t_72e82264be2948 940-941
+packages/core/api/client.test.ts
+  s_9841e825bb547b::t_49d9534d408e66 565-584
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_9841e825bb547b::t_49d9534d408e66 914,1395,1400,1414
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_9841e825bb547b::t_49d9534d408e66 68-70
+packages/core/types/autopilot.ts
+  s_9841e825bb547b::t_84ac64c867c380 288
+apps/docs/content/docs/autopilots.zh.mdx
+  s_9841e825bb547b::t_20d1e6d40c705b 481-484
+packages/views/settings/components/labs-tab.tsx
+  s_9841e825bb547b::t_72e82264be2948 60-71
+  s_9841e825bb547b::t_96c366f16823aa 59
+packages/views/locales/en/autopilots.json
+  s_9841e825bb547b::t_72e82264be2948 752-754
+  s_9841e825bb547b::t_49d9534d408e66 763
+server/cmd/migrate/main.go
+  s_9841e825bb547b::t_5b01f99d31ae30 176-179
+  s_9841e825bb547b::t_38824695c86b54 175
+packages/views/autopilots/components/issue-event-workspaces.test.tsx
+  s_9841e825bb547b::t_cb797656a9289d 1-70
+packages/views/autopilots/components/issue-event-trigger-section.tsx
+  s_9841e825bb547b::t_20d1e6d40c705b 16,266,289-291,382
+  s_9841e825bb547b::t_3922d9e4892438 9-10,12,64,141,150,217,267-288,292,371-381,383-393
+server/migrations/ant_20261028_001_cross_workspace_issue_events.down.sql
+  s_9841e825bb547b::t_38824695c86b54 47-48
+  s_9841e825bb547b::t_825d7401aadde6 49
+  s_9841e825bb547b::t_42b567fe82f8a0 1-9
+  s_9841e825bb547b::t_fb22d6df95db02 10-46
+packages/core/api/schemas.ts
+  s_9841e825bb547b::t_f75575c8848dfa 3439,3706
+packages/core/types/workspace.ts
+  s_9841e825bb547b::t_d2495aa4067207 160
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_9841e825bb547b::t_49d9534d408e66 72-73
+server/internal/service/autopilot_issue_event.go
+  s_9841e825bb547b::t_6d973fedc6e541 40-44,52-68,91,93,101,130-137,390-393,456,462-464,476-500,558,614-618
+server/migrations/ant_20261028_002_cross_workspace_issue_event_sources_index.up.sql
+  s_9841e825bb547b::t_fb22d6df95db02 1
+packages/views/settings/components/labs-tab.test.tsx
+  s_9841e825bb547b::t_cb797656a9289d 99-105
+packages/core/autopilots/queries.ts
+  s_9841e825bb547b::t_bdfa6487759663 3-28,30-39
+  s_9841e825bb547b::t_825d7401aadde6 29
+server/internal/handler/workspace_labs.go
+  s_9841e825bb547b::t_94c22478ab9310 13-16,63-65,147
+packages/core/api/client.ts
+  s_9841e825bb547b::t_8b13908e71ead2 4942-4943,4982,4984,5043,5047,5382,5386
+server/migrations/ant_20261028_002_cross_workspace_issue_event_sources_index.down.sql
+  s_9841e825bb547b::t_fb22d6df95db02 1
+server/internal/service/autopilot_cross_workspace_test.go
+  s_9841e825bb547b::t_a45f6570c32e26 1-3,11-13,24-26,51,62,64-66,88-90,112-114,134-136,153
+  s_9841e825bb547b::t_d99c5fb585b969 4-10,14-23,27-50,52-61,63,67-87,91-111,115-133,137-152
+  s_9841e825bb547b::t_fc3609173c1b39 154-159
+packages/views/locales/zh-Hans/autopilots.json
+  s_9841e825bb547b::t_49d9534d408e66 759
+  s_9841e825bb547b::t_72e82264be2948 748-750
+server/migrations/ant_20261028_001_cross_workspace_issue_events.up.sql
+  s_9841e825bb547b::t_825d7401aadde6 4-6,48,70
+  s_9841e825bb547b::t_38824695c86b54 44,56-69
+  s_9841e825bb547b::t_fb22d6df95db02 1-3,7-43,45-47,49-55
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_9841e825bb547b::t_49d9534d408e66 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "71d5be6f27f801a88e7b71d892ffad655fcb0e9c",
+  "prompts": {},
+  "sessions": {
+    "s_9841e825bb547b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18044-8758-7f52-9422-679a7ac19909",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

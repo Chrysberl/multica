@@ -1,0 +1,19 @@
+.aci/stable-deploy.yml
+  s_9fe9c924ae0424::t_0df62184ca7103 5-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1005ae094f2d8adbd0ff2ae3ea03c54c3c4369ed",
+  "prompts": {},
+  "sessions": {
+    "s_9fe9c924ae0424": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c860-d9dc-72b3-ae27-9026e14ba54c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

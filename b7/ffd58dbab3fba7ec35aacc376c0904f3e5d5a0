@@ -1,0 +1,18 @@
+packages/views/ant-dingtalk/installation-panel.tsx
+  h_dd9f7e963c6b73 910-911,920-947
+packages/views/locales/en/ant-dingtalk.json
+  h_dd9f7e963c6b73 123-124
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  h_dd9f7e963c6b73 123-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b7ffd58dbab3fba7ec35aacc376c0904f3e5d5a0",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

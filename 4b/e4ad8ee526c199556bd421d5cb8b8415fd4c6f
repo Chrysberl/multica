@@ -1,0 +1,28 @@
+apps/docs/content/docs/mentioning-agents.mdx
+  h_47ba07107010da 99-100
+apps/docs/content/docs/mentioning-agents.zh.mdx
+  h_47ba07107010da 99-100
+packages/core/runtimes/cli-version.ts
+  h_47ba07107010da 135-136,156,184,195
+packages/views/common/cli-version-notice.tsx
+  h_47ba07107010da 128-129
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  h_47ba07107010da 358-371
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  h_47ba07107010da 18,1040,1046-1048,1721-1723
+packages/views/common/task-transcript/follow-up.ts
+  h_47ba07107010da 36
+packages/views/common/task-transcript/transcript-follow-up-composer.tsx
+  h_47ba07107010da 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "4be4ad8ee526c199556bd421d5cb8b8415fd4c6f",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

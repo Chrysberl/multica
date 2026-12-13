@@ -1,0 +1,138 @@
+server/migrations/ant_20260909_002_dingtalk_group_history.down.sql
+  s_2328bb477f0aa2::t_020b21b962350e 1
+server/internal/antdingtalk/history.go
+  s_2328bb477f0aa2::t_020b21b962350e 60,440,487
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  s_2328bb477f0aa2::t_020b21b962350e 101,111,230,236,242,254,435,438
+server/migrations/ant_20261104_001_cors_allowed_origins.down.sql
+  s_2328bb477f0aa2::t_020b21b962350e 1-4
+server/migrations/ant_20261104_001_cors_allowed_origins.up.sql
+  s_2328bb477f0aa2::t_020b21b962350e 1-4
+server/pkg/db/queries/attachment.sql
+  s_2328bb477f0aa2::t_020b21b962350e 40-44,54-58,130-146,148-153,156-171,173,177,179-180,191-213,215,217,219-220,254-269,271-276,297-305,316-325,334-338,342-344,348-362,380,382,401-405,411-427,429-430,432-433,442-456,458-463
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 333
+apps/docs/content/docs/members-roles.zh.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 31-34
+packages/views/agents/components/agent-detail-inspector.tsx
+  s_2328bb477f0aa2::t_020b21b962350e 141
+server/internal/handler/runtime_pool_agent_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 360,367-369,439,446,510,535,538-540,543,547
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 23,36,54
+server/migrations/ant_20260909_021_dingtalk_history_attachment_uidx.down.sql
+  s_2328bb477f0aa2::t_020b21b962350e 1
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 16,22,63,104,120,164,284,311
+apps/docs/content/docs/auth-tokens.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 33
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  s_2328bb477f0aa2::t_020b21b962350e 3-5
+server/internal/handler/file.go
+  s_2328bb477f0aa2::t_020b21b962350e 1581-1586
+conf/docker/scripts/admin/config/cors.sh
+  s_2328bb477f0aa2::t_020b21b962350e 1-2
+server/cmd/server/cors_config_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 1-151
+apps/docs/content/docs/cli.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 531,569-575
+  s_2328bb477f0aa2::t_d48543c96aca7d 576
+server/internal/migrations/dingtalk_notification_channel_migration_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 823-824,850-851,882-886,904,910,918,941
+server/pkg/db/generated/channel_context.sql.go
+  s_2328bb477f0aa2::t_020b21b962350e 49-64,66-67,71,76-88,94,100,102,127,138-154,165,168-188,197,199,223-234,239,243-244,246,254-255,395-403,446,448
+server/migrations/ant_20260909_021_dingtalk_history_attachment_uidx.up.sql
+  s_2328bb477f0aa2::t_020b21b962350e 1
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 134
+apps/docs/content/docs/members-roles.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 30-33
+server/migrations/ant_20260909_020_dingtalk_history_attachment_expiry_idx.up.sql
+  s_2328bb477f0aa2::t_020b21b962350e 1
+apps/docs/content/docs/environment-variables.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 71,85,87-91
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 71,85,87-91
+server/internal/antdingtalk/history_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 24-39,55,57,102,104,106-107,114,119,315,365,373,468,477
+server/internal/handler/agent_scheduling_admin_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 1-118
+server/pkg/db/generated/native_channel.sql.go
+  s_2328bb477f0aa2::t_020b21b962350e 508
+server/cmd/multica/cmd_autopilot_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 51-64
+  s_2328bb477f0aa2::t_1a941490fb6c21 65-66
+scripts/dws-group-history-deploy-config.test.sh
+  s_2328bb477f0aa2::t_57b233b1c623aa 103,114-120,138-139
+  s_2328bb477f0aa2::t_020b21b962350e 16,84-102,104-113,121-137,140-151
+server/cmd/multica/cmd_autopilot.go
+  s_2328bb477f0aa2::t_020b21b962350e 200,1066-1069,1071-1072,1107-1109,1111,1139
+server/pkg/db/generated/models.go
+  s_2328bb477f0aa2::t_020b21b962350e 384-392,585-601
+server/pkg/db/queries/channel_context.sql
+  s_2328bb477f0aa2::t_020b21b962350e 62-78,81,83,87-88,90-105,107-108,111-124,127,129,133-134,137,140-148
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_2328bb477f0aa2::t_020b21b962350e 90,95-103
+  s_2328bb477f0aa2::t_2aa856f2abe280 104
+server/migrations/ant_20260909_020_dingtalk_history_attachment_expiry_idx.down.sql
+  s_2328bb477f0aa2::t_020b21b962350e 1
+server/pkg/db/generated/attachment.sql.go
+  s_2328bb477f0aa2::t_020b21b962350e 15-31,33-34,36-37,39,95-110,112-117,152-166,168-174,268,280,304-322,376,429,431,471,586,633-638,672-677,712-734,736,738,740-741,783-796,798-803,812-814,821-823,826-841,847,860,873,933,982,1031,1080,1129-1134,1182,1231,1308,1363,1477-1482,1522-1531,1569-1577,1613-1628,1630,1634,1636-1637
+server/internal/handler/history_attachment_cleanup_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 22-24,59-65,118,168-169,183,192,199-202,226-285
+  s_2328bb477f0aa2::t_4cbedb250ec528 286
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_2328bb477f0aa2::t_020b21b962350e 38
+server/cmd/multica/cmd_autopilot_dima_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 86
+server/cmd/multica/cmd_autopilot_json_filters_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 1-94
+server/internal/handler/agent.go
+  s_2328bb477f0aa2::t_020b21b962350e 2296-2297,2316,2352-2353
+server/internal/handler/autopilot_json_filters_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 1-73
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 20,22,80,130,362
+apps/docs/content/docs/cli.zh.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 502,540-546
+  s_2328bb477f0aa2::t_7febeb6e22a7f4 547
+server/internal/handler/workspace_delete_manifest_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 39
+apps/docs/content/docs/auth-tokens.zh.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 33
+server/migrations/ant_20260909_002_dingtalk_group_history.up.sql
+  s_2328bb477f0aa2::t_020b21b962350e 15-23
+server/cmd/server/cors_config.go
+  s_2328bb477f0aa2::t_020b21b962350e 1-86
+server/internal/realtime/hub_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 627-653
+conf/docker/scripts/admin/bin/start.sh
+  s_2328bb477f0aa2::t_020b21b962350e 222,225-231
+server/internal/realtime/hub.go
+  s_2328bb477f0aa2::t_020b21b962350e 52-53,117-123,198-199
+  s_2328bb477f0aa2::t_da8f3be5f4d769 200
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_2328bb477f0aa2::t_020b21b962350e 21,36,54
+server/cmd/migrate/cors_origins_test.go
+  s_2328bb477f0aa2::t_020b21b962350e 1-75
+server/cmd/migrate/main.go
+  s_2328bb477f0aa2::t_020b21b962350e 466-467
+server/cmd/server/router.go
+  s_2328bb477f0aa2::t_020b21b962350e 508-513,552,1661,1669
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f3e2994dee8c01e176cb07f66b90d61c891658c1",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

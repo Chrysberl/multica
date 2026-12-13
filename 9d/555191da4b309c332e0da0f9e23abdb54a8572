@@ -1,0 +1,54 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 45-48
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 46-49
+packages/core/api/client.ts
+  h_33a1bf155b9880 2460-2466
+packages/core/api/pool-spec-schema.test.ts
+  h_33a1bf155b9880 26-35
+packages/core/api/pool-spec-schema.ts
+  h_33a1bf155b9880 19,21
+packages/core/runtime-pools/index.ts
+  h_33a1bf155b9880 121-130
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  h_33a1bf155b9880 124,233-239
+packages/views/agents/create/agent-configuration-panel.tsx
+  h_33a1bf155b9880 88
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 723-734
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 704-715
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  h_33a1bf155b9880 1-69
+packages/views/runtime-pools/pool-execution-config.tsx
+  h_33a1bf155b9880 1-52
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 16,38-39,46,50,150,189
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_33a1bf155b9880 18,129,145-146
+packages/views/runtimes/components/runtimes-page.pools.test.tsx
+  h_33a1bf155b9880 54-61,64,99-105
+packages/views/runtimes/components/runtimes-page.tsx
+  h_33a1bf155b9880 120
+server/cmd/server/router.go
+  h_33a1bf155b9880 2651
+server/internal/handler/runtime_pool_spec.go
+  h_33a1bf155b9880 11,13,20-35,41-44,63-72
+server/internal/handler/runtime_pool_spec_test.go
+  h_33a1bf155b9880 286-359
+server/internal/service/builtin_skills/multica-platform/references/runtime-pools-source-map.md
+  h_33a1bf155b9880 27
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 402-406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "9d555191da4b309c332e0da0f9e23abdb54a8572",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

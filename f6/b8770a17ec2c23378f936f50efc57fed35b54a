@@ -1,0 +1,21 @@
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_49bd4120e6f567::t_3fc1b535322c42 25
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_49bd4120e6f567::t_3fc1b535322c42 130,135,140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f6b8770a17ec2c23378f936f50efc57fed35b54a",
+  "prompts": {},
+  "sessions": {
+    "s_49bd4120e6f567": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a4b5-b92d-7b32-9a21-e33a25d831af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+apps/docs/content/docs/squads.zh.mdx
+  s_5261ecf0aaee65::t_800abbeb2a46cf 723-724
+packages/views/issues/actions/use-issue-actions.ts
+  s_5261ecf0aaee65::t_abd1f00bd23208 73,76,89-95,136,138,144,146-149,154
+packages/views/locales/zh-Hans/workflows.json
+  s_5261ecf0aaee65::t_abd1f00bd23208 99
+packages/views/workflows/components/workflow-run-control-dialog.tsx
+  s_5261ecf0aaee65::t_abd1f00bd23208 13-14,17,56
+apps/docs/content/docs/squads.mdx
+  s_5261ecf0aaee65::t_800abbeb2a46cf 759-760
+packages/views/workflows/components/workflow-run-control-dialog.test.tsx
+  s_5261ecf0aaee65::t_800abbeb2a46cf 26-43
+packages/views/issues/actions/__tests__/use-issue-actions.test.tsx
+  s_5261ecf0aaee65::t_7ff849ad84f287 202-249
+  s_5261ecf0aaee65::t_800abbeb2a46cf 273,276,281,285
+packages/views/locales/en/workflows.json
+  s_5261ecf0aaee65::t_abd1f00bd23208 97,99
+packages/views/modals/workflow-status-change.tsx
+  s_5261ecf0aaee65::t_abd1f00bd23208 13,17,30
+packages/views/modals/registry.tsx
+  s_5261ecf0aaee65::t_abd1f00bd23208 67
+packages/views/modals/workflow-status-change.test.tsx
+  s_5261ecf0aaee65::t_800abbeb2a46cf 15,27-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d59258faa89f5236b44e49ff26f020173dd3a44c",
+  "prompts": {},
+  "sessions": {
+    "s_5261ecf0aaee65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1873a-ddf8-7fc2-820b-5635407fd192",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

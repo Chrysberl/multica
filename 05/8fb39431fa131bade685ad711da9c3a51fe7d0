@@ -1,0 +1,210 @@
+server/internal/handler/skill_refresh.go
+  s_44cddd5ab9599d::t_c4b5c4e4dce33b 82,100
+  s_44cddd5ab9599d::t_4ae560f7a07aed 165
+server/internal/integrations/antcode/client.go
+  s_44cddd5ab9599d::t_6b14cd402657ce 136,142-161,172,175-177,224-256
+  s_44cddd5ab9599d::t_f3ab1ab5a2f37b 137-141
+  s_44cddd5ab9599d::t_a4298d5683f63a 257
+packages/core/api/schemas.ts
+  s_44cddd5ab9599d::t_f3c4ee18f74756 2680
+  s_44cddd5ab9599d::t_9f4c6c941cf0b6 2687
+packages/views/locales/en/modals.json
+  s_44cddd5ab9599d::t_d700346d22a007 142,144
+packages/views/locales/en/projects.json
+  s_44cddd5ab9599d::t_d700346d22a007 101,103
+packages/views/autopilots/components/schedule-editor/describe.test.ts
+  s_44cddd5ab9599d::t_7aa6960601c933 80
+  s_44cddd5ab9599d::t_1d84e0c218620a 50-55,75-79
+server/internal/handler/skill_import_antskill.go
+  s_44cddd5ab9599d::t_4ae560f7a07aed 105-115,182
+  s_44cddd5ab9599d::t_b31f24ca16e1f4 27,116-122,180
+  s_44cddd5ab9599d::t_c4b5c4e4dce33b 123,131,160,177-179,181
+server/internal/handler/skill_import_antskill_test.go
+  s_44cddd5ab9599d::t_b31f24ca16e1f4 138-158,276
+  s_44cddd5ab9599d::t_4ae560f7a07aed 124-137
+  s_44cddd5ab9599d::t_f7b5dc1623ff08 55-56
+  s_44cddd5ab9599d::t_d85f1737acc92b 159-182
+  s_44cddd5ab9599d::t_192814f8628b3f 243-246,263-265,310,335
+  s_44cddd5ab9599d::t_334eaedcf815c5 455,503,529
+apps/docs/content/docs/cli.mdx
+  s_44cddd5ab9599d::t_c47ff23eae1d56 294
+packages/views/locales/zh-Hans/settings.json
+  s_44cddd5ab9599d::t_d700346d22a007 1348,1356,1366,1368
+packages/views/autopilots/components/schedule-editor/describe.ts
+  s_44cddd5ab9599d::t_9f4c6c941cf0b6 82-84
+packages/views/autopilots/components/schedule-editor/cron-mapping.ts
+  s_44cddd5ab9599d::t_9f4c6c941cf0b6 421-425,477
+  s_44cddd5ab9599d::t_0b45f03dbac634 436
+server/internal/scheduler/jobs_autopilot.go
+  s_44cddd5ab9599d::t_859bd79d930f6a 129,199-202,215,309,401-405,435-438,443
+server/pkg/db/generated/models.go
+  s_44cddd5ab9599d::t_e1622b693e3f54 579
+server/internal/handler/autopilot_cron_preview.go
+  s_44cddd5ab9599d::t_859bd79d930f6a 16,41-45,51
+server/internal/integrations/antcode/client_test.go
+  s_44cddd5ab9599d::t_287f02e610543f 72-115
+  s_44cddd5ab9599d::t_f3ab1ab5a2f37b 57-71
+server/internal/handler/antcode.go
+  s_44cddd5ab9599d::t_de065c380bee6a 434,493-500
+  s_44cddd5ab9599d::t_6b14cd402657ce 238-239,284,291,369,408,415,505-509,512-516,518-536
+  s_44cddd5ab9599d::t_0df724e61800e6 501-502
+apps/docs/content/docs/autopilots.mdx
+  s_44cddd5ab9599d::t_986905ecf69399 54
+  s_44cddd5ab9599d::t_057de311024d7b 53
+  s_44cddd5ab9599d::t_8d309aa649e78b 52
+server/internal/service/cron_test.go
+  s_44cddd5ab9599d::t_1d84e0c218620a 48-71
+packages/core/api/client.ts
+  s_44cddd5ab9599d::t_9f4c6c941cf0b6 4712,4716
+packages/views/skills/components/skill-detail-page.test.tsx
+  s_44cddd5ab9599d::t_1d84e0c218620a 455-469
+packages/core/autopilots/queries.ts
+  s_44cddd5ab9599d::t_9f4c6c941cf0b6 18-19,110,114-115
+packages/views/locales/zh-Hans/modals.json
+  s_44cddd5ab9599d::t_d700346d22a007 140,142
+server/migrations/ant_20260910_001_autopilot_schedule_calendar.down.sql
+  s_44cddd5ab9599d::t_7720d532f9fe93 1-5
+packages/views/skills/components/skills-page.tsx
+  s_44cddd5ab9599d::t_c4b5c4e4dce33b 387-389
+packages/views/locales/zh-Hans/skills.json
+  s_44cddd5ab9599d::t_192814f8628b3f 147
+  s_44cddd5ab9599d::t_c4b5c4e4dce33b 72-73
+server/internal/handler/autopilot.go
+  s_44cddd5ab9599d::t_60b4a80892c07c 1713-1722,1802,1816-1820,1891,2262-2265,2285,2304-2308,2311,2386-2392,2394,2428
+  s_44cddd5ab9599d::t_7720d532f9fe93 36-39,143,261,450,483
+  s_44cddd5ab9599d::t_78f14de0c37fe3 1809-1811,2309-2310
+apps/docs/content/docs/antcode-integration.mdx
+  s_44cddd5ab9599d::t_d700346d22a007 16,20,22
+docs/design-docs/active/2026-08-11-antcode-repositories-and-pull-requests.md
+  s_44cddd5ab9599d::t_f1b14cd4b905d8 11-13,49,74-75,146,154-157,167-170,179-182,248-249,374,454,456
+packages/views/locales/en/skills.json
+  s_44cddd5ab9599d::t_c4b5c4e4dce33b 72-73
+  s_44cddd5ab9599d::t_192814f8628b3f 155
+packages/views/skills/lib/origin.ts
+  s_44cddd5ab9599d::t_c2955d49cc8b61 32,34-35,37-38
+  s_44cddd5ab9599d::t_c4b5c4e4dce33b 21
+  s_44cddd5ab9599d::t_bd49f2f1406685 33,36
+server/internal/service/calendar_data/holiday-cn/LICENSE
+  s_44cddd5ab9599d::t_317d4318112f9b 1-21
+server/internal/service/china_workday.go
+  s_44cddd5ab9599d::t_c17a5875404ab0 62-63,94-96
+  s_44cddd5ab9599d::t_b3a8c6d9f43dc3 103-111
+  s_44cddd5ab9599d::t_fb37548c42e588 1-3,6,9-17,60-61,64-70,88-93,97-102
+  s_44cddd5ab9599d::t_986905ecf69399 8,71-87
+  s_44cddd5ab9599d::t_b69d46d8244fdb 49-51
+  s_44cddd5ab9599d::t_8d309aa649e78b 4-5,7,18-48,52-59
+server/pkg/db/generated/autopilot.sql.go
+  s_44cddd5ab9599d::t_1c32abd1ba0ee7 2757-2765,2776,2791
+  s_44cddd5ab9599d::t_e1622b693e3f54 435,440-442,445-448,457,478,514,1043,1072,1078,1122,1128,1157,1191,1217,1262,1299,1516,1555,1667,1683,1725,1970,2006,2147,2185,2195,2233,2768,2777,2792,2822
+server/internal/service/cron.go
+  s_44cddd5ab9599d::t_1083ae0bde2dfc 81,127-129
+  s_44cddd5ab9599d::t_fb37548c42e588 27-32,37-39,43-48,50,52,65-68,73,77-78,86-90,107-110,115,119-120,133-137,163-164
+  s_44cddd5ab9599d::t_7aa6960601c933 165-166
+  s_44cddd5ab9599d::t_986905ecf69399 40-42,74-76,116-118
+  s_44cddd5ab9599d::t_3019e72423ebe6 49
+  s_44cddd5ab9599d::t_b3a8c6d9f43dc3 51,91,138
+packages/core/api/schema.test.ts
+  s_44cddd5ab9599d::t_f3c4ee18f74756 5,1020-1031,1056-1080
+  s_44cddd5ab9599d::t_05e8821169a515 1081-1082
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_44cddd5ab9599d::t_24db6e659650e7 51-55,398,646
+packages/views/locales/zh-Hans/autopilots.json
+  s_44cddd5ab9599d::t_80380968acb4a9 439,467
+apps/docs/content/docs/skills.zh.mdx
+  s_44cddd5ab9599d::t_1e244f8b7d44f7 49
+  s_44cddd5ab9599d::t_057de311024d7b 50,66
+  s_44cddd5ab9599d::t_41aca37c7339f9 67
+apps/docs/content/docs/autopilots.zh.mdx
+  s_44cddd5ab9599d::t_b69d46d8244fdb 69
+  s_44cddd5ab9599d::t_986905ecf69399 71
+  s_44cddd5ab9599d::t_057de311024d7b 70
+server/internal/handler/skill_refresh_test.go
+  s_44cddd5ab9599d::t_192814f8628b3f 430,441,471,525
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_44cddd5ab9599d::t_d700346d22a007 16,20,22
+packages/views/skills/components/skill-detail-page.tsx
+  s_44cddd5ab9599d::t_192814f8628b3f 278-282
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_44cddd5ab9599d::t_24db6e659650e7 76-80,211-215,266,270-271,449,507,515
+packages/views/autopilots/components/schedule-editor/schedule-editor.tsx
+  s_44cddd5ab9599d::t_80380968acb4a9 42,534,538,599
+  s_44cddd5ab9599d::t_24db6e659650e7 354
+  s_44cddd5ab9599d::t_c2955d49cc8b61 416-417,423,430,508
+  s_44cddd5ab9599d::t_1e244f8b7d44f7 381,383,413-414
+apps/docs/content/docs/cli.zh.mdx
+  s_44cddd5ab9599d::t_c47ff23eae1d56 287
+packages/views/autopilots/components/schedule-editor/validate.ts
+  s_44cddd5ab9599d::t_80380968acb4a9 7,48-50
+apps/docs/content/docs/skills.mdx
+  s_44cddd5ab9599d::t_1e244f8b7d44f7 51
+  s_44cddd5ab9599d::t_057de311024d7b 52,68
+  s_44cddd5ab9599d::t_05f9a2ced5061f 69
+server/internal/service/china_workday_test.go
+  s_44cddd5ab9599d::t_c17a5875404ab0 31-38
+  s_44cddd5ab9599d::t_986905ecf69399 47-55
+  s_44cddd5ab9599d::t_fb37548c42e588 1-30,39-46
+packages/views/autopilots/components/schedule-editor/model.ts
+  s_44cddd5ab9599d::t_9f4c6c941cf0b6 20,33-34
+  s_44cddd5ab9599d::t_228a02246794c8 35-36
+.env.example
+  s_44cddd5ab9599d::t_99d7e1577f2cf7 665
+server/internal/service/calendar_data/holiday-cn/README.md
+  s_44cddd5ab9599d::t_8d309aa649e78b 1-22
+packages/views/autopilots/components/schedule-editor/cron-mapping.test.ts
+  s_44cddd5ab9599d::t_1d84e0c218620a 43-48
+server/internal/handler/skill.go
+  s_44cddd5ab9599d::t_4ae560f7a07aed 2364
+packages/views/locales/en/autopilots.json
+  s_44cddd5ab9599d::t_80380968acb4a9 440,468
+server/migrations/ant_20260910_001_autopilot_schedule_calendar.up.sql
+  s_44cddd5ab9599d::t_7720d532f9fe93 1-10,12
+  s_44cddd5ab9599d::t_78f14de0c37fe3 11
+server/internal/handler/antcode_authorization_test.go
+  s_44cddd5ab9599d::t_7aa6960601c933 172-174
+  s_44cddd5ab9599d::t_287f02e610543f 39,63,81,91-171
+  s_44cddd5ab9599d::t_de065c380bee6a 175-194
+server/cmd/multica/cmd_autopilot.go
+  s_44cddd5ab9599d::t_3c48ff880e8af5 862,878
+  s_44cddd5ab9599d::t_bab16963290a71 180,198,915-917,943-948,1060-1061,1077-1083,1097
+server/internal/handler/autopilot_cron_preview_test.go
+  s_44cddd5ab9599d::t_fb932d8bbe90e5 61-82
+server/internal/handler/antcode_webhook_test.go
+  s_44cddd5ab9599d::t_3b898054fe7a55 12
+  s_44cddd5ab9599d::t_7ba6419711daba 10
+  s_44cddd5ab9599d::t_f3ab1ab5a2f37b 783-836
+  s_44cddd5ab9599d::t_b7b209a847fd1f 683-782
+packages/core/types/autopilot.ts
+  s_44cddd5ab9599d::t_9f4c6c941cf0b6 178,282,296
+packages/views/locales/zh-Hans/projects.json
+  s_44cddd5ab9599d::t_d700346d22a007 100,102
+packages/views/locales/en/settings.json
+  s_44cddd5ab9599d::t_d700346d22a007 1309,1317,1327,1329
+server/pkg/db/queries/autopilot.sql
+  s_44cddd5ab9599d::t_78f14de0c37fe3 242-245
+  s_44cddd5ab9599d::t_7720d532f9fe93 198,203,601
+server/internal/service/builtin_skills/multica-platform/references/skill-import.md
+  s_44cddd5ab9599d::t_1e244f8b7d44f7 74,76
+  s_44cddd5ab9599d::t_c47ff23eae1d56 75
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_44cddd5ab9599d::t_c47ff23eae1d56 35,56,59
+  s_44cddd5ab9599d::t_1bd418b9bc9e58 57-58
+  s_44cddd5ab9599d::t_79f3238533cdf3 60
+server/internal/service/calendar_data/holiday-cn/2026.json
+  s_44cddd5ab9599d::t_317d4318112f9b 1-205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "058fb39431fa131bade685ad711da9c3a51fe7d0",
+  "prompts": {},
+  "sessions": {
+    "s_44cddd5ab9599d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a085c7-020c-75b2-bd7a-6824ba9cf4ee",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

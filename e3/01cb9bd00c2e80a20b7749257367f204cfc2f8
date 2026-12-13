@@ -1,0 +1,22 @@
+apps/docs/content/docs/agents.mdx
+  h_cee4b617ddf76c 230
+apps/docs/content/docs/agents.zh.mdx
+  h_cee4b617ddf76c 234
+packages/views/market/market-detail-page.tsx
+  h_cee4b617ddf76c 10,86,108,1183,1643,1667-1675,1679-1686
+packages/views/market/withdraw-market-agent-action.test.tsx
+  h_cee4b617ddf76c 38-47
+packages/views/market/withdraw-market-agent-action.tsx
+  h_cee4b617ddf76c 31,35-37,42-44,64,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e301cb9bd00c2e80a20b7749257367f204cfc2f8",
+  "prompts": {},
+  "humans": {
+    "h_cee4b617ddf76c": {
+      "author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

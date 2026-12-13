@@ -1,0 +1,30 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_7e0af7cbdf0ff9 100-101
+packages/views/runtime-pools/pool-template-dialog.tsx
+  s_0bdbb27d9ddf0b::t_7e0af7cbdf0ff9 205-212,300,302,314-315,478-491
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_7e0af7cbdf0ff9 96-97
+packages/views/runtime-pools/pool-template-form.tsx
+  s_0bdbb27d9ddf0b::t_7e0af7cbdf0ff9 121-122,126,236,247
+packages/views/common/pagination.tsx
+  s_0bdbb27d9ddf0b::t_cd21c2102f466d 19
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  s_0bdbb27d9ddf0b::t_cd21c2102f466d 214-217,219,224-225,227-228,230,235,237-259
+  s_0bdbb27d9ddf0b::t_1ff7710f3f7457 213,218,220-223,226,229,231-234,236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "01496a160be06a7460100994cba3470cd037779d",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

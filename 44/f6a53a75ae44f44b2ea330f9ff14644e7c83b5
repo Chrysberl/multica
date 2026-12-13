@@ -1,0 +1,23 @@
+server/migrations/ant_20261103_001_pool_worker_build.down.sql
+  s_2328bb477f0aa2::t_bd4e6675154807 1-11
+scripts/pool-entrypoint.sh
+  s_2328bb477f0aa2::t_bd4e6675154807 52
+server/migrations/ant_20261103_001_pool_worker_build.up.sql
+  s_2328bb477f0aa2::t_bd4e6675154807 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "44f6a53a75ae44f44b2ea330f9ff14644e7c83b5",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

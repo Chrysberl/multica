@@ -1,0 +1,109 @@
+apps/docs/content/docs/autopilots.mdx
+  s_c78240255c0b8d::t_3ee730548593ff 474-476
+apps/docs/content/docs/autopilots.zh.mdx
+  s_c78240255c0b8d::t_f4d946a9cc4adf 479-481
+apps/docs/content/docs/issues.mdx
+  s_c78240255c0b8d::t_276a8474cb7b99 35
+apps/docs/content/docs/issues.zh.mdx
+  s_c78240255c0b8d::t_b8cbca3dd96511 36
+apps/docs/content/docs/providers.mdx
+  s_c78240255c0b8d::t_d29fd8b85d23d6 93,110,119-126
+apps/docs/content/docs/providers.zh.mdx
+  s_c78240255c0b8d::t_91999c0d6af550 94,111,119-126
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_c78240255c0b8d::t_d9a7ed90282b86 641,843
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_c78240255c0b8d::t_fd14bb6f990503 441,889,952,1181,1411
+packages/views/autopilots/components/issue-event-add-trigger.test.tsx
+  s_c78240255c0b8d::t_ec55c178fad9b2 68,70-72
+packages/views/autopilots/components/issue-event-trigger-section.test.tsx
+  s_c78240255c0b8d::t_c870b384887e99 50,58,222-224,340-355
+packages/views/autopilots/components/issue-event-trigger-section.tsx
+  s_c78240255c0b8d::t_f599c57799b71e 245,251,343
+packages/views/locales/en/autopilots.json
+  s_c78240255c0b8d::t_604a390e83c3fb 757
+packages/views/locales/zh-Hans/autopilots.json
+  s_c78240255c0b8d::t_8debb23887c1c6 754
+server/internal/daemon/antcodex_home.go
+  s_c78240255c0b8d::t_e09f6f2fd4b27b 1-49
+server/internal/daemon/antcodex_home_test.go
+  s_c78240255c0b8d::t_49febc9086fa26 1-100
+server/internal/daemon/daemon.go
+  s_c78240255c0b8d::t_39699be5b967a1 8078-8085,8325-8341,8377-8392,8760-8762
+server/internal/daemon/execenv/antcodex_home_test.go
+  s_c78240255c0b8d::t_34032b8fe2e3b1 1-115
+server/internal/daemon/execenv/codex_home.go
+  s_c78240255c0b8d::t_1c0734029b6268 103-104,333-335
+server/internal/daemon/execenv/execenv.go
+  s_c78240255c0b8d::t_0f4c0b4c610cd6 61-65,310,655-658,660-667,676,813-817,986-988,990-999,1004-1005,1167-1168
+server/internal/daemon/execenv/task_home.go
+  s_c78240255c0b8d::t_21d8b88a8529fb 12,124-125,140
+server/internal/handler/autopilot_issue_event.go
+  s_c78240255c0b8d::t_e7e63ee1cdddcd 18-19
+server/internal/handler/autopilot_issue_event_test.go
+  s_c78240255c0b8d::t_ffe9ec70556568 58,61-63,135,139-146,164,173-176
+server/internal/handler/issue.go
+  s_c78240255c0b8d::t_0652462a9abdf7 2870-2880
+server/internal/handler/runtime_default_test.go
+  s_c78240255c0b8d::t_fdab1db2d14b63 12,14,96-97,103-106,108-111,123-147,293-347
+server/internal/service/agent_ready.go
+  s_c78240255c0b8d::t_5bdf81a50f6736 167-174
+server/internal/service/autopilot.go
+  s_c78240255c0b8d::t_22393112a1bcc6 2096,2109,2133-2137,2139,2183-2184,2191
+server/internal/service/autopilot_issue_event.go
+  s_c78240255c0b8d::t_1bdd77ce3db04f 351,356,360-369,379,382-384,391-393,446,495-497,525-529,540-566
+server/internal/service/autopilot_issue_event_recovery_test.go
+  s_c78240255c0b8d::t_25a24f39e213f2 1-106
+server/internal/service/autopilot_issue_event_test.go
+  s_c78240255c0b8d::t_9f7600bccb63cd 765-852
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_c78240255c0b8d::t_991c5cbf2394ed 70
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_c78240255c0b8d::t_d8358eb3feb5f4 68,70
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_c78240255c0b8d::t_8248d577f5786e 32
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  s_c78240255c0b8d::t_30800730534f34 69-75
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  s_c78240255c0b8d::t_e20976594796b0 30
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_c78240255c0b8d::t_230267ef21720e 181,183
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  s_c78240255c0b8d::t_4956bea8538bf3 33-42
+server/internal/service/runtime_health_test.go
+  s_c78240255c0b8d::t_27085f658181ab 1-32
+server/migrations/ant_20261026_001_autopilot_issue_event_pause_async.down.sql
+  s_c78240255c0b8d::t_d858345798b688 1-27
+server/migrations/ant_20261026_001_autopilot_issue_event_pause_async.up.sql
+  s_c78240255c0b8d::t_ff0beb492db09c 1-13
+server/migrations/ant_20261026_002_autopilot_issue_event_create_issue.down.sql
+  s_c78240255c0b8d::t_6d86c0dfb44904 1-50
+server/migrations/ant_20261026_002_autopilot_issue_event_create_issue.up.sql
+  s_c78240255c0b8d::t_d13ae6d66a0aa1 1-46
+server/pkg/agent/antcodex_integration_test.go
+  s_c78240255c0b8d::t_c8acd49d8a983d 1-119
+server/pkg/agent/antcodex_version_test.go
+  s_c78240255c0b8d::t_f83b88ffcd224b 1-21
+server/pkg/agent/version.go
+  s_c78240255c0b8d::t_8f7b06d1094814 368-376
+server/pkg/db/generated/autopilot.sql.go
+  s_c78240255c0b8d::t_de5f8df3b1a59f 615-630,632-634
+server/pkg/db/queries/autopilot.sql
+  s_c78240255c0b8d::t_7e3ae94fced93d 899-918
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f0a58b192a67596c3baaf1a376d097633ffcf59a",
+  "prompts": {},
+  "sessions": {
+    "s_c78240255c0b8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1774c-58fd-7bf0-9e10-e6c40a359491",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

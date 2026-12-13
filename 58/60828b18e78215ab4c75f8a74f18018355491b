@@ -1,0 +1,52 @@
+apps/docs/content/docs/github-integration.mdx
+  h_47ba07107010da 46,64-65
+apps/docs/content/docs/github-integration.zh.mdx
+  h_47ba07107010da 48,62-63
+packages/views/locales/en/issues.json
+  h_47ba07107010da 1560
+packages/views/locales/zh-Hans/issues.json
+  h_47ba07107010da 1511
+server/internal/handler/antcode_checks.go
+  h_47ba07107010da 5-6,9,14-16,22,43,50-58,65,71,74,76,84,101-109,115-117,121-139
+server/internal/handler/antcode_checks_test.go
+  h_47ba07107010da 11,13,20-21,28,55-75,79,83,95,99,101-103,105,108,110,116,119,122-153,156,159,166-177,181,184-186
+server/internal/handler/antcode_pull_request.go
+  h_47ba07107010da 1-59
+server/internal/handler/antcode_pull_request_test.go
+  h_47ba07107010da 1-53
+server/internal/handler/pr_auto_complete.go
+  h_47ba07107010da 447
+server/internal/integrations/antcode/check_suites.go
+  h_47ba07107010da 6-7,11
+server/internal/integrations/antcode/check_suites_test.go
+  h_47ba07107010da 8,10,12-13,16-23,25,27-45,77-101
+server/internal/integrations/antcode/client.go
+  h_47ba07107010da 146,148-152,157-162,164,184-188
+server/internal/integrations/antcode/pull_request.go
+  h_47ba07107010da 1-109
+server/internal/integrations/antcode/pull_request_test.go
+  h_47ba07107010da 1-61
+server/internal/integrations/antcode/webhook.go
+  h_47ba07107010da 66-97
+server/internal/service/issue_wakeup_condition.go
+  h_47ba07107010da 208,278-279,281,284-286,290,301,313,399,406-410,435,437
+server/internal/service/issue_wakeup_condition_test.go
+  h_47ba07107010da 197,201,213-220,258-359
+server/internal/service/issue_wakeup_system.go
+  h_47ba07107010da 488
+server/pkg/db/generated/vcs.sql.go
+  h_47ba07107010da 394-396
+server/pkg/db/queries/vcs.sql
+  h_47ba07107010da 126-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5860828b18e78215ab4c75f8a74f18018355491b",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  s_5261ecf0aaee65::t_9e7fbbfe1852c1 133
+  s_5261ecf0aaee65::t_0db5354713bdaa 139
+packages/views/workflows/components/workflow-step-outputs.test.tsx
+  s_5261ecf0aaee65::t_1fc59a8b064e23 10,29,100,149-162
+apps/docs/content/docs/squads.mdx
+  s_5261ecf0aaee65::t_6bb5dc5a14fcd0 328,739-744
+server/internal/service/workflow_v2_interrupted_test.go
+  s_5261ecf0aaee65::t_3ed77849485bd2 6,115-116,118-119,121-136,140-186
+  s_5261ecf0aaee65::t_6ecd9522eaa3c0 117,137-139
+  s_5261ecf0aaee65::t_6bb5dc5a14fcd0 120
+  s_5261ecf0aaee65::t_bd7298f72088a9 187-189
+packages/views/editor/index.ts
+  s_5261ecf0aaee65::t_1fc59a8b064e23 40
+server/internal/service/task.go
+  s_5261ecf0aaee65::t_0ccc2875f183d8 6026-6037
+packages/views/workflows/components/workflow-step-retry.tsx
+  s_5261ecf0aaee65::t_2653d878713d7e 4,10,139,152
+  s_5261ecf0aaee65::t_54c19f3d7bd224 17,148-151,153
+  s_5261ecf0aaee65::t_87f4e55dd3051b 138
+docs/ui-design-contract.md
+  s_5261ecf0aaee65::t_9e7fbbfe1852c1 175-176
+server/internal/service/workflow_v2_confirmation.go
+  s_5261ecf0aaee65::t_0ccc2875f183d8 11,14,23-33,38,40-49,73-84,86,159,161,166-172,176,249-252,256
+  s_5261ecf0aaee65::t_341643e9b7794e 160,175,253-255
+  s_5261ecf0aaee65::t_54c19f3d7bd224 34-37,39,173-174
+  s_5261ecf0aaee65::t_0d673fc15c8c39 162-165
+  s_5261ecf0aaee65::t_3ed77849485bd2 85
+server/internal/service/workflow_v2_context.go
+  s_5261ecf0aaee65::t_1fc59a8b064e23 243
+packages/views/editor/preview-sequence-context.tsx
+  s_5261ecf0aaee65::t_1fc59a8b064e23 112-117,330,352
+  s_5261ecf0aaee65::t_341643e9b7794e 331-351
+docs/workflow-skill-source-map.md
+  s_5261ecf0aaee65::t_9e7fbbfe1852c1 63
+apps/docs/content/docs/squads.zh.mdx
+  s_5261ecf0aaee65::t_9e7fbbfe1852c1 337
+  s_5261ecf0aaee65::t_6bb5dc5a14fcd0 703-708
+packages/views/locales/en/workflows.json
+  s_5261ecf0aaee65::t_87f4e55dd3051b 202
+server/internal/handler/task_lifecycle.go
+  s_5261ecf0aaee65::t_341643e9b7794e 220-223
+packages/views/workflows/components/workflow-step-outputs.tsx
+  s_5261ecf0aaee65::t_1fc59a8b064e23 12,29-30,33-35
+packages/views/workflows/components/workflow-step-output-preview.test.tsx
+  s_5261ecf0aaee65::t_0db5354713bdaa 1-30,32-43
+  s_5261ecf0aaee65::t_c603c222c9ac86 31
+packages/views/issues/components/retry-run-button.tsx
+  s_5261ecf0aaee65::t_6ecd9522eaa3c0 37-38
+  s_5261ecf0aaee65::t_9e7fbbfe1852c1 40
+  s_5261ecf0aaee65::t_87f4e55dd3051b 25,65
+  s_5261ecf0aaee65::t_54c19f3d7bd224 13,60-64,66
+packages/views/workflows/components/workflow-step-retry.test.tsx
+  s_5261ecf0aaee65::t_2653d878713d7e 17
+server/internal/service/workflow_v2_context_test.go
+  s_5261ecf0aaee65::t_87f4e55dd3051b 328
+  s_5261ecf0aaee65::t_1fc59a8b064e23 313
+packages/views/locales/zh-Hans/workflows.json
+  s_5261ecf0aaee65::t_87f4e55dd3051b 202
+packages/views/issues/components/inline-comment-run.test.tsx
+  s_5261ecf0aaee65::t_3ed77849485bd2 72-85
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_5261ecf0aaee65::t_0db5354713bdaa 46
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  s_5261ecf0aaee65::t_1fc59a8b064e23 126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "21d577fbf5a5f9f6e37b1ca04060f43e672b7cd1",
+  "prompts": {},
+  "sessions": {
+    "s_5261ecf0aaee65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1873a-ddf8-7fc2-820b-5635407fd192",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

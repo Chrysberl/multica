@@ -1,0 +1,46 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 49-50
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 40-41
+packages/core/api/runtime-pool-schema.test.ts
+  h_33a1bf155b9880 81-89
+packages/core/api/schemas.ts
+  h_33a1bf155b9880 2481
+packages/core/types/agent.ts
+  h_33a1bf155b9880 403
+packages/views/autopilots/components/autopilot-detail-page.lifecycle.test.tsx
+  h_33a1bf155b9880 66,79,82,168-173
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_33a1bf155b9880 78,147,171-172,196
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  h_33a1bf155b9880 1929-1970
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  h_33a1bf155b9880 103,443,458-465,822,835,1228-1229,1574-1582
+packages/views/common/task-transcript/build-timeline.test.ts
+  h_33a1bf155b9880 7,195-213
+packages/views/common/task-transcript/build-timeline.ts
+  h_33a1bf155b9880 171-186
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 997-1000
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 982-985
+server/internal/handler/runtime_pool_history.go
+  h_33a1bf155b9880 94,98-106
+server/internal/handler/runtime_pool_history_test.go
+  h_33a1bf155b9880 121-171
+server/pkg/db/generated/runtime_pool_admin.sql.go
+  h_33a1bf155b9880 70-72,141-145,194-198
+server/pkg/db/queries/runtime_pool_admin.sql
+  h_33a1bf155b9880 30-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "63be4fe317779c6bc548d1c47dd020506852f169",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

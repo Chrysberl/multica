@@ -1,0 +1,80 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 20,24,28,30
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 117,121,125,127
+server/cmd/migrate/main.go
+  h_dd9f7e963c6b73 456-457
+server/cmd/server/router.go
+  h_dd9f7e963c6b73 547
+server/internal/antdingtalk/history.go
+  h_dd9f7e963c6b73 32-38,41-44,58-59,61,66,121,123-124,201,205,209,222,224-226,228-229,231-234,236-237,239-240,242,253-256,258-261,263-278,281-282,309,317-318,321,331-338,341-342,346,351,356-358,360-363,369-377,381-382,386,389-390,396-398,401,408,410,423-426,431,434,437-439,441,444-448,450-451,454-463,466,471,565,568-570,584-585,589,593-595,635,644,649-650,656-657,659-660,662,665,675-676,682-683,687,689
+server/internal/antdingtalk/history_context_test.go
+  h_dd9f7e963c6b73 28-30,37-40,52,57,59,67-68,71,73,101
+server/internal/antdingtalk/history_test.go
+  h_dd9f7e963c6b73 7,23-37,41,43-44,46-48,50-52,54-55,58-59,62-64,66-68,70-72,74-76,79-81,124,126,129,131-133,138-139,148-149,153-154,157,169,182,186-187,191-192,198-201,206-207,215-216,219,240,251-252,256-278,287,324-376
+server/internal/antdingtalk/history_window.go
+  h_dd9f7e963c6b73 14,25,35-36,40,59
+server/internal/antdingtalk/history_window_test.go
+  h_dd9f7e963c6b73 24,26,35,47-48,59,67,73,76,78
+server/internal/handler/dws_group_context.go
+  h_dd9f7e963c6b73 56-57,75-76,78-81,98,119-120,198
+server/internal/handler/dws_group_context_test.go
+  h_dd9f7e963c6b73 59,127-129,132,209,246,265-266,269-270,274,289-290,303-304,453,455,460,463
+server/internal/handler/handler.go
+  h_dd9f7e963c6b73 404-408
+server/internal/integrations/channel/history.go
+  h_dd9f7e963c6b73 75-77,97-100,118
+server/internal/migrations/dingtalk_notification_channel_migration_test.go
+  h_dd9f7e963c6b73 261-262,297-298,329,354,356-359,361-398,400-401
+server/internal/service/task.go
+  h_dd9f7e963c6b73 61,3973
+server/internal/service/task_dingtalk_history_test.go
+  h_dd9f7e963c6b73 102-104,106-107,111-113,115-116,119-121,123,125,127,130-131,133,135
+server/migrations/ant_20260909_001_dingtalk_group_chat_enhancements.up.sql
+  h_dd9f7e963c6b73 51-56,58-67
+server/migrations/ant_20260909_019_channel_context_attachment_attachment_uidx.down.sql
+  h_dd9f7e963c6b73 1
+server/migrations/ant_20260909_019_channel_context_attachment_attachment_uidx.up.sql
+  h_dd9f7e963c6b73 1
+server/migrations/ant_20260909_020_channel_context_attachment_expiry_idx.down.sql
+  h_dd9f7e963c6b73 1
+server/migrations/ant_20260909_020_channel_context_attachment_expiry_idx.up.sql
+  h_dd9f7e963c6b73 1
+server/pkg/db/generated/ant_dingtalk_runtime.sql.go
+  h_dd9f7e963c6b73 671-672,674,752-753,755
+server/pkg/db/generated/channel.sql.go
+  h_dd9f7e963c6b73 899,938-939,941,2428-2429,2431
+server/pkg/db/generated/channel_context.sql.go
+  h_dd9f7e963c6b73 17-18,22-28,30,33-35,37,39,47,49-50,52,54-55,57-58,61,66-68,74-80,91-95,98-102,105-108,112-115,119-125,127-130,133-134,136-139,141,146,157,182,193,218,220-228,230,235-236,239-244,247-258,261-263,266-277,280-282,284,286-291,293-294,372-379,382-385,388-391,398-400,402-403,406,414-415,428-432,434,436,439,446-447
+server/pkg/db/generated/dingtalk.sql.go
+  h_dd9f7e963c6b73 89-90,92
+server/pkg/db/generated/models.go
+  h_dd9f7e963c6b73 736-742
+server/pkg/db/generated/workspace.sql.go
+  h_dd9f7e963c6b73 110-111,113
+server/pkg/db/generated/workspace_delete.sql.go
+  h_dd9f7e963c6b73 494-495,497
+server/pkg/db/queries/ant_dingtalk_runtime.sql
+  h_dd9f7e963c6b73 57-58,60,252-253,255
+server/pkg/db/queries/channel.sql
+  h_dd9f7e963c6b73 251-252,254,349-350,352,953
+server/pkg/db/queries/channel_context.sql
+  h_dd9f7e963c6b73 37-59,62-68,70-73,76-77,79-82,84,87-91,93,95-96,98,100-101,103-104,106,108-111,113,115,118,120-122,124-125,147-151,153,155,160-161,165-171,173,176-178,180,182
+server/pkg/db/queries/dingtalk.sql
+  h_dd9f7e963c6b73 565-566,568
+server/pkg/db/queries/workspace.sql
+  h_dd9f7e963c6b73 243-244,246
+server/pkg/db/queries/workspace_delete.sql
+  h_dd9f7e963c6b73 496-497,499
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "7c0fc41fd1bd22e5694d36a60cb3ab7b7d7054ad",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

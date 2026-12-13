@@ -1,0 +1,17 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e71af71d435963e848812a3f5fb39b53a214ddc2",
+  "prompts": {},
+  "sessions": {
+    "s_cbcef95d33e635": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a045-5331-7a61-b069-38947aa0daab",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

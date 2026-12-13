@@ -1,0 +1,16 @@
+server/internal/handler/dingtalk_link_preview.go
+  h_dd9f7e963c6b73 12,77-112,115-150,157,160
+server/internal/handler/dingtalk_link_preview_test.go
+  h_dd9f7e963c6b73 131-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a1ca00cdfbb3639c9d0da63723510bf30fb91293",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

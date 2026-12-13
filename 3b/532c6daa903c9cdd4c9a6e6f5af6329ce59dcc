@@ -1,0 +1,39 @@
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_85ec1036812603 108-109
+packages/views/runtime-pools/pool-template-form.tsx
+  s_0bdbb27d9ddf0b::t_85ec1036812603 87,145-146,156-157,220,222
+packages/views/locales/zh-Hans/runtimes.json
+  s_0bdbb27d9ddf0b::t_85ec1036812603 738-740
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_0bdbb27d9ddf0b::t_85ec1036812603 159
+packages/views/runtime-pools/pool-quota-fields.tsx
+  s_0bdbb27d9ddf0b::t_85ec1036812603 91-92
+packages/views/runtime-pools/pool-template-dialog.tsx
+  s_0bdbb27d9ddf0b::t_85ec1036812603 5,47,237-247,352-353,446-449
+  s_0bdbb27d9ddf0b::t_a07ce39ba56372 450-451
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_85ec1036812603 112-113
+packages/views/locales/en/runtimes.json
+  s_0bdbb27d9ddf0b::t_85ec1036812603 758-760
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  s_0bdbb27d9ddf0b::t_9bc04b4d0f6ec4 164-203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3b532c6daa903c9cdd4c9a6e6f5af6329ce59dcc",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_85ec1036812603": 22
+  }
+}

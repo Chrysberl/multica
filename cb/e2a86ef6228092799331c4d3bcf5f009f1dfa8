@@ -1,0 +1,25 @@
+apps/docs/content/docs/developers/architecture.mdx
+  s_2328bb477f0aa2::t_ca76db63d2bc5a 170-177,179,181-182,185-186,188-202
+  s_2328bb477f0aa2::t_a58a0dd2180613 183
+  s_2328bb477f0aa2::t_88528505e35d5e 178,180,184,187
+apps/docs/content/docs/developers/architecture.zh.mdx
+  s_2328bb477f0aa2::t_ca76db63d2bc5a 163-169,171,173-174,177-178,180-190
+  s_2328bb477f0aa2::t_a58a0dd2180613 175
+  s_2328bb477f0aa2::t_88528505e35d5e 170,172,176,179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cbe2a86ef6228092799331c4d3bcf5f009f1dfa8",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

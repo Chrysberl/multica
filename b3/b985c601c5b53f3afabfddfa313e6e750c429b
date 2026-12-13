@@ -1,0 +1,25 @@
+server/cmd/migrate/enable_row_size_limit.sql
+  s_de7f7f1e877bbe::t_220386cfea662b 6,16-17
+server/cmd/migrate/row_size_limit_test.go
+  s_de7f7f1e877bbe::t_220386cfea662b 6,10,89-156
+  s_de7f7f1e877bbe::t_673673872df7fc 157
+server/cmd/migrate/README.md
+  s_de7f7f1e877bbe::t_220386cfea662b 16,20-24
+  s_de7f7f1e877bbe::t_fd55bce23ede57 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b3b985c601c5b53f3afabfddfa313e6e750c429b",
+  "prompts": {},
+  "sessions": {
+    "s_de7f7f1e877bbe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20346-3f13-7a02-a1b1-d6d27604d398",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

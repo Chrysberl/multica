@@ -1,0 +1,23 @@
+specs/multica-ad-611/TECH.md
+  s_18632f806397d2::t_e61b41d307b05a 23
+server/internal/handler/issue_squad_session_cleanup_test.go
+  s_18632f806397d2::t_1a56062699ee33 1-97
+server/pkg/db/queries/issue.sql
+  s_18632f806397d2::t_e61b41d307b05a 516-520
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "baaaacac24f31657597c9ea9072ea08088fa9a0f",
+  "prompts": {},
+  "sessions": {
+    "s_18632f806397d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13e3a-b720-77d3-9ba4-7eba32eea1ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

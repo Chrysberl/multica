@@ -1,0 +1,21 @@
+packages/views/settings/components/dima-sync-scope-picker.tsx
+  s_2d1ad9e8015d36::t_bdfbd717d79160 63-68
+packages/views/settings/components/dima-sync-section.test.tsx
+  s_2d1ad9e8015d36::t_3ca4f12fc73a03 279-294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "af9144bd286b161d18718a8de0a6c22ecbc4a274",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

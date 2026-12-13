@@ -1,0 +1,21 @@
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_bb52f421b3553b::t_2b524ba41df097 94-97
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_bb52f421b3553b::t_b3f9c79e7a319b 96-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "46301dd8e6807d5de7e379583fd3afec4e2716c9",
+  "prompts": {},
+  "sessions": {
+    "s_bb52f421b3553b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207d7-e334-70a2-a4dd-ea93175271d6",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

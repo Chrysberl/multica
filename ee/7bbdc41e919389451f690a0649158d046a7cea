@@ -1,0 +1,97 @@
+packages/views/projects/components/project-resources-github-ref.test.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 62-66,92-95
+apps/docs/content/docs/issues.zh.mdx
+  s_b6174660a4f4c8::t_b472400ea4eafc 26-28
+server/internal/service/workflow_v2_execute_test.go
+  s_b6174660a4f4c8::t_b472400ea4eafc 1247-1315
+packages/views/editor/extensions/image-view.test.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 1-117
+apps/docs/content/docs/project-resources.zh.mdx
+  s_b6174660a4f4c8::t_b472400ea4eafc 28
+packages/views/locales/zh-Hans/projects.json
+  s_b6174660a4f4c8::t_b472400ea4eafc 92
+packages/views/my-issues/components/my-issues-header.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 27-28,47,60,120-129
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_b6174660a4f4c8::t_b472400ea4eafc 124-128
+apps/docs/content/docs/project-resources.mdx
+  s_b6174660a4f4c8::t_b472400ea4eafc 28
+server/internal/service/workflow_v2_eject.go
+  s_b6174660a4f4c8::t_b472400ea4eafc 136-137,139
+packages/views/editor/extensions/submit-shortcut.ts
+  s_b6174660a4f4c8::t_b472400ea4eafc 55,71
+packages/views/issues/components/pickers/assignee-picker.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 244-251,285-290
+packages/views/issues/surface/issue-surface.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 283
+packages/views/editor/extensions/image-view.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 13-16,19-34,41-73,75,77-82
+packages/views/issues/components/issues-header.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 96,1191,1207,1325-1336
+apps/docs/content/docs/chat.zh.mdx
+  s_b6174660a4f4c8::t_b472400ea4eafc 18-19
+packages/core/chat/store.test.ts
+  s_b6174660a4f4c8::t_b472400ea4eafc 177-192
+docs/workflow-skill-source-map.md
+  s_b6174660a4f4c8::t_b472400ea4eafc 37
+apps/docs/content/docs/issues.mdx
+  s_b6174660a4f4c8::t_b472400ea4eafc 27-28
+apps/docs/content/docs/chat.mdx
+  s_b6174660a4f4c8::t_b472400ea4eafc 18-19
+packages/views/editor/styles/code.css
+  s_b6174660a4f4c8::t_b472400ea4eafc 180-252
+packages/views/editor/title-editor.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 42-43,130,178,181
+packages/views/projects/components/project-resources-section.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 28,69,127-128,541-557
+specs/workflow-step-retry/VALIDATION.md
+  s_b6174660a4f4c8::t_9d74c4f36c52d6 83
+  s_b6174660a4f4c8::t_5eff7c052a2eab 74-82
+packages/views/issues/components/issues-page.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 36,45,81,188
+packages/core/chat/store.ts
+  s_b6174660a4f4c8::t_b472400ea4eafc 59,325-326,360,407-410,619-624
+  s_b6174660a4f4c8::t_d4252d070b4a95 625
+apps/docs/content/docs/squads.zh.mdx
+  s_b6174660a4f4c8::t_b472400ea4eafc 335-336
+packages/views/editor/styles/shell.css
+  s_b6174660a4f4c8::t_b472400ea4eafc 38-44
+packages/views/locales/en/projects.json
+  s_b6174660a4f4c8::t_b472400ea4eafc 93
+packages/views/editor/extensions/submit-shortcut.test.ts
+  s_b6174660a4f4c8::t_b472400ea4eafc 136-159
+apps/docs/content/docs/squads.mdx
+  s_b6174660a4f4c8::t_b472400ea4eafc 332-333
+packages/views/editor/content-editor.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 52,135-136,262-263,375,568,602,604,617,931-936,941,951
+packages/views/chat/components/chat-fab.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 3-9,37-55,75-140,154-181
+packages/views/projects/components/project-resources-section.test.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 13,62,69-72,130,199-216,244
+packages/views/editor/extensions/index.ts
+  s_b6174660a4f4c8::t_b472400ea4eafc 38,149-150,302
+packages/views/modals/create-issue.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 57,106-107,926-933,996-999,1012
+apps/mobile/lib/markdown/markdown-style.ts
+  s_b6174660a4f4c8::t_b472400ea4eafc 182-189,359
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_b6174660a4f4c8::t_b472400ea4eafc 14
+packages/views/my-issues/components/my-issues-page.tsx
+  s_b6174660a4f4c8::t_b472400ea4eafc 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ee7bbdc41e919389451f690a0649158d046a7cea",
+  "prompts": {},
+  "sessions": {
+    "s_b6174660a4f4c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13ec1-7b7f-7323-92b9-de97973484a2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

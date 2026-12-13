@@ -1,0 +1,50 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 474-476
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 479-481
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_d9dee50117b31f 641,843
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 441,889,952,1181,1407
+packages/views/autopilots/components/issue-event-add-trigger.test.tsx
+  h_d9dee50117b31f 68,70-72
+packages/views/autopilots/components/issue-event-trigger-section.tsx
+  h_d9dee50117b31f 233,239,293
+packages/views/locales/en/autopilots.json
+  h_d9dee50117b31f 750
+packages/views/locales/zh-Hans/autopilots.json
+  h_d9dee50117b31f 746
+server/internal/handler/autopilot_issue_event.go
+  h_d9dee50117b31f 18-19
+server/internal/handler/autopilot_issue_event_test.go
+  h_d9dee50117b31f 51,54-56,128,132-139,157,166-169
+server/internal/service/autopilot.go
+  h_d9dee50117b31f 2096,2109,2133-2137,2139,2183-2184,2191
+server/internal/service/autopilot_issue_event.go
+  h_d9dee50117b31f 388,437-439,467-471
+server/internal/service/autopilot_issue_event_test.go
+  h_d9dee50117b31f 6,693-780
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_d9dee50117b31f 70
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_d9dee50117b31f 68,70
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  h_d9dee50117b31f 30
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  h_d9dee50117b31f 181,183
+server/migrations/ant_20261026_002_autopilot_issue_event_create_issue.down.sql
+  h_d9dee50117b31f 1-50
+server/migrations/ant_20261026_002_autopilot_issue_event_create_issue.up.sql
+  h_d9dee50117b31f 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5cccd3297115ec6519c5ef96055f92b386d209d8",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

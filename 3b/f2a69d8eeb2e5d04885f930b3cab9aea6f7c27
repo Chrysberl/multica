@@ -1,0 +1,42 @@
+docs/validation/pool-success-settlement-20261108-r2.md
+  h_33a1bf155b9880 1-55
+docs/validation/pool-success-settlement-20261108-r2/acceptance-output.txt
+  h_33a1bf155b9880 1
+docs/validation/pool-success-settlement-20261108-r2/callback-timeline.jsonl
+  h_33a1bf155b9880 1-42
+docs/validation/pool-success-settlement-20261108-r2/callback.json
+  h_33a1bf155b9880 1-197
+docs/validation/pool-success-settlement-20261108-r2/closed-timeline.jsonl
+  h_33a1bf155b9880 1-44
+docs/validation/pool-success-settlement-20261108-r2/closed.json
+  h_33a1bf155b9880 1-186
+docs/validation/pool-success-settlement-20261108-r2/effective-stable-deploy.yml
+  h_33a1bf155b9880 1-63
+docs/validation/pool-success-settlement-20261108-r2/invalid-definition-check.json
+  h_33a1bf155b9880 1-6
+docs/validation/pool-success-settlement-20261108-r2/manifest.json
+  h_33a1bf155b9880 1-112
+docs/validation/pool-success-settlement-20261108-r2/normal-timeline.jsonl
+  h_33a1bf155b9880 1-22
+docs/validation/pool-success-settlement-20261108-r2/normal.json
+  h_33a1bf155b9880 1-97
+docs/validation/pool-success-settlement-20261108-r2/regression-race.txt
+  h_33a1bf155b9880 1-52
+docs/validation/pool-success-settlement-20261108-r2/verify_evidence.py
+  h_33a1bf155b9880 1-95
+docs/validation/pool-success-settlement-20261108-r2/workflow-normal.yaml
+  h_33a1bf155b9880 1-84
+docs/validation/pool-success-settlement-20261108-r2/workflow.yaml
+  h_33a1bf155b9880 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3bf2a69d8eeb2e5d04885f930b3cab9aea6f7c27",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

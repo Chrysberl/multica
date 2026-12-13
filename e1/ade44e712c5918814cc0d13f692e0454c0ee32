@@ -1,0 +1,24 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 78,776-779
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 63,633-635
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  h_33a1bf155b9880 10,17-18,20,76,79-80,87-88,90,93-94,96-109,112-113
+packages/views/runtime-pools/pool-execution-config.tsx
+  h_33a1bf155b9880 8,36-37,39-40,42-46,48,54,57
+packages/views/runtime-pools/pool-quota-fields.test.tsx
+  h_33a1bf155b9880 1-63
+packages/views/runtime-pools/pool-quota-fields.tsx
+  h_33a1bf155b9880 25,34,40,51,53,58,64-75,88,91,98-101,104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e1ade44e712c5918814cc0d13f692e0454c0ee32",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

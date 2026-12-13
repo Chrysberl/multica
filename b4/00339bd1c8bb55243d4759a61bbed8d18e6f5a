@@ -1,0 +1,97 @@
+server/cmd/migrate/dima_directory_migration_test.go
+  s_71cced798717e2::t_d3f074c00f5cb4 18
+  s_71cced798717e2::t_e5fb311f5a03f3 62-67,114-149
+  s_71cced798717e2::t_106b6a9aeb985c 19-20,46-47,92,102
+  s_71cced798717e2::t_79591b5953bc84 69-72
+  s_71cced798717e2::t_02bf13117ef956 150
+server/internal/integrations/dima/directory_test.go
+  s_71cced798717e2::t_a65e0463e9ada1 32-34,38-39
+server/migrations/ant_20260916_005_dima_tenant.down.sql
+  s_71cced798717e2::t_131c0432bd4407 1
+  s_71cced798717e2::t_590489a2e8792c 2
+server/migrations/ant_20260916_007_drop_dima_instance_pair.up.sql
+  s_71cced798717e2::t_590489a2e8792c 1
+server/migrations/ant_20260916_006_dima_tenant_pair.up.sql
+  s_71cced798717e2::t_590489a2e8792c 1
+packages/views/settings/components/dima-bindings-tab.test.tsx
+  s_71cced798717e2::t_a65e0463e9ada1 123,154
+  s_71cced798717e2::t_e5fb311f5a03f3 81
+  s_71cced798717e2::t_2cb7af94f20f9d 96,98
+server/internal/integrations/dima/directory.go
+  s_71cced798717e2::t_1e47729a95d491 10-12,15
+server/internal/handler/dima_bindings_test.go
+  s_71cced798717e2::t_a65e0463e9ada1 49,104,127,131,138,141,265,268,277,293,338,341,362
+  s_71cced798717e2::t_8e545cb39891e3 60,63,125
+  s_71cced798717e2::t_bc1bfac282ea33 160,171-181
+server/migrations/ant_20260916_008_drop_dima_instance.up.sql
+  s_71cced798717e2::t_590489a2e8792c 1-2
+server/migrations/ant_20260916_008_drop_dima_instance.down.sql
+  s_71cced798717e2::t_590489a2e8792c 1-2
+server/cmd/server/router.go
+  s_71cced798717e2::t_1e47729a95d491 1581-1584
+server/internal/handler/dima_targets.go
+  s_71cced798717e2::t_1e47729a95d491 38,47,74,91
+server/migrations/ant_20260916_006_dima_tenant_pair.down.sql
+  s_71cced798717e2::t_590489a2e8792c 1
+server/internal/handler/dima_targets_test.go
+  s_71cced798717e2::t_a65e0463e9ada1 17
+server/internal/handler/dima_bindings.go
+  s_71cced798717e2::t_1e47729a95d491 22,99-100,102,123,198-200,203,223,232,245,272,278
+server/pkg/db/queries/dima_workspace_binding.sql
+  s_71cced798717e2::t_1e47729a95d491 6,9,24,35,45,56,75
+server/cmd/server/dima_directory_route_test.go
+  s_71cced798717e2::t_a65e0463e9ada1 11-14
+docs/dima-directory-source-map.md
+  s_71cced798717e2::t_0b10ef82031753 11,14-18,21
+server/pkg/db/generated/dima_workspace_binding.sql.go
+  s_71cced798717e2::t_9066a1f66aa9cc 15,21,29,43,69,74-75,79,90,98-100,111,127,133-135,146,174,185,192,209,239,260
+  s_71cced798717e2::t_a27c5203f4345a 16,238
+server/internal/handler/dima_workspace_settings_test.go
+  s_71cced798717e2::t_a65e0463e9ada1 21,31
+packages/views/settings/components/dima-bindings-tab.tsx
+  s_71cced798717e2::t_e55cbf4e4d8f5d 66,167,171
+packages/core/dima-directory/client.test.ts
+  s_71cced798717e2::t_a65e0463e9ada1 9,24,28,88,96,100,108
+  s_71cced798717e2::t_2cb7af94f20f9d 73-83
+server/pkg/db/generated/models.go
+  s_71cced798717e2::t_9066a1f66aa9cc 944
+apps/docs/content/docs/autopilots.zh.mdx
+  s_71cced798717e2::t_b88f6d7f86587b 247-248,264-266
+  s_71cced798717e2::t_a65e0463e9ada1 254-255
+packages/core/api/client.ts
+  s_71cced798717e2::t_e55cbf4e4d8f5d 3016-3017,3019,3029,3044-3045,3047
+server/migrations/ant_20260916_007_drop_dima_instance_pair.down.sql
+  s_71cced798717e2::t_590489a2e8792c 1
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  s_71cced798717e2::t_b88f6d7f86587b 50-52,70,73-75
+  s_71cced798717e2::t_a65e0463e9ada1 56-57
+packages/core/dima-directory/schema.ts
+  s_71cced798717e2::t_e55cbf4e4d8f5d 7,14,42
+apps/docs/content/docs/autopilots.mdx
+  s_71cced798717e2::t_a65e0463e9ada1 237-238
+  s_71cced798717e2::t_b88f6d7f86587b 230-231,249,251-252
+server/migrations/ant_20260916_005_dima_tenant.up.sql
+  s_71cced798717e2::t_131c0432bd4407 1-2
+  s_71cced798717e2::t_590489a2e8792c 3-4
+packages/core/dima-directory/mutations.ts
+  s_71cced798717e2::t_e55cbf4e4d8f5d 26
+server/cmd/migrate/main.go
+  s_71cced798717e2::t_0b10ef82031753 428
+  s_71cced798717e2::t_99285dc7cd555a 456
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "b400339bd1c8bb55243d4759a61bbed8d18e6f5a",
+  "prompts": {},
+  "sessions": {
+    "s_71cced798717e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a968-95bb-7151-949b-2ee0fa105ec8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

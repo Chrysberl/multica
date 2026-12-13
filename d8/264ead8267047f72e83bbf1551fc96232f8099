@@ -1,0 +1,27 @@
+server/internal/cli/outcomes.go
+  s_cfeda2873e6d69::t_c9764cfe8e9597 14-17,29
+server/internal/cli/outcomes_test.go
+  s_cfeda2873e6d69::t_dde61d0826ed5b 19-22,33
+server/internal/handler/comment.go
+  s_cfeda2873e6d69::t_6b40a2f44e64c3 1825-1826
+server/internal/handler/daemon.go
+  s_cfeda2873e6d69::t_10cde1abc5695a 5738-5742,5746-5749
+server/internal/handler/workflow_leader_agent_reply_db_test.go
+  s_cfeda2873e6d69::t_9d9cb8e26ab912 251-353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d8264ead8267047f72e83bbf1551fc96232f8099",
+  "prompts": {},
+  "sessions": {
+    "s_cfeda2873e6d69": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2169f-fd0c-73d9-8e27-1ba7b81796bb",
+        "model": "deepseek-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

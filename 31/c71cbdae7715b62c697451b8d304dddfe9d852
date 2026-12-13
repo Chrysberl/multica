@@ -1,0 +1,44 @@
+apps/docs/content/docs/autopilots.mdx
+  h_33a1bf155b9880 72-75
+apps/docs/content/docs/autopilots.zh.mdx
+  h_33a1bf155b9880 111-114
+docs/antmultica-internal-features.md
+  h_33a1bf155b9880 22-25
+packages/views/autopilots/components/autopilot-detail-page.ant.test.tsx
+  h_33a1bf155b9880 1-103
+packages/views/autopilots/components/autopilot-detail-page.test.tsx
+  h_33a1bf155b9880 38
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_33a1bf155b9880 81,502-510,517,640,647-648,655,1248,1268-1270
+packages/views/autopilots/components/autopilot-dialog.project.internal.test.tsx
+  h_33a1bf155b9880 208-211
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_33a1bf155b9880 44
+packages/views/autopilots/components/autopilot-token-usage.tsx
+  h_33a1bf155b9880 13,38,41,59-84,86
+packages/views/autopilots/components/autopilots-page.internal.test.tsx
+  h_33a1bf155b9880 252-258
+packages/views/autopilots/components/autopilots-page.tsx
+  h_33a1bf155b9880 44,105
+packages/views/layout/panels/autopilots-panel.ant.test.tsx
+  h_33a1bf155b9880 1-53
+packages/views/layout/panels/autopilots-panel.tsx
+  h_33a1bf155b9880 13,35
+packages/views/settings/components/antcode-mark.tsx
+  h_33a1bf155b9880 1-4,9,11,16
+server/cmd/multica/cmd_issue.go
+  h_33a1bf155b9880 3292-3294,3297-3306
+server/cmd/multica/cmd_issue_comment_steer_test.go
+  h_33a1bf155b9880 263-319
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "31c71cbdae7715b62c697451b8d304dddfe9d852",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

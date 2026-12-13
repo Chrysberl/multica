@@ -1,0 +1,41 @@
+packages/views/settings/components/dima-sync-section.test.tsx
+  s_2d1ad9e8015d36::t_dd4b7700cb3c87 213,216-219,329-354,356,363-365,372
+  s_2d1ad9e8015d36::t_ddd2118f05ff8a 355
+  s_2d1ad9e8015d36::t_f5b7945ec86e0f 357-362
+  s_2d1ad9e8015d36::t_b8200a9472c095 366-371
+packages/views/settings/components/dima-sync-scope-picker.tsx
+  s_2d1ad9e8015d36::t_a69256c661ac6c 13-16,24,28-29,35-36,52-58,63,68,70,84,146-154,156-165
+  s_2d1ad9e8015d36::t_1a60f36523bc2d 145,155
+packages/views/locales/zh-Hans/settings.json
+  s_2d1ad9e8015d36::t_cae878079fa6e8 72-75
+  s_2d1ad9e8015d36::t_3cfbe9c420cf1d 100
+apps/docs/content/docs/dima-integration.zh.mdx
+  s_2d1ad9e8015d36::t_df80d5de478c53 10
+  s_2d1ad9e8015d36::t_3cfbe9c420cf1d 19
+packages/views/settings/components/dima-bindings-tab.test.tsx
+  s_2d1ad9e8015d36::t_3cfbe9c420cf1d 66,68-69,71-74
+packages/views/locales/en/settings.json
+  s_2d1ad9e8015d36::t_3cfbe9c420cf1d 101
+  s_2d1ad9e8015d36::t_cae878079fa6e8 72-75
+apps/docs/content/docs/dima-integration.mdx
+  s_2d1ad9e8015d36::t_3cfbe9c420cf1d 10,19
+packages/views/settings/components/dima-sync-section.tsx
+  s_2d1ad9e8015d36::t_a69256c661ac6c 140-143
+  s_2d1ad9e8015d36::t_e01355e3b768a0 139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9f772b18e540348dcaa839ab51df1a50a9b596eb",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+server/internal/integrations/antcode/automation_event_test.go
+  s_6153c9283a962c::t_1890c50465fdbb 39-54
+server/internal/handler/antcode_webhook.go
+  s_6153c9283a962c::t_7920ce721f1b2f 11,55-69
+server/internal/integrations/antcode/automation_event.go
+  s_6153c9283a962c::t_7920ce721f1b2f 40-60,102,142,151,156,172,178,182-187,190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bda567f6e879c92566f18a0abc4c47d40dffcd5e",
+  "prompts": {},
+  "sessions": {
+    "s_6153c9283a962c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c07-7be6-7040-83d9-201649aa79c0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

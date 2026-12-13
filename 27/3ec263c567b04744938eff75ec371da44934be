@@ -1,0 +1,22 @@
+e2e/onboarding-smoke.spec.ts
+  s_467b4d91e70703::t_a6abac5809caa2 1-2,5-38,42-63,66-81,83,86-101
+  s_467b4d91e70703::t_4184cf0b32df7a 82
+e2e/onboarding-shell.spec.ts
+  s_467b4d91e70703::t_a6abac5809caa2 1-2,5-25,28-29,31-44,47,49,51-67,70-72,74,76-80,82-83,85-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "273ec263c567b04744938eff75ec371da44934be",
+  "prompts": {},
+  "sessions": {
+    "s_467b4d91e70703": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f301-ed7d-7ea3-9f6d-f863b6b3c2cf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

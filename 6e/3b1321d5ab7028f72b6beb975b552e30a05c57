@@ -1,0 +1,69 @@
+server/internal/daemon/repocache/legacy_test.go
+  s_0bdbb27d9ddf0b::t_f85229f56000f1 1-110
+server/internal/daemon/repo_cache_shared_test.go
+  s_0bdbb27d9ddf0b::t_631dcfa2948c08 1-38
+server/internal/poolab/worker_contract.go
+  s_0bdbb27d9ddf0b::t_b2d82693844436 1-17
+server/migrations/ant_20261118_001_pool_worker_contract.up.sql
+  s_0bdbb27d9ddf0b::t_ca8d214c3602ff 1-160
+server/internal/daemon/daemon.go
+  s_0bdbb27d9ddf0b::t_c0cc7581b08a43 778-786,795
+server/internal/migrations/pool_worker_contract_test.go
+  s_0bdbb27d9ddf0b::t_25e9f958e8f826 1-66
+server/internal/daemon/repocache/process_lock.go
+  s_0bdbb27d9ddf0b::t_ea2c770c9c11b7 1-76
+server/internal/daemon/pool_worker.go
+  s_0bdbb27d9ddf0b::t_fd8e3ecdd21a15 19,27-29,55-57,74,101-107,157-164
+server/internal/poolab/worker_command.go
+  s_0bdbb27d9ddf0b::t_a4b5a16145a761 47-48,75
+server/cmd/multica/cmd_worker.go
+  s_0bdbb27d9ddf0b::t_d98f5a5a44fc83 29,52
+scripts/pool-worker-bootstrap.sh
+  s_0bdbb27d9ddf0b::t_40eb72e1b89fc4 46-52,65,121,146
+server/internal/migrations/pool_latest_worker_test.go
+  s_0bdbb27d9ddf0b::t_81ef356946a312 39
+server/internal/daemon/repocache/process_lock_test.go
+  s_0bdbb27d9ddf0b::t_85f11b88f23c2e 1-126
+server/migrations/ant_20261118_001_pool_worker_contract.down.sql
+  s_0bdbb27d9ddf0b::t_b8c8c13ac98e2f 1-2
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_6a52f56c396935 415-425,594-595,599-602,686
+server/internal/daemon/config.go
+  s_0bdbb27d9ddf0b::t_3b7903b66f4701 116
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_cca84bd20fbe9a 360-369,502-503,507-509,582
+server/internal/poolab/worker_command_test.go
+  s_0bdbb27d9ddf0b::t_c976d6879092b6 47
+scripts/pool-worker-bootstrap.test.sh
+  s_0bdbb27d9ddf0b::t_641e2982f04b23 57,181-196
+server/internal/daemon/repocache/process_lock_windows.go
+  s_0bdbb27d9ddf0b::t_0b8f67fa342537 1-18
+server/internal/poolab/worker_contract_test.go
+  s_0bdbb27d9ddf0b::t_0d8ffd7c3bab9b 1-38
+server/internal/daemon/repocache/cache.go
+  s_0bdbb27d9ddf0b::t_50a50cbe16ed43 182,192-212,341-346,416-417,440,517-518,521,536-552,866,874
+server/internal/daemon/repocache/legacy.go
+  s_0bdbb27d9ddf0b::t_47e8d660712896 1-95
+server/internal/daemon/gc.go
+  s_0bdbb27d9ddf0b::t_06dd55378973fe 136-140
+server/internal/service/runtime_pool_binding.go
+  s_0bdbb27d9ddf0b::t_f78dec0f2416c6 169-173
+server/internal/daemon/repocache/process_lock_unix.go
+  s_0bdbb27d9ddf0b::t_39ee65a120aaa6 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6e3b1321d5ab7028f72b6beb975b552e30a05c57",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,741 @@
+packages/core/memory/activity.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 1-10
+server/internal/handler/memory_kernel_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-239
+packages/core/types/agent.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 417,683-698
+packages/core/api/memory-config-schema.test.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 1-36
+server/migrations/ant_20261130_106_memory_task_run_job_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/daemon/types.go
+  s_2026a10e325ba1::t_4397d4769a1f16 7,91,104,228-239
+  s_2026a10e325ba1::t_e4d592e9f98cd2 240-241
+server/migrations/ant_20261130_118_memory_topic_id_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/cmd/server/router_context_injection_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 30-75
+packages/views/agents/components/tabs/activity-tab.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 7,29,78-80,97-113,119,513,516,520,545-555,560-566,569-570
+packages/views/agents/components/tabs/memory-tab.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-479
+packages/views/locales/en/agents.json
+  s_2026a10e325ba1::t_4397d4769a1f16 334-337,1060,1078-1130
+server/internal/contextinjection/resolver_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 5,7-8,13-47,101
+server/internal/daemon/prompt.go
+  s_2026a10e325ba1::t_4397d4769a1f16 4,10,68,87-102,372-374,430-458
+  s_2026a10e325ba1::t_da98be133951a1 459
+packages/views/i18n/resources-types.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 12,57
+server/internal/memory/category_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-53
+server/migrations/ant_20261130_129_memory_delivery_outbox_source_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/trajectory.v1.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-14
+server/internal/memory/topic.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-100
+server/migrations/ant_20261130_122_memory_usage_revision_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+docs/memory/next-generation/skill-source-map.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-49
+packages/core/api/schemas.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 125-126,3043-3056,3084,3989-3990,3998-4002,4009-4189
+  s_2026a10e325ba1::t_b3e8c83cf54b7f 4190
+server/migrations/ant_20261130_109_memory_revision_id_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/memory/reflection_selection.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-103
+server/internal/memory/applicability.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-141
+server/pkg/db/queries/agent.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 424,440-448,456,467-480,1384-1389,1444-1449,3293-3296,3330-3333,3367-3370,3382-3385,3420-3423
+server/internal/daemon/memory_task_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-86
+server/migrations/ant_20261130_124_memory_preference_pending.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+packages/core/types/memory.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 1-306
+server/pkg/agent/agent_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 26-39
+server/cmd/multica/cmd_agent_memory_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 5,8-9,14-16,19-56,95-457,500-560
+  s_2026a10e325ba1::t_be0c1eebe04949 561
+server/internal/handler/workspace_labs_next_memory_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-806
+server/internal/memory/labs.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-121
+server/pkg/db/generated/workspace_delete.sql.go
+  s_2026a10e325ba1::t_4397d4769a1f16 324-329,443-489
+server/migrations/ant_20261130_107_memory_task_run_task_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_113_memory_use_feedback_task_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+packages/views/agents/components/agent-overview-pane.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 26-27,47,63-66,82-85,96-101,115,121,128,141,185,212-213,271,274,316-319,357-361,376-380,503,507,509,602-614
+server/migrations/ant_20261130_130_memory_delivery_outbox_pending_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/service/builtin_skills/multica-memory-distiller/SKILL.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-37
+apps/docs/content/docs/developers/contributing.zh.mdx
+  s_2026a10e325ba1::t_4397d4769a1f16 119-120
+server/internal/daemon/memory_skill_bundle_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-53
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/tasks.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-129
+server/internal/service/testdata/memory_kernel_workflow_test.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-1003
+packages/core/memory/mutations.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 1-75
+server/internal/handler/memory_topics.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-37
+server/internal/handler/workspace_labs.go
+  s_2026a10e325ba1::t_4397d4769a1f16 5,9-10,17,21-22,24-26,35-36,89-97,132,137-147,160-163,191-196,198,206
+server/migrations/ant_20261130_115_memory_reflection_due_agent_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/pkg/db/generated/memory_next_generation.sql.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-378
+server/pkg/memorykernel/cfuse.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-148
+packages/views/settings/components/memory-experience-settings-section.test.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-105
+server/internal/handler/agent.go
+  s_2026a10e325ba1::t_4397d4769a1f16 253,641-647,1201-1203,3432-3435,3536,3542,3565-3586
+  s_2026a10e325ba1::t_eacb5d1f35fc95 3587-3588
+server/pkg/memorykernel/executable_unix.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-9
+server/internal/daemon/execenv/context_injection_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 10-12,21-23,52-55,238-335
+  s_2026a10e325ba1::t_0bacf119e4fa16 336
+server/internal/handler/workspace_memory.go
+  s_2026a10e325ba1::t_4397d4769a1f16 10-11,16-18,20,49,52,62-74,84-128,480-556,602-1316,1322-1334,1343-1456
+  s_2026a10e325ba1::t_078be075fd34c9 1457
+server/migrations/ant_20261130_114_memory_use_feedback_revision_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/handler/global_admin.go
+  s_2026a10e325ba1::t_4397d4769a1f16 410-421,441,446
+server/internal/memory/labs_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-82
+server/internal/service/memory_recall_skill.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-46
+apps/docs/content/docs/environment-variables.mdx
+  s_2026a10e325ba1::t_4397d4769a1f16 37,58-61,80-81,314,319
+server/migrations/ant_20261130_112_memory_item_active_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/middleware/auth.go
+  s_2026a10e325ba1::t_4397d4769a1f16 15,179,184-190,213-217,447-449
+  s_2026a10e325ba1::t_8d93dd2f172168 450-451
+server/internal/memory/lifecycle_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-77
+packages/core/package.json
+  s_2026a10e325ba1::t_4397d4769a1f16 34-36
+server/internal/handler/memory_process_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-218
+server/migrations/ant_20261101_001_episodic_memory_core.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1-173
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/compact-trajectory.v1.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-14
+packages/views/agents/components/tabs/memory-detail-body.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-35
+packages/core/agents/queries.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 175-182
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_2026a10e325ba1::t_4397d4769a1f16 37,58-61,80-81,314,319
+server/cmd/multica/cmd_agent_memory_feedback_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-164
+server/migrations/ant_20261130_105_memory_job_pending_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_111_memory_evidence_id_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_117_memory_reflection_job_agent_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/selection.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-69
+server/migrations/ant_20261130_113_memory_use_feedback_task_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_120_memory_topic_catalog_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_127_memory_ingest_event_issue_sweep_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1-3
+packages/core/agents/queries.test.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 6,32-42
+server/migrations/ant_20261130_101_memory_ingest_event_id_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/pkg/db/generated/task_token.sql.go
+  s_2026a10e325ba1::t_4397d4769a1f16 73-80,83,93-105,107,117
+server/pkg/memorykernel/kernel.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-730
+packages/views/locales/en/memory.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-341
+packages/core/api/client.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 290-303,370,532-539,1417,1466-1479,3516,3526,6808-6932
+server/internal/handler/memory_agent_retrieval.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-283
+server/migrations/ant_20261130_126_memory_item_listing_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_132_memory_agent_task_job_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+packages/views/agents/components/agent-overview-pane.test.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 4,48-51,155-156,164-165,175-176,219,235-298,305-313,316-324,555,558,575-576,578,582,584-585
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/reconciliation-result.v3.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-45
+server/internal/daemon/memory_kernel.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-265
+server/pkg/db/queries/workspace_delete.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 305-310,433-479
+server/internal/handler/context_injection_memory.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-27
+packages/core/memory/queries.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 1-72
+packages/views/agents/components/tabs/agent-memory-list.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-266
+server/migrations/ant_20261130_114_memory_use_feedback_revision_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/service/task_memory_failure_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-136
+server/migrations/ant_20261130_125_memory_preference_subject.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_107_memory_task_run_task_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/handler/workspace_memory_cleanup_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-117
+server/migrations/ant_20261130_116_memory_reflection_due_time_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_109_memory_revision_id_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/memory/worker_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-147
+packages/core/api/client.test.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 2183-2195
+server/migrations/ant_20261130_121_memory_usage_task_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/memory/preferences.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-233
+server/cmd/multica/cmd_agent_memory.go
+  s_2026a10e325ba1::t_4397d4769a1f16 4,9-12,17-18,25,37-44,49,55-69,89-137,141,143-144,147-152,163-174,178-182,184-186,192-498,555-608,635-652,663,681,688-692,698-759
+  s_2026a10e325ba1::t_bb8d06e710d427 760
+server/migrations/ant_20261130_122_memory_usage_revision_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/handler/memory_preferences.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-221
+docs/antmultica-development.md
+  s_2026a10e325ba1::t_4397d4769a1f16 109-110
+server/internal/handler/memory_recall_skill.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-52
+server/internal/memory/cells.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-209
+server/internal/handler/memory_resolver.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-22
+server/internal/memorysnapshot/snapshot.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-441
+server/migrations/ant_20261101_001_episodic_memory_core.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1-13
+server/internal/service/builtin_skills_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 59,128,1051-1094
+  s_2026a10e325ba1::t_cabf7e3623302c 1095-1096
+apps/docs/content/docs/agent-memory.mdx
+  s_2026a10e325ba1::t_4397d4769a1f16 3,8,10,19-307
+server/migrations/ant_20261130_104_memory_job_source_task_job_ordinal_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/handler/memory_notes.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-180
+server/internal/daemon/client.go
+  s_2026a10e325ba1::t_4397d4769a1f16 221-225
+server/internal/daemon/execenv/runtime_config_kind.go
+  s_2026a10e325ba1::t_4397d4769a1f16 35-37,50-51
+server/cmd/server/router.go
+  s_2026a10e325ba1::t_4397d4769a1f16 47,583-584,1975-1980,1989,2882,3095-3097,3100
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/applicability_review.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-41
+server/internal/handler/memory_gates.go
+  s_2026a10e325ba1::t_4397d4769a1f16 10,12,21-53,60,64-66,76-128,153,288
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/pipeline_common.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-144
+server/pkg/db/queries/task_token.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 7-14,17
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/distill.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-472
+server/internal/handler/memory_detail_history.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-149
+server/migrations/ant_20261130_111_memory_evidence_id_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_112_memory_item_active_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+packages/core/global-admins/index.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 14
+packages/views/agents/components/tabs/memory-process.test.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-285
+server/pkg/agent/agent.go
+  s_2026a10e325ba1::t_4397d4769a1f16 25-29,32
+server/internal/handler/memory_kernel.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-74
+server/migrations/ant_20261130_127_memory_ingest_event_issue_sweep_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/handler/memory_agent_retrieval_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-50
+packages/core/api/memory-activity-schema.test.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 1-26
+server/internal/handler/memory_feedback_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-168
+.env.example
+  s_2026a10e325ba1::t_4397d4769a1f16 7-8,157-158
+server/internal/daemon/runtime_skill_policy_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 31,50,56,206,227,286,335-337
+  s_2026a10e325ba1::t_c0b35c2a96b9eb 338-339
+server/internal/middleware/auth_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 833-855
+packages/views/agents/components/inspector/runtime-picker.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 53,65,115,180,359
+server/migrations/ant_20261130_132_memory_agent_task_job_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/pkg/agent/claude.go
+  s_2026a10e325ba1::t_4397d4769a1f16 43-45,85-89,1188-1199,1238,1242,1251-1255,1262-1264
+server/pkg/agent/claude_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 17-33
+packages/views/locales/index.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 9,37,72,103
+server/internal/service/testdata/memory_distiller_pipeline_test.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-665
+server/internal/handler/global_admin_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 431-445
+server/internal/memory/sparse_feedback_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-98
+server/pkg/memorykernel/executable_windows.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-10
+server/internal/handler/memory_gates_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 4,6-8,14-29,136,147-185
+docs/memory/next-generation/migrations.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-46
+server/internal/handler/context_injection_resolver_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 19
+server/internal/handler/daemon.go
+  s_2026a10e325ba1::t_4397d4769a1f16 14,33,2539-2549,2886-2913,2947-3040,3172-3183,3203,3235,3240,3244-3253,3351-3366,3385-3399,4614-4689,5026-5029,5047-5068
+server/internal/handler/memory_next_generation_store_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-169
+server/internal/memory/lifecycle.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-156
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/filter-result.v5.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-124
+server/migrations/ant_20261130_102_memory_job_id_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+packages/core/global-admins/mutations.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 18-30
+server/migrations/ant_20261130_117_memory_reflection_job_agent_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/daemon/task_executor.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-73
+docs/memory/next-generation/README.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-56
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/retrieval-views.v1.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-21
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/agent-case.v4.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-225
+server/internal/handler/memory_archive.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-71
+server/internal/handler/handler.go
+  s_2026a10e325ba1::t_4397d4769a1f16 46,285
+server/internal/memory/delivery_recovery_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-131
+server/internal/memorysnapshot/preferences.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-60
+packages/views/locales/zh-Hans/settings.json
+  s_2026a10e325ba1::t_4397d4769a1f16 961-964,1736-1750
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/reconcile.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-423
+server/migrations/ant_20261130_120_memory_topic_catalog_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/contextinjection/memory_provider.go
+  s_2026a10e325ba1::t_4397d4769a1f16 15-18,33-43
+server/migrations/ant_20261130_128_memory_delivery_outbox_id_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/contextinjection/resolver.go
+  s_2026a10e325ba1::t_4397d4769a1f16 10-15,62-73,92-102
+  s_2026a10e325ba1::t_ad6c31020f9b73 103
+server/internal/service/builtin_skills/multica-memory-distiller/pipeline.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-61
+packages/core/api/memory-experience.test.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 1-52
+server/pkg/memorykernel/kernel_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-281
+server/migrations/ant_20261130_108_memory_item_id_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 7-8,19,24-27,37-103
+server/internal/contextinjection/config.go
+  s_2026a10e325ba1::t_4397d4769a1f16 18,20,47-49,314-316
+server/internal/daemon/client_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 68-72
+server/pkg/agent/claude_alignment_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 121,133-148
+  s_2026a10e325ba1::t_bae57e39e27d06 149-152
+server/internal/memory/reflection_validation_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-74
+server/internal/handler/memory_task_material.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-770
+packages/views/settings/components/global-admins-tab.test.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 24-25,102-106
+  s_2026a10e325ba1::t_20bde3922d25e6 107-108
+server/internal/daemon/execenv/runtime_skill_policy_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 11-32
+server/internal/handler/memory_distillation_runtime_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-233
+docs/memory/1.0.0-agent-context.md
+  s_2026a10e325ba1::t_4397d4769a1f16 11,36,59
+server/internal/memory/cancelled_job_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-58
+server/internal/service/builtin_skills/multica-memory-distiller/references/episode-pipeline.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-135
+packages/views/agents/components/tabs/agent-memory-list.test.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-591
+server/internal/daemon/memory_recall_prompt_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-84
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/retrieval_views.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-19
+server/internal/service/testdata/memory_tasks_test.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-224
+server/migrations/ant_20261130_123_memory_preference_input_identity.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_123_memory_preference_input_identity.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_125_memory_preference_subject.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+packages/core/memory/index.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 1-15
+server/pkg/memorykernel/cfuse_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-335
+server/pkg/memorykernel/kernel.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-139
+server/internal/service/memory_kernel_workflow_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-20
+server/migrations/ant_20261130_110_memory_revision_number_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+packages/core/memory/activity.test.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 1-32
+packages/views/agents/components/tabs/memory-task-history.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-492
+server/internal/daemon/execenv/codex_user_skills_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 75-95
+server/internal/service/memory_distiller_pipeline_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-66
+server/internal/service/task.go
+  s_2026a10e325ba1::t_4397d4769a1f16 73,111-115,942-963,5044-5045,5086-5088,5191-5205,5209-5212,5565-5566,5593-5596,5819-5833,5836-5839,7949-7955,8219-8225
+server/internal/daemon/execenv/execenv.go
+  s_2026a10e325ba1::t_4397d4769a1f16 136,217
+packages/core/api/schema.test.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 5,24-135,332-625
+server/migrations/ant_20261130_115_memory_reflection_due_agent_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/daemon/health.go
+  s_2026a10e325ba1::t_4397d4769a1f16 129-134,419
+server/internal/memory/kernel_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-42
+server/internal/memory/preference_input.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-85
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/preferences.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-142
+server/pkg/protocol/messages.go
+  s_2026a10e325ba1::t_4397d4769a1f16 6,52-57,111-196
+  s_2026a10e325ba1::t_e3745ee43e317e 197
+server/internal/memory/category.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-40
+server/pkg/db/generated/models.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1915-2081,2088-2124
+  s_2026a10e325ba1::t_1ee2323f9a7a9e 2125
+docs/memory/next-generation/trigger-and-preferences.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-79
+server/cmd/server/main.go
+  s_2026a10e325ba1::t_4397d4769a1f16 815,947-948
+  s_2026a10e325ba1::t_640b1fbaa8ca9e 949
+server/internal/service/memory_recall_skill_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-180
+packages/views/settings/components/labs-tab.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 5-6,64-75,143-157
+server/internal/handler/memory_feedback.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-175
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/compact.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-162
+packages/views/locales/en/settings.json
+  s_2026a10e325ba1::t_4397d4769a1f16 966-969,1703-1717
+server/internal/memory/architecture_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-63
+server/internal/memory/issue_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-278
+server/pkg/memorykernel/testdata/agent-case-v4.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-18
+server/migrations/ant_20261130_130_memory_delivery_outbox_pending_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/daemon/execenv/runtime_config_sections.go
+  s_2026a10e325ba1::t_4397d4769a1f16 4,9,102-148,1033-1039
+server/internal/handler/memory_cells_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-58
+server/internal/service/builtin_skills/multica-memory-recall/references/notes.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-48
+server/internal/service/builtin_skills/multica-memory-reflector/SKILL.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-24
+server/internal/memory/reflection_selection_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-34
+server/internal/service/builtin_skills/multica-memory-kernel/SKILL.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-27
+server/migrations/ant_20261130_128_memory_delivery_outbox_id_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/cmd/multica/cmd_agent_memory_feedback.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-117
+packages/core/global-admins/queries.test.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 1,21-28
+  s_2026a10e325ba1::t_f1580e8f992743 29
+server/migrations/ant_20261130_102_memory_job_id_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/memoryindex/document.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-34
+server/internal/contextinjection/config_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 4,159-169,308-310
+  s_2026a10e325ba1::t_1b9a4fdb791372 311-313
+server/internal/memory/preferences_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-280
+server/migrations/ant_20261130_103_memory_job_dedupe_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/pkg/db/queries/memory_next_generation.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1-74
+server/internal/handler/workspace_delete_manifest_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 122-136
+apps/docs/content/docs/developers/contributing.mdx
+  s_2026a10e325ba1::t_4397d4769a1f16 133-134
+server/internal/memory/reflection_validation.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-77
+server/internal/service/builtin_skills/multica-memory-recall/references/memory-management.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-19
+server/migrations/ant_20261130_106_memory_task_run_job_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+docs/memory/next-generation/topic-catalog.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-63
+server/migrations/ant_20261130_129_memory_delivery_outbox_source_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/memory-task-result.v3.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-65
+server/migrations/ant_20261130_105_memory_job_pending_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/daemon/daemon.go
+  s_2026a10e325ba1::t_4397d4769a1f16 7935-7940,8039-8041,8074,8133,8914,9285-9286,9420,9958-9961,10220,10237-10239
+server/internal/middleware/task_token_workspace_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 43,63,121-153
+  s_2026a10e325ba1::t_a7db966f037e68 154-155
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 4,9,11,19,46-53,140,171-182
+server/internal/handler/global_admin_memory_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-104
+server/internal/memory/topic_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-16
+server/internal/handler/memory_recall_skill_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-98
+server/internal/service/builtin_skills/multica-memory-recall/SKILL.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-67
+server/migrations/ant_20261130_103_memory_job_dedupe_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/boundary-result.v1.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-42
+server/internal/memory/topic_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-164
+server/cmd/multica/cmd_agent_memory_kernel.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-43
+server/internal/memory/issue.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-238
+server/internal/memorysnapshot/snapshot_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-283
+server/internal/migrations/migrations_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-39
+server/migrations/ant_20261101_002_next_generation_memory_delivery.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1-30
+server/internal/contextinjection/provider.go
+  s_2026a10e325ba1::t_4397d4769a1f16 18-31,72-93
+server/internal/daemon/execenv/runtime_config_memory_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-24
+server/internal/handler/memory_files_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-168
+server/migrations/ant_20261130_110_memory_revision_number_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/handler/memory_archive_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-119
+server/pkg/memorykernel/kernel_test.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-535
+server/migrations/ant_20261130_108_memory_item_id_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_2026a10e325ba1::t_4397d4769a1f16 3,8,10,19-307
+server/internal/daemon/execenv/codex_user_skills.go
+  s_2026a10e325ba1::t_4397d4769a1f16 75-79,93-95
+server/internal/memory/feedback.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-117
+server/internal/memory/task_input.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-86
+packages/views/settings/components/memory-experience-settings-section.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-126
+server/internal/handler/agent_memory.go
+  s_2026a10e325ba1::t_4397d4769a1f16 4,8,10,14-16,18,82,85-95,98-106,108,196-197,430,449-455,458-464,469-558,569-622,626,640-671,682-685,696,699-730
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/experience.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-206
+server/internal/memorysnapshot/preferences_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-89
+packages/core/types/workspace.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 153-154,162-164,199
+server/internal/memoryindex/document_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-25
+server/migrations/ant_20261101_002_next_generation_memory_delivery.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1-2
+packages/views/agents/components/tabs/memory-process.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-177
+server/internal/memory/worker.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-1350
+server/internal/daemon/memory_skill_bundle.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-39
+packages/views/agents/components/tabs/memory-detail.test.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-333
+server/internal/handler/memory_phase_one_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 10,19,34,48,61,108-119,136,174-175,178
+server/internal/memory/feedback_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-23
+packages/core/types/index.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 488-509
+server/internal/handler/memory_process.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-272
+packages/views/locales/zh-Hans/memory.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-338
+server/internal/memory/applicability_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-52
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/preflight-result.v1.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-11
+server/internal/service/builtin_skills/multica-memory-kernel/scripts/kernel_state.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-192
+server/migrations/ant_20261130_116_memory_reflection_due_time_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_121_memory_usage_task_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/handler/memory_topics_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-88
+packages/views/settings/components/labs-tab.test.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 53,144,253-346
+server/internal/handler/workspace_memory_category_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-110
+server/internal/handler/memory_next_generation_store.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-141
+server/internal/handler/agent_memory_permission_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 5,9,11,15,82-224,357-358,544-545,551-552,560,567,665,716
+packages/views/agents/components/tabs/memory-provenance.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-90
+server/internal/handler/memory_notes_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-153
+packages/views/settings/components/global-admins-tab.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 51,603
+  s_2026a10e325ba1::t_702046ed3897c3 604
+server/internal/daemon/memory_task_executor_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-163
+server/internal/handler/global_admin_memory.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-47
+server/internal/memory/kernel_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-166
+server/internal/service/builtin_skills/multica-memory-kernel/scripts/kernel_retrieval.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-290
+server/pkg/db/generated/agent.sql.go
+  s_2026a10e325ba1::t_4397d4769a1f16 4521-4529,5579-5582,5651-5654,5799,6730,7941-8040,8297-8300,8312-8315,8449-8452,10098-10103,10243-10248
+server/migrations/ant_20261130_119_memory_topic_name_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_131_memory_agent_task_task_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/service/builtin_skills/multica-memory-reflector/schemas/reflection-task-result.v1.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-50
+server/migrations/ant_20261130_101_memory_ingest_event_id_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/migrations/ant_20261130_126_memory_item_listing_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1-3
+server/pkg/db/queries/workspace.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 56-57,88,98-102,111-127,452,460
+server/internal/daemon/memory_task_executor.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-121
+server/internal/handler/memory_falsification_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-126
+apps/web/next.config.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 49-63
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/preflight.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-16
+packages/views/agents/components/tabs/memory-tab.test.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-675
+server/internal/service/builtin_skills.go
+  s_2026a10e325ba1::t_4397d4769a1f16 20-25,97-102,105-107
+server/pkg/db/generated/workspace.sql.go
+  s_2026a10e325ba1::t_4397d4769a1f16 17-18,22-24,28,463-464,466,470-474,486,796-797,836,846-850,979-1003,1021
+  s_2026a10e325ba1::t_830c840d90ea46 1004-1020,1022
+server/internal/service/builtin_skills/multica-memory-kernel/scripts/workflow.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-457
+server/internal/memory/reflection.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-332
+packages/core/global-admins/queries.ts
+  s_2026a10e325ba1::t_4397d4769a1f16 60-61
+server/pkg/memorykernel/platform_test.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-317
+server/internal/memory/preferences_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-96
+server/migrations/ant_20261130_119_memory_topic_name_idx.down.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/memory/cells_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-69
+packages/views/locales/zh-Hans/agents.json
+  s_2026a10e325ba1::t_4397d4769a1f16 324-327,1040,1058-1110
+server/cmd/migrate/main.go
+  s_2026a10e325ba1::t_4397d4769a1f16 175-224
+server/migrations/ant_20261130_118_memory_topic_id_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/pkg/protocol/memory_route_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-22
+server/internal/memory/issue_sweep_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-163
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/memory-selection.v1.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-9
+server/cmd/migrate/migrate_agent_task_history_index_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 22,64-66
+server/internal/handler/memory_context_sync.go
+  s_2026a10e325ba1::t_4397d4769a1f16 12-17,26,37-44,46-48,55-57
+server/internal/service/builtin_skills/multica-memory-distiller/references/topic-selection.md
+  s_2026a10e325ba1::t_4397d4769a1f16 1-16
+server/internal/handler/memory_task_material_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-95
+server/cmd/migrate/memory_migration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-168
+server/internal/handler/memory_preferences_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-236
+server/internal/service/testdata/memory_preference_pipeline_test.py
+  s_2026a10e325ba1::t_4397d4769a1f16 1-149
+server/internal/handler/memory_detail_history_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-75
+server/internal/daemon/memory_kernel_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-324
+packages/views/agents/components/tabs/activity-tab.render.test.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 4,37,46-49,104,216-234
+server/migrations/ant_20261130_124_memory_preference_pending.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+packages/views/agents/components/tabs/memory-detail.tsx
+  s_2026a10e325ba1::t_4397d4769a1f16 1-307
+server/migrations/ant_20261130_131_memory_agent_task_task_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/applicability-review.v1.json
+  s_2026a10e325ba1::t_4397d4769a1f16 1-27
+server/internal/memory/reflection_task_integration_test.go
+  s_2026a10e325ba1::t_4397d4769a1f16 1-69
+server/migrations/ant_20261130_104_memory_job_source_task_job_ordinal_idx.up.sql
+  s_2026a10e325ba1::t_4397d4769a1f16 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "47b5a608e754e41fe3e6774cba9e50e2420ec85f",
+  "prompts": {},
+  "sessions": {
+    "s_2026a10e325ba1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b52-4c85-7ad2-b2f4-f729d8dbb872",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

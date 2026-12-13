@@ -1,0 +1,24 @@
+apps/docs/content/docs/meta.json
+  h_736e25de75185c 25
+apps/docs/content/docs/meta.zh.json
+  h_736e25de75185c 26
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 643-644
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 614-615
+apps/docs/content/docs/workflow-planning.mdx
+  h_736e25de75185c 1-175
+apps/docs/content/docs/workflow-planning.zh.mdx
+  h_736e25de75185c 1-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "820d4c9419f91f0930a6d953e274f1adc6350fb4",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

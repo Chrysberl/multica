@@ -1,0 +1,29 @@
+server/internal/daemon/prompt.go
+  s_0b838203a40c52::t_4b14e474cdfe49 981
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_0b838203a40c52::t_4b14e474cdfe49 3,30
+server/internal/service/builtin_skills/multica-antinternal/references/dingtalk-attachments.md
+  s_0b838203a40c52::t_4b14e474cdfe49 1-26
+server/internal/handler/dws_group_context.go
+  s_0b838203a40c52::t_4b14e474cdfe49 238
+server/internal/daemon/prompt_test.go
+  s_0b838203a40c52::t_7c333a5a31c676 812,817-821
+server/internal/handler/dws_group_context_test.go
+  s_0b838203a40c52::t_0a4b2ef1caf2b3 550,553-557
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0659cb0cf8a04cb6642c82bc90cbebf1e65d59c3",
+  "prompts": {},
+  "sessions": {
+    "s_0b838203a40c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3b3-b7a2-7f00-b738-bbed87909ece",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

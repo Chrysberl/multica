@@ -1,0 +1,139 @@
+server/pkg/memorykernel/kernel.py
+  s_336ed7f66708ed::t_36a022605c254d 329-335
+  s_990da73d610276::t_e0192c9480738f 170,217-228,231-251,271-302,313-314,316-317,323,342-353,355,364,366
+server/internal/handler/memory_process_test.go
+  s_336ed7f66708ed::t_a6225a7014addd 108,119-121,147,162,170,173,177,180,185,190,194,205,210,213
+  s_c5c7b679d34842::t_d18b3dcba79d36 6,9-12,104-107,109-118,122-146,148-161,163-169,171-172,174-176,178-179,181-184,186-189,191-193,195-204,206-209,211-212,214-218
+packages/core/memory/mutations.ts
+  s_336ed7f66708ed::t_0e41e1f5a76ede 67-68
+  s_336ed7f66708ed::t_6f0bd399f81a70 1,60-66,69-75
+packages/views/agents/components/tabs/memory-process.tsx
+  s_336ed7f66708ed::t_0e41e1f5a76ede 27
+  s_336ed7f66708ed::t_f023fc67ab6b36 6,20,24-26,31-39
+apps/docs/content/docs/agent-memory.mdx
+  s_990da73d610276::t_57fdc0ad6486a4 186
+  s_336ed7f66708ed::t_7a4f961fb3fb69 200
+  s_990da73d610276::t_b387117517dc66 22,173,175-177,187,194,196,198,204-205,259
+packages/core/api/schema.test.ts
+  s_336ed7f66708ed::t_6180bd1e3a2e9c 121-129
+  s_336ed7f66708ed::t_ae60c083be99cb 120,130,424-444
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_336ed7f66708ed::t_7a4f961fb3fb69 200
+  s_990da73d610276::t_57fdc0ad6486a4 186
+  s_990da73d610276::t_1b63caed0c7c82 22,173,175-177,187,194,196,198,204-205,261
+server/internal/handler/memory_distillation_runtime_test.go
+  s_336ed7f66708ed::t_6180bd1e3a2e9c 97-124,128
+  s_990da73d610276::t_fc6e23c402299c 83-96,125-127,129-135
+packages/views/locales/en/agents.json
+  s_990da73d610276::t_da59070a7882ea 1087,1096-1103
+  s_990da73d610276::t_3f16f65a86bcb6 1074,1086
+packages/views/agents/components/tabs/memory-tab.tsx
+  s_990da73d610276::t_da59070a7882ea 4,25-26,36-37,119-123,144-147,273,276-279,282,284,293,349-352,354-356,359,365-371,373-393,395-397,411-412,416,418,420
+  s_990da73d610276::t_68de9845742dde 353,372,398-410
+server/internal/handler/agent_memory.go
+  s_336ed7f66708ed::t_826df6d52d2a1c 18
+  s_336ed7f66708ed::t_36a022605c254d 556
+  s_990da73d610276::t_a465963069d2ed 99-103,473-502,555
+server/internal/daemon/memory_task_executor_test.go
+  s_336ed7f66708ed::t_b5a92449e2946a 49
+  s_990da73d610276::t_ebc66b130269aa 44-48,50-58
+server/pkg/memorykernel/platform_test.py
+  s_336ed7f66708ed::t_36a022605c254d 151
+  s_990da73d610276::t_00e3f49d63e855 24-35,41,118-150,152-214
+server/pkg/protocol/messages.go
+  s_336ed7f66708ed::t_6180bd1e3a2e9c 138-141
+  s_336ed7f66708ed::t_7f556291e2733c 6,57
+packages/views/locales/zh-Hans/agents.json
+  s_990da73d610276::t_da59070a7882ea 1067-1075
+  s_990da73d610276::t_51b957a62330de 1054,1066
+server/internal/handler/memory_kernel_test.go
+  s_336ed7f66708ed::t_36a022605c254d 191-238
+packages/views/agents/components/tabs/memory-tab.test.tsx
+  s_990da73d610276::t_c95255d40aa330 4,221-227,230,233-238,247,249-276
+  s_336ed7f66708ed::t_6180bd1e3a2e9c 172,181-193,195-203,209-217
+  s_990da73d610276::t_39f886ac98028b 146,148,150,157,159,161,166,173-178,180,194,204-208,218-220,277-284,292,294-295,307,309,311,314-315,328,331
+packages/core/api/client.ts
+  s_c5c7b679d34842::t_867099d63caa2b 297,538,6850-6860
+packages/core/api/schemas.ts
+  s_336ed7f66708ed::t_559fa10d3351aa 3036,4060-4064
+packages/core/memory/index.ts
+  s_c5c7b679d34842::t_6ed0bf01e037e7 14
+packages/core/memory/queries.ts
+  s_c5c7b679d34842::t_1df7f353aa12bb 16-17,19
+packages/core/types/agent.ts
+  s_336ed7f66708ed::t_531baa1e27184d 680
+packages/core/types/index.ts
+  s_c5c7b679d34842::t_6f8e0062e39f57 500
+packages/core/types/memory.ts
+  s_336ed7f66708ed::t_aa04d8e83f3ffe 201-205,251,265,279
+packages/views/agents/components/tabs/agent-memory-list.test.tsx
+  s_336ed7f66708ed::t_08bf2e8848f0dd 50-51,162-163
+packages/views/agents/components/tabs/agent-memory-list.tsx
+  s_336ed7f66708ed::t_e8a0beaf550ef2 120
+packages/views/agents/components/tabs/memory-process.test.tsx
+  s_336ed7f66708ed::t_143db9258a95f0 15,41,43,51,60-162
+packages/views/agents/components/tabs/memory-task-history.tsx
+  s_336ed7f66708ed::t_c8c33d17420b58 35,40,112,164,172,323,328
+packages/views/locales/en/memory.json
+  s_c5c7b679d34842::t_973690982fed4f 331-333
+packages/views/locales/zh-Hans/memory.json
+  s_c5c7b679d34842::t_9ab49b6c29e200 328-330
+server/cmd/server/router.go
+  s_c5c7b679d34842::t_af8937e4fea10d 3093
+server/internal/daemon/client.go
+  s_336ed7f66708ed::t_d6496d7321998a 225
+server/internal/daemon/client_test.go
+  s_336ed7f66708ed::t_1db70add7aaebd 72
+server/internal/daemon/memory_kernel.go
+  s_336ed7f66708ed::t_49fa2b9c14c64e 230
+server/internal/handler/agent_memory_permission_test.go
+  s_336ed7f66708ed::t_b63a9641f364a7 183
+server/internal/handler/daemon.go
+  s_990da73d610276::t_a79b982fa6a0bc 3022
+server/internal/handler/memory_gates.go
+  s_336ed7f66708ed::t_5fff3ffa9129e1 49,52,79,153
+server/internal/handler/memory_gates_test.go
+  s_336ed7f66708ed::t_3a2797b663879e 136
+server/internal/handler/memory_kernel.go
+  s_336ed7f66708ed::t_391aa23c3a6b73 48-57
+server/internal/handler/memory_process.go
+  s_336ed7f66708ed::t_271df5ae86cdf8 43-47,165-272
+server/pkg/memorykernel/cfuse.go
+  s_336ed7f66708ed::t_0cb02f83185f2d 1-148
+server/pkg/memorykernel/cfuse_test.go
+  s_336ed7f66708ed::t_c34cee6d552951 1-335
+server/pkg/memorykernel/kernel.go
+  s_336ed7f66708ed::t_e3f348f5484ea0 29-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2a43fc324badbe1c5314d2bc3707d6a77754279e",
+  "prompts": {},
+  "sessions": {
+    "s_336ed7f66708ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22759-950e-7ae3-a395-fc20b4ea0b8a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_990da73d610276": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2303c-9f9f-7ba1-93a5-be8e9ee9584b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_c5c7b679d34842": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21144-85be-7561-811a-23c28fdb4e97",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

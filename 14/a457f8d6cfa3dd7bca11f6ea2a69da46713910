@@ -1,0 +1,52 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 156,331
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 144,403
+server/cmd/migrate/codefuse_secret_test.go
+  h_33a1bf155b9880 1,4-5,10-13,16,20-22,24-26,29-31,33-40
+server/cmd/server/router.go
+  h_33a1bf155b9880 6,1496-1498,1501-1503
+server/cmd/server/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 35
+server/internal/daemon/pool_worker.go
+  h_33a1bf155b9880 83
+server/internal/handler/codefuse_authorization_test.go
+  h_33a1bf155b9880 5,113,120,134-148,152-166,189,191,195-196,202-203,206-207
+server/internal/handler/runtime_pool_worker.go
+  h_33a1bf155b9880 95-96
+server/internal/poolab/codefuse_init.sh
+  h_33a1bf155b9880 1-52
+server/internal/poolab/codefuse_init_test.go
+  h_33a1bf155b9880 1,5,7-8,11-15,18-21,24-46,48-55,57-75,78-81,83-87,89-90
+server/internal/poolab/worker_command.go
+  h_33a1bf155b9880 4,17-23,79-83
+server/internal/poolab/worker_command_test.go
+  h_33a1bf155b9880 91,106,180
+server/internal/service/builtin_skills/multica-platform/references/runtime-pools-source-map.md
+  h_33a1bf155b9880 52
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 193
+server/internal/service/codefuse_authorization.go
+  h_33a1bf155b9880 26
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 5,45,163,226-241,262,428-432,438,675-686
+server/migrations/ant_20261026_006_codefuse_platform_secret.down.sql
+  h_33a1bf155b9880 1-2
+server/migrations/ant_20261026_006_codefuse_platform_secret.up.sql
+  h_33a1bf155b9880 1-4
+server/pkg/db/generated/runtime_pool_run.sql.go
+  h_33a1bf155b9880 111
+server/pkg/db/queries/runtime_pool_run.sql
+  h_33a1bf155b9880 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "14a457f8d6cfa3dd7bca11f6ea2a69da46713910",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+server/cmd/multica/cmd_issue_test.go
+  s_9e3ff5560de7c9::t_768cfc0b58252c 564-565
+server/cmd/multica/cmd_issue_comment_steer_test.go
+  s_9e3ff5560de7c9::t_4ce1277df388dd 167-215
+  s_9e3ff5560de7c9::t_768cfc0b58252c 1-166
+docs/workflow-skill-source-map.md
+  s_9e3ff5560de7c9::t_fe1a4174556b30 15
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_9e3ff5560de7c9::t_fe1a4174556b30 350-379
+apps/docs/content/docs/cli.zh.mdx
+  s_9e3ff5560de7c9::t_fe1a4174556b30 167-181,350
+apps/docs/content/docs/cli.mdx
+  s_9e3ff5560de7c9::t_fe1a4174556b30 171-185,379
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_9e3ff5560de7c9::t_fe1a4174556b30 67-76
+server/cmd/multica/cmd_issue.go
+  s_9e3ff5560de7c9::t_cf1b05d4e8e74d 709-710,2612-2615,2636-2638
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_9e3ff5560de7c9::t_4ee7d28e8a3842 15
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_9e3ff5560de7c9::t_fe1a4174556b30 15-21
+server/cmd/multica/cmd_issue_comment_steer.go
+  s_9e3ff5560de7c9::t_19d32c317bbc72 1-45,52-96,100-105
+  s_9e3ff5560de7c9::t_f0ddc77259ad3e 46-51,97-99
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_9e3ff5560de7c9::t_fe1a4174556b30 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "043a746eccd1cab246be5d74509ab96a4a07c3fe",
+  "prompts": {},
+  "sessions": {
+    "s_9e3ff5560de7c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18603-6201-78b2-a666-972c05596085",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

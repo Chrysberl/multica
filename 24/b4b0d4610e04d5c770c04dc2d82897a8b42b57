@@ -1,0 +1,648 @@
+specs/multica-ad-408/PRODUCT.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-11
+packages/views/settings/components/runtime-authorization.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1,5-6,11-23,25,36,43,46-88
+server/internal/daemon/pool_worker_env_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 80
+server/internal/handler/issue_duplicate_maintenance_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 204-205
+packages/views/editor/plantuml-renderer.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-41
+packages/views/issues/components/inline-comment-run.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 524-528
+server/internal/service/runtime_pool_storage.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 43-46,95-103,105,109,180
+packages/views/editor/utils/mermaid-export.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-23
+server/internal/service/workflow_v2_execute.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 25-26,35-37,169,302-314
+  s_590911a4c4dd90::t_63f994a4635a52 315
+server/internal/service/workflow_reassignment_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-202
+server/internal/daemon/config.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 116
+packages/views/platform/poolab-login.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-22
+packages/core/feedback/antcode.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-41
+packages/views/issues/components/comment-runs.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 342-365
+server/internal/poolab/capacity.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 5,9,57-90
+packages/views/common/align-query-error.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-30
+packages/core/api/pool-storage-details-schema.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 10-13,18-21
+.agents/skills/antcode-pr/SKILL.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 11
+packages/views/autopilots/components/antcode-event-filters.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-46
+server/internal/handler/comment_squad_new_session_pool_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-147
+packages/views/locales/zh-Hans/modals.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 42-43
+packages/views/editor/utils/plantuml-security.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-98
+apps/docs/content/docs/autopilots.zh.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 111,113-145,151,153-156,160,166
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 4,14-15,22-23,66-69
+server/internal/handler/issue_wakeup_join_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 76-83,96,185-203,205-218
+  s_590911a4c4dd90::t_2f24e85b45d861 75
+packages/core/workspace/hooks.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 162
+apps/docs/content/docs/chat.zh.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 28-29
+packages/views/editor/mermaid-viewer.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 48,53,121-122,140,156-157,159-160,181-191,193,195,197,200,202,204,206,209-210,215,217,225,249,264,274,277,287-294,297,318-320
+server/internal/daemon/prompt_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 2391-2461
+server/internal/handler/issue_metadata.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 16,51-53
+server/internal/service/antcode_task_result.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-125
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 144-147,150-156,158,170,181
+server/internal/service/autopilot.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 304-311,346-353,817,830-835,1462-1464,1503,1619-1634,1645,1680,1683-1688,1695,1705,1709,1712-1719,1724,1739,1790,1794-1800,1811-1813
+server/internal/service/workflow_v2_execute_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1100-1112
+packages/views/rich-content/lazy-rich-block.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 129-145
+apps/desktop/src/main/index.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 66-67,152,156-158,164-189,372,396,533,707-722,817-820,822-827
+packages/views/autopilots/components/trigger-condition-controls.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 54,65,75,86,95
+server/internal/daemon/repo_cache_shared_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-38
+server/migrations/ant_20261111_001_antcode_comment_scope.down.sql
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-7
+packages/views/autopilots/components/antcode-pr-actions.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-45
+AGENTS.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 53-55
+apps/desktop/src/main/poolab-login.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-663
+packages/views/rich-content/rich-content.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 82,404,440,443-446
+packages/core/autopilots/antcode-config.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-67
+server/internal/service/squad_new_session.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 76-77,83-96
+  s_590911a4c4dd90::t_34b151ee22bd3d 97
+packages/views/locales/zh-Hans/auth.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 76-83
+packages/views/platform/provider-login.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-13
+server/internal/daemon/types.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 92-93
+server/migrations/ant_20261111_001_antcode_comment_scope.up.sql
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-12
+server/internal/handler/issue.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 317-328,330-331,333-336,346-363,4007,4371-4376,4412-4415,4476-4481,5275-5280,5335-5340
+packages/views/runtime-pools/pool-quota-fields.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 64-102
+conf/docker/tests/plantuml-assets.test.mjs
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-12
+packages/views/rich-content/rich-code-block.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 8,26-32,36-39,51-79
+  s_590911a4c4dd90::t_04ddeedf253941 80
+server/internal/daemon/strict_session_workdir_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 9,13-14,19-20,31-39,65-75,78-79,82-122
+packages/core/api/pool-spec-schema.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 13-15,17-24
+packages/core/api/schema.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 2067-2073
+apps/docs/content/docs/feedback.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 34-38
+packages/views/editor/mermaid-viewer.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 2,433-494
+server/internal/daemon/execenv/runtime_config_sections.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 652
+apps/docs/content/docs/issues.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 38-63,236
+  s_590911a4c4dd90::t_b6a499272ad562 237
+apps/docs/content/docs/auth-setup.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 93-96
+server/internal/handler/autopilot.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 2539,2546-2549
+server/internal/handler/daemon.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 5018,5020-5021
+server/internal/poolab/worker_contract.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-17
+server/pkg/db/queries/agent.sql
+  s_590911a4c4dd90::t_94b35c1d0cc744 716,736,2417,2432,2446,2463,2478,2560,2616,2647,3272,3293,3300
+packages/views/editor/plantuml-assets.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-17
+server/internal/integrations/antcode/automation_facts.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 63-64,73,89,91,108-115
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 83-88,95,97
+packages/core/agents/derive-presence.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 206-214
+packages/views/rich-content/rich-code-block.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 46,50-51,53-60,65,85,273-277,280-281,292-293,299-300
+packages/core/feedback/antcode.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-44
+packages/views/runtime-pools/pool-quota-fields.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 76,89-90,104-108,112
+packages/core/types/agent.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 306
+server/internal/handler/agent_owner_transfer_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 74-137
+packages/ui/components/common/actor-avatar.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 3,20,32,83
+scripts/pool-worker-bootstrap.test.sh
+  s_590911a4c4dd90::t_94b35c1d0cc744 57,181-196
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 30,50,59,67,69,71-72,78,80,86,101,110,117
+server/internal/daemon/git_ca_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 24-29
+server/internal/migrations/pool_worker_contract_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-66
+packages/views/locales/zh-Hans/autopilots.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 888-891,900,906-909,922,928,933-934,936-938
+server/internal/daemon/coauthor_enabled_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 148-151
+server/internal/daemon/daemon_script_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 17-18,100,148,169,188,214,227-259
+  s_590911a4c4dd90::t_0114755a4a493f 260-261
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 8,31,44-45,52-53,89,95,111,121-123,131-137,159-160,179,203,216,220-263,270,312,314
+packages/views/common/provider-login-button.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-59
+packages/core/runtimes/poolab.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1,15-16,19-99
+  s_590911a4c4dd90::t_d5f6175991b519 100
+packages/views/modals/feedback.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 23-24,30-31,96-97,202,206,218-221,270,275-285,290-294,296-301,305-308,311-321,413-416
+packages/views/runtime-pools/pool-execution-config.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 69-70,87-88,93-97
+apps/docs/content/docs/workspaces.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 144
+docs/release-policy.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 205-212
+packages/core/api/codefuse-authorization.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1,21-39
+server/internal/daemon/repocache/legacy_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-110
+packages/views/editor/diagram-export-dialog.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-126
+packages/views/common/provider-login-button.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-44
+server/internal/daemon/repo_checkout_history_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 4,56
+server/internal/service/autopilot_antcode_pr.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-528
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 5-6
+server/internal/service/workflow_v2_api.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 189
+apps/docs/content/docs/auth-setup.zh.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 93-96
+server/internal/service/task.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 59,366-375,379,384-385,387,1429,1447-1449,1608,1628-1630,4246-4276,5028-5032,8319,8323-8325
+packages/core/workspace/alignment.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 7,30-47
+  s_590911a4c4dd90::t_1a013d2a94828c 48
+NOTICE
+  s_590911a4c4dd90::t_94b35c1d0cc744 15-38
+docs/release-sop.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 5-6
+packages/core/auth/provider-auth.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-24
+packages/views/issues/components/inline-comment-run.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 3-4,95-102
+server/internal/handler/autopilot_antcode_replies.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-76
+packages/views/editor/styles/zoom-canvas.css
+  s_590911a4c4dd90::t_94b35c1d0cc744 10-46
+packages/views/locales/zh-Hans/issues.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 2-8
+packages/views/editor/extensions/code-block-view.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 36-40,63-83,278,311-319
+.agents/memory/feedback-progress-independent-validation.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-12
+server/internal/daemon/prompt.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 330-339,631-635,702,753-762,810-812
+packages/views/editor/plantuml-renderer.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-11
+server/internal/service/workflow_v2_leader.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 285-306,308-319
+packages/views/locales/en/autopilots.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 892-895,904,910-913,926,932,937-938,940-942
+conf/docker/Dockerfile
+  s_590911a4c4dd90::t_94b35c1d0cc744 111,119,122
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 144-147,150-156,158,170,181
+.agents/memory/project-desktop-cookie-auth.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-34
+server/internal/poolab/worker_command_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 30,47,96,101-105,127,140,191,196,228,235-295
+  s_590911a4c4dd90::t_115226d7d47c46 296
+packages/views/issues/components/comment-runs.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 4,608-623
+  s_590911a4c4dd90::t_8061f611584a57 624-625
+server/internal/integrations/antcode/comments.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-64
+server/internal/handler/issue_trigger.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 312,333
+packages/views/editor/extensions/code-block-view.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 16,20-21,53,55,60,92,133-139,166,240
+server/internal/handler/runtime_pool_spec_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 363-429
+apps/docs/content/docs/runtime-pools.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 33-36,39-41,52-53,74-75,96-100,168-171,181-183,195-196,211,262-263,349,417-427,596-597,601-604,688
+server/internal/service/issue_trigger.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 52,60-62,137,139,152-156,163-165,207,210-219,229-231
+server/internal/service/runtime_pool_storage_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 12,17,404-409,416,458-511
+  s_590911a4c4dd90::t_a14a571ad8ab6c 512
+packages/views/agents/components/agent-storage-details.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 8,14,29,56-72,160,167,172,474-487,489
+  s_590911a4c4dd90::t_ddb0342ad7772e 488
+apps/docs/content/docs/chat.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 28-29
+server/pkg/db/generated/autopilot_antcode.sql.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 14-522,527-529,677-850
+server/internal/handler/webhook_delivery_worker.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 312-320
+server/internal/service/runtime_capabilities.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 124,128-131
+server/pkg/db/generated/runtime_pool_storage.sql.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 352
+server/pkg/db/generated/agent.sql.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 5756,5772,5809,5847,5885,8108,8126,8147,8843,8962,9239,10455,10643
+apps/docs/content/docs/antcode-integration.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 80
+packages/views/chat/components/chat-thread-list.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 4,20,55,117-153
+  s_590911a4c4dd90::t_5cf380e04023e5 154
+apps/desktop/src/preload/index.d.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 50-52
+.aci/harness/pipeline.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-67
+packages/core/workspace/hooks.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 89
+packages/views/locales/en/modals.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 42-43
+packages/views/runtime-pools/pool-settings.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 295,303,328,337,362,370
+packages/views/chat/components/chat-thread-list.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 44,48-55,60,152-161,232-233,241,243-252
+packages/views/locales/en/auth.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 76-83
+packages/core/api/schemas.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 2641,3597
+server/pkg/db/queries/workflow_run.sql
+  s_590911a4c4dd90::t_94b35c1d0cc744 131-134
+packages/core/auth/codefuse.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 9-12,39-55
+  s_590911a4c4dd90::t_8f155b7532527c 56
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 29,623,659,664,693,695,827
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 80
+packages/views/agents/components/agent-storage-details.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 9-10,22-23,38,136,142-158,177,193,198,206-224
+packages/views/editor/plantuml-runtime.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-69
+server/internal/integrations/antcode/pr_actions_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-56
+server/internal/handler/antcode_summary_replay_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 7,13,16-17,19,59-77,86-92,137,140-142
+packages/views/locales/en/editor.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 204-229
+server/internal/handler/issue_wakeup_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 204-210,225-226,231
+packages/views/inbox/components/inbox-filter-menu.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 40,302
+apps/docs/content/docs/squads.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 560-561,982,988
+server/internal/handler/runtime_pool_execution_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 62-68,96,100-108,123-129,212-223,257,287,299-303,306-316,325-330,347-377,380-381,383-384
+packages/views/rich-content/lazy-rich-block.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 15,67,71,73-74,160,163-165
+specs/multica-ad-408/TECH.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-23
+packages/views/runtimes/components/poolab-login-button.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-99
+.aci/harness/prod-release.yml
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-155
+apps/desktop/src/main/provider-session-gate.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-234
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 135
+packages/views/editor/utils/mermaid-export.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 185-187
+apps/web/next.config.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 50-59
+server/internal/daemon/daemon.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 439,731,775-783,792,3314,3362-3363,3365-3367,3369-3387,3417-3419,3933,3946,7913,7960
+server/internal/daemon/repocache/process_lock_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-126
+server/internal/service/workflow_v2_source_rebind_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 6,11,15-126,182,222-234,243-244,262
+packages/views/issues/components/issue-detail.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 98,2308-2309,2345,2491,2614,2621,4226-4227
+docs/workflow-skill-source-map.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 45
+server/pkg/db/generated/workflow_run.sql.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1561-1564
+server/internal/integrations/antcode/comments_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-47
+packages/core/package.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 28
+server/internal/handler/autopilot_antcode_webhook_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 5,7,12,14-15,17,56-59,64-65,73-74,77,127,169-171,220,235-318
+packages/core/autopilots/index.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 40-41
+packages/views/editor/diagram-export-dialog.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-66
+pnpm-workspace.yaml
+  s_590911a4c4dd90::t_94b35c1d0cc744 37
+server/internal/service/runtime_pool_binding.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 169-173
+packages/core/autopilots/antcode-config.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-79
+server/internal/service/autopilot_antcode_scope.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 17,25-27
+packages/core/workspace/alignment.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 8,149,153
+packages/core/types/autopilot.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 310
+server/internal/daemon/health_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 414,451,678,878-881,908-910
+  s_590911a4c4dd90::t_02114f031e0ad0 911
+server/internal/handler/workflow_reassignment_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-373
+server/internal/handler/autopilot_antcode.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 51-53
+scripts/pool-worker-bootstrap.sh
+  s_590911a4c4dd90::t_94b35c1d0cc744 46-52,65,121,146
+server/internal/daemon/gc.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 136-140
+packages/views/package.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 83
+server/internal/daemon/repocache/process_lock_windows.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-18
+server/internal/handler/daemon_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 3725-3728,3790-3795,3797-3816,3818-3828
+  s_590911a4c4dd90::t_5c5c7990235c78 3724
+apps/docs/content/docs/autopilots.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 72,74-106,113-117,121,123,127
+docs/desktop-cookie-auth-validation.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-383
+server/internal/daemon/repocache/ensure_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-87
+server/migrations/ant_20261118_001_pool_worker_contract.up.sql
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-160
+packages/views/agents/components/agent-storage-usage.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 25-27,30
+packages/views/editor/content-editor.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 4,9,70-73,167,204-211
+  s_590911a4c4dd90::t_77e0b88fd320a3 212-213
+packages/views/locales/zh-Hans/editor.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 200-225
+server/internal/integrations/antcode/automation_event.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 14-24,52-60,98-100,138-141,166-192
+  s_590911a4c4dd90::t_f530c6206d7ace 193
+packages/core/agents/derive-presence.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 83
+packages/views/settings/components/runtime-authorization.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 9,24-25,42,52-54
+server/internal/daemon/execenv/execenv_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 5976-5978
+server/internal/handler/autopilot_antcode_hooks.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 248-249
+apps/docs/content/docs/issues.zh.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 39-64,191
+  s_590911a4c4dd90::t_9844ae0b224891 192
+packages/views/editor/content-editor.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1041-1042
+server/internal/service/workflow_v2_task_failure.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 146-158
+server/internal/daemon/repocache/cache.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 182,192-212,341-346,398-404,408-411,427-428,432-440,453,530-531,534,549-565,879,887
+apps/docs/content/docs/feedback.zh.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 34-38
+server/cmd/server/autopilot_quota_reconciler.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 25-27
+server/internal/qoderruntime/claim.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 21-23,29
+docs/ui-design-contract.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 48-49,71
+.aci/harness/stable-deploy.yml
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-60
+server/internal/poolab/worker_contract_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-38
+server/internal/service/autopilot_antcode_filters.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 6,24,35-37,49-51,65,72,85,97-161,168,171-172,179,199,222-345
+.aci/harness/pre-release.yml
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-199
+packages/views/locales/zh-Hans/runtimes.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 622-626,898-908
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 60-61,126,139-155
+packages/views/issues/components/comment-card-copy-link.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 91,106,114-130
+  s_590911a4c4dd90::t_e56d62455eb3e9 131
+server/internal/daemon/daemon_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 5114,5161,5188,5192,5270-5273
+server/internal/handler/autopilot_antcode_webhook.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 4,6,102,119-131,134-135,139-145
+server/internal/handler/pr_auto_complete.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 181-185
+packages/core/api/codefuse-authorization.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 26-33,45,49-54
+server/internal/handler/runtime_pool_spec.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 97-128
+packages/core/api/pool-storage-details-schema.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 53-60
+server/internal/daemon/repocache/legacy.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-95
+packages/views/issues/components/comment-card.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 139-140,1153-1154,1715-1727
+packages/core/api/pool-spec-schema.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 36-45
+packages/views/locales/zh-Hans/settings.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 2062,2205,2212
+server/internal/daemon/gc_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 2156-2159
+packages/core/autopilots/antcode-schema.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 26
+packages/views/common/actor-avatar.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 24,125
+server/internal/daemon/repocache/process_lock_unix.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-18
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 59,241,442-448,493,567,963
+packages/views/editor/plantuml-block.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-125
+.aci/pipeline.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 11-12
+packages/views/common/align-query-error.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 5-6,8,10,12-13
+server/internal/daemon/repo_initialization_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-310
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 242-252
+packages/views/locales/en/issues.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 2-8
+server/internal/handler/runtime_pool_claim_behavior_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-46
+e2e/diagram-viewer-legacy.spec.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-36
+packages/views/autopilots/components/antcode-event-filters.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 3,5-6,10,15-16,18,20-21,24-28,31-36,38-50,52-58,60-62,65,67-71,73-74,76-143
+server/internal/integrations/antcode/comment_marker.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-75
+server/pkg/db/queries/runtime_pool_storage.sql
+  s_590911a4c4dd90::t_94b35c1d0cc744 12
+packages/views/common/actor-avatar-profile-link.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 128-143
+.aci/harness/dev-deploy.yml
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-62
+server/internal/handler/autopilot_antcode_pr_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-611
+server/internal/service/runtime_pool_delivery_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 4,6,10,17-36
+  s_590911a4c4dd90::t_4ca681f7821bff 37
+packages/views/runtimes/components/connect-remote-dialog.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 5,8-9,16-44,55,57,75-78,81-83,87-88,125-134,145,150,153,155-156,161,164-167,184-194,199,207,212-452,584-585,592-597
+  s_590911a4c4dd90::t_eac31c8c94ec31 598
+server/internal/handler/autopilot_antcode_replies_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-179
+packages/views/editor/mermaid-diagram.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 597,600,647
+server/internal/poolab/worker_command.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 47-48,75,79-82
+server/migrations/ant_20261118_001_pool_worker_contract.down.sql
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-2
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 10,63,72-75,89-95,130-136,155,161
+packages/views/rich-content/rich-content-parity.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 89-95,287-301
+  s_590911a4c4dd90::t_6e0ece553cbb2e 302-303
+packages/core/realtime/use-realtime-sync.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 538-561,572
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 38-39,48-51,54-55,67-68,92-96,137-139,176-178,186-190,195-196,211,235,312,362-371,504-505,509-511,584
+server/internal/handler/autopilot_antcode_filters.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 7-8,11-12,60-73,81-116,118-120,129,132-147,149-150,160-188
+apps/docs/content/docs/squads.zh.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 550-551,936,942
+apps/desktop/scripts/provider-session-smoke.mjs
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-268
+packages/views/editor/dynamic-block.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 48,61,67,74
+specs/mcashier-523/TECH.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-35
+server/internal/handler/agent.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 418-420,998-999,2502
+packages/views/runtime-pools/pool-spec-fields.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 38
+apps/desktop/src/preload/index.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 152-155
+packages/core/auth/codefuse.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 3,17-18
+packages/views/editor/plantuml-block.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-54
+server/cmd/multica/cmd_worker.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 29,52
+server/internal/daemon/daemon_script.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 16,43,71-85
+  s_590911a4c4dd90::t_29e68d22e96bca 86
+server/internal/daemon/repocache/process_lock.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-76
+server/internal/handler/antcode_webhook_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 24,911-918
+server/internal/poolab/capacity_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 20,46-86
+  s_590911a4c4dd90::t_ed31d24821f096 87-88
+server/internal/qoderruntime/prompt_antcode_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-93
+server/internal/service/antcode_task_result_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-153
+server/internal/migrations/pool_latest_worker_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 39
+server/internal/service/autopilot_antcode_comment_filters_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-149
+packages/views/runtimes/components/poolab-login-button.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-70
+packages/views/locales/en/runtimes.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 643-647,920-930
+packages/core/auth/provider-auth.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-30
+packages/core/realtime/use-realtime-sync.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 8,154-160,179,674,679,971,1730-1731,1737-1739,1746
+packages/views/editor/utils/plantuml-security.test.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-76
+server/internal/daemon/pool_worker.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 19,27-29,55-57,74,101-107,157-164,171-174,205,216-217
+server/internal/handler/runtime_pool_worker.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 4,6,9,12-13,20,36-38,40-48,70-75,113-146
+  s_590911a4c4dd90::t_87ac2c4536253a 147-148
+packages/views/editor/plantuml-runtime.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-135
+scripts/harness-release-pipelines.test.py
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-149
+.aci/harness/release-build.yml
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-131
+apps/desktop/src/main/provider-session-gate.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-75
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 13,78-107,510,517-525
+packages/views/agents/components/agent-storage-usage.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 19,23-25,42
+packages/core/runtimes/poolab.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 152-159,173-175,191-208,213-218,220,223-224
+packages/views/runtimes/components/connect-remote-dialog.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 12,14-16,41,45,70-71,74-82,90-152,154-156,158-159,161,231,233,244-248,254-258,265-267,281,284,367,370,407-414,419,426
+apps/docs/content/docs/workspaces.zh.mdx
+  s_590911a4c4dd90::t_94b35c1d0cc744 145
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 1,108-110
+packages/views/runtimes/components/poolab-runtime-step.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 4,9,11,13,19-25,43,45,53,61-64,73-75,78,83,85-86,90-93,95-99,107-192,298-405
+  s_590911a4c4dd90::t_280b69c308b435 406
+packages/core/feedback/index.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 2
+apps/desktop/src/main/poolab-login.ts
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-304
+packages/views/locales/en/settings.json
+  s_590911a4c4dd90::t_94b35c1d0cc744 2077,2220,2227
+apps/desktop/scripts/poolab-login-smoke.mjs
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-281
+docs/workflow-design-philosophy.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 277-279
+server/internal/qoderruntime/prompt.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 11-12,54-56,63,73-77,79,82,123-128
+.agents/memory/feedback-verify-service-acronyms.md
+  s_590911a4c4dd90::t_94b35c1d0cc744 1-10
+server/internal/handler/runtime_pool_agent_test.go
+  s_590911a4c4dd90::t_94b35c1d0cc744 29,231,235,242-314,317-327,403,410-412
+server/pkg/db/queries/autopilot_antcode.sql
+  s_590911a4c4dd90::t_94b35c1d0cc744 15-17,21-165
+packages/views/modals/feedback.test.tsx
+  s_590911a4c4dd90::t_94b35c1d0cc744 5,13-14,53-54,98-104,111,114-120,167-174,203-226,366-367,383-388,391-428,431-440
+pnpm-lock.yaml
+  s_590911a4c4dd90::t_ae8c8ad56a43df 12-14,1128-1130,3436-3438,14486-14487
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "24b4b0d4610e04d5c770c04dc2d82897a8b42b57",
+  "prompts": {},
+  "sessions": {
+    "s_590911a4c4dd90": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cb31-f754-70f2-bc71-0380ce12d1b5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+packages/views/onboarding/templates/install-runtime-issue.ts
+  s_467b4d91e70703::t_fb20b6527e5b23 67,69,71-73,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a0c5a2fcac3eb145be14e90132e6b4de9d3c5c4d",
+  "prompts": {},
+  "sessions": {
+    "s_467b4d91e70703": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f301-ed7d-7ea3-9f6d-f863b6b3c2cf",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 487-488
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 477,479,492-493
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 1271,1273-1276
+packages/views/autopilots/components/issue-event-add-trigger.test.tsx
+  h_d9dee50117b31f 82-83
+packages/views/autopilots/components/issue-event-trigger-section.test.tsx
+  h_d9dee50117b31f 3,6,54,74,77,79-80,82-83,87,92,95,99-100,102-103,106,117,119-120,129,148,156,174,178,182,190,192-196,200-336
+packages/views/autopilots/components/issue-event-trigger-section.tsx
+  h_d9dee50117b31f 15-23,43-49,64,84,90,96,103,133,141,147,150,166,179,181,187-190,195,208,214,280,282-302,309-328,338,341-487,491-494,496-515,517-521,523-539,552-563,565-580,582-588,590-673,679-684,688-701,703,709,711,746-752,766,821,845,850-851
+packages/views/autopilots/components/trigger-condition-controls.tsx
+  h_d9dee50117b31f 72-98,171,180,203
+packages/views/locales/en/autopilots.json
+  h_d9dee50117b31f 286,460-461,752-756,778,835,844-845
+packages/views/locales/zh-Hans/autopilots.json
+  h_d9dee50117b31f 147,178,286,458-459,748-752,754,774,831,840-841
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "91d350bb0e75823dc73888109b011d2a756ffa0d",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

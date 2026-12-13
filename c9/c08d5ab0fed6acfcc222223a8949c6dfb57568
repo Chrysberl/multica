@@ -1,0 +1,41 @@
+server/internal/handler/agent_owner.go
+  s_b8c44a3d7019af::t_2d4c6320d8a95c 1-52
+server/cmd/multica/cmd_agent_owner.go
+  s_b8c44a3d7019af::t_2d4c6320d8a95c 1-41
+apps/docs/content/docs/agents-create.mdx
+  s_b8c44a3d7019af::t_d9d6aa94740e81 12-27
+apps/docs/content/docs/agents-create.zh.mdx
+  s_b8c44a3d7019af::t_afb1ffd9cc1be0 12-27
+apps/docs/content/docs/cli.mdx
+  s_b8c44a3d7019af::t_d3f741fa9b003d 369-370
+apps/docs/content/docs/cli.zh.mdx
+  s_b8c44a3d7019af::t_960f655113136f 359-360
+server/cmd/multica/cmd_agent.go
+  s_b8c44a3d7019af::t_be2aa914038ff9 160-161,652-664,730,734-736
+server/cmd/server/router.go
+  s_b8c44a3d7019af::t_ac54de2f360204 1729,2364
+server/internal/handler/agent.go
+  s_b8c44a3d7019af::t_0cab632691ff04 18,1289,1305,1312-1314,1376-1379,1389,1394-1413,1450-1451,1472-1489,1630,1647,1661-1662,1665
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_b8c44a3d7019af::t_e2668130b9b77c 24
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  s_b8c44a3d7019af::t_92e9a5164f7253 1-9
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_b8c44a3d7019af::t_78991cc1470c5c 84-103,111-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "c9c08d5ab0fed6acfcc222223a8949c6dfb57568",
+  "prompts": {},
+  "sessions": {
+    "s_b8c44a3d7019af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a08974-8223-7673-a312-1edb6f222a28",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+docs/upstream-sync/records/AD-472/human-decisions.json
+  s_c5697ccf70d79a::t_57b4099d01725f 1-13
+docs/upstream-sync/records/AD-472/root-description-decisions.md
+  s_c5697ccf70d79a::t_57b4099d01725f 1-34
+docs/upstream-sync/records/AD-472/report-01-upstream-changes.md
+  s_c5697ccf70d79a::t_57b4099d01725f 17-222
+  s_c5697ccf70d79a::t_f7076ae10bc970 1-16,223-230
+docs/upstream-sync/records/AD-472/code-ledger.json
+  s_6fe5931d2b149a::t_bb920c3e6f83f6 1-25
+docs/upstream-sync/records/AD-472/database-ledger.json
+  s_6fe5931d2b149a::t_119d57bc77f097 1-33
+docs/upstream-sync/records/AD-472/decision-ledger.json
+  s_6fe5931d2b149a::t_bb71b840a7c059 1-9
+docs/upstream-sync/records/AD-472/manifest.json
+  s_6fe5931d2b149a::t_949d17c76abc6b 1-22
+docs/upstream-sync/records/AD-472/stage-result.json
+  s_6fe5931d2b149a::t_a0e9744eb5e6d0 1-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "713cd1eec371a6c457566cc9f550df49b0b64d03",
+  "prompts": {},
+  "sessions": {
+    "s_6fe5931d2b149a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a187f0-0ff9-74b1-8344-028af3ef1a75",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_c5697ccf70d79a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18577-8260-74b0-a7b9-07f2bdf1c904",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

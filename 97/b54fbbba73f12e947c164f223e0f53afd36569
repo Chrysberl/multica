@@ -1,0 +1,22 @@
+packages/views/onboarding/components/workspace-scene.css
+  s_467b4d91e70703::t_b1103c8f1c60a5 33,39-45
+  s_467b4d91e70703::t_9aad7a7a33bc05 34-38,46-47
+docs/ui-design-contract.md
+  s_467b4d91e70703::t_9aad7a7a33bc05 314
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "97b54fbbba73f12e947c164f223e0f53afd36569",
+  "prompts": {},
+  "sessions": {
+    "s_467b4d91e70703": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f301-ed7d-7ea3-9f6d-f863b6b3c2cf",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

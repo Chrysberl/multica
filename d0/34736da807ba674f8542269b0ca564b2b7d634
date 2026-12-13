@@ -1,0 +1,89 @@
+server/internal/antdingtalk/install.go
+  s_fd07d99b2a3ea0::t_7e1347eaaf5a0c 28-29,133-134
+  s_fd07d99b2a3ea0::t_b1c6a77e146af0 135
+packages/views/locales/zh-Hans/settings.json
+  s_fd07d99b2a3ea0::t_7e1347eaaf5a0c 1378-1380
+  s_fd07d99b2a3ea0::t_b138063f388c41 1381
+packages/views/ant-dingtalk/agent-tab.tsx
+  s_fd07d99b2a3ea0::t_7e1347eaaf5a0c 52
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_fd07d99b2a3ea0::t_dfc9bc9f614442 44,46,77,319-320,357
+packages/views/ant-dingtalk/installation-panel.test.tsx
+  s_fd07d99b2a3ea0::t_dfc9bc9f614442 38-39,215-216,1019,1031
+  s_fd07d99b2a3ea0::t_f6587d2a6a8190 279
+  s_fd07d99b2a3ea0::t_e89571b347ce5b 225,242,258,281-283
+  s_fd07d99b2a3ea0::t_8fd2cc1bb987b3 1029-1030
+packages/views/ant-dingtalk/agent-tab.test.tsx
+  s_fd07d99b2a3ea0::t_dfc9bc9f614442 135-141
+packages/views/settings/components/dingtalk-tab.test.tsx
+  s_fd07d99b2a3ea0::t_f6587d2a6a8190 368
+  s_fd07d99b2a3ea0::t_dfc9bc9f614442 62-63,270-271,282,293
+  s_fd07d99b2a3ea0::t_e89571b347ce5b 314,331,347,370-372
+  s_fd07d99b2a3ea0::t_988a8acb9c05d2 291-292
+packages/views/locales/en/ant-dingtalk.json
+  s_fd07d99b2a3ea0::t_7e1347eaaf5a0c 258-261,284
+packages/views/ant-dingtalk/installation-panel.tsx
+  s_fd07d99b2a3ea0::t_7e1347eaaf5a0c 1241,1289,1293,1302,1319-1322,1382-1383,1396,1399
+  s_fd07d99b2a3ea0::t_e25bbf568690ff 1397-1398
+server/internal/handler/ant_dingtalk_lifecycle_cleanup_test.go
+  s_fd07d99b2a3ea0::t_dfc9bc9f614442 393,449,454-458,476-477
+  s_fd07d99b2a3ea0::t_1af077eaa35ac4 19
+  s_fd07d99b2a3ea0::t_9c20fc9cbea0c1 478
+apps/mobile/app/(app)/[workspace]/chat-sessions.tsx
+  s_fd07d99b2a3ea0::t_f6587d2a6a8190 13,29,82
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_fd07d99b2a3ea0::t_1af077eaa35ac4 297
+  s_fd07d99b2a3ea0::t_dfc9bc9f614442 38,44,68,97
+packages/views/settings/components/dingtalk-tab.tsx
+  s_fd07d99b2a3ea0::t_7e1347eaaf5a0c 1703,1751,1755,1764,1781-1784,1851-1852,1865,1868
+  s_fd07d99b2a3ea0::t_3609f64c3a82be 1866-1867
+packages/views/locales/en/settings.json
+  s_fd07d99b2a3ea0::t_7e1347eaaf5a0c 1341-1343
+  s_fd07d99b2a3ea0::t_06cb87c1d6d7f8 1344
+server/internal/handler/chat_dingtalk_owner_test.go
+  s_fd07d99b2a3ea0::t_7e1347eaaf5a0c 87,89,92-96,108
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  s_fd07d99b2a3ea0::t_7e1347eaaf5a0c 258-261,284
+apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
+  s_fd07d99b2a3ea0::t_1f80a370ca2901 53,119,137,149,151-152,154-155,189-193,238,250,253,257,295,357,424,436,445,450,459,466,477,484,523,539,543,556-565
+apps/mobile/data/queries/chat.ts
+  s_fd07d99b2a3ea0::t_0cf0c4838514f3 13-16,51,55-56,59,63-64,67,71-72
+packages/views/chat/components/chat-window-messages.tsx
+  s_fd07d99b2a3ea0::t_732b3067493056 43,80
+packages/views/chat/components/chat-window.tsx
+  s_fd07d99b2a3ea0::t_46cf636a4fdd00 127,137-139,153,155,191-193,327,332,621,933,948,956,961,999,1370
+packages/views/chat/components/use-chat-controller.test.tsx
+  s_fd07d99b2a3ea0::t_800b400079d355 346,373
+packages/views/chat/components/use-chat-controller.ts
+  s_fd07d99b2a3ea0::t_f0c36c945a1637 230,245-247,262,270,309
+packages/views/locales/en/chat.json
+  s_fd07d99b2a3ea0::t_2cbcc86f49f730 12,267
+packages/views/locales/zh-Hans/chat.json
+  s_fd07d99b2a3ea0::t_dd5bfde386c414 12,263
+server/internal/handler/chat.go
+  s_fd07d99b2a3ea0::t_de2dc69943599b 287-288
+server/internal/handler/dingtalk.go
+  s_fd07d99b2a3ea0::t_1e0e7add4091f9 592,629-639,655-656
+server/internal/handler/dingtalk_test.go
+  s_fd07d99b2a3ea0::t_c451cc41fe1758 562,585-587
+server/pkg/db/generated/chat.sql.go
+  s_fd07d99b2a3ea0::t_d1e650affc6aac 1742,1751-1757,2334,2343-2349
+server/pkg/db/queries/chat.sql
+  s_fd07d99b2a3ea0::t_719423443f28b0 55,64-70,92,101-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d034736da807ba674f8542269b0ca564b2b7d634",
+  "prompts": {},
+  "sessions": {
+    "s_fd07d99b2a3ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e835-9961-71b3-bcd0-e1a0a35adb83",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}
