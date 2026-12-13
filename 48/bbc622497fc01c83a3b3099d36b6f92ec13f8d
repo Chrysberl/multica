@@ -25,6 +25,7 @@ server/pkg/db/generated/dingtalk_issue_notification.sql.go
   h_dd9f7e963c6b73 1-13,30,68,251,252-253,277-278,352-378,380-383,390-391,395-396,533-538
 server/pkg/db/generated/workspace.sql.go
   h_dd9f7e963c6b73 115
+  s_776e9336df1b6e::t_07f7e5c927d233 440-466
 packages/views/settings/components/dingtalk-tab.tsx
   h_dd9f7e963c6b73 963,1152,1159
   s_4fd687774a0ae0::t_6ff29c72e32b15 919,921-922
@@ -103,6 +104,7 @@ server/cmd/server/autopilot_failure_monitor_test.go
   h_d9dee50117b31f 120,189,216,257,294
 server/cmd/server/main.go
   h_d9dee50117b31f 857
+  s_aafbf3b32f2694::t_afae166b83e174 967
 server/internal/service/autopilot.go
   h_d9dee50117b31f 72-75,87-90,215,402,405,414,417,860-861,863,1069,1084-1088,1089-1097,1795,1807
   s_c5697ccf70d79a::t_d049e73568950f 1462
@@ -127,6 +129,7 @@ packages/core/api/client.test.ts
 packages/core/api/client.ts
   h_d9dee50117b31f 3
   s_c705677de3556b::t_5e8724ce03692c 5403
+  s_d7e185a2be6a50::t_987d27fcf4a257 2015,2017
 server/internal/daemon/types.go
   h_d9dee50117b31f 172
 server/internal/handler/autopilot.go
@@ -177,6 +180,7 @@ packages/views/issues/components/issue-detail.tsx
   s_5261ecf0aaee65::t_6d77c28df5d1b4 277,281-282,301-302,373,382,384-386,388,625,627,638,653-654,779,783,819,878,885-890,946,954,1140,1149-1157,1159-1160,1283,1422,1572-1574,1614,1637,1668,1714,1769-1773,1780,1799-1823,1860,1932-1933,1936-1940,1945,1994,2043,2046,2050-2052,2120,2152-2158,2160,2223,2227,2268-2272,2324,2418,2438-2439,2449-2452,2524,2529,2552,2563,2691-2693,2910,2925,2931,2936,3077-3079,3085,3184,3333-3342,3440-3442,3464-3466,3481-3483,3503,3506-3532,3535,3538-3542,3544,3546,3549-3553,3555,3558-3576,3578,3584-3587,3589-3604,3606,3612-3615,3617-3620,3624,3626-3656,3658-3688,3702,3718,3721-3732,3735-3745,3754,3760,3771,3790,3793-3794,3796-3797,3799-3800,3802-3833,3835-3848,3852-3865,3867-3872,3874-3877,3925,3927-3937,3979,4023,4041,4046,4064,4087-4088,4122,4136,4142,4145-4147,4152-4157,4158-4178,4180-4184,4186-4188,4195-4196,4198,4204-4207,4212,4214,4219-4248,4250-4251,4275,4279-4281,4283-4284,4286,4292-4294,4297,4306-4311,4313-4318,4320-4326,4328-4331,4333-4334,4336-4344,4348-4373,4375-4384,4386-4400,4403-4419,4421-4422,4424-4425,4427-4431,4433-4439,4441-4443,4446-4451,4453-4456,4458-4467,4469-4472,4476,4479-4484,4486-4517,4519-4526,4528,4530-4536,4538-4539,4541-4562,4565-4580,4582-4584,4585-4601,4603-4615,4618-4624,4627-4628,4630-4636,4638-4653,4655-4657,4660-4666,4669-4670,4673,4675-4676,4678-4680,4682,4684-4686,4688,4690-4696,4699-4704,4706-4712,4715-4718,4720,4722-4723,4727-4742,4745-4747,4749-4757,4760-4762,4764-4776,4783-4785,4796-4802,4805-4814,4820-4849,4852-4871,4873,4875,4881,4883,4893-4894,4910-4915,4918-4932,4934-4942,4946,4948,4961-4965,4967-4968,4970-4972,4998,5002-5009,5064,5072
   s_5261ecf0aaee65::t_d23cc9d0a07169 21,23,25-26,46,53,56-57,64-65,102,109,114,127-128,138,157,174,231,247,251,254,272,292,393,398,415,436,438,440,442,444,446,476,546,605,664,754,882-884,891,902,1237,1414,1481,1565,1590-1591,1615,1648,1651-1654,1658,1700,1746-1747,1749,1779,1781,1790-1791,1797-1798,1824,1902-1906,1926,1931,1934-1935,1941-1944,1946,2011-2013,2028-2030,2195,2211,2229,2231,2242,2437,2440,2530,2564,2733,2800,2834,3041-3042,3054,3155,3159,3164,3229,3273,3331-3332,3343-3345,3438-3439,3443-3444,3479-3480,3484-3485,3610,3625,3701,4065-4066,4089-4091,4093,4106,4211,4282,4312,4327,4332,4335,4345,4444-4445,4473,4475,4529,4537,4617,4654,4671,4687,4689,4705,5042
   s_5261ecf0aaee65::t_a706a01cb62bf4 1748
+  s_d7e185a2be6a50::t_987d27fcf4a257 76,1766,2284-2292,2911,2926,2929-2940,3936
 packages/views/issues/components/issue-detail.test.tsx
   s_d860ac0b32959b::t_b5d8918bbdb165 1302-1304,4517
   s_d860ac0b32959b::t_9e63d5342307ea 1305-1306
@@ -242,10 +246,12 @@ packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
 server/internal/handler/comment.go
   h_33a1bf155b9880 1612
   s_d380c7b2242ded::t_d5e17d559d9a24 1992-1993
+  s_d7e185a2be6a50::t_987d27fcf4a257 206,275,277-278,654
 server/internal/handler/source_context.go
   h_33a1bf155b9880 812-813
 server/internal/service/workflow_v2_task_failure.go
   h_33a1bf155b9880 26-32
+  s_8ebb69de74a6a8::t_9c06cd0d1649ac 187
 packages/views/autopilots/components/autopilot-dialog.tsx
   h_d9dee50117b31f 825,1117
 packages/core/workflows/board-store.ts
@@ -283,6 +289,7 @@ apps/docs/content/docs/agents.mdx
   s_be806f1519e3cf::t_b1318a8186529a 188
   s_be806f1519e3cf::t_4a1746f95f3c3a 152
   s_c5697ccf70d79a::t_71f62534287937 26
+  h_e75ef2383ef522 11
 apps/docs/content/docs/agents.zh.mdx
   h_33a1bf155b9880 32
   s_be806f1519e3cf::t_def2f824dfca93 192
@@ -290,6 +297,7 @@ apps/docs/content/docs/agents.zh.mdx
   s_f5990153f650b8::t_e2acc77bac0b8d 186
   s_c5697ccf70d79a::t_bcd8e14e4d23f6 32
   s_f5990153f650b8::t_88840dfeb903bb 213
+  h_e75ef2383ef522 11
 packages/views/issues/components/issue-detail-route.test.tsx
   s_d380c7b2242ded::t_998ecca5e86656 173
 packages/views/inbox/components/inbox-page.test.tsx
@@ -297,6 +305,7 @@ packages/views/inbox/components/inbox-page.test.tsx
   s_d860ac0b32959b::t_787e32d4812b24 545
 packages/core/issues/mutations.ts
   s_d380c7b2242ded::t_dc1a2bf9baeb09 904-905,910
+  s_d7e185a2be6a50::t_987d27fcf4a257 903,911
 packages/views/issues/actions/use-issue-actions.ts
   h_9bd5a639df3eb2 94
   s_de4af68daf04fb::t_7a4881b461e677 3-4
@@ -379,6 +388,38 @@ packages/views/workspace/no-access-page.test.tsx
   s_d2e125c5fb7a92::t_6464b81f820e8b 4
 apps/desktop/src/main/index.ts
   s_bd5a5dfb6b88c3::t_f0f36868bf2bf0 332
+packages/views/market/market-page.tsx
+  h_e75ef2383ef522 587
+packages/views/agents/components/agent-overview-pane.tsx
+  s_2328bb477f0aa2::t_d377b05256bc11 393-394
+packages/views/issues/components/inline-comment-run.tsx
+  s_03e7f3fe0c14cc::t_aaec5e62f2831a 114
+  s_d7e185a2be6a50::t_987d27fcf4a257 109,113,115
+packages/views/issues/components/comment-card.tsx
+  s_03e7f3fe0c14cc::t_afc82fa31afc61 1187
+  s_d7e185a2be6a50::t_0449ca3ac5fd9c 1150,1234,1237
+  s_d7e185a2be6a50::t_a89b8d27829ecc 1096,1195
+server/internal/handler/activity.go
+  s_03e7f3fe0c14cc::t_e083fde0b690e9 298
+  s_d7e185a2be6a50::t_987d27fcf4a257 38-42,232,268,270,291,295-297,299-301,314
+packages/core/api/schemas.ts
+  s_776e9336df1b6e::t_e8aecfca2f8fc6 3643
+packages/views/settings/components/global-admins-tab.tsx
+  s_2328bb477f0aa2::t_c9766691435d89 40
+packages/core/issues/queries.ts
+  s_d7e185a2be6a50::t_987d27fcf4a257 611,613-614
+packages/views/issues/components/resolved-thread-bar.tsx
+  s_d7e185a2be6a50::t_987d27fcf4a257 57,74,94,107
+packages/views/issues/components/comment-card-deleted.test.tsx
+  s_d7e185a2be6a50::t_d8620cd74c0e36 23
+packages/views/issues/hooks/use-issue-timeline.ts
+  s_d7e185a2be6a50::t_987d27fcf4a257 9,95,155,162,172,174,190,192,202,204,217,221,233,239,250,275,286,316
+server/internal/daemon/config.go
+  s_2328bb477f0aa2::t_a56144aca41ea1 74-82,566,578-581
+server/internal/service/workflow_def.go
+  s_4b724be02241d8::t_639937c2592535 158,161
+packages/views/workflows/components/workflow-assignee-picker.tsx
+  s_4b724be02241d8::t_d6aad76884744d 153
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -406,6 +447,9 @@ apps/desktop/src/main/index.ts
     },
     "h_dd9f7e963c6b73": {
       "author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
     }
   },
   "sessions": {
@@ -425,6 +469,14 @@ apps/desktop/src/main/index.ts
       },
       "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
     },
+    "s_03e7f3fe0c14cc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bf3a-3701-7b10-8c04-c740a7687c25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhangqing.zhang <zhangqing.zhang@antgroup.com>"
+    },
     "s_05e05da9bc5ad3": {
       "agent_id": {
         "tool": "codex",
@@ -432,6 +484,14 @@ apps/desktop/src/main/index.ts
         "model": "gpt-6.1-sol"
       },
       "human_author": null
+    },
+    "s_0e4ab71f28a335": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be0a-f83a-7661-821c-02d1f8da2f2a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
     },
     "s_127b9de8f0d92d": {
       "agent_id": {
@@ -505,6 +565,14 @@ apps/desktop/src/main/index.ts
       },
       "human_author": "游一 <youyi.cby@antgroup.com>"
     },
+    "s_298eeaead16da4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bf72-d7a1-7571-9c82-239d8dc0ee4c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
     "s_3299a3e5913b13": {
       "agent_id": {
         "tool": "codex",
@@ -544,6 +612,14 @@ apps/desktop/src/main/index.ts
         "model": "gpt-6.1-sol"
       },
       "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_3db063e8a4feec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f2297-5dcc-79a1-9240-c826e58d595d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
     },
     "s_3eee03178bb49d": {
       "agent_id": {
@@ -609,6 +685,14 @@ apps/desktop/src/main/index.ts
       },
       "human_author": "游一 <youyi.cby@antgroup.com>"
     },
+    "s_4b724be02241d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c533-dd1b-7111-ad7b-45d828a29c79",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
     "s_4dbade46321df1": {
       "agent_id": {
         "tool": "codex",
@@ -665,6 +749,14 @@ apps/desktop/src/main/index.ts
       },
       "human_author": "云弋 <rubi.wr@antgroup.com>"
     },
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
     "s_681ec0c4d4271c": {
       "agent_id": {
         "tool": "codex",
@@ -680,6 +772,30 @@ apps/desktop/src/main/index.ts
         "model": "gpt-6-astra"
       },
       "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_6e7aac990497ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfb6-d67d-7031-b64c-770f85cc862e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_776e9336df1b6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c33f-462d-7430-8132-637d324ec86f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_7ab068bdaadf33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c45b-7aa0-7fa1-b764-6e70e636b9f1",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
     },
     "s_7b0e88a1a06180": {
       "agent_id": {
@@ -736,6 +852,14 @@ apps/desktop/src/main/index.ts
         "model": "gpt-6-astra"
       },
       "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
     },
     "s_94d712c2087b59": {
       "agent_id": {
@@ -797,6 +921,22 @@ apps/desktop/src/main/index.ts
       "agent_id": {
         "tool": "codex",
         "id": "01a1a075-baf0-7b41-af57-b804c37f9f14",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_aa1cd26e13fb28": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a59e-a6e3-7033-9866-4ccb8c80d9de",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_aafbf3b32f2694": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be16-19c6-74d3-b5d6-bbabb1103d27",
         "model": "gpt-6.1-sol"
       },
       "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
@@ -961,6 +1101,14 @@ apps/desktop/src/main/index.ts
       },
       "human_author": "云弋 <rubi.wr@antgroup.com>"
     },
+    "s_d7e185a2be6a50": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c426-b953-7a71-9978-0dfa872a30de",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
     "s_d860ac0b32959b": {
       "agent_id": {
         "tool": "codex",
@@ -1009,6 +1157,14 @@ apps/desktop/src/main/index.ts
       },
       "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
     },
+    "s_ea7b4062609128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c4ca-f83b-70a0-b85e-7bdc9d3bce94",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
     "s_ed08cd576eb80c": {
       "agent_id": {
         "tool": "codex",
@@ -1032,6 +1188,14 @@ apps/desktop/src/main/index.ts
         "model": "gpt-6.1-sol"
       },
       "human_author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "s_f0a09142a38728": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be58-b091-7ba2-8bf6-9a38ce3f423a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
     },
     "s_f3428f5ac89180": {
       "agent_id": {
