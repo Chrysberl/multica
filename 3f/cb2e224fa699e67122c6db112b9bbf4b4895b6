@@ -18,6 +18,8 @@ apps/docs/content/docs/mobile-app.mdx
 apps/docs/content/docs/mobile-app.zh.mdx
   s_83cd4bbb7bb394::t_1fc074173f736f 20,20
   s_83cd4bbb7bb394::t_efd8ca63915d52 20
+apps/mobile/README.md
+  s_83cd4bbb7bb394::t_2375751dd1ef4c 19,19
 ---
 {
   "schema_version": "authorship/3.0.0",
