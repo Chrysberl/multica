@@ -109,6 +109,14 @@ docs/review/pr348-split/verification.md
       },
       "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
     },
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
     "s_3052629ee4174f": {
       "agent_id": {
         "tool": "codex",
