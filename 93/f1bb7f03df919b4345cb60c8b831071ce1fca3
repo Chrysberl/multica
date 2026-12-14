@@ -1,17 +1,17 @@
 apps/docs/content/docs/mobile-app.mdx
-  s_83cd4bbb7bb394::t_414d9d12cc1cc2 61-62
+  s_83cd4bbb7bb394::t_a3e4cbef37ed98 61-62
 apps/docs/content/docs/mobile-app.zh.mdx
-  s_83cd4bbb7bb394::t_4f17a883686d9c 59-60
+  s_83cd4bbb7bb394::t_7bd7205527532c 59-60
 apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
-  s_83cd4bbb7bb394::t_1137c3591ef9fc 85,529,562
+  s_83cd4bbb7bb394::t_6e8a1eda2d58b3 85,529,562
 apps/mobile/components/chat/chat-keyboard-viewport.android.tsx
-  s_83cd4bbb7bb394::t_5cc4210618867b 1-30
+  s_83cd4bbb7bb394::t_260c202cd905b6 1-30
 apps/mobile/components/chat/chat-keyboard-viewport.tsx
-  s_83cd4bbb7bb394::t_493d96049c9e4f 1-10
+  s_83cd4bbb7bb394::t_4f6c50ed43f446 1-10
 apps/mobile/lib/android-chat-keyboard.test.ts
-  s_83cd4bbb7bb394::t_7257805ad4ef2e 1-40
+  s_83cd4bbb7bb394::t_3cca03d7b2905a 1-40
 apps/mobile/lib/android-chat-keyboard.ts
-  s_83cd4bbb7bb394::t_de8d7babccff1d 1-40
+  s_83cd4bbb7bb394::t_de912cdbe295b1 1-40
 ---
 {
   "schema_version": "authorship/3.0.0",
