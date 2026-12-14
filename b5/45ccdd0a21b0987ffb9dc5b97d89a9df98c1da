@@ -1,0 +1,26 @@
+.aci/cli-release-formal.yml
+  h_33a1bf155b9880 30,59
+.aci/cli-release-test.yml
+  h_33a1bf155b9880 34,70-79
+CLI_RELEASE.md
+  h_33a1bf155b9880 462-464
+scripts/aci-cli-release.sh
+  h_33a1bf155b9880 24-46,75,82-93
+scripts/aci-cli-release.test.py
+  h_33a1bf155b9880 60-62,92-96,105-110,127-129
+scripts/release-cli-aci.sh
+  h_33a1bf155b9880 12-16,52-54,157-193,197
+scripts/release-cli-aci.test.sh
+  h_33a1bf155b9880 67-74,328-402,410
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b545ccdd0a21b0987ffb9dc5b97d89a9df98c1da",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+apps/desktop/src/main/daemon-http.test.ts
+  s_34ae052d24a158::t_30e59520a04bc0 22,58-79
+  s_34ae052d24a158::t_2c0636e2aa656b 80-81
+apps/desktop/src/main/daemon-http.ts
+  s_34ae052d24a158::t_807e41032aed00 6,18-19,56-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6664ddb6d010fa852c1c734caf305a997e94e1e0",
+  "prompts": {},
+  "sessions": {
+    "s_34ae052d24a158": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ede-0a9c-7300-9c52-366941bafb97",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_30e59520a04bc0": 14,
+    "t_3196f6f63e0a5b": 13,
+    "t_807e41032aed00": 14,
+    "t_a19e6f3188bb15": 13
+  }
+}

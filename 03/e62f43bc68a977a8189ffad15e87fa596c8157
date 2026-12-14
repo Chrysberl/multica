@@ -1,0 +1,19 @@
+server/internal/handler/agent.go
+  h_33a1bf155b9880 1564-1566
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_33a1bf155b9880 49,51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "03e62f43bc68a977a8189ffad15e87fa596c8157",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

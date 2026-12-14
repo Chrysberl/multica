@@ -1,0 +1,16 @@
+.aci/pre-release.yml
+  h_e75ef2383ef522 62,93,106,150
+.aci/prod-release.yml
+  h_e75ef2383ef522 97,114,139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "56385fcfc7f2ffcf11c036a11f302264141837e1",
+  "prompts": {},
+  "humans": {
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

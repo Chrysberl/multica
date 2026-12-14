@@ -4,13 +4,59 @@ package.json
   s_83cd4bbb7bb394::t_ea454ab98d23a3 64-65
 pnpm-lock.yaml
   s_83cd4bbb7bb394::t_ebbccfad665154 142-144,526,23141
+server/internal/antdingtalk/stream_lock.go
+  h_dd9f7e963c6b73 1-145
+server/internal/antdingtalk/stream_owner.go
+  h_dd9f7e963c6b73 1-16,17-78
+server/internal/integrations/dingtalk/platform_robot_config.go
+  h_dd9f7e963c6b73 25-28
+server/internal/integrations/dingtalk/platform_robot_config_test.go
+  h_dd9f7e963c6b73 53-55,67-69
+server/internal/handler/dingtalk_project_notification_test.go
+  h_dd9f7e963c6b73 248,255,258-259,263-264
+server/internal/integrations/dingtalk/inbox_notifier.go
+  h_dd9f7e963c6b73 470
+packages/views/ant-dingtalk/agent-tab.test.tsx
+  h_dd9f7e963c6b73 210-212,211-212
+packages/views/settings/components/global-admins-tab.test.tsx
+  h_dd9f7e963c6b73 26
+server/internal/integrations/dingtalk/card_template_config_test.go
+  h_dd9f7e963c6b73 149
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  h_dd9f7e963c6b73 866
+apps/mobile/README.md
+  s_83cd4bbb7bb394::t_2375751dd1ef4c 21,21
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "ca00b44c57c764c918fe3b88a9a9b0ac1635b7c8",
   "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
   "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_3e5853b4972e52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a239b1-9dc2-7f60-8a44-581bda57b6c7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
     "s_83cd4bbb7bb394": {
       "agent_id": {
         "tool": "codex",

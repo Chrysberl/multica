@@ -1,0 +1,25 @@
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  s_2328bb477f0aa2::t_5a8c7138616051 128
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_8b6a262b317efe 288
+server/internal/service/runtime_pool_authorization.go
+  s_2328bb477f0aa2::t_95ee64f87cbd5f 23,27,30-31,43
+packages/core/agents/draft.test.ts
+  s_2328bb477f0aa2::t_840e2958e48e65 429
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "67309091afedf948608335b9ed416ffefec7cb53",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+buildconfig.json
+  s_da5d997df06bfe::t_41ff1e754b3f4e 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7843db08bca581f5af8956898008d6ec330d4b70",
+  "prompts": {},
+  "sessions": {
+    "s_da5d997df06bfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27347-3579-79e3-9ba6-5db566032353",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_41ff1e754b3f4e": 7
+  }
+}

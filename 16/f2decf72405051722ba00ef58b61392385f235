@@ -1,0 +1,16 @@
+.aci/harness/prod-release.yml
+  h_e75ef2383ef522 278
+scripts/harness-release-pipelines.test.py
+  h_e75ef2383ef522 183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "16f2decf72405051722ba00ef58b61392385f235",
+  "prompts": {},
+  "humans": {
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

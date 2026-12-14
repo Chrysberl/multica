@@ -1,0 +1,16 @@
+conf/docker/scripts/admin/bin/resolve-redis-url.sh
+  h_33a1bf155b9880 17
+scripts/mist-database-config.test.sh
+  h_33a1bf155b9880 112,427
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4225899fc59a3edcb3b01a0a36a362f88f7faf2b",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
