@@ -24,6 +24,10 @@ server/internal/integrations/dingtalk/inbox_notifier_test.go
   h_dd9f7e963c6b73 865
 apps/mobile/README.md
   s_83cd4bbb7bb394::t_2375751dd1ef4c 4,4
+apps/docs/content/docs/mobile-app.mdx
+  s_83cd4bbb7bb394::t_7ce2a598e55117 12
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_83cd4bbb7bb394::t_7ce2a598e55117 12
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -31,6 +35,9 @@ apps/mobile/README.md
   "base_commit_sha": "b69f31e482cbe692c7ab3223be74eaa4e5532493",
   "prompts": {},
   "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
     "h_33a1bf155b9880": {
       "author": "游一 <youyi.cby@antgroup.com>"
     },
