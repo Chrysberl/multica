@@ -73,6 +73,10 @@ docs/review/pr348-split/A/README.md
   h_dd9f7e963c6b73 2-4,6,8-9
 docs/review/pr348-split/verification.md
   h_dd9f7e963c6b73 1-61
+server/internal/service/workflow_def.go
+  s_4b724be02241d8::t_639937c2592535 158,161
+packages/views/workflows/components/workflow-assignee-picker.tsx
+  s_4b724be02241d8::t_d6aad76884744d 153
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -125,6 +129,14 @@ docs/review/pr348-split/verification.md
       },
       "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
     },
+    "s_333925286eecf3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c323-4ff1-7372-aed9-2b32208f7e0b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
     "s_446fc5eee2940b": {
       "agent_id": {
         "tool": "codex",
@@ -132,6 +144,22 @@ docs/review/pr348-split/verification.md
         "model": "gpt-6-astra"
       },
       "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_4b724be02241d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c533-dd1b-7111-ad7b-45d828a29c79",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_4fd2b1157368f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c893-7467-74c0-bef3-d1d9cd85ae7d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
     },
     "s_516d64a584d996": {
       "agent_id": {
@@ -149,6 +177,22 @@ docs/review/pr348-split/verification.md
       },
       "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
     },
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_6f8319d0c5f635": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c413-2a0f-75a0-9d32-7d74e980238d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
     "s_86dabd9366c93e": {
       "agent_id": {
         "tool": "codex",
@@ -157,6 +201,22 @@ docs/review/pr348-split/verification.md
       },
       "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
     },
+    "s_8e52b30e1c0381": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c471-373e-7ee3-9840-523004b107c6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    },
+    "s_9fe9c924ae0424": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c860-d9dc-72b3-ae27-9026e14ba54c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
     "s_ae60e835b05d4b": {
       "agent_id": {
         "tool": "codex",
@@ -164,6 +224,22 @@ docs/review/pr348-split/verification.md
         "model": "gpt-6-astra"
       },
       "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_c2345180b1f9b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18135-cd75-7780-afaf-877a24ec03db",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_cbcef95d33e635": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a045-5331-7a61-b069-38947aa0daab",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
     },
     "s_d2e125c5fb7a92": {
       "agent_id": {
