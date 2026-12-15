@@ -1,0 +1,43 @@
+packages/views/projects/components/projects-page.tsx
+  s_7624b8ffd375c9::t_5bde7e78036e9c 4,10,306,792,808-814,933-936,939-941
+packages/ui/styles/ant-navigation.css
+  s_7624b8ffd375c9::t_7dce2b61eb852f 247-248,250-286
+  s_7624b8ffd375c9::t_7305a5f335bd37 249
+e2e/ant-collection-navigation.spec.ts
+  s_7624b8ffd375c9::t_fbb4db620af5b5 59-92
+packages/views/projects/components/projects-page.test.tsx
+  s_7624b8ffd375c9::t_dfaf02d1f41a70 577,582-590
+packages/views/layout/collection-page.tsx
+  s_7624b8ffd375c9::t_5bde7e78036e9c 261-263,282-283,291,339,346-350,386,399,401
+apps/docs/content/docs/projects.mdx
+  s_7624b8ffd375c9::t_c1ecc844274277 13
+docs/ui-design-contract.md
+  s_7624b8ffd375c9::t_18ecc6f4fae5b3 91
+apps/docs/content/docs/projects.zh.mdx
+  s_7624b8ffd375c9::t_18ecc6f4fae5b3 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ae1422016fa5d1edda7e878c1e6401f2d7b89de2",
+  "prompts": {},
+  "sessions": {
+    "s_7624b8ffd375c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26e80-134c-79a3-b1c6-e518c14498dd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_18ecc6f4fae5b3": 6,
+    "t_5bde7e78036e9c": 6,
+    "t_7305a5f335bd37": 6,
+    "t_7dce2b61eb852f": 6,
+    "t_c1ecc844274277": 6,
+    "t_dfaf02d1f41a70": 6,
+    "t_fbb4db620af5b5": 6
+  }
+}
