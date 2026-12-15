@@ -1,0 +1,22 @@
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_33a1bf155b9880 83,434,453,526,586-597,630,659,666,673,1093-1101,1191-1198,1279-1283,1465-1472,1520-1542
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_33a1bf155b9880 260-272,274,277,1564-1569,1571-1598
+packages/views/autopilots/components/edit-webhook-trigger-dialog.tsx
+  h_33a1bf155b9880 9-10,61-63,74,83,86,104,129-131
+packages/views/layout/panels/autopilots-panel.test.tsx
+  h_33a1bf155b9880 109-122
+packages/views/layout/panels/autopilots-panel.tsx
+  h_33a1bf155b9880 5,36,63-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "08197b28faae4bb6d6f7ea7e3c3daa60deeffef5",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

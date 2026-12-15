@@ -1,0 +1,27 @@
+apps/docs/content/docs/mobile-app.mdx
+  s_a643084374cc80::t_ea183e7bd5ee50 14
+  s_a643084374cc80::t_c26fb43ae1a06a 27
+  s_a643084374cc80::t_a1a69a7eff781d 13
+  s_a643084374cc80::t_d945a96975bc12 28
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_a643084374cc80::t_ea183e7bd5ee50 14
+  s_a643084374cc80::t_a1a69a7eff781d 13
+  s_a643084374cc80::t_c26fb43ae1a06a 27
+  s_a643084374cc80::t_5bb04c11bee245 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "666ddf6cd7010d42b19c3115c9f9d2ef1c3bd7f2",
+  "prompts": {},
+  "sessions": {
+    "s_a643084374cc80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f39-e189-7353-916e-1301656a3b4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,2570 @@
+.aci/docs-contract.yml
+  h_302ffad9615063 25-26
+.env.example
+  h_302ffad9615063 43-48,52-54,86-89,91-98,290,307-312,536-541,920-926,945-952
+.github/ISSUE_TEMPLATE/config.yml
+  h_302ffad9615063 2-5
+.github/PULL_REQUEST_TEMPLATE.md
+  h_302ffad9615063 3
+.github/RELEASING.md
+  h_302ffad9615063 16-17
+.github/actions/frontend-quality/action.yml
+  h_302ffad9615063 28-31
+.github/ci-paths.json
+  h_302ffad9615063 33
+.github/workflows/ci.yml
+  h_302ffad9615063 384-387,468,474,476,823,826
+CLI_AND_DAEMON.md
+  h_302ffad9615063 189-193,1229-1241,1333,1339,1371-1408
+CLI_RELEASE.md
+  h_302ffad9615063 451,453-454
+CONTRIBUTING.md
+  h_302ffad9615063 76-79
+Dockerfile
+  h_302ffad9615063 36-37,52-53
+Makefile
+  h_302ffad9615063 27-29,32-34,214
+README.ja.md
+  h_302ffad9615063 38,257
+README.zh.md
+  h_302ffad9615063 37,245-246
+SECURITY.md
+  h_302ffad9615063 1-15
+SELF_HOSTING.md
+  h_302ffad9615063 98,106,108,151-155,186-187,281,330,342
+SELF_HOSTING_ADVANCED.md
+  h_302ffad9615063 58,79,115-130,208,250,257-262,273,367-389,426-436
+apps/collab/src/collab.test.ts
+  h_302ffad9615063 5,7,10-14,30-31,41-42,72-75,99,118,128-137,270-376,748-789,806-810,904-1086
+apps/collab/src/config.ts
+  h_302ffad9615063 9-10,19-36,44-45,53-56
+apps/collab/src/documents.ts
+  h_302ffad9615063 5,15-25,27-28,30-33,58,78-80,125-128,196,204,229-248,293,304,308,311,317,340-342,373-374,411,439-441,474-494,536-551
+apps/collab/src/dom.ts
+  h_302ffad9615063 10-29
+apps/collab/src/edits.ts
+  h_302ffad9615063 10-11,29-31,33,35,43-46
+apps/collab/src/server.ts
+  h_302ffad9615063 1,3,12-13,15,20-22,27-28,33-36,42-66,95-109,115-125,152-214,224-225,232-244,246-261,282,285,290-296,299-300,309-352,365,415-418,422-427,457-462
+apps/collab/src/ticket.ts
+  h_302ffad9615063 16-17,28,31-34,57,62,72
+apps/desktop/package.json
+  h_302ffad9615063 4
+apps/desktop/src/main/auth-deep-link.test.ts
+  h_302ffad9615063 1-103
+apps/desktop/src/main/auth-deep-link.ts
+  h_302ffad9615063 1-100
+apps/desktop/src/main/daemon-manager-copy.ts
+  h_302ffad9615063 104-114
+apps/desktop/src/main/daemon-quit-dialogs.ts
+  h_302ffad9615063 156-174
+apps/desktop/src/main/dialog-locale.test.ts
+  h_302ffad9615063 30-32
+apps/desktop/src/main/dialog-locale.ts
+  h_302ffad9615063 9-10,47
+apps/desktop/src/main/index.ts
+  h_302ffad9615063 95,183,361,364-373,898-911
+apps/desktop/src/main/renderer-recovery.ts
+  h_302ffad9615063 255-268
+apps/desktop/src/main/updater.ts
+  h_302ffad9615063 159-168
+apps/desktop/src/preload/index.d.ts
+  h_302ffad9615063 7,70-74,84-87
+apps/desktop/src/preload/index.ts
+  h_302ffad9615063 23-26,211-214,226-229
+apps/desktop/src/renderer/src/App.auth-deep-link.test.tsx
+  h_302ffad9615063 1-419
+apps/desktop/src/renderer/src/App.auth-recovery.test.tsx
+  h_302ffad9615063 179
+apps/desktop/src/renderer/src/App.tsx
+  h_302ffad9615063 1,15-16,20,65,123-136,142,152-157,181-182,185-190,200,204-240,242-277,470-486
+apps/desktop/src/renderer/src/components/account-switch-dialog.tsx
+  h_302ffad9615063 1-75
+apps/desktop/src/renderer/src/components/desktop-layout.search-workspace.test.tsx
+  h_302ffad9615063 65
+apps/desktop/src/renderer/src/components/desktop-layout.workspace-gate.test.tsx
+  h_302ffad9615063 122-124,172,189,218
+apps/desktop/src/renderer/src/components/emergency-copy.test.ts
+  h_302ffad9615063 47-54
+apps/desktop/src/renderer/src/components/tab-bar.test.tsx
+  h_302ffad9615063 760
+apps/desktop/src/renderer/src/globals.css
+  h_302ffad9615063 6
+apps/desktop/src/renderer/src/pages/doc-pages.tsx
+  h_302ffad9615063 4
+apps/desktop/src/renderer/src/pages/login.tsx
+  h_302ffad9615063 29-31
+apps/desktop/src/shared/auth-session.ts
+  h_302ffad9615063 5-15
+apps/desktop/src/shared/main-renderer-messages.ts
+  h_302ffad9615063 32
+apps/docs/components/demos/agent-access-demo.tsx
+  h_302ffad9615063 122-139
+apps/docs/components/demos/assign-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/autopilot-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/channel-chat-demo.tsx
+  h_302ffad9615063 130-149
+apps/docs/components/demos/chat-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/concept-map-demo.tsx
+  h_302ffad9615063 192-216
+apps/docs/components/demos/create-agent-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/deliverables-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/desktop-tabs-demo.tsx
+  h_302ffad9615063 155-178
+apps/docs/components/demos/inbox-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/issue-draft-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/issue-status-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/local-dir-mode-demo.tsx
+  h_302ffad9615063 124-142
+apps/docs/components/demos/mention-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/pr-link-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/project-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/provider-picker-demo.tsx
+  h_302ffad9615063 75-84
+apps/docs/components/demos/quick-action-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/resolve-thread-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/roles-demo.tsx
+  h_302ffad9615063 126-142
+apps/docs/components/demos/run-lifecycle-demo.tsx
+  h_302ffad9615063 93-106
+apps/docs/components/demos/run-path-demo.tsx
+  h_302ffad9615063 128-147
+apps/docs/components/demos/runtime-offline-demo.tsx
+  h_302ffad9615063 130-149
+apps/docs/components/demos/skill-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/squad-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/steer-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/trigger-chooser-demo.tsx
+  h_302ffad9615063 403-466
+apps/docs/components/demos/usage-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/wakeup-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/components/demos/workflow-demo.tsx
+  h_302ffad9615063 37-41
+apps/docs/content/docs/agents-create.mdx
+  h_302ffad9615063 150-151,173,187
+apps/docs/content/docs/agents-create.zh.mdx
+  h_302ffad9615063 148-149,171,185
+apps/docs/content/docs/agents.mdx
+  h_302ffad9615063 369-371
+apps/docs/content/docs/agents.zh.mdx
+  h_302ffad9615063 370-372
+apps/docs/content/docs/antcode-integration.mdx
+  h_302ffad9615063 70-71
+apps/docs/content/docs/antcode-integration.zh.mdx
+  h_302ffad9615063 70-71
+apps/docs/content/docs/assigning-issues.mdx
+  h_302ffad9615063 104
+apps/docs/content/docs/assigning-issues.zh.mdx
+  h_302ffad9615063 119
+apps/docs/content/docs/auth-setup.mdx
+  h_302ffad9615063 3,9,17,91,181-198
+apps/docs/content/docs/auth-setup.zh.mdx
+  h_302ffad9615063 3,9,17,91,181-198
+apps/docs/content/docs/auth-tokens.mdx
+  h_302ffad9615063 84,92,150,156,162
+apps/docs/content/docs/auth-tokens.zh.mdx
+  h_302ffad9615063 84,92,150,156,162
+apps/docs/content/docs/autopilots.mdx
+  h_302ffad9615063 493,596,598-603
+apps/docs/content/docs/autopilots.zh.mdx
+  h_302ffad9615063 507,601,603-608
+apps/docs/content/docs/chat.mdx
+  h_302ffad9615063 62
+apps/docs/content/docs/chat.zh.mdx
+  h_302ffad9615063 62
+apps/docs/content/docs/cli.mdx
+  h_302ffad9615063 86,188-189,201,412,556,730-736,741,749-750,795-824
+apps/docs/content/docs/cli.zh.mdx
+  h_302ffad9615063 86,187-188,197,401,535,701-707,712,720-721,766-795
+apps/docs/content/docs/cloud-quickstart.mdx
+  h_302ffad9615063 43,84
+apps/docs/content/docs/cloud-quickstart.zh.mdx
+  h_302ffad9615063 43,92
+apps/docs/content/docs/comments.mdx
+  h_302ffad9615063 15
+apps/docs/content/docs/comments.zh.mdx
+  h_302ffad9615063 15
+apps/docs/content/docs/community-maintained.mdx
+  h_302ffad9615063 26
+apps/docs/content/docs/community-maintained.zh.mdx
+  h_302ffad9615063 26
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_302ffad9615063 423-425,433,466
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_302ffad9615063 423-425,433,466
+apps/docs/content/docs/delete-account.mdx
+  h_302ffad9615063 1-45
+apps/docs/content/docs/delete-account.zh.mdx
+  h_302ffad9615063 1-45
+apps/docs/content/docs/developers/conventions.mdx
+  h_302ffad9615063 40
+apps/docs/content/docs/developers/conventions.zh.mdx
+  h_302ffad9615063 40
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_302ffad9615063 332
+apps/docs/content/docs/environment-variables.mdx
+  h_302ffad9615063 48,64-75,93,164-165,235,269-294,306-307,326,329,332-333
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_302ffad9615063 48,70-81,93,164-165,235,269-294,306-307,326,329,332-333
+apps/docs/content/docs/inbox.mdx
+  h_302ffad9615063 63,97,116-117
+apps/docs/content/docs/inbox.zh.mdx
+  h_302ffad9615063 63,97,116-117
+apps/docs/content/docs/install-agent-runtime.mdx
+  h_302ffad9615063 186
+apps/docs/content/docs/install-agent-runtime.zh.mdx
+  h_302ffad9615063 156-160,186
+apps/docs/content/docs/issue-wakeups.mdx
+  h_302ffad9615063 59
+apps/docs/content/docs/issue-wakeups.zh.mdx
+  h_302ffad9615063 59
+apps/docs/content/docs/issues.mdx
+  h_302ffad9615063 258-259,280,400-401,439
+apps/docs/content/docs/issues.zh.mdx
+  h_302ffad9615063 207-208,223,350-351,389
+apps/docs/content/docs/lark-bot-integration.mdx
+  h_302ffad9615063 2-3,9,62,64,105
+apps/docs/content/docs/lark-bot-integration.zh.mdx
+  h_302ffad9615063 2-3,9,62,64,105
+apps/docs/content/docs/members-roles.mdx
+  h_302ffad9615063 50,112
+apps/docs/content/docs/members-roles.zh.mdx
+  h_302ffad9615063 50,112
+apps/docs/content/docs/meta.json
+  h_302ffad9615063 13
+apps/docs/content/docs/meta.zh.json
+  h_302ffad9615063 13
+apps/docs/content/docs/providers.mdx
+  h_302ffad9615063 138-139,152-155
+apps/docs/content/docs/providers.zh.mdx
+  h_302ffad9615063 137-138,151-154
+apps/docs/content/docs/self-host-quickstart.mdx
+  h_302ffad9615063 623-626,632,669,706
+apps/docs/content/docs/self-host-quickstart.zh.mdx
+  h_302ffad9615063 596-597,602,604,640,671
+apps/docs/content/docs/shortcuts.mdx
+  h_302ffad9615063 3,17,22-23,31-32,35,44,55-68,70-104,131-132,145-146,169,171,173
+apps/docs/content/docs/shortcuts.zh.mdx
+  h_302ffad9615063 3,17,22-23,31-32,35,44,55-68,70-104,131-132,145-146,169,171,173
+apps/docs/content/docs/slack-bot-integration.mdx
+  h_302ffad9615063 207
+apps/docs/content/docs/slack-bot-integration.zh.mdx
+  h_302ffad9615063 216
+apps/docs/content/docs/squads.mdx
+  h_302ffad9615063 605
+apps/docs/content/docs/squads.zh.mdx
+  h_302ffad9615063 595
+apps/docs/content/docs/tasks.mdx
+  h_302ffad9615063 113-114,158,207
+apps/docs/content/docs/tasks.zh.mdx
+  h_302ffad9615063 121-122,169,223
+apps/docs/content/docs/team-agent-pool.mdx
+  h_302ffad9615063 57
+apps/docs/content/docs/team-agent-pool.zh.mdx
+  h_302ffad9615063 57
+apps/docs/content/docs/telegram-bot-integration.mdx
+  h_302ffad9615063 103,138
+apps/docs/content/docs/telegram-bot-integration.zh.mdx
+  h_302ffad9615063 103,138
+apps/docs/content/docs/weixin-bot-integration.mdx
+  h_302ffad9615063 56
+apps/docs/content/docs/weixin-bot-integration.zh.mdx
+  h_302ffad9615063 50
+apps/docs/content/docs/workflows.mdx
+  h_302ffad9615063 93-94
+apps/docs/content/docs/workflows.zh.mdx
+  h_302ffad9615063 93-94
+apps/docs/content/docs/workspace-docs.mdx
+  h_302ffad9615063 1-81
+apps/docs/content/docs/workspace-docs.zh.mdx
+  h_302ffad9615063 1-81
+apps/docs/lib/env-var-coverage.test.ts
+  h_302ffad9615063 125,129,132
+apps/docs/lib/slack-manifest.test.ts
+  h_302ffad9615063 7
+apps/docs/proxy.test.ts
+  h_302ffad9615063 28,45
+apps/docs/turbo.json
+  h_302ffad9615063 18
+apps/mobile/data/realtime/chat-ws-updaters.test.ts
+  h_302ffad9615063 8,12,623-655
+apps/mobile/data/realtime/chat-ws-updaters.ts
+  h_302ffad9615063 368-371,390-393
+apps/mobile/data/realtime/inbox-ws-updaters.test.ts
+  h_302ffad9615063 9,108-119,128
+apps/mobile/data/realtime/inbox-ws-updaters.ts
+  h_302ffad9615063 8-11,22,27,31-37
+apps/mobile/data/realtime/use-inbox-realtime.ts
+  h_302ffad9615063 31,69,74
+apps/mobile/lib/failure-reason-label.ts
+  h_302ffad9615063 53
+apps/mobile/lib/inbox-display.test.ts
+  h_302ffad9615063 85-104
+apps/mobile/lib/inbox-display.ts
+  h_302ffad9615063 96-99,112-114
+apps/mobile/lib/run-failure-badge.ts
+  h_302ffad9615063 44
+apps/mobile/locales/en/chat.json
+  h_302ffad9615063 138
+apps/mobile/locales/en/issues.json
+  h_302ffad9615063 316
+apps/mobile/locales/zh-Hans/chat.json
+  h_302ffad9615063 138
+apps/mobile/locales/zh-Hans/issues.json
+  h_302ffad9615063 311
+apps/storybook/.storybook/styles.css
+  h_302ffad9615063 7
+apps/web/app/(auth)/login/page.test.tsx
+  h_302ffad9615063 4,86,96-100,132-204
+apps/web/app/(auth)/login/page.tsx
+  h_302ffad9615063 38-39,84-87,95-106,108,119,141-142,150,189,197,229-254,307-310,332,337
+apps/web/app/[workspaceSlug]/(dashboard)/runtimes/page.tsx
+  h_302ffad9615063 4
+apps/web/app/auth/callback/callback-error.ts
+  h_302ffad9615063 7
+apps/web/app/auth/callback/page.test.tsx
+  h_302ffad9615063 2,5,9-12,58,132-137,141-145,161,180-215,316-334,336,338-345,348,429,443,460,469-474,478-485,496-584,587,599-621,623-636,638-651,654-680,691-696,700-708,712-716,718-722
+apps/web/app/auth/callback/page.tsx
+  h_302ffad9615063 8,13-20,32,37-48,55-58,60-65,91-111,114-132,140-141,144-150,161-162,226-233,240-241,263-286,302-305
+apps/web/app/globals.css
+  h_302ffad9615063 6
+apps/web/app/join/page.test.tsx
+  h_302ffad9615063 250-270
+apps/web/app/join/page.tsx
+  h_302ffad9615063 11,105-108
+apps/web/features/landing/i18n/en.ts
+  h_302ffad9615063 348-428
+apps/web/features/landing/i18n/zh.ts
+  h_302ffad9615063 332-412
+apps/web/lib/ant-landing-policy.ant.test.ts
+  h_302ffad9615063 1-275
+apps/web/lib/ant-landing-policy.ts
+  h_302ffad9615063 1-98
+apps/web/package.json
+  h_302ffad9615063 3
+apps/web/proxy.ant.test.ts
+  h_302ffad9615063 1-255
+apps/web/proxy.test.ts
+  h_302ffad9615063 123-124,126,128-130,325-328,331-332,343-346,350,353,357,387-389,393,405-407,416,427-428
+apps/web/proxy.ts
+  h_302ffad9615063 17,133-135,218
+deploy/helm/multica/templates/backend.yaml
+  h_302ffad9615063 66-73,78-81,85-88,118-121,203-208
+deploy/helm/multica/templates/collab.yaml
+  h_302ffad9615063 44-45,47-53
+deploy/helm/multica/templates/configmap.yaml
+  h_302ffad9615063 23,26
+deploy/helm/multica/templates/networkpolicy.yaml
+  h_302ffad9615063 1-64
+deploy/helm/multica/templates/serviceaccount.yaml
+  h_302ffad9615063 1-16
+deploy/helm/multica/values.yaml
+  h_302ffad9615063 117-138,175-178,187-190,219-222,294-308
+docker-compose.selfhost.yml
+  h_302ffad9615063 82-83,126,129,264-266,275-278,292
+docs/agent-secret-encryption.md
+  h_302ffad9615063 1-164
+docs/antmultica-internal-features.md
+  h_302ffad9615063 3,20-25,29,33,45-47,51-56
+docs/engineering/issue-wakeups.md
+  h_302ffad9615063 582,625-640
+docs/references/multica-antinternal/autopilots-source-map.md
+  h_302ffad9615063 12,70
+docs/references/multica-antinternal/issues-source-map.md
+  h_302ffad9615063 10,12-14
+docs/ui-design-contract.md
+  h_302ffad9615063 84-85
+docs/upstream-sync.md
+  h_302ffad9615063 76-111,151,224
+e2e/app-rail-labels-locales.spec.ts
+  h_302ffad9615063 18
+e2e/auth-callback-locale.spec.ts
+  h_302ffad9615063 33,64-72,144-146,154-156
+e2e/docs.spec.ts
+  h_302ffad9615063 486-492
+e2e/fixtures.ts
+  h_302ffad9615063 8,12-31,90,92,104-106,108,116-124,149
+e2e/guest.spec.ts
+  h_302ffad9615063 329-370
+e2e/issue-sidebar-settings.spec.ts
+  h_302ffad9615063 1-37
+e2e/perf/README.md
+  h_302ffad9615063 165-209,448
+e2e/perf/huge-comment.spec.ts
+  h_302ffad9615063 1-265
+e2e/project-mobile-header.spec.ts
+  h_302ffad9615063 1-45
+package.json
+  h_302ffad9615063 28,77-79
+packages/core/account-deletion/errors.test.ts
+  h_302ffad9615063 1-87
+packages/core/account-deletion/errors.ts
+  h_302ffad9615063 1-48
+packages/core/account-deletion/index.ts
+  h_302ffad9615063 1-3
+packages/core/account-deletion/mutations.test.tsx
+  h_302ffad9615063 1-134
+packages/core/account-deletion/mutations.ts
+  h_302ffad9615063 1,3-5,7-33,36-40,43-44,48-57,60-70
+packages/core/account-deletion/queries.ts
+  h_302ffad9615063 1-24
+packages/core/agents/queries.ts
+  h_302ffad9615063 1,90,94-100,123
+packages/core/announcements/index.ts
+  h_302ffad9615063 1-2,15-16,18-28
+packages/core/api/account-deletion.test.ts
+  h_302ffad9615063 1-114
+packages/core/api/ant-issue-summary-schema.ts
+  h_302ffad9615063 1-34
+packages/core/api/client.test.ts
+  h_302ffad9615063 5006-5030
+packages/core/api/client.ts
+  h_302ffad9615063 2,19,64,173,394,510-511,576-577,610,909-922,925,1079-1087,1562,1572,1702-1705,1972-2007,2071-2112,2465-2478,2481,2493-2513,3585-3596,3773-3787,4379-4386
+packages/core/api/index.ts
+  h_302ffad9615063 2,9,12,16,22
+packages/core/api/issue-event-config-assignee.ant.test.ts
+  h_302ffad9615063 1-53
+packages/core/api/schema.test.ts
+  h_302ffad9615063 2409,2492-2542,2820-2858
+packages/core/api/schemas.test.ts
+  h_302ffad9615063 3628-3641
+packages/core/api/schemas.ts
+  h_302ffad9615063 47,58,158-159,1489-1491,1503,1824,1834,1853,3113-3114,3227,3274-3287,4271-4275,4279,4840-4919,5030,5390-5391,5477,5642-5662,5670,5679,5774-5794,7207-7212
+packages/core/api/task-transcript-purge-schema.test.ts
+  h_302ffad9615063 1-30
+packages/core/auth/store.test.ts
+  h_302ffad9615063 130-160
+packages/core/auth/store.ts
+  h_302ffad9615063 4,40-46,55,70,93,105,126,145,161,186-192,203-207,212,217
+packages/core/billing/guest-limit.test.ts
+  h_302ffad9615063 1-77
+packages/core/billing/guest-limit.ts
+  h_302ffad9615063 1-51
+packages/core/billing/index.ts
+  h_302ffad9615063 10
+packages/core/billing/recovery.test.ts
+  h_302ffad9615063 20
+packages/core/billing/trial-notice-store.ts
+  h_302ffad9615063 28-36
+packages/core/billing/trial.test.ts
+  h_302ffad9615063 42
+packages/core/billing/workspace-subscription-mutations.ts
+  h_302ffad9615063 89-115
+packages/core/chat/queries.test.ts
+  h_302ffad9615063 221-242
+packages/core/chat/queries.ts
+  h_302ffad9615063 334-337,350-360
+packages/core/command-bar/context-store.ts
+  h_302ffad9615063 26-30
+packages/core/command-bar/search-store.ts
+  h_302ffad9615063 7-11,14-15,20,23-24
+packages/core/config/index.ts
+  h_302ffad9615063 5-6,8,17-19,28-30,64,70,72,92,98,104,114,120,122,124-132
+packages/core/dashboard/failure-class.test.ts
+  h_302ffad9615063 52-55
+packages/core/dashboard/failure-class.ts
+  h_302ffad9615063 53
+packages/core/diagnostics/dev-recorder-realtime.test.tsx
+  h_302ffad9615063 11,217-218,221
+packages/core/inbox/bar-store.ts
+  h_302ffad9615063 1-26
+packages/core/inbox/ws-updaters.ts
+  h_302ffad9615063 79,120
+packages/core/issue-views/baseline.test.ts
+  h_302ffad9615063 135-143
+packages/core/issue-views/baseline.ts
+  h_302ffad9615063 13,50,139,174,197,219
+packages/core/issue-views/definition.test.ts
+  h_302ffad9615063 165-193
+packages/core/issue-views/definition.ts
+  h_302ffad9615063 46,159
+packages/core/issues/ant-projection-sync.ts
+  h_302ffad9615063 1-144
+packages/core/issues/ant-summary-batcher.ant.test.ts
+  h_302ffad9615063 1-372
+packages/core/issues/ant-summary-batcher.ts
+  h_302ffad9615063 1-206
+packages/core/issues/ant-summary-mutations.ant.test.tsx
+  h_302ffad9615063 1-165
+packages/core/issues/cache-coordinator.test.ts
+  h_302ffad9615063 10,512-554,776,788
+packages/core/issues/cache-coordinator.ts
+  h_302ffad9615063 26,32,64,103-106,326,538,546,564,578,599,619,630-631,647,668-673,704,711,721
+packages/core/issues/delete-cache.ts
+  h_302ffad9615063 18,20,197,210,215
+packages/core/issues/mutations.ts
+  h_302ffad9615063 30,73,352,440,584,599,660,693,731,752,778,976,1057,1109
+packages/core/issues/projection-refresh.test.ts
+  h_302ffad9615063 1-266
+packages/core/issues/projection-refresh.ts
+  h_302ffad9615063 1-51
+packages/core/issues/queries.test.ts
+  h_302ffad9615063 652-657,662-666,669-673,681-682,684,694-697,700,712-713,715,717,725
+packages/core/issues/queries.ts
+  h_302ffad9615063 8,11,26-29,142-150,152,531-537,539,541-544,549-561,563
+packages/core/issues/revision-realtime.test.ts
+  h_302ffad9615063 4,270,286
+packages/core/issues/sidebar-list.test.ts
+  h_302ffad9615063 138-149
+packages/core/issues/sidebar-list.ts
+  h_302ffad9615063 16,217,242
+packages/core/issues/stores/date-filter.test.ts
+  h_302ffad9615063 1-77
+packages/core/issues/stores/date-filter.ts
+  h_302ffad9615063 1-104
+packages/core/issues/stores/surface-view-store.test.tsx
+  h_302ffad9615063 2,307-324
+packages/core/issues/stores/view-store-date.test.ts
+  h_302ffad9615063 1-32
+packages/core/issues/stores/view-store.ts
+  h_302ffad9615063 25-27,169-171,911,1061-1063
+packages/core/issues/ws-updaters.test.ts
+  h_302ffad9615063 23,1310,1312,1319,1321,1325,1334,1338,1340,1345
+packages/core/issues/ws-updaters.ts
+  h_302ffad9615063 2,27,259,264,321,324,327-329,425,434,537,656,707,731
+packages/core/labels/mutations.ts
+  h_302ffad9615063 12,238,298
+packages/core/modals/store.ts
+  h_302ffad9615063 23
+packages/core/onboarding/index.ts
+  h_302ffad9615063 30
+packages/core/onboarding/mika.test.ts
+  h_302ffad9615063 2-7,75-91
+packages/core/onboarding/mika.ts
+  h_302ffad9615063 14-21,51,56-58
+packages/core/package.json
+  h_302ffad9615063 27,81-85,182
+packages/core/permissions/guest-deny.test.ts
+  h_302ffad9615063 56
+packages/core/permissions/index.ts
+  h_302ffad9615063 15
+packages/core/permissions/rules.ts
+  h_302ffad9615063 276-287
+packages/core/platform/auth-initializer.test.tsx
+  h_302ffad9615063 629-647
+packages/core/platform/auth-initializer.tsx
+  h_302ffad9615063 6-11,64-69,74,90-91,95-96,178,182,286,297,304,327-332,399-404
+packages/core/platform/core-provider.tsx
+  h_302ffad9615063 93-94
+packages/core/platform/session-renewal.ts
+  h_302ffad9615063 65
+packages/core/platform/storage.test.ts
+  h_302ffad9615063 1-12
+packages/core/platform/storage.ts
+  h_302ffad9615063 15-16
+packages/core/properties/mutations.ts
+  h_302ffad9615063 13,144,176
+packages/core/realtime/ant-reconnect-issue-invalidation.ant.test.tsx
+  h_302ffad9615063 1-381
+packages/core/realtime/ant-reconnect-issue-invalidation.ts
+  h_302ffad9615063 1-100
+packages/core/realtime/coalesced-refresh.ts
+  h_302ffad9615063 1-179
+packages/core/realtime/provider-reconnect.ant.test.tsx
+  h_302ffad9615063 216-221,278-283,307-312
+packages/core/realtime/use-realtime-sync-invitations.test.tsx
+  h_302ffad9615063 13,286,315
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  h_302ffad9615063 4,14,194-199,855-874,909-910,1022-1275
+packages/core/realtime/use-realtime-sync.ts
+  h_302ffad9615063 13,29,75-80,89,721,738-750,803-805,836-843,845-853,1192-1195,1197,1199-1201,1281-1292,1324,1373,1384,1798,1800,2303-2304
+packages/core/shortcuts/definitions.test.ts
+  h_302ffad9615063 3,5,588-650
+packages/core/shortcuts/definitions.ts
+  h_302ffad9615063 23-31,49,66-71,99-106,110-111,181-208,227-232,234,360-362,373-379,391,415-417,468-476,640,667-694
+packages/core/shortcuts/index.ts
+  h_302ffad9615063 5-7,15
+packages/core/shortcuts/store.test.ts
+  h_302ffad9615063 2,187-209
+packages/core/shortcuts/store.ts
+  h_302ffad9615063 12,28,45,55-61,181-182,192,195-197
+packages/core/types/account-deletion.ts
+  h_302ffad9615063 1-50
+packages/core/types/agent.ts
+  h_302ffad9615063 11-17,375-377,609-615,674-679,738-743,966-967
+packages/core/types/api.ts
+  h_302ffad9615063 240
+packages/core/types/autopilot.ts
+  h_302ffad9615063 260-262,271
+packages/core/types/billing.ts
+  h_302ffad9615063 262-266,354-359,367-378,632-640
+packages/core/types/events.ts
+  h_302ffad9615063 413-418
+packages/core/types/inbox.ts
+  h_302ffad9615063 105-110
+packages/core/types/index.ts
+  h_302ffad9615063 1,36,47,160-166,445,543,568
+packages/core/types/issue.ts
+  h_302ffad9615063 272-292
+packages/ui/components/common/__tests__/truncated-tooltip.test.tsx
+  h_302ffad9615063 302-313
+packages/ui/components/common/truncated-tooltip.tsx
+  h_302ffad9615063 45-51,61-62
+packages/ui/components/ui/calendar.test.tsx
+  h_302ffad9615063 29,47-53
+packages/ui/package.json
+  h_302ffad9615063 38
+packages/ui/styles/ant-default-status.css
+  h_302ffad9615063 1-12
+packages/views/agents/components/agent-access-settings.test.tsx
+  h_302ffad9615063 4,43-48,52-58,93-135
+packages/views/agents/components/agent-access-settings.tsx
+  h_302ffad9615063 7,10,27,37,40-82
+packages/views/agents/components/agent-advanced-settings.tsx
+  h_302ffad9615063 41,121-122,141,328-336,347
+packages/views/agents/components/agent-detail-inspector.tsx
+  h_302ffad9615063 3,81-82,125,595-596
+packages/views/agents/components/agent-detail-page.test.tsx
+  h_302ffad9615063 788-802,805
+packages/views/agents/components/agent-detail-page.tsx
+  h_302ffad9615063 11-25,42,504-505,640,833-840,897
+packages/views/agents/components/agent-lifecycle-section.test.tsx
+  h_302ffad9615063 1-41
+packages/views/agents/components/agent-lifecycle-section.tsx
+  h_302ffad9615063 1-60
+packages/views/agents/components/agent-live-peek-card-summary.ant.test.tsx
+  h_302ffad9615063 1-160
+packages/views/agents/components/agent-live-peek-card.test.tsx
+  h_302ffad9615063 82
+packages/views/agents/components/agent-live-peek-card.tsx
+  h_302ffad9615063 15,183
+packages/views/agents/components/agent-row-actions.tsx
+  h_302ffad9615063 4-13,19,99,213,282
+packages/views/agents/components/tabs/activity-tab.render.test.tsx
+  h_302ffad9615063 27-42,131,359-364
+packages/views/agents/components/tabs/activity-tab.tsx
+  h_302ffad9615063 23,515
+packages/views/agents/components/tabs/task-failure.test.ts
+  h_302ffad9615063 24,134
+packages/views/agents/components/tabs/task-failure.ts
+  h_302ffad9615063 37
+packages/views/agents/components/tabs/test-fixtures/server-failure-reasons.json
+  h_302ffad9615063 24
+packages/views/apps/components/app-activity-card.tsx
+  h_302ffad9615063 8,82
+packages/views/attachments/attachment-preview-page.test.tsx
+  h_302ffad9615063 9-10,21-35,88-101,103-107,111,122-155,287-291,304-308
+packages/views/attachments/attachment-preview-page.tsx
+  h_302ffad9615063 34,37,39,90-104,122
+packages/views/auth/cli-authorize-card.tsx
+  h_302ffad9615063 1-86
+packages/views/auth/cli-callback.ts
+  h_302ffad9615063 1-77
+packages/views/auth/google-oauth-state.test.ts
+  h_302ffad9615063 1-79
+packages/views/auth/google-oauth-state.ts
+  h_302ffad9615063 1-178
+packages/views/auth/index.ts
+  h_302ffad9615063 1-6,8-21
+packages/views/auth/login-page.test.tsx
+  h_302ffad9615063 39,56,86,108,112,136-143,425-460,489-491,660,663,665-668,671,697-709,804,807,810-818,821-851,854-865,868-878,881,883-885,891-895,898,902-906
+packages/views/auth/login-page.tsx
+  h_302ffad9615063 27-38,45-46,97-101,106,191-193,197-201,247-251,265,279,287,295,297-311,403-405
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_302ffad9615063 7,399,405,553-556,709-710,791,1520-1527
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_302ffad9615063 78,244-246,648
+packages/views/autopilots/components/issue-event-add-trigger.ant.test.tsx
+  h_302ffad9615063 1-339
+packages/views/autopilots/components/issue-event-trigger-section.ant.test.tsx
+  h_302ffad9615063 1-353
+packages/views/autopilots/components/issue-event-trigger-section.test.tsx
+  h_302ffad9615063 213,220-223,233-234,346-347,359-361
+packages/views/autopilots/components/issue-event-trigger-section.tsx
+  h_302ffad9615063 13-17,57-58,63-89,93-96,109-121,186,195,259-291,345-373,375-376,501-514,516-559,561-593,595-599,601-691,760
+packages/views/autopilots/components/trigger-row.test.tsx
+  h_302ffad9615063 73,77-82,110-117
+packages/views/billing/launch-offer.tsx
+  h_302ffad9615063 1-240
+packages/views/billing/trial-notices.test.tsx
+  h_302ffad9615063 1,6-10,33-40,43-44,54-58,60,81-85,89-94,99-104,143-147,150-151,154,394-533
+packages/views/billing/trial-notices.tsx
+  h_302ffad9615063 35,62-64,71-72,75,77-81
+packages/views/billing/trial-status.test.tsx
+  h_302ffad9615063 10,22-24,62,97-119
+packages/views/billing/trial-status.tsx
+  h_302ffad9615063 8,17-19,24-27,80-84,89
+packages/views/chat/chat-page.tsx
+  h_302ffad9615063 496,521,538,588-589,622-639,649,668
+packages/views/chat/components/chat-input-draft-isolation.test.tsx
+  h_302ffad9615063 101-118,143,156-159
+packages/views/chat/components/chat-input.test.tsx
+  h_302ffad9615063 85,141,143,278,1977-2025
+packages/views/chat/components/chat-input.tsx
+  h_302ffad9615063 106-113,198-199,290,709-741
+packages/views/chat/components/chat-message-list.test.tsx
+  h_302ffad9615063 2-3,8,694-785,1240-1249
+packages/views/chat/components/chat-message-list.tsx
+  h_302ffad9615063 21-35,114-115,231,485,569,583,654,690,705,821,862,869-870,928-934,966-1031,1253
+packages/views/chat/components/chat-session-header.tsx
+  h_302ffad9615063 157,218,225-237,264
+packages/views/chat/components/chat-window-messages.tsx
+  h_302ffad9615063 24,36,100
+packages/views/chat/components/chat-window.tsx
+  h_302ffad9615063 389,452-453
+packages/views/chat/components/use-chat-context-items.ts
+  h_302ffad9615063 7,9,61,64,104,117
+packages/views/chat/components/use-chat-controller.ts
+  h_302ffad9615063 306-316,960-962
+packages/views/common/page-shortcut.ts
+  h_302ffad9615063 1-15
+packages/views/common/shortcut-keycaps.test.tsx
+  h_302ffad9615063 3,105-115
+packages/views/common/shortcut-keycaps.tsx
+  h_302ffad9615063 6,99,114-115,120-137
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  h_302ffad9615063 6,29,47,51-59,103,303-307,316,329,344,350,787-798,834,960-1025,1096,1104,2186,2246-2401
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  h_302ffad9615063 14-51,164,198-200,203-205,232-234,460,499,548-562,900,915,958-966,976-979,1186-1208,1737-1739,1784-1798,1891-1899,1921-1928,1978,2005-2018,2033-2047,2269,2306,2310,2321-2322,2387,2390,2410,2450,2480,2493,2517,2531,2540-2569,2715,2763-2774,2793-2798
+packages/views/common/task-transcript/build-timeline.ts
+  h_302ffad9615063 29-30,102-103,141
+packages/views/common/task-transcript/tool-details-hidden.tsx
+  h_302ffad9615063 2-3,5-21,23-25,27-33
+packages/views/common/task-transcript/transcript-button.tsx
+  h_302ffad9615063 245
+packages/views/common/task-transcript/transcript-follow.test.ts
+  h_302ffad9615063 190-242
+packages/views/common/task-transcript/transcript-follow.ts
+  h_302ffad9615063 27-28,47-54,122,181-183,247,261
+packages/views/common/task-transcript/use-trace-issue-labels.ts
+  h_302ffad9615063 5,13
+packages/views/docs/components/doc-comments-panel.test.tsx
+  h_302ffad9615063 1-170
+packages/views/docs/components/doc-comments-panel.tsx
+  h_302ffad9615063 2,7,9-10,25-26,81,91,93-95,97-110,115-126,131-154,160-175,178-182,185-186,191-255,278,286,300-334,341,347-353,355-356,359-376,380,382-389,392-398,409,474-476,480
+packages/views/docs/components/doc-live-session.test.ts
+  h_302ffad9615063 12,340-357
+packages/views/docs/components/doc-live-session.ts
+  h_302ffad9615063 196-197,292-298
+packages/views/docs/components/doc-mention-card.tsx
+  h_302ffad9615063 29
+packages/views/docs/components/doc-page.solo-draft.test.tsx
+  h_302ffad9615063 1-175
+packages/views/docs/components/doc-page.test.tsx
+  h_302ffad9615063 1-164
+packages/views/docs/components/doc-page.tsx
+  h_302ffad9615063 6-14,49-54,56,59,112-118,135,198-208,263,271,304-320,337-344,398-399,407-408,520-526,531-536,601-609,629,701-703,707-710
+packages/views/docs/components/doc-tree.panel.test.tsx
+  h_302ffad9615063 1,77-110
+packages/views/docs/components/doc-tree.tsx
+  h_302ffad9615063 2-8,66,75-83,86,89-97,201-314,319,323,330,395-398,410-413,456-458,478,485,490,492,494-500,508,510-517,583,600-655,670,674,682-683,687,712
+packages/views/docs/components/docs-home-page.test.tsx
+  h_302ffad9615063 1-112
+packages/views/docs/components/docs-home-page.tsx
+  h_302ffad9615063 2,7-14,17,21-23,34-35,40-123,133-144,146,149-150,154-174,176-177
+packages/views/docs/components/docs-intro.tsx
+  h_302ffad9615063 1-160
+packages/views/docs/components/use-doc-comment-highlights.ts
+  h_302ffad9615063 19-33,104,108-110
+packages/views/editor/attachment-preview-modal.test.tsx
+  h_302ffad9615063 97-103,108,124-127,285,1411-1431
+packages/views/editor/attachment-preview-modal.tsx
+  h_302ffad9615063 36-66,98,500-502,592-593,770,793-794,1019-1023,2114,2120-2121,2145
+packages/views/editor/content-editor.test.tsx
+  h_302ffad9615063 39,118-135,157,172-175,456-508
+packages/views/editor/content-editor.tsx
+  h_302ffad9615063 45,105-124,311-312,465-469,637-654,791-794,812,899,903-905,1078-1079
+packages/views/editor/extensions/mention-suggestion.tsx
+  h_302ffad9615063 964-966,975
+packages/views/editor/use-download-attachment.test.tsx
+  h_302ffad9615063 9,18,28-33,36-42,44-53,576-798
+packages/views/editor/use-download-attachment.ts
+  h_302ffad9615063 8,10,84-202,229-233,296-298,301-312,315
+packages/views/inbox/components/autopilot-quota-notice.test.tsx
+  h_302ffad9615063 47
+packages/views/inbox/components/inbox-bar.tsx
+  h_302ffad9615063 53-61
+packages/views/inbox/components/inbox-delete-dialog.test.tsx
+  h_302ffad9615063 78-95
+packages/views/inbox/components/inbox-delete-dialog.tsx
+  h_302ffad9615063 17,69
+packages/views/inbox/components/inbox-display.test.ts
+  h_302ffad9615063 39-76
+packages/views/inbox/components/inbox-display.ts
+  h_302ffad9615063 30-36,41-44,57
+packages/views/inbox/components/inbox-page-query.test.tsx
+  h_302ffad9615063 38,41,95
+packages/views/inbox/components/inbox-page.internal.test.tsx
+  h_302ffad9615063 138,146,297,353,373-374,395-396,434-435
+packages/views/inbox/components/inbox-page.test.tsx
+  h_302ffad9615063 1,6-7,316,354-356,906,909-911,918-938,943-945,951-955,961-963
+packages/views/inbox/components/inbox-page.tsx
+  h_302ffad9615063 53,65-76,79-80,96,108,432-444,541,647,649-666,1020,1105-1115,1125-1134,1143-1155,1166,1168,1170,1209-1211,1447-1448,1459-1460,1462-1463
+packages/views/inbox/components/inbox-shortcut.ts
+  h_302ffad9615063 1-2,6-7,10
+packages/views/invitations/invitations-page.test.tsx
+  h_302ffad9615063 277-295
+packages/views/invitations/invitations-page.tsx
+  h_302ffad9615063 6,103-106
+packages/views/issue-views/view-header.ant.test.tsx
+  h_302ffad9615063 2,6-7,15-94
+packages/views/issue-views/view-header.tsx
+  h_302ffad9615063 9,11,118,131-132,571-582
+packages/views/issues/actions/__tests__/issue-inbox-actions.test.tsx
+  h_302ffad9615063 19,90,98-99,143-149,652-689
+packages/views/issues/actions/issue-actions-context-menu.tsx
+  h_302ffad9615063 16,51,57,260
+packages/views/issues/actions/issue-actions-menu-items.tsx
+  h_302ffad9615063 9,46,180-184,320,333,350,363,470,514-515,564,592
+packages/views/issues/actions/use-issue-actions.ts
+  h_302ffad9615063 8,55
+packages/views/issues/comment-write-error.test.ts
+  h_302ffad9615063 1-43
+packages/views/issues/comment-write-error.ts
+  h_302ffad9615063 1-23
+packages/views/issues/components/board-card.tsx
+  h_302ffad9615063 46,211,380,409
+packages/views/issues/components/comment-card.tsx
+  h_302ffad9615063 72,621
+packages/views/issues/components/comment-input.tsx
+  h_302ffad9615063 39,126-128
+packages/views/issues/components/comment-runs.ts
+  h_302ffad9615063 25-33
+packages/views/issues/components/composer-focus.ts
+  h_302ffad9615063 1-21
+packages/views/issues/components/dima-import-button.tsx
+  h_302ffad9615063 3-4,6-30,34-46
+packages/views/issues/components/filter-chips-bar.tsx
+  h_302ffad9615063 28,38,84,251-253,330,700-705,711
+packages/views/issues/components/filter-field-options.tsx
+  h_302ffad9615063 20,62-70
+packages/views/issues/components/gantt-view.tsx
+  h_302ffad9615063 298-299
+packages/views/issues/components/inbox-issue-actions.tsx
+  h_302ffad9615063 12,68-73,94-99
+packages/views/issues/components/inline-comment-run.test.tsx
+  h_302ffad9615063 129-144,528-539,542,563
+packages/views/issues/components/inline-comment-run.tsx
+  h_302ffad9615063 33,435,456,467-470
+packages/views/issues/components/issue-blockers.test.tsx
+  h_302ffad9615063 17,64,69-72,126,128,148-165
+packages/views/issues/components/issue-blockers.tsx
+  h_302ffad9615063 5,24,32,35-37,159-161,163-168,184-187,200,210,228-250,253,262
+packages/views/issues/components/issue-chip-resolution.test.tsx
+  h_302ffad9615063 12,49,72-73,79,84,92,96-97,99,104,106,115,121,124
+packages/views/issues/components/issue-chip-summary.ant.test.tsx
+  h_302ffad9615063 1-138
+packages/views/issues/components/issue-chip.test.tsx
+  h_302ffad9615063 7,9-14,30-32,37-39
+packages/views/issues/components/issue-chip.tsx
+  h_302ffad9615063 5-8,55-82,88-103,106-109
+packages/views/issues/components/issue-detail-route-reconnect.ant.test.tsx
+  h_302ffad9615063 1-230
+packages/views/issues/components/issue-detail-route.tsx
+  h_302ffad9615063 7,114-118
+packages/views/issues/components/issue-detail.internal.test.tsx
+  h_302ffad9615063 991
+packages/views/issues/components/issue-detail.test.tsx
+  h_302ffad9615063 1579-1582,1591,1650-1666,1673-1679,2679-2737,4868-4895
+packages/views/issues/components/issue-detail.tsx
+  h_302ffad9615063 18,176-177,744-745,747,754-755,759,763-767,1492-1496,1540-1544,1653-1656,1783-1785,1865,2265-2275,2862,2887,2892,2897,2908-2915,2920-2921,3005-3010,3061,3128,3137,3371-3379,3392,3407,4662,4826-4829,4835,4861-4862,4946-4955,4999-5000,5024,5121-5122,5247-5250,6016-6029,6032-6059
+packages/views/issues/components/issue-peek.test.tsx
+  h_302ffad9615063 342-356
+packages/views/issues/components/issue-peek.tsx
+  h_302ffad9615063 37,44,161,184,290-292,323-328
+packages/views/issues/components/issue-sidebar-settings.tsx
+  h_302ffad9615063 271
+packages/views/issues/components/issues-header.date-filter.test.tsx
+  h_302ffad9615063 1-95
+packages/views/issues/components/issues-header.tsx
+  h_302ffad9615063 12,32-38,64-65,174,345-355,357-361,363-365,369,734,745-747,781,784,787,1150-1154,1345
+packages/views/issues/components/issues-page.internal.test.tsx
+  h_302ffad9615063 345
+packages/views/issues/components/issues-page.tsx
+  h_302ffad9615063 38
+packages/views/issues/components/list-row.tsx
+  h_302ffad9615063 31,80,116,122-123
+packages/views/issues/components/pickers/stage-picker.tsx
+  h_302ffad9615063 35,49,71
+packages/views/issues/components/quick-actions-section.tsx
+  h_302ffad9615063 32,295
+packages/views/issues/components/quiet-run-fold.tsx
+  h_302ffad9615063 1-52
+packages/views/issues/components/status-icon.ant.test.tsx
+  h_302ffad9615063 1-207
+packages/views/issues/components/status-icon.test.tsx
+  h_302ffad9615063 13-16
+packages/views/issues/components/table-view.tsx
+  h_302ffad9615063 125,2159,2580-2585
+packages/views/issues/components/thread-minimap.test.tsx
+  h_302ffad9615063 294-317
+packages/views/issues/components/thread-minimap.tsx
+  h_302ffad9615063 95-97,99
+packages/views/issues/components/workspace-agent-working-chip.tsx
+  h_302ffad9615063 77
+packages/views/issues/hooks/use-issue-timeline.ts
+  h_302ffad9615063 49,356,378
+packages/views/issues/hooks/use-quick-action-runner.ts
+  h_302ffad9615063 25-26,28,34,39,42
+packages/views/issues/hooks/use-resolve-issue-identifier.ts
+  h_302ffad9615063 7,24
+packages/views/issues/surface/issue-cursor.test.tsx
+  h_302ffad9615063 1-352
+packages/views/issues/surface/issue-cursor.tsx
+  h_302ffad9615063 1-302
+packages/views/issues/surface/issue-surface.test.tsx
+  h_302ffad9615063 1317-1366
+packages/views/issues/surface/issue-surface.tsx
+  h_302ffad9615063 64,403-407,465,531,538
+packages/views/issues/surface/peek-context.tsx
+  h_302ffad9615063 129,153-157
+packages/views/issues/surface/use-issue-surface-controller.ts
+  h_302ffad9615063 23,60,173-175,177-179,390-392,394-395
+packages/views/issues/utils/filter.test.ts
+  h_302ffad9615063 3
+packages/views/issues/utils/filter.ts
+  h_302ffad9615063 1
+packages/views/issues/utils/fold-quiet-runs.test.ts
+  h_302ffad9615063 1-77
+packages/views/issues/utils/fold-quiet-runs.ts
+  h_302ffad9615063 1-57
+packages/views/issues/utils/timeline-height-estimates.test.ts
+  h_302ffad9615063 11,34-40
+packages/views/issues/utils/timeline-height-estimates.ts
+  h_302ffad9615063 4,44-45,57
+packages/views/issues/utils/timeline-row-content.ts
+  h_302ffad9615063 17-18,97-98
+packages/views/labels/resource-label-picker.test.tsx
+  h_302ffad9615063 37-52
+packages/views/labels/resource-label-picker.tsx
+  h_302ffad9615063 141
+packages/views/layout/ant_market_navigation.test.tsx
+  h_302ffad9615063 1-3,9,18-26,35,37,41-83
+packages/views/layout/ant_market_navigation.tsx
+  h_302ffad9615063 4-5,7-14,16,18,21-62,67-70,72-74,76,78,80-89,91,95-110
+packages/views/layout/ant_rail_artwork.tsx
+  h_302ffad9615063 1,4,14-15,22,28,66,68,73
+packages/views/layout/ant_rail_order.ts
+  h_302ffad9615063 1-200
+packages/views/layout/app-rail.ant.test.tsx
+  h_302ffad9615063 2,6,10-17,20,27,33-40,42-47,94-96,101,227,250-473
+packages/views/layout/app-rail.tsx
+  h_302ffad9615063 18,68-73,318,361,370,375-376,413,421,423,492,494,496-506
+packages/views/layout/app-shell-context.tsx
+  h_302ffad9615063 77
+packages/views/layout/app-sidebar.test.tsx
+  h_302ffad9615063 242-245
+packages/views/layout/app-sidebar.tsx
+  h_302ffad9615063 78,306
+packages/views/layout/assets/rail/market-selected.svg
+  h_302ffad9615063 1
+packages/views/layout/assets/rail/market.svg
+  h_302ffad9615063 1
+packages/views/layout/feature-intro.tsx
+  h_302ffad9615063 22-23
+packages/views/layout/global-shortcuts.chat.test.tsx
+  h_302ffad9615063 177-186
+packages/views/layout/global-shortcuts.sequence.test.tsx
+  h_302ffad9615063 1-224
+packages/views/layout/global-shortcuts.tsx
+  h_302ffad9615063 8-12,17,36,57-88,97,130,165-169,177-248,250-255
+packages/views/layout/page-header.ant.test.tsx
+  h_302ffad9615063 1-22
+packages/views/layout/page-header.tsx
+  h_302ffad9615063 95-96,98-101,131
+packages/views/layout/panels/ant-pinned-issue-summary.ant.test.tsx
+  h_302ffad9615063 1-345
+packages/views/layout/panels/ant-pinned-issue-summary.ts
+  h_302ffad9615063 1-53
+packages/views/layout/panels/inbox-section-summary.ant.test.tsx
+  h_302ffad9615063 1-305
+packages/views/layout/panels/inbox-section.test.tsx
+  h_302ffad9615063 40-45,204-205,359-380
+packages/views/layout/panels/inbox-section.tsx
+  h_302ffad9615063 37,1077-1079,1124,1379,1691-1695,1728
+packages/views/layout/panels/pinned-section.test.tsx
+  h_302ffad9615063 49-52
+packages/views/layout/panels/pinned-section.tsx
+  h_302ffad9615063 21,28,228,329
+packages/views/layout/panels/sidebar-tree.tsx
+  h_302ffad9615063 20,491,535
+packages/views/layout/panels/team-panel-issue-summary.ant.test.tsx
+  h_302ffad9615063 1-245
+packages/views/layout/panels/team-panel.ant.test.tsx
+  h_302ffad9615063 24-28
+packages/views/layout/panels/team-panel.test.tsx
+  h_302ffad9615063 24-28,68,167,175-177
+packages/views/layout/panels/team-panel.tsx
+  h_302ffad9615063 16,122
+packages/views/locales/copy-hygiene.test.ts
+  h_302ffad9615063 57,68
+packages/views/locales/en/agents.json
+  h_302ffad9615063 75-77,105,144-145,592,636-637,1167-1170,1386-1399,1451-1452,1586-1589
+packages/views/locales/en/auth.json
+  h_302ffad9615063 18,21-22,44-45,52,65,83-95
+packages/views/locales/en/autopilots.json
+  h_302ffad9615063 957-965
+packages/views/locales/en/billing.json
+  h_302ffad9615063 109,118-119,124-127,216,259-261,313,475-502
+packages/views/locales/en/chat.json
+  h_302ffad9615063 91-92,109-111
+packages/views/locales/en/docs.json
+  h_302ffad9615063 39-40,81,101-146
+packages/views/locales/en/editor.json
+  h_302ffad9615063 101-105,324-327
+packages/views/locales/en/inbox.json
+  h_302ffad9615063 3
+packages/views/locales/en/invite.json
+  h_302ffad9615063 34-35,59-60
+packages/views/locales/en/issues.json
+  h_302ffad9615063 137-138,725-729,945-947,1275,2525-2526
+packages/views/locales/en/runtimes.json
+  h_302ffad9615063 37,64
+packages/views/locales/en/settings.json
+  h_302ffad9615063 196-197,241-246,276,399-434,448-477,915-968,1163,1991-1998,2103,2122,2465,2882
+packages/views/locales/en/workspace.json
+  h_302ffad9615063 18
+packages/views/locales/zh-Hans/agents.json
+  h_302ffad9615063 74-76,102,136-137,578,622-623,1146-1149,1358-1371,1423-1424,1549-1552
+packages/views/locales/zh-Hans/auth.json
+  h_302ffad9615063 18,21-22,44-45,52,65,83-95
+packages/views/locales/zh-Hans/autopilots.json
+  h_302ffad9615063 951-959
+packages/views/locales/zh-Hans/billing.json
+  h_302ffad9615063 108,117-118,122-125,212,252-254,304,462-485
+packages/views/locales/zh-Hans/chat.json
+  h_302ffad9615063 89-90,105-107
+packages/views/locales/zh-Hans/docs.json
+  h_302ffad9615063 39-40,81,100-145
+packages/views/locales/zh-Hans/editor.json
+  h_302ffad9615063 97-101,320-323
+packages/views/locales/zh-Hans/inbox.json
+  h_302ffad9615063 3
+packages/views/locales/zh-Hans/invite.json
+  h_302ffad9615063 34-35,59-60
+packages/views/locales/zh-Hans/issues.json
+  h_302ffad9615063 136-137,709-711,914-916,1220,2423-2424
+packages/views/locales/zh-Hans/runtimes.json
+  h_302ffad9615063 37,64
+packages/views/locales/zh-Hans/settings.json
+  h_302ffad9615063 194-195,239-244,274,397-432,446-475,909-962,1157,1303,1999-2006,2111,2450,2859
+packages/views/locales/zh-Hans/workspace.json
+  h_302ffad9615063 18
+packages/views/market/ant-market-upgrade.ant.test.tsx
+  h_302ffad9615063 1127-1176
+packages/views/market/market-card.tsx
+  h_302ffad9615063 53,55-59,164,169
+packages/views/market/market-squad-card.tsx
+  h_302ffad9615063 97-98,137,145,151-152
+packages/views/modals/create-squad.test.tsx
+  h_302ffad9615063 6,332-333,339-346
+packages/views/modals/create-squad.tsx
+  h_302ffad9615063 32,240-241,246
+packages/views/modals/keyboard-shortcuts.test.tsx
+  h_302ffad9615063 1-128
+packages/views/modals/keyboard-shortcuts.tsx
+  h_302ffad9615063 1-240
+packages/views/modals/registry.tsx
+  h_302ffad9615063 9,147-156
+packages/views/package.json
+  h_302ffad9615063 103
+packages/views/platform/standalone.test.ts
+  h_302ffad9615063 1-77
+packages/views/platform/standalone.ts
+  h_302ffad9615063 1-71
+packages/views/plugins/surface-bridge.test.ts
+  h_302ffad9615063 83-110
+packages/views/plugins/surface-bridge.ts
+  h_302ffad9615063 40-53,55
+packages/views/projects/components/project-detail.internal.test.tsx
+  h_302ffad9615063 259,261-281,325,331,374,378-382,384-385,391-409
+packages/views/projects/components/project-detail.tsx
+  h_302ffad9615063 652-653
+packages/views/projects/components/project-overview.tsx
+  h_302ffad9615063 3,38-56,61,63-67,98
+packages/views/rich-content/markdown-limit.ts
+  h_302ffad9615063 1-19
+packages/views/rich-content/rich-content-long-content.test.tsx
+  h_302ffad9615063 1-153
+packages/views/rich-content/rich-content.tsx
+  h_302ffad9615063 88-91,625-676,715,721
+packages/views/rich-content/rich-table.test.tsx
+  h_302ffad9615063 1-2,56-91,93,99-103,105-106,164-266
+packages/views/rich-content/rich-table.tsx
+  h_302ffad9615063 11,32,91-94,96,107-117,119-128,138-253,350-357,359,374-381,479
+packages/views/runtimes/components/runtime-concurrency-field.test.tsx
+  h_302ffad9615063 5-6,80,84-128
+packages/views/runtimes/components/runtime-concurrency-field.tsx
+  h_302ffad9615063 71-80
+packages/views/runtimes/components/runtime-detail-page.test.tsx
+  h_302ffad9615063 3-4,9,24-28,42-46,48,109-126,130-131,136-137,143,151,174-178,261-333
+packages/views/runtimes/components/runtime-detail-page.tsx
+  h_302ffad9615063 4-11,13,25,32,51,58,62,140,154-159,231-245,328-339,428-440,454-460,477-489
+packages/views/runtimes/components/runtime-list.tsx
+  h_302ffad9615063 66,627-632
+packages/views/runtimes/components/runtime-permissions.test.ts
+  h_302ffad9615063 1-78
+packages/views/runtimes/components/runtime-permissions.ts
+  h_302ffad9615063 1-26
+packages/views/runtimes/components/runtimes-intro.tsx
+  h_302ffad9615063 4
+packages/views/runtimes/components/runtimes-page.layout.ant.test.tsx
+  h_302ffad9615063 42,305-313
+packages/views/runtimes/components/runtimes-page.pools.test.tsx
+  h_302ffad9615063 100-101,151-158,161,163,171,179
+packages/views/runtimes/components/runtimes-page.test.tsx
+  h_302ffad9615063 36-37,157-177
+packages/views/runtimes/components/runtimes-page.tsx
+  h_302ffad9615063 5,25,32,35,46-47,543-548,590-591,602-613,623,626,643,793-858,1051
+packages/views/runtimes/utils.test.ts
+  h_302ffad9615063 400-401,408,446-447,496-497,656-661,699-700,1113-1151
+packages/views/runtimes/utils.ts
+  h_302ffad9615063 237-239,251,311-312,314,327-328,330-331,343-344,410-420,551,851-854,906
+packages/views/search/commands/issue-commands.tsx
+  h_302ffad9615063 20,88-94,111,121,131,146,168,177,186,393,395-400
+packages/views/search/issue-shortcuts.tsx
+  h_302ffad9615063 1-122
+packages/views/search/issue-target.test.tsx
+  h_302ffad9615063 9,63-88
+packages/views/search/issue-target.ts
+  h_302ffad9615063 7-8,22-56
+packages/views/search/pages/issue-pages.tsx
+  h_302ffad9615063 19,32,114,214-219,567-568
+packages/views/search/palette-launch.ts
+  h_302ffad9615063 1-17
+packages/views/search/search-command.test.tsx
+  h_302ffad9615063 12,34,1071-1077,1338-1514,1756-1850
+packages/views/search/search-command.tsx
+  h_302ffad9615063 30-31,49,76-82,86,93,98-99,105-115,183-189,217-222,237-241,309-320,348,394-397
+packages/views/search/search-command.visibility.test.tsx
+  h_302ffad9615063 47
+packages/views/search/use-doc-search.test.tsx
+  h_302ffad9615063 11
+packages/views/search/use-object-search.ts
+  h_302ffad9615063 118,120
+packages/views/search/use-root-model.ts
+  h_302ffad9615063 15,159,162,199,206,211
+packages/views/search/use-server-search.test.tsx
+  h_302ffad9615063 1-64
+packages/views/search/use-server-search.ts
+  h_302ffad9615063 4,22-34,46,60-61,86
+packages/views/settings/ant-runtime-authorization.ant.test.tsx
+  h_302ffad9615063 36-52,185-195
+packages/views/settings/ant-runtime-authorization.tsx
+  h_302ffad9615063 33,36-38,41,52,55,71,84-85
+packages/views/settings/components/account-tab.ant.test.tsx
+  h_302ffad9615063 1-3,6-7,9-26,28-63,66-71
+packages/views/settings/components/account-tab.tsx
+  h_302ffad9615063 4,8,12,40,53-55,183-210
+packages/views/settings/components/ant-label-scopes.ts
+  h_302ffad9615063 1-28
+packages/views/settings/components/billing-state.test.ts
+  h_302ffad9615063 172,217
+packages/views/settings/components/billing-tab.test.tsx
+  h_302ffad9615063 9,33,47,102,164-167,343,366,378-380,481-493,547-591,702-731,1486-1490,2000
+packages/views/settings/components/billing-tab.tsx
+  h_302ffad9615063 40,42,110,127-139,478-485,1341-1343,1407-1424,1887-1900,1938-1942,2617-2619,2838-2862
+packages/views/settings/components/billing-trial-section.tsx
+  h_302ffad9615063 5,13,33-34,66-68,139-165
+packages/views/settings/components/delete-account-dialog.test.tsx
+  h_302ffad9615063 1-444
+packages/views/settings/components/delete-account-dialog.tsx
+  h_302ffad9615063 1-698
+packages/views/settings/components/keyboard-shortcuts-tab.test.tsx
+  h_302ffad9615063 284-361
+packages/views/settings/components/keyboard-shortcuts-tab.tsx
+  h_302ffad9615063 20,28,59-60,82-88,95,98-118,121,132-141,149,156,195,208,212,215,272,290,302,323-324,373,375-380,386,418-421,423-426
+packages/views/settings/components/labels-tab.internal.test.tsx
+  h_302ffad9615063 1,4-8,15-20,25-27,40,45-87,91-93,96-107,109-117,122,128-200
+packages/views/settings/components/labels-tab.test.tsx
+  h_302ffad9615063 51
+packages/views/settings/components/labels-tab.tsx
+  h_302ffad9615063 9,24,26,31-32,46-47
+packages/views/settings/components/members-tab.test.tsx
+  h_302ffad9615063 3-6,8-11,16,39-41,50-51,60,82-86,137,161-163,231-249,259-300
+packages/views/settings/components/members-tab.tsx
+  h_302ffad9615063 51-63,525,685-702,870,873-878,1128,1130,1205-1210,1218-1225,1229,1372,1374,1389-1391,1853-1856
+packages/views/settings/components/preferences-tab.test.tsx
+  h_302ffad9615063 112,417-430
+packages/views/settings/components/preferences-tab.tsx
+  h_302ffad9615063 27,44,87-95,270-292
+packages/views/settings/components/seat-invite-purchase.test.ts
+  h_302ffad9615063 64
+packages/views/settings/components/settings-page.test.tsx
+  h_302ffad9615063 72-73,87,141,343-359
+packages/views/settings/components/settings-page.tsx
+  h_302ffad9615063 129,135-138,297-300,307,674-678
+packages/views/settings/components/use-settings-search-index.ts
+  h_302ffad9615063 5,48,72-81,205-210,419
+packages/views/settings/components/workspace-tab.test.tsx
+  h_302ffad9615063 13-14,64,67-78,96-97,112,115,354-392
+packages/views/settings/components/workspace-tab.tsx
+  h_302ffad9615063 40,298-304
+packages/views/whats-new/ant-announcement-card.tsx
+  h_302ffad9615063 3-4,13-14,16-25,27-30,32-34,36-51,53,55-89,91-97,99-102,104-106,108-111,113-129,131-138,140-145,147-149,151,154-162,164-171,173-180,182-185,188-221,224-227,229-231,233-256,258-298
+packages/views/whats-new/ant-announcement-deck.ant.test.tsx
+  h_302ffad9615063 1-429
+packages/views/whats-new/heroes.test.tsx
+  h_302ffad9615063 36
+packages/views/whats-new/heroes.tsx
+  h_302ffad9615063 7-37,853-894,909
+packages/views/whats-new/releases.ts
+  h_302ffad9615063 1,5,54-75
+packages/views/whats-new/whats-new-deck.tsx
+  h_302ffad9615063 23-28,50-51,93,119,139,146-162,167,172-177,180-183,185-188,192,195-196,202-204,249,262-265,271-272,276,280,283-285,294,311-314,317,325-348
+patches/@tiptap__react@3.31.3.patch
+  h_302ffad9615063 1-32
+patches/micromark-extension-gfm-autolink-literal@2.1.0.patch
+  h_302ffad9615063 1-117
+pnpm-lock.yaml
+  h_302ffad9615063 235-237,244-246,466,487,536,838,850,853,859,932,1087,1381,16925,16939,17642,18439-18447,21228,21256,21292,21300,21307,21325,21356,21390,23147,23204,23696,23705,25907,26588-26617
+scripts/check-ant-default-status-colors.mjs
+  h_302ffad9615063 1-487
+scripts/check-ant-default-status-colors.test.mjs
+  h_302ffad9615063 1-182
+scripts/check.sh
+  h_302ffad9615063 125
+scripts/dev-env.sh
+  h_302ffad9615063 268-273,406,876,995
+scripts/dev-env.test.sh
+  h_302ffad9615063 364,695,700,714,716,982,1005
+scripts/helm-config.test.sh
+  h_302ffad9615063 59-70,112-122,141-142,156,160
+scripts/init-worktree-env.sh
+  h_302ffad9615063 34
+scripts/local-env.sh
+  h_302ffad9615063 3-4,25
+scripts/selfhost-config.test.sh
+  h_302ffad9615063 84,87,116,129,131,209
+server/cmd/agent_secrets/main.go
+  h_302ffad9615063 1-155
+server/cmd/backfill_departed_members/main.go
+  h_302ffad9615063 1-10,15-20,22-27,31-35,39-41,43-47,49,51,53-55,59,61,63-82,84-85,88-89,91,93-94,96-101,103,105-106,108-115,117
+server/cmd/migrate/main.go
+  h_302ffad9615063 176-190
+server/cmd/multica/ant_agentpass_sync_test.go
+  h_302ffad9615063 185-224
+server/cmd/multica/cmd_agent.go
+  h_302ffad9615063 11,106,259,268,1295-1298,1314-1315,1317,1321,1330-1352,1372,1385,1387,1395-1414
+server/cmd/multica/cmd_agent_env_output_test.go
+  h_302ffad9615063 1-119
+server/cmd/multica/cmd_auth.go
+  h_302ffad9615063 26-28,65,223,462-464
+server/cmd/multica/cmd_auth_test.go
+  h_302ffad9615063 242-258,594,602,631
+server/cmd/multica/cmd_autopilot.go
+  h_302ffad9615063 81-87,90,93-94,137,157,199-205,235-237,531-537,570-572,899-956,994-998,1004-1005,1008-1011,1018,1022,1040-1044,1054,1065,1067,1091,1130-1137,1148,1232-1233,1235-1240,1285-1291,1293,1310,1315-1316,1318-1332
+server/cmd/multica/cmd_autopilot_ant_test.go
+  h_302ffad9615063 1-53
+server/cmd/multica/cmd_autopilot_antcode.go
+  h_302ffad9615063 1-152
+server/cmd/multica/cmd_autopilot_antcode_test.go
+  h_302ffad9615063 1-288
+server/cmd/multica/cmd_autopilot_event_filters_test.go
+  h_302ffad9615063 20-30
+server/cmd/multica/cmd_autopilot_test.go
+  h_302ffad9615063 12,703-705,1143-1151,1517-1530,1582-1731
+server/cmd/multica/cmd_chat_wakeup.go
+  h_302ffad9615063 42-43
+server/cmd/multica/cmd_comment_receipt_test.go
+  h_302ffad9615063 21-22
+server/cmd/multica/cmd_daemon.go
+  h_302ffad9615063 1596,1641-1666,1673
+server/cmd/multica/cmd_daemon_autostart.go
+  h_302ffad9615063 265-269
+server/cmd/multica/cmd_daemon_autostart_test.go
+  h_302ffad9615063 617-619
+server/cmd/multica/cmd_daemon_identity_test.go
+  h_302ffad9615063 338-354
+server/cmd/multica/cmd_daemon_test.go
+  h_302ffad9615063 1057-1108
+server/cmd/multica/cmd_doc_test.go
+  h_302ffad9615063 73
+server/cmd/multica/cmd_inbox.go
+  h_302ffad9615063 21,292-294,338-342
+server/cmd/multica/cmd_inbox_test.go
+  h_302ffad9615063 36,82-84
+server/cmd/multica/cmd_issue.go
+  h_302ffad9615063 29,314-316,318-319,384,403-406,677,745,848,3232-3235,3626
+server/cmd/multica/cmd_issue_comment_steer_test.go
+  h_302ffad9615063 101
+server/cmd/multica/cmd_issue_comment_submission_test.go
+  h_302ffad9615063 141-142
+server/cmd/multica/cmd_issue_dima_test.go
+  h_302ffad9615063 312-313
+server/cmd/multica/cmd_issue_run_outcome.go
+  h_302ffad9615063 20-28,30-36
+server/cmd/multica/cmd_issue_run_outcome_test.go
+  h_302ffad9615063 25-28,45,52-55,63-67,84-88,124-154
+server/cmd/multica/cmd_issue_test.go
+  h_302ffad9615063 25,6957-6978
+server/cmd/multica/cmd_issue_wakeup.go
+  h_302ffad9615063 86
+server/cmd/multica/cmd_issue_wakeup_ant_test.go
+  h_302ffad9615063 1-26
+server/cmd/multica/cmd_login.go
+  h_302ffad9615063 35,45,58,60
+server/cmd/multica/cmd_personal_auth_test.go
+  h_302ffad9615063 222
+server/cmd/multica/cmd_personal_pat.go
+  h_302ffad9615063 143
+server/cmd/multica/cmd_project_archive_test.go
+  h_302ffad9615063 164-172
+server/cmd/multica/cmd_quick_action.go
+  h_302ffad9615063 44-51,77,93-95,108-110,118,127,135,146-148
+server/cmd/multica/cmd_quick_action_test.go
+  h_302ffad9615063 463-489
+server/cmd/multica/cmd_skill.go
+  h_302ffad9615063 642-646
+server/cmd/multica/cmd_squad.go
+  h_302ffad9615063 206-207
+server/cmd/multica/cmd_view.go
+  h_302ffad9615063 72-73,263-271,274,298,339-361
+server/cmd/multica/cmd_view_test.go
+  h_302ffad9615063 97,112,122,149,167,179-189
+server/cmd/multica/cmd_view_write.go
+  h_302ffad9615063 13,49,74,99-100,196-197,636-652,673-703
+server/cmd/multica/cmd_view_write_test.go
+  h_302ffad9615063 258-260,274-304
+server/cmd/multica/cmd_workflow.go
+  h_302ffad9615063 27
+server/cmd/multica/help.go
+  h_302ffad9615063 151
+server/cmd/multica/help_test.go
+  h_302ffad9615063 1-45
+server/cmd/multica/main.go
+  h_302ffad9615063 55,76
+server/cmd/rekey_secrets/README.md
+  h_302ffad9615063 1-36
+server/cmd/rekey_secrets/main.go
+  h_302ffad9615063 1-169
+server/cmd/server/access_allowlist.go
+  h_302ffad9615063 1,13-28,30-36,40-43,47
+server/cmd/server/agent_secrets.go
+  h_302ffad9615063 1-117
+server/cmd/server/agent_secrets_test.go
+  h_302ffad9615063 1-126
+server/cmd/server/chat_realtime_privacy_test.go
+  h_302ffad9615063 235-236,242-243,245-247
+server/cmd/server/collab_callback.go
+  h_302ffad9615063 1-73
+server/cmd/server/collab_callback_test.go
+  h_302ffad9615063 1-63
+server/cmd/server/collab_listeners.go
+  h_302ffad9615063 32-34,89-107
+server/cmd/server/collab_listeners_test.go
+  h_302ffad9615063 69-95
+server/cmd/server/cors_headers_test.go
+  h_302ffad9615063 9,118-155
+server/cmd/server/inbox_owner_gate_routes_test.go
+  h_302ffad9615063 103
+server/cmd/server/integration_test.go
+  h_302ffad9615063 13,20,27,37-39,42-52,95-104,347-349,351,353-359,420-422,424-427,429-432,473-515
+server/cmd/server/listeners.go
+  h_302ffad9615063 132,135-145,310-314
+server/cmd/server/main.go
+  h_302ffad9615063 17,37,372-380,430-435,441-442,449-460,472-473,840-856,861,910-912,914,918,920,928,1104-1109,1162-1164,1181-1188,1192-1208,1235-1245,1289-1295
+server/cmd/server/main_test.go
+  h_302ffad9615063 523-527,529-535
+server/cmd/server/plugin_management_actor_integration_test.go
+  h_302ffad9615063 43,57-58,138,199-211
+server/cmd/server/project_owner_recovery_actor_integration_test.go
+  h_302ffad9615063 17-18,68-74
+server/cmd/server/router.go
+  h_302ffad9615063 24,30,141-155,323-325,390-392,545-548,645-648,688,698-702,772-779,799,1016,1114,1318,1620,1651,1780,1831,1985-1986,1988-1996,2026-2032,2034-2038,2040-2050,2145,2235,2245,2272-2277,2313-2316,2319-2323,2325,2419,2426,2431,2434,2437,2485-2494,2505,2510,2514-2519,2521-2524,2530,2564-2566,2582-2584,2602,2621,2627,2654,2684,2696,2701,2708-2710,2717,2723,2726,2730,2734,2742,2750-2760,2774-2775,2833,2906,2987,3057,3218,3225-3229,3231,3233,3524-3526,3627
+server/cmd/server/runtime_sweeper.go
+  h_302ffad9615063 585-587,601-614,626-628
+server/cmd/server/task_run_authority_routes_test.go
+  h_302ffad9615063 1-627
+server/cmd/server/task_run_trigger_records_test.go
+  h_302ffad9615063 1-189
+server/cmd/server/task_token_runtime_scope_test.go
+  h_302ffad9615063 1-166
+server/cmd/server/tool_details_realtime.go
+  h_302ffad9615063 1-103
+server/cmd/server/tool_details_realtime_test.go
+  h_302ffad9615063 1-223
+server/go.mod
+  h_302ffad9615063 10,44
+server/go.sum
+  h_302ffad9615063 31-32
+server/internal/agentsecret/args.go
+  h_302ffad9615063 1-211
+server/internal/agentsecret/args_test.go
+  h_302ffad9615063 1-89
+server/internal/agentsecret/backfill.go
+  h_302ffad9615063 1-331
+server/internal/agentsecret/codec.go
+  h_302ffad9615063 1-304
+server/internal/agentsecret/codec_test.go
+  h_302ffad9615063 1-244
+server/internal/agentsecret/guard_test.go
+  h_302ffad9615063 1-154
+server/internal/agentsecret/load.go
+  h_302ffad9615063 1-50
+server/internal/agentsecret/write_test.go
+  h_302ffad9615063 1-121
+server/internal/auth/access_allowlist.go
+  h_302ffad9615063 1-189
+server/internal/auth/access_allowlist_test.go
+  h_302ffad9615063 1-175
+server/internal/auth/account_state.go
+  h_302ffad9615063 1-174
+server/internal/auth/account_state_test.go
+  h_302ffad9615063 1-127
+server/internal/auth/env.go
+  h_302ffad9615063 1-34
+server/internal/auth/env_test.go
+  h_302ffad9615063 1-114
+server/internal/auth/membership_cache.go
+  h_302ffad9615063 12-18,33-38,46-50,65-68,75,82,85-86,91,96-97,102-112
+server/internal/auth/membership_cache_test.go
+  h_302ffad9615063 49-124
+server/internal/auth/pat_cache.go
+  h_302ffad9615063 23-31,36-39,44-46,58-59,73-75,79,90,119,125-135
+server/internal/auth/pat_cache_test.go
+  h_302ffad9615063 83-139
+server/internal/auth/session.go
+  h_302ffad9615063 77-78
+server/internal/auth/verification_code.go
+  h_302ffad9615063 1-95
+server/internal/chattitle/title.go
+  h_302ffad9615063 12-13,24-26,28-36,38,44-57,66
+server/internal/chattitle/title_test.go
+  h_302ffad9615063 24-56
+server/internal/cloudclient/client.go
+  h_302ffad9615063 1,29,51,98,116,121,132,188,197,200
+server/internal/cloudclient/client_test.go
+  h_302ffad9615063 1,18-19,40,45,52,54,67
+server/internal/collab/client.go
+  h_302ffad9615063 15,133-141,213-218,234-235,241-256
+server/internal/collab/collab_test.go
+  h_302ffad9615063 15,20,45-71,169,173,186-229
+server/internal/collab/edits.go
+  h_302ffad9615063 14-15,26-29,41-47
+server/internal/collab/ticket.go
+  h_302ffad9615063 30-32,43-45,50-53,56
+server/internal/connectedapps/gateway.go
+  h_302ffad9615063 14,153-160
+server/internal/daemon/claim_recovery.go
+  h_302ffad9615063 1-91
+server/internal/daemon/claim_recovery_test.go
+  h_302ffad9615063 1-213
+server/internal/daemon/claude_worktree_resume_test.go
+  h_302ffad9615063 28,37,40,53,61,64,76,85,94,123,188,205
+server/internal/daemon/client.go
+  h_302ffad9615063 333-338,342
+server/internal/daemon/content_filter_test.go
+  h_302ffad9615063 1-21
+server/internal/daemon/context_receipt.go
+  h_302ffad9615063 184
+server/internal/daemon/daemon.go
+  h_302ffad9615063 10,708-716,5821-5823,5834,7280-7284,7311-7329,7332,7341-7387,7391-7392,7396,7399,7401,7404,7406,7409-7410,7412-7417,7419,7421-7426,7430,7433-7434,7437,7445-7468,7476,7602-7603,9587-9595,9599,9601,9618-9620,9758-9765,9820-9830,10007,10229-10231,10778-10779,10791,12332-12348
+server/internal/daemon/daemon_test.go
+  h_302ffad9615063 1491,2445,2457,2473,2480-2481
+server/internal/daemon/execenv/execenv.go
+  h_302ffad9615063 209-212
+server/internal/daemon/execenv/execenv_test.go
+  h_302ffad9615063 12,1334,1348-1356,2155-2156,2166-2167,2170-2171,2174-2177,2179,2183,2186,2189-2237,2239,5504
+server/internal/daemon/execenv/local_worktree.go
+  h_302ffad9615063 15,1075-1084,1086-1091,1093-1094,1096-1125,1127-1128,1143
+server/internal/daemon/execenv/local_worktree_remove_windows_test.go
+  h_302ffad9615063 1-138
+server/internal/daemon/execenv/local_worktree_runtime.go
+  h_302ffad9615063 18-21
+server/internal/daemon/execenv/receipt.go
+  h_302ffad9615063 34-43
+server/internal/daemon/execenv/reply_instructions.go
+  h_302ffad9615063 198-243,257-262,264-278
+server/internal/daemon/execenv/reply_instructions_shell_test.go
+  h_302ffad9615063 105-109,117-124,165-166,168-176,178-187
+server/internal/daemon/execenv/reply_instructions_test.go
+  h_302ffad9615063 361-435
+server/internal/daemon/execenv/runtime_config.go
+  h_302ffad9615063 181,186-194,486-491
+server/internal/daemon/execenv/runtime_config_commands_test.go
+  h_302ffad9615063 110-156
+server/internal/daemon/execenv/runtime_config_issue_status_test.go
+  h_302ffad9615063 227-248
+server/internal/daemon/execenv/runtime_config_kind_test.go
+  h_302ffad9615063 80-82
+server/internal/daemon/execenv/runtime_config_project_workflow_test.go
+  h_302ffad9615063 126-127,146-148,165-166
+server/internal/daemon/execenv/runtime_config_rules.go
+  h_302ffad9615063 1-379
+server/internal/daemon/execenv/runtime_config_rules_test.go
+  h_302ffad9615063 1-487
+server/internal/daemon/execenv/runtime_config_sections.go
+  h_302ffad9615063 365-366,390-410,846,868-873,875-878,913,935,937,1063-1067,1223-1251,1253-1262,1267-1268,1278,1280,1284-1285,1291-1292,1295-1296,1300-1301,1307-1308,1313,1326,1335,1339,1344,1350,1352
+server/internal/daemon/execenv/runtime_config_test.go
+  h_302ffad9615063 70,213-216,1187-1188,1582-1583,2503,2586
+server/internal/daemon/pi_worktree_resume_test.go
+  h_302ffad9615063 1-65
+server/internal/daemon/poisoned.go
+  h_302ffad9615063 126
+server/internal/daemon/prompt.go
+  h_302ffad9615063 455,463,494-499,727,729,902,1010-1020,1030
+server/internal/daemon/prompt_doc.go
+  h_302ffad9615063 6-7,13-15,29,38-40
+server/internal/daemon/prompt_doc_test.go
+  h_302ffad9615063 36-43
+server/internal/daemon/prompt_test.go
+  h_302ffad9615063 545,559-588,1022-1024,1027-1028,1031-1038,1043-1046,1074,1100-1124
+server/internal/daemon/prompt_trigger_header_test.go
+  h_302ffad9615063 1-42
+server/internal/daemon/qoder_worktree_resume_test.go
+  h_302ffad9615063 1-159
+server/internal/daemon/reply_post_guard_test.go
+  h_302ffad9615063 1-40
+server/internal/daemon/wakeup_prompt_test.go
+  h_302ffad9615063 10
+server/internal/daemon/wakeup_test.go
+  h_302ffad9615063 12,247,254-260,333,452-484,572,600,632,659,685,712
+server/internal/daemon/warm_pool_test.go
+  h_302ffad9615063 19-20,22-23,25-29
+server/internal/daemon/worktree_transcript_test.go
+  h_302ffad9615063 1-243
+server/internal/daemon/wsrpc.go
+  h_302ffad9615063 367-379,384,386-388,392-397,415,420,422-424,442-445
+server/internal/daemonws/hub.go
+  h_302ffad9615063 63-66,79-91,93-105,1105-1109
+server/internal/datakey/datakey.go
+  h_302ffad9615063 1-210
+server/internal/datakey/datakey_test.go
+  h_302ffad9615063 1-97
+server/internal/datakey/load.go
+  h_302ffad9615063 1,8-9,11,14-16,18-20,22-30,33-43,45-51,53-58,62-64,67-69,72-81,83-86,89-93,95-97,99-104,106,109-110,112-121,123-124,126-128,130,132-143,145-146,148-167,170,172-177,180-188,191-199,202-211,213-217,219,221-232,234-237,239,241-266,269-274,276-284,286-288,290-292,294,297-299,301-305,307-309,311-312,314-316,318,321-322,324,326
+server/internal/datakey/load_test.go
+  h_302ffad9615063 1-425
+server/internal/dbreader/selector.go
+  h_302ffad9615063 12,32-51,77,80-97,106-107,109-118,141-143,151,155,161-166,180-220,229,231,252,257,260,265,267,311-316
+server/internal/dbreader/selector_test.go
+  h_302ffad9615063 6,12,30-37,43,47,50,52,55-127,426-455
+server/internal/dispatch/reason.go
+  h_302ffad9615063 24-28
+server/internal/entitlement/README.md
+  h_302ffad9615063 87-91,203-226
+server/internal/entitlement/client.go
+  h_302ffad9615063 413,428
+server/internal/entitlement/guest_count_gate_test.go
+  h_302ffad9615063 1-81
+server/internal/entitlement/types.go
+  h_302ffad9615063 31-34,43
+server/internal/events/bus.go
+  h_302ffad9615063 48-54
+server/internal/featureflags/keys.go
+  h_302ffad9615063 105-109,163,176
+server/internal/fieldlimit/fieldlimit.go
+  h_302ffad9615063 1-107
+server/internal/fieldlimit/fieldlimit_test.go
+  h_302ffad9615063 1-120
+server/internal/handler/account_deletion.go
+  h_302ffad9615063 1-892
+server/internal/handler/account_deletion_ant_test.go
+  h_302ffad9615063 1-108
+server/internal/handler/account_deletion_cleanup.go
+  h_302ffad9615063 1-601
+server/internal/handler/account_deletion_test.go
+  h_302ffad9615063 1-1390
+server/internal/handler/activity.go
+  h_302ffad9615063 221,435-442,444,447
+server/internal/handler/actor_guards.go
+  h_302ffad9615063 10-13,15,25,33-36,39,47-53,63
+server/internal/handler/admission.go
+  h_302ffad9615063 61
+server/internal/handler/agent.go
+  h_302ffad9615063 24,27,110-116,149-153,188-189,191,194-195,198,245,501-502,511,1068-1069,1536,1550,1603,1608-1619,1622-1624,1626,1631-1634,1636-1637,1639-1650,1902,1911-1914,2005-2019,2088,2110-2112,2182,2243-2246,2315-2324,2330-2333,2407-2408,2424,2464-2481,2605-2615,2658-2676,2681-2686,2718,2758-2760,2764,2782-2786,2833-2835,2841-2844,3052,3107,3310-3313,3580-3583,3618,3661,3811-3822,3864,4063-4079,4082-4083,4278
+server/internal/handler/agent_access.go
+  h_302ffad9615063 187-188,219-221
+server/internal/handler/agent_builder.go
+  h_302ffad9615063 393
+server/internal/handler/agent_env.go
+  h_302ffad9615063 101,155-159,244-248,271-275,278-280
+server/internal/handler/agent_memory.go
+  h_302ffad9615063 657
+server/internal/handler/agent_mutation_redaction_test.go
+  h_302ffad9615063 1-70
+server/internal/handler/agent_secret_responses_test.go
+  h_302ffad9615063 1-106
+server/internal/handler/agent_secrets.go
+  h_302ffad9615063 1-153
+server/internal/handler/agent_secrets_test.go
+  h_302ffad9615063 1-685
+server/internal/handler/agent_task_usage_response_test.go
+  h_302ffad9615063 12,214
+server/internal/handler/announcement_admin_test.go
+  h_302ffad9615063 45
+server/internal/handler/ant_account_deletion.go
+  h_302ffad9615063 1-24
+server/internal/handler/ant_issue_summaries.go
+  h_302ffad9615063 1-198
+server/internal/handler/ant_issue_summaries_ant_test.go
+  h_302ffad9615063 1-291
+server/internal/handler/antcode.go
+  h_302ffad9615063 965-970
+server/internal/handler/antcode_conflicts.go
+  h_302ffad9615063 1-215
+server/internal/handler/antcode_conflicts_test.go
+  h_302ffad9615063 1-447
+server/internal/handler/assignee_frequency_test.go
+  h_302ffad9615063 1-48
+server/internal/handler/auth.go
+  h_302ffad9615063 13,17,52-60,173-196,216-218,251-253,383-386,429-431,443-452,455,457,470,472,495-498,500-521,523-530,534-545,550-551,555-562,904,909
+server/internal/handler/auth_access_allowlist_test.go
+  h_302ffad9615063 1-139
+server/internal/handler/auth_google_error_code_test.go
+  h_302ffad9615063 309
+server/internal/handler/auth_invitation_signup_test.go
+  h_302ffad9615063 37-39,86,89,95,186,188
+server/internal/handler/auth_me_csrf_test.go
+  h_302ffad9615063 68
+server/internal/handler/auth_signup_test.go
+  h_302ffad9615063 13,60,62,70-71
+server/internal/handler/auth_verification_hardening_test.go
+  h_302ffad9615063 1-366
+server/internal/handler/autopilot.go
+  h_302ffad9615063 22,997,1021-1023,1302-1305,1309-1312,1324-1326,2546-2547,2646-2649,3148-3153
+server/internal/handler/autopilot_issue_event.go
+  h_302ffad9615063 4,11-25
+server/internal/handler/autopilot_issue_event_assignee_ant_test.go
+  h_302ffad9615063 1-237
+server/internal/handler/autopilot_list_test.go
+  h_302ffad9615063 123-166
+server/internal/handler/autopilot_update_validation_test.go
+  h_302ffad9615063 1-66
+server/internal/handler/chat.go
+  h_302ffad9615063 19,201-212,833-896,901,903,905,911-912,915-916,918-919,921-922,924,926-927,930,932-949,955-956,958-959,964-965,973-974,976-977,979-980,985-986,989,993,995-998,1000-1001,1004
+server/internal/handler/chat_input_ownership_test.go
+  h_302ffad9615063 223-227
+server/internal/handler/chat_task_access_test.go
+  h_302ffad9615063 38
+server/internal/handler/chat_wakeup.go
+  h_302ffad9615063 4,8,188,215,219-251
+server/internal/handler/cloud_billing.go
+  h_302ffad9615063 13,18-20,34,119,150-151,154,159,164,167,235,300-312,321,351,393,424,486,496,507,515,529,537,540,568,600,606,613,650-651,701,707,717,722,729,732
+server/internal/handler/cloud_billing_autopilot_addon.go
+  h_302ffad9615063 12,50,107-108,111,116,121,130
+server/internal/handler/cloud_billing_autopilot_addon_test.go
+  h_302ffad9615063 9,16-17,64-65,75-76,92-93,109-110,120-121
+server/internal/handler/cloud_billing_test.go
+  h_302ffad9615063 13,115,117,122,162,164,169,190,194-195,221-222,241,266-267,281-296,338-346,360,362,367,397,399,404,444-445,447,452,500-501,523-524,546-547,571,573,578,602-603,640-641,671-672,691-692,709-710,771-772,793-794,811-839,843,845-846,930-931,970,972,977,1003,1027-1028,1050,1052,1057,1078-1079,1096,1099,1119-1120
+server/internal/handler/cloud_proxy.go
+  h_302ffad9615063 14,18,20,26-30,46,57,63,66,69,72-73,96,103,121-123,125-128,130,132-133
+server/internal/handler/cloud_proxy_test.go
+  h_302ffad9615063 12,15,17-18,23,27,36,39-41,44-45,47,50,61-62,64,66,69,71,74,80,82,85,88-90,93-94,96,101,103,106,119-120,122,127,129,132,142-143,145,147,150,152-153,158,164
+server/internal/handler/codefuse_authorization_test.go
+  h_302ffad9615063 177
+server/internal/handler/comment.go
+  h_302ffad9615063 20-21,147-169,743-745,1066-1075,1126-1157,1198,1247,1291,1293,1320,1322,1350,1649,1883,1904-1906,3216-3226,4281,4296-4299,4932-4940
+server/internal/handler/comment_content_limit_test.go
+  h_302ffad9615063 1-153
+server/internal/handler/comment_delete_test.go
+  h_302ffad9615063 7,477-528
+server/internal/handler/comment_invocation_notice.go
+  h_302ffad9615063 12,63-64
+server/internal/handler/comment_replica_read_test.go
+  h_302ffad9615063 1-120
+server/internal/handler/comment_self_mention_test.go
+  h_302ffad9615063 67
+server/internal/handler/comment_steer.go
+  h_302ffad9615063 12,29
+server/internal/handler/config.go
+  h_302ffad9615063 36-39,46-48,166,168
+server/internal/handler/config_test.go
+  h_302ffad9615063 474-501,617-619,686-703
+server/internal/handler/connected_apps.go
+  h_302ffad9615063 189
+server/internal/handler/connected_apps_access_test.go
+  h_302ffad9615063 10,41-48,69-106
+server/internal/handler/connected_apps_boundary_test.go
+  h_302ffad9615063 52
+server/internal/handler/connected_apps_requests_test.go
+  h_302ffad9615063 223-227
+server/internal/handler/connected_apps_test.go
+  h_302ffad9615063 137-139,170
+server/internal/handler/content_filter_resume_test.go
+  h_302ffad9615063 1-98
+server/internal/handler/credential_mint_guard_test.go
+  h_302ffad9615063 28
+server/internal/handler/daemon.go
+  h_302ffad9615063 26,31,104,144,348,1156-1158,1703-1704,1707-1723,1738-1771,2264-2269,2420-2425,2604-2647,2792-2794,2823-2824,3011-3014,3036-3108,3377-3389,3440-3442,3590-3608,3610-3615,3617-3621,3636-3643,3655-3659,3661-3669,4266-4270,7181-7187,7311-7316,7328-7331,7545-7554,7580,7843-7852,7979-7987,8091,8154,8160-8168,8174
+server/internal/handler/daemon_batch_claim_held_tasks_test.go
+  h_302ffad9615063 1-180
+server/internal/handler/daemon_register_event_test.go
+  h_302ffad9615063 1-45
+server/internal/handler/daemon_request_cancellation_test.go
+  h_302ffad9615063 88
+server/internal/handler/daemon_runtime_ownership_review_test.go
+  h_302ffad9615063 196,276,389,471
+server/internal/handler/daemon_token_legacy_owner_test.go
+  h_302ffad9615063 93
+server/internal/handler/departed_member_gates_test.go
+  h_302ffad9615063 1-224
+server/internal/handler/doc_collab.go
+  h_302ffad9615063 19,144-145,148-150,156-182,220-222,241,247,502-506,665
+server/internal/handler/doc_collab_test.go
+  h_302ffad9615063 8,51,61,85,127-141
+server/internal/handler/doc_delete_permissions_test.go
+  h_302ffad9615063 150
+server/internal/handler/doc_test.go
+  h_302ffad9615063 71
+server/internal/handler/file.go
+  h_302ffad9615063 815-825,1144
+server/internal/handler/github.go
+  h_302ffad9615063 1186-1191,1355,1699-1701,1721,1729-1734,1738-1742,1745,1748,1751,1755,1759,1762,1765-1768,1770-1775,1778-1780,1782-1789,1793-1794,1802-1811,1813
+server/internal/handler/github_test.go
+  h_302ffad9615063 3695-3758
+server/internal/handler/global_admin_task_run_ant_test.go
+  h_302ffad9615063 1-232
+server/internal/handler/guest.go
+  h_302ffad9615063 224-225,402-403,406,408-415
+server/internal/handler/guest_limit_test.go
+  h_302ffad9615063 1-255
+server/internal/handler/handler.go
+  h_302ffad9615063 23,28,218,220,373,376-379,439-443,590-594,713,1058-1064,1229-1235,1244-1255
+server/internal/handler/handler_test.go
+  h_302ffad9615063 12,20,35-57,104,2349,2373-2376,2380-2386,2391,2413-2415,2532,2546-2547,2565,2580,2592,2597
+server/internal/handler/inbox.go
+  h_302ffad9615063 12,19-22,43,169,209-210,250-254,622-624
+server/internal/handler/inbox_access_test.go
+  h_302ffad9615063 47
+server/internal/handler/inbox_archive.go
+  h_302ffad9615063 16,235-239,256
+server/internal/handler/inbox_read.go
+  h_302ffad9615063 10,27-42
+server/internal/handler/inbox_read_test.go
+  h_302ffad9615063 16,21-127
+server/internal/handler/inbox_test.go
+  h_302ffad9615063 386-446
+server/internal/handler/inbox_write_access_test.go
+  h_302ffad9615063 27,94,235
+server/internal/handler/invitation.go
+  h_302ffad9615063 165,170,244,249,576-578,581,629,631,648-652
+server/internal/handler/issue.go
+  h_302ffad9615063 15,26,28,899-931,1148-1156,1296-1365,1367,1429,1431-1447,1521,1536,2031-2040,2042-2047,2050,2052-2094,2124,2126,2129,2131-2133,2135,2294,3818,4071-4073,4386-4390,4520-4523,4831,4916-4918,4983,5494-5497,5538-5542,5867,5971
+server/internal/handler/issue_backlog_promotion_access_test.go
+  h_302ffad9615063 1-387
+server/internal/handler/issue_blocker.go
+  h_302ffad9615063 13,106,154-165,168-169,177-188
+server/internal/handler/issue_blocker_replica_read_test.go
+  h_302ffad9615063 1-71
+server/internal/handler/issue_blocker_test.go
+  h_302ffad9615063 315-337
+server/internal/handler/issue_channel_media_merge_test.go
+  h_302ffad9615063 15,312-313
+server/internal/handler/issue_description_collab.go
+  h_302ffad9615063 20,164-166,182,188,243-277,295,480,485,600-611,661-664
+server/internal/handler/issue_description_collab_test.go
+  h_302ffad9615063 8,390
+server/internal/handler/issue_description_limit_test.go
+  h_302ffad9615063 1-234
+server/internal/handler/issue_environment_control.go
+  h_302ffad9615063 170,194,221,291
+server/internal/handler/issue_list_replica_read_test.go
+  h_302ffad9615063 1-230
+server/internal/handler/issue_run_outcome_test.go
+  h_302ffad9615063 92,98-121,131-134,144-146,182-203,264-267,290-292,294-295
+server/internal/handler/issue_table_facets.go
+  h_302ffad9615063 15,129-154,159,166,183-200,202,212,220,226,234,237-238,241,265,268,299,308,312,316,340,344,347-355,357,364,369,374-408,495,499,504-505,507,510-513,517,521-522,530-557
+server/internal/handler/issue_table_query.go
+  h_302ffad9615063 40,50-63
+server/internal/handler/issue_table_rows.go
+  h_302ffad9615063 234
+server/internal/handler/issue_trigger.go
+  h_302ffad9615063 23-28,30-32,121-126,135,143-147,150-154,158-160,162,172-175
+server/internal/handler/issue_view.go
+  h_302ffad9615063 276,288,321,356,382,388
+server/internal/handler/issue_view_issues.go
+  h_302ffad9615063 54-57,292-339,421-425,511-513,579-594,613-622,648
+server/internal/handler/issue_view_issues_test.go
+  h_302ffad9615063 63,77,151-199,202,231,238,251,258,280,294,387-388,513-547
+server/internal/handler/issue_wakeup.go
+  h_302ffad9615063 4,243,312,316-347
+server/internal/handler/issue_workflow.go
+  h_302ffad9615063 44,48,53,57,717,885,963,1177,1248
+server/internal/handler/issue_workflow_entry.go
+  h_302ffad9615063 10,15,34-35,117,125-150
+server/internal/handler/issue_workflow_stale_handler_test.go
+  h_302ffad9615063 1-73
+server/internal/handler/label.go
+  h_302ffad9615063 730,807
+server/internal/handler/market.go
+  h_302ffad9615063 2213,2669
+server/internal/handler/market_admin_browse_test.go
+  h_302ffad9615063 93
+server/internal/handler/market_agent_restore.go
+  h_302ffad9615063 109-126,130-144,202
+server/internal/handler/market_authorization_test.go
+  h_302ffad9615063 241
+server/internal/handler/market_publication_admin_test.go
+  h_302ffad9615063 70,131
+server/internal/handler/member_limit.go
+  h_302ffad9615063 17,19-23,25-33,35-37,46-49,51-54,61-64,68-70,75-85,90,94,97,111,117-124,135-143,146,148,150,157-159,169-170,184,193,202-203,231-255,267-276,283-315,318,322,324,326-345,349-356
+server/internal/handler/mika_agent.go
+  h_302ffad9615063 129,149,181,202,246-256,262-269
+server/internal/handler/mika_agent_test.go
+  h_302ffad9615063 178-180,182-183,189-203,206-211,213-226,228-229
+server/internal/handler/personal_access_token.go
+  h_302ffad9615063 66,164
+server/internal/handler/plugin.go
+  h_302ffad9615063 243
+server/internal/handler/plugin_action.go
+  h_302ffad9615063 7,15-16,226-236,457-461,553-554,561-567,579,717-722,731-732
+server/internal/handler/plugin_actor_test.go
+  h_302ffad9615063 25
+server/internal/handler/plugin_callback_test.go
+  h_302ffad9615063 12,304-341
+server/internal/handler/plugin_hook.go
+  h_302ffad9615063 183
+server/internal/handler/plugin_mcp.go
+  h_302ffad9615063 70
+server/internal/handler/plugin_package.go
+  h_302ffad9615063 44,117
+server/internal/handler/plugin_task_messages_test.go
+  h_302ffad9615063 158-191
+server/internal/handler/poolab_test.go
+  h_302ffad9615063 123
+server/internal/handler/private_project_test.go
+  h_302ffad9615063 1137-1160
+server/internal/handler/project.go
+  h_302ffad9615063 788-791
+server/internal/handler/project_access.go
+  h_302ffad9615063 74,80-89
+server/internal/handler/project_owner_recovery.go
+  h_302ffad9615063 57
+server/internal/handler/project_owner_recovery_test.go
+  h_302ffad9615063 104
+server/internal/handler/project_progress.go
+  h_302ffad9615063 131-132
+server/internal/handler/project_progress_test.go
+  h_302ffad9615063 61-79
+server/internal/handler/qoder_catalog.go
+  h_302ffad9615063 218-230,232,234,238
+server/internal/handler/quick_action.go
+  h_302ffad9615063 15,916-920
+server/internal/handler/quick_action_task_access_test.go
+  h_302ffad9615063 32
+server/internal/handler/request_cancellation_test.go
+  h_302ffad9615063 14,137-139
+server/internal/handler/runtime.go
+  h_302ffad9615063 560,564-565,596,613,748,752,815-818,830,842,953-990,1003,1007,1193-1212,1230-1235,1303,1307-1309,1335-1336,1634,1641,1782-1784,1853,1857-1858
+server/internal/handler/runtime_blocking_agents.go
+  h_302ffad9615063 14-17,24,30-32,105,108,117-118,124
+server/internal/handler/runtime_delete_guidance_test.go
+  h_302ffad9615063 386-389,406-407,409-410,431-433,452-453,539-540,567-568,586,1011-1012,1026,1030-1038,1073
+server/internal/handler/runtime_local_skills.go
+  h_302ffad9615063 579
+server/internal/handler/runtime_pool_agent_credentials.go
+  h_302ffad9615063 172-185
+server/internal/handler/runtime_pool_agent_test.go
+  h_302ffad9615063 219
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_302ffad9615063 388
+server/internal/handler/runtime_pool_execution_test.go
+  h_302ffad9615063 249
+server/internal/handler/runtime_pool_quota_test.go
+  h_302ffad9615063 75
+server/internal/handler/runtime_pool_test.go
+  h_302ffad9615063 25-26,28,114
+server/internal/handler/runtime_profile.go
+  h_302ffad9615063 14,106-110
+server/internal/handler/runtime_sharing_feature_test.go
+  h_302ffad9615063 194
+server/internal/handler/runtime_update.go
+  h_302ffad9615063 477,532,578,601
+server/internal/handler/runtime_visibility_test.go
+  h_302ffad9615063 72-74
+server/internal/handler/search_cancelled_rank_test.go
+  h_302ffad9615063 156-157,159,161
+server/internal/handler/search_identifier_lookup_test.go
+  h_302ffad9615063 1-238
+server/internal/handler/search_identifier_test.go
+  h_302ffad9615063 61-70,90-93,95,137-140,149-154,156-157
+server/internal/handler/session.go
+  h_302ffad9615063 42-43
+server/internal/handler/share_link.go
+  h_302ffad9615063 458-463
+server/internal/handler/share_link_test.go
+  h_302ffad9615063 120
+server/internal/handler/skill.go
+  h_302ffad9615063 16,695,765-768,1038-1076,1370,1387,1414-1415,1417-1429,1469,1494,1689-1696,2263-2264,2304,2325-2328,2330-2331,2333-2334,2399,2471,2528,2655,2669-2683
+server/internal/handler/skill_refresh.go
+  h_302ffad9615063 158,198
+server/internal/handler/skill_test.go
+  h_302ffad9615063 936-1085,1885-1963
+server/internal/handler/source_context.go
+  h_302ffad9615063 18,950,952-954
+server/internal/handler/squad.go
+  h_302ffad9615063 6,15,189-190,217,306,310,321-324,327,331-341,540,619,647-650,758,807,885,1214,1249-1256,1258,1261,1268,1272,1274,1278-1281,1296-1329,1341,1404,1765
+server/internal/handler/squad_briefing_claim_test.go
+  h_302ffad9615063 237-240,244-247,249-251
+server/internal/handler/squad_membership_test.go
+  h_302ffad9615063 1-78
+server/internal/handler/task_chat_replica_read_test.go
+  h_302ffad9615063 1-331
+server/internal/handler/task_message_batch_test.go
+  h_302ffad9615063 12-13,352-424
+server/internal/handler/task_run_access.go
+  h_302ffad9615063 1-206
+server/internal/handler/task_supplement.go
+  h_302ffad9615063 15-16,52-63,383,387
+server/internal/handler/task_supplement_test.go
+  h_302ffad9615063 121
+server/internal/handler/task_transcript_purge.go
+  h_302ffad9615063 1-90
+server/internal/handler/task_transcript_purge_test.go
+  h_302ffad9615063 1-160
+server/internal/handler/tool_details.go
+  h_302ffad9615063 1-77
+server/internal/handler/tool_details_test.go
+  h_302ffad9615063 1-218
+server/internal/handler/update_empty_name_test.go
+  h_302ffad9615063 1-112
+server/internal/handler/webhook_delivery.go
+  h_302ffad9615063 227-236
+server/internal/handler/webhook_delivery_test.go
+  h_302ffad9615063 1287-1335
+server/internal/handler/workflow_snapshot_test.go
+  h_302ffad9615063 92-104,108-113,117
+server/internal/handler/workspace.go
+  h_302ffad9615063 22-23,1573-1574,1576-1581,1583-1584,1587,1593-1597,1699-1700,1706-1711,1713,1723,1732-1796,1843-2048,2083,2088,2105-2107,2109-2112,2115-2175,2183,2187,2192,2195-2200,2202-2203,2219,2221,2223,2233-2234,2237-2238,2243-2244,2247,2249,2251,2254,2260,2262,2265-2266,2268-2269,2271-2272,2291,2295,2306,2309,2312,2315,2320,2324,2327-2328,2330,2334,2338,2350,2356-2358,2362,2365,2371,2375,2379,2383,2387,2391,2395,2399,2403,2407,2411,2417,2421,2431,2436,2442,2451,2459,2464,2468,2472,2476,2480,2484,2488,2492,2496,2500-2517,2524,2529,2533-2534,2537,2542,2550,2554-2559,2561,2565
+server/internal/handler/workspace_delete_actor_test.go
+  h_302ffad9615063 10,40
+server/internal/handler/workspace_delete_bulk_test.go
+  h_302ffad9615063 1-275
+server/internal/handler/workspace_delete_lock_test.go
+  h_302ffad9615063 20-23,32,45-46,48-52,63-64,66,68-69,71-72,74,77,80-85,91-93,96-97,99-119,121-138,140-147,149-150,154-164,167-226,232,238,241
+server/internal/handler/workspace_delete_manifest_test.go
+  h_302ffad9615063 47,62,126,274,289
+server/internal/handler/workspace_delete_objects_test.go
+  h_302ffad9615063 1-199
+server/internal/handler/workspace_mcp_api.go
+  h_302ffad9615063 76,81,115,132,194-198,200-204,223,260-266,280,367,385,550
+server/internal/handler/workspace_revoke.go
+  h_302ffad9615063 47,56-60,63,75-81,85-88,104,109-115,196-206,304-312,406,429,433,453-454,458,461,463,466-482,517-522
+server/internal/handler/workspace_revoke_assets_test.go
+  h_302ffad9615063 1-323
+server/internal/handler/workspace_revoke_event_test.go
+  h_302ffad9615063 1-56
+server/internal/handler/workspace_test.go
+  h_302ffad9615063 2304-2364,2960
+server/internal/inboxread/guard.go
+  h_302ffad9615063 18,173-174
+server/internal/integrations/antcode/pull_request.go
+  h_302ffad9615063 95-179
+server/internal/integrations/antcode/pull_request_test.go
+  h_302ffad9615063 62-169
+server/internal/integrations/antcode/webhook.go
+  h_302ffad9615063 75-76
+server/internal/integrations/channel/engine/resolvers.go
+  h_302ffad9615063 55
+server/internal/integrations/channel/engine/router.go
+  h_302ffad9615063 15,409-412,414-425
+server/internal/integrations/channel/engine/router_test.go
+  h_302ffad9615063 19,825-953
+server/internal/integrations/channel/engine/session.go
+  h_302ffad9615063 19-20,1165,1221,1226-1236
+server/internal/integrations/channel/engine/session_db_test.go
+  h_302ffad9615063 17,586-587,622-623,633-674
+server/internal/integrations/channel/engine/session_test.go
+  h_302ffad9615063 15,108-109,298,301-304,1231-1262
+server/internal/integrations/ghsnapshot/refresh.go
+  h_302ffad9615063 46-50,71-82,98-100,114-137,172-174,288,296-298,310-317,511-516,525-541,548-551,553,556-560,562-564,601-603,631-664
+server/internal/integrations/ghsnapshot/refresh_db_test.go
+  h_302ffad9615063 391-644
+server/internal/integrations/ghsnapshot/refresh_test.go
+  h_302ffad9615063 46-49,64
+server/internal/integrations/lark/installation.go
+  h_302ffad9615063 91-95
+server/internal/integrations/lark/outbound.go
+  h_302ffad9615063 391-394
+server/internal/integrations/lark/outbound_test.go
+  h_302ffad9615063 522-550
+server/internal/integrations/lark/typing_indicator.go
+  h_302ffad9615063 47-53,65,75,121-129
+server/internal/integrations/lark/typing_indicator_test.go
+  h_302ffad9615063 5,128-157
+server/internal/integrations/slack/channel.go
+  h_302ffad9615063 8-9,27-31,56-138,216-467
+server/internal/integrations/slack/channel_test.go
+  h_302ffad9615063 6,10,12,132-414
+server/internal/integrations/slack/outbound.go
+  h_302ffad9615063 34-35,40-46,57,67,150
+server/internal/integrations/slack/outbound_test.go
+  h_302ffad9615063 84,107
+server/internal/integrations/slack/slash_command.go
+  h_302ffad9615063 14,16,55-56,196-199,273-276,358-360
+server/internal/integrations/slack/slash_command_test.go
+  h_302ffad9615063 14,16,257-353
+server/internal/integrations/telegram/binding_db_test.go
+  h_302ffad9615063 1-195
+server/internal/integrations/telegram/inbound.go
+  h_302ffad9615063 81-82,126-129,192-193
+server/internal/integrations/telegram/media_test.go
+  h_302ffad9615063 62-105,745-751,761-765,774-778,899-1065
+server/internal/integrations/telegram/outbound.go
+  h_302ffad9615063 410-414
+server/internal/integrations/telegram/outbound_media.go
+  h_302ffad9615063 25,41-42,54-57,126-127,130-136,163-179,181-200,202,208,210-245,250-256,260-263,277,280-293
+server/internal/integrations/telegram/outbound_progress_test.go
+  h_302ffad9615063 418-434
+server/internal/integrations/telegram/resolvers_db_test.go
+  h_302ffad9615063 1-229
+server/internal/integrations/telegram/telegram_channel.go
+  h_302ffad9615063 142-144
+server/internal/integrations/telegram/telegram_test.go
+  h_302ffad9615063 730-898
+server/internal/integrations/wecom/progress_rounds_test.go
+  h_302ffad9615063 51-57,686-695,714-731
+server/internal/integrations/wecom/progress_two_replica_db_test.go
+  h_302ffad9615063 40,54-55,149
+server/internal/integrations/wecom/typing_indicator.go
+  h_302ffad9615063 17,82-85,88,371-382
+server/internal/metrics/business_events.go
+  h_302ffad9615063 18-20,33-67,194,196,198,200-201,253-254,455,457,461-463,465
+server/internal/metrics/business_test.go
+  h_302ffad9615063 197
+server/internal/metrics/cursor_pricing.go
+  h_302ffad9615063 12
+server/internal/metrics/gemini_pricing_test.go
+  h_302ffad9615063 12-13
+server/internal/metrics/labels_pr3.go
+  h_302ffad9615063 184,194,385-386,389,392,394
+server/internal/metrics/labels_pr3_test.go
+  h_302ffad9615063 47-50
+server/internal/metrics/pricing.go
+  h_302ffad9615063 36-37,39,85,87-88,92-95,106-107,223,265
+server/internal/metrics/pricing_test.go
+  h_302ffad9615063 63-64,81-88,150-151,301-323
+server/internal/middleware/access_allowlist_test.go
+  h_302ffad9615063 1-85
+server/internal/middleware/agentpass_gateway_test.go
+  h_302ffad9615063 36
+server/internal/middleware/ant_task_run.go
+  h_302ffad9615063 1-27
+server/internal/middleware/auth.go
+  h_302ffad9615063 13,25-45,47-74,104,154,208-218,234,260-261,274,288-294,299,349
+server/internal/middleware/auth_pat_lookup_test.go
+  h_302ffad9615063 1-83
+server/internal/middleware/auth_test.go
+  h_302ffad9615063 64,87,123,144,170,229,275,495,530,573,690,709
+server/internal/middleware/cloudfront_test.go
+  h_302ffad9615063 114,156
+server/internal/middleware/daemon_auth.go
+  h_302ffad9615063 47,112,158-160,211-213,229,254,298,308-318
+server/internal/middleware/daemon_auth_test.go
+  h_302ffad9615063 30,69,93,122,162,188,201-203,205-210,212-213,220-222,229-230
+server/internal/middleware/guest.go
+  h_302ffad9615063 27
+server/internal/middleware/pat_query_ratelimit_test.go
+  h_302ffad9615063 37,79
+server/internal/middleware/ratelimit.go
+  h_302ffad9615063 10,16-24,71-82,85-90,93-109,144-210,216-230,247,254,256,261-267
+server/internal/middleware/ratelimit_test.go
+  h_302ffad9615063 5,11-12,284-403
+server/internal/middleware/runtime_pool_worker.go
+  h_302ffad9615063 61
+server/internal/middleware/task_run.go
+  h_302ffad9615063 1-218
+server/internal/middleware/task_run_ant_test.go
+  h_302ffad9615063 1-94
+server/internal/middleware/task_token_workspace_test.go
+  h_302ffad9615063 6,40,64-66,68,146,169-203,293,357,378
+server/internal/middleware/workspace.go
+  h_302ffad9615063 6,8-9,263-272,287-290,301-307
+server/internal/middleware/workspace_test.go
+  h_302ffad9615063 9,15,278-330
+server/internal/processhardening/hardening.go
+  h_302ffad9615063 1-39
+server/internal/processhardening/hardening_linux.go
+  h_302ffad9615063 1-27
+server/internal/processhardening/hardening_linux_test.go
+  h_302ffad9615063 1-33
+server/internal/processhardening/hardening_other.go
+  h_302ffad9615063 1-7
+server/internal/processhardening/hardening_test.go
+  h_302ffad9615063 1-25
+server/internal/projectaccess/projectaccess.go
+  h_302ffad9615063 43-51,131,136-138
+server/internal/projectaccess/task.go
+  h_302ffad9615063 38-40,100-101,103-104
+server/internal/projectaccess/task_test.go
+  h_302ffad9615063 75-76,81-83,89-94
+server/internal/realtime/account_removal.go
+  h_302ffad9615063 1-57
+server/internal/realtime/account_removal_test.go
+  h_302ffad9615063 1-71
+server/internal/realtime/hub.go
+  h_302ffad9615063 60-63,65,622-625,727-729,731-734,759-761,763-766,771-817,894
+server/internal/realtime/hub_test.go
+  h_302ffad9615063 687-730
+server/internal/scheduler/jobs_account_deletion.go
+  h_302ffad9615063 1-35
+server/internal/scheduler/jobs_antcode_checks.go
+  h_302ffad9615063 9,25-37
+server/internal/scheduler/rollup_advisory_lock_test.go
+  h_302ffad9615063 19-20,111,114-116
+server/internal/secretrekey/secretrekey.go
+  h_302ffad9615063 1-393
+server/internal/secretrekey/secretrekey_test.go
+  h_302ffad9615063 1-285
+server/internal/service/agent_status_event_test.go
+  h_302ffad9615063 1-30
+server/internal/service/ant_issue_wakeup_conflicts.go
+  h_302ffad9615063 1-91
+server/internal/service/app_decision.go
+  h_302ffad9615063 53-56
+server/internal/service/autopilot.go
+  h_302ffad9615063 14,24,1023-1025,2593-2602,2605,2607-2614,2645,2647-2649,2651-2652,2654-2657,2664-2710
+server/internal/service/autopilot_issue_event.go
+  h_302ffad9615063 27-31,45-49,54,146-148,157-227,376-378
+server/internal/service/autopilot_issue_event_assignee_ant_test.go
+  h_302ffad9615063 1-420
+server/internal/service/autopilot_test.go
+  h_302ffad9615063 4,8,11-12,164-266
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_302ffad9615063 26
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_302ffad9615063 40,46-49
+server/internal/service/builtin_skills/multica-antinternal/references/issues.md
+  h_302ffad9615063 62-73
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_302ffad9615063 45-46,63-66
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_302ffad9615063 67,485-491
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  h_302ffad9615063 90,212
+server/internal/service/builtin_skills/multica-platform/references/dependencies.md
+  h_302ffad9615063 1-25
+server/internal/service/builtin_skills/multica-platform/references/docs.md
+  h_302ffad9615063 55-57
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_302ffad9615063 370,391-392,542-545,547-552,645
+server/internal/service/builtin_skills/multica-platform/references/mentions.md
+  h_302ffad9615063 93,101-103,140-146,325-326
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  h_302ffad9615063 201-205
+server/internal/service/builtin_skills/multica-platform/references/sub-issues.md
+  h_302ffad9615063 7,39,41-44,46-51,53,55,58,64-68,70-72,74-84,87,90,94-97,100-101,137,139-140
+server/internal/service/builtin_skills_test.go
+  h_302ffad9615063 356,359-362,575,587-602
+server/internal/service/chat_quick_actions.go
+  h_302ffad9615063 29-32,88-89,92-93,96-121
+server/internal/service/chat_quick_actions_test.go
+  h_302ffad9615063 107-139
+server/internal/service/comment_limit_test.go
+  h_302ffad9615063 1-55
+server/internal/service/content_filter_retry_test.go
+  h_302ffad9615063 1-36
+server/internal/service/delegated_failure_recovery_replica_test.go
+  h_302ffad9615063 1-109
+server/internal/service/doc_task.go
+  h_302ffad9615063 78-81
+server/internal/service/email.go
+  h_302ffad9615063 14,37-49,353-356,358-364
+server/internal/service/email_account_deletion.go
+  h_302ffad9615063 1-435
+server/internal/service/email_account_deletion_test.go
+  h_302ffad9615063 1-98
+server/internal/service/email_verification_test.go
+  h_302ffad9615063 1-84
+server/internal/service/issue.go
+  h_302ffad9615063 22,276-278
+server/internal/service/issue_blocker.go
+  h_302ffad9615063 15,130
+server/internal/service/issue_public.go
+  h_302ffad9615063 10,64-66
+server/internal/service/issue_trigger.go
+  h_302ffad9615063 30-35,182,185-186,190-195,262-264
+server/internal/service/issue_wakeup.go
+  h_302ffad9615063 1016-1020
+server/internal/service/issue_wakeup_condition.go
+  h_302ffad9615063 68,328-333,358-373,382,385-391,393-405,408-411,420,475-477,479,490
+server/internal/service/issue_wakeup_condition_ant_test.go
+  h_302ffad9615063 4,9,16-20,67-84,86,89-316
+server/internal/service/issue_wakeup_condition_pr_test.go
+  h_302ffad9615063 52-54,106-107
+server/internal/service/issue_wakeup_condition_test.go
+  h_302ffad9615063 1177-1226
+server/internal/service/issue_wakeup_system.go
+  h_302ffad9615063 461
+server/internal/service/member_departure.go
+  h_302ffad9615063 1-144
+server/internal/service/resolve_originator_test.go
+  h_302ffad9615063 75,78-80
+server/internal/service/runtime_claim_access_test.go
+  h_302ffad9615063 198-202,228-233
+server/internal/service/runtime_health_gate_test.go
+  h_302ffad9615063 63-64,183-187,220-225
+server/internal/service/runtime_overlay_seal_test.go
+  h_302ffad9615063 1-74
+server/internal/service/runtime_unusable_notice.go
+  h_302ffad9615063 11,37-38,47
+server/internal/service/squad_new_session.go
+  h_302ffad9615063 186-190
+server/internal/service/task.go
+  h_302ffad9615063 20,24,27,55-58,68-69,82-84,241-247,371-377,451-458,460,463,472,479-487,489,498,502,1396-1399,1552-1555,1740-1743,1972-1975,2097-2100,2255-2258,2262,2781-2784,2792,3005,3387-3390,3419-3431,3522-3524,4190-4193,4414-4420,4581-4618,4738-4742,4904-4921,4984-5025,5042-5048,5052-5058,6023-6037,6103-6110,6112,6126-6128,6613-6614,6616-6621,6623,6626,6756-6762,7288-7295,8075-8078,8164-8171,8178-8190,8206-8212,9094-9096,9757-9765
+server/internal/service/task_claim_agent_error_test.go
+  h_302ffad9615063 1-39
+server/internal/service/task_undelivered_claim_recovery_test.go
+  h_302ffad9615063 1,6-7,11-16,18-21,23-27,29,31-32,34-39,42-45,47-48,51-61,63-65,67-72,74,76-77,79-81,83-96,99-106,108-109,113-138,142-167,169-172,174-176,178-179,181-182,185-192,194-199,201-203,205-207,211-256,258-279,281-303,305,307-308,311-316,318-323,325-326,330-349,351-355,357-360,362-363,367-399,402,404-405,407-409,411-412,414-415,419-424,426-428,430-433,435-437,440-442,444-445
+server/internal/service/task_workflow_v2.go
+  h_302ffad9615063 122-125,260-263
+server/internal/service/workflow_delegated_recovery.go
+  h_302ffad9615063 40-43
+server/internal/service/workflow_v2_task_failure.go
+  h_302ffad9615063 94-96
+server/internal/service/workspace_object_purge.go
+  h_302ffad9615063 1-199
+server/internal/service/workspace_object_purge_test.go
+  h_302ffad9615063 1-275
+server/internal/storage/local.go
+  h_302ffad9615063 9,13,152-231
+server/internal/storage/prefix.go
+  h_302ffad9615063 1-68
+server/internal/storage/prefix_test.go
+  h_302ffad9615063 1-278
+server/internal/storage/s3.go
+  h_302ffad9615063 395-459
+server/internal/util/secretbox/secretbox.go
+  h_302ffad9615063 12-16,39-41,43-44,47-67,79,88-94,102,105-107,109-127,130,133-142,163-177
+server/internal/util/secretbox/secretbox_test.go
+  h_302ffad9615063 109-229
+server/migrations/756_task_transcript_purge.down.sql
+  h_302ffad9615063 1-3
+server/migrations/756_task_transcript_purge.up.sql
+  h_302ffad9615063 1-8
+server/migrations/757_verification_code_hash_and_lockout.down.sql
+  h_302ffad9615063 1-5
+server/migrations/757_verification_code_hash_and_lockout.up.sql
+  h_302ffad9615063 1-16
+server/migrations/758_verification_code_lockout_email_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/758_verification_code_lockout_email_idx.up.sql
+  h_302ffad9615063 1-2
+server/migrations/759_agent_secret_sealed_columns.down.sql
+  h_302ffad9615063 1-25
+server/migrations/759_agent_secret_sealed_columns.up.sql
+  h_302ffad9615063 1-29
+server/migrations/760_data_encryption_key.down.sql
+  h_302ffad9615063 1-16
+server/migrations/760_data_encryption_key.up.sql
+  h_302ffad9615063 1-44
+server/migrations/761_agent_tool_details_visibility.down.sql
+  h_302ffad9615063 1
+server/migrations/761_agent_tool_details_visibility.up.sql
+  h_302ffad9615063 1-7
+server/migrations/762_issue_blocker_stage_covers_manual.down.sql
+  h_302ffad9615063 1-9
+server/migrations/762_issue_blocker_stage_covers_manual.up.sql
+  h_302ffad9615063 1-14
+server/migrations/763_workspace_object_purge.down.sql
+  h_302ffad9615063 1
+server/migrations/763_workspace_object_purge.up.sql
+  h_302ffad9615063 1-15
+server/migrations/764_account_deletion.down.sql
+  h_302ffad9615063 1-3
+server/migrations/764_account_deletion.up.sql
+  h_302ffad9615063 1-39
+server/migrations/765_account_deletion_user_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/765_account_deletion_user_idx.up.sql
+  h_302ffad9615063 1
+server/migrations/766_account_deletion_due_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/766_account_deletion_due_idx.up.sql
+  h_302ffad9615063 1
+server/migrations/767_agent_task_queue_cancelled_by_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/767_agent_task_queue_cancelled_by_idx.up.sql
+  h_302ffad9615063 1-4
+server/migrations/768_workspace_deletion_pending.down.sql
+  h_302ffad9615063 1
+server/migrations/768_workspace_deletion_pending.up.sql
+  h_302ffad9615063 1-5
+server/migrations/769_agent_task_first_dispatched_at.down.sql
+  h_302ffad9615063 1
+server/migrations/769_agent_task_first_dispatched_at.up.sql
+  h_302ffad9615063 1-17
+server/migrations/770_task_token_user_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/770_task_token_user_idx.up.sql
+  h_302ffad9615063 1-3
+server/migrations/771_daemon_token_owner_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/771_daemon_token_owner_idx.up.sql
+  h_302ffad9615063 1-3
+server/migrations/772_cloud_agent_connection_owner_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/772_cloud_agent_connection_owner_idx.up.sql
+  h_302ffad9615063 1-3
+server/migrations/773_issue_unread_user_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/773_issue_unread_user_idx.up.sql
+  h_302ffad9615063 1-3
+server/migrations/774_pinned_item_user_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/774_pinned_item_user_idx.up.sql
+  h_302ffad9615063 1-3
+server/migrations/775_notification_preference_user_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/775_notification_preference_user_idx.up.sql
+  h_302ffad9615063 1-3
+server/migrations/776_member_search_access_user_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/776_member_search_access_user_idx.up.sql
+  h_302ffad9615063 1-3
+server/migrations/777_plugin_storage_user_scope_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/777_plugin_storage_user_scope_idx.up.sql
+  h_302ffad9615063 1-3
+server/migrations/778_chat_pinned_agent_user_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/778_chat_pinned_agent_user_idx.up.sql
+  h_302ffad9615063 1-3
+server/migrations/ant_20261208_001_antcode_pr_merge_status.down.sql
+  h_302ffad9615063 1
+server/migrations/ant_20261208_001_antcode_pr_merge_status.up.sql
+  h_302ffad9615063 1-11
+server/migrations/ant_20261208_002_antcode_pr_merge_status_workspace_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/ant_20261208_002_antcode_pr_merge_status_workspace_idx.up.sql
+  h_302ffad9615063 1-2
+server/migrations/ant_20261208_003_antcode_pr_merge_status_connection_idx.down.sql
+  h_302ffad9615063 1
+server/migrations/ant_20261208_003_antcode_pr_merge_status_connection_idx.up.sql
+  h_302ffad9615063 1-2
+server/pkg/agent/agent.go
+  h_302ffad9615063 58-59,89-91
+server/pkg/agent/antigravity.go
+  h_302ffad9615063 97,440-441,1051-1063,1086,1110-1115
+server/pkg/agent/antigravity_settings_test.go
+  h_302ffad9615063 1-93
+server/pkg/agent/antigravity_supplement.go
+  h_302ffad9615063 37-40
+server/pkg/agent/antigravity_supplement_test.go
+  h_302ffad9615063 313-316,320-329
+server/pkg/agent/antigravity_test.go
+  h_302ffad9615063 28,55,72,91,204,222,227,244,278
+server/pkg/agent/antigravity_tools_test.go
+  h_302ffad9615063 98-103,148
+server/pkg/agent/claude.go
+  h_302ffad9615063 55-67,154-156,476-483,485,550-552,567,1177
+server/pkg/agent/claude_resume_test.go
+  h_302ffad9615063 32,36,66-69,121-179,246-254,294-303,320,334-337
+server/pkg/agent/codex.go
+  h_302ffad9615063 50-51,201-202,344-350,1245,1253-1257,1270,1304-1308,1336-1340,1602-1604,1608-1610,1619-1622,1644-1649,1653,1655-1664,1712-1718,1726,1734-1740,1748,2069-2081,2100,2163,2292-2295,2344-2358,2363-2378,2436-2444,2446,2462,2464-2466,2474-2506,2523-2526,2604-2609,2624-2634,3188,3654-3657,3666-3668,3673-3676,3763-3771,3831-3836,3838-3840,4033,4039-4047,4199-4319
+server/pkg/agent/codex_process.go
+  h_302ffad9615063 46,48,67-68,70,105-106,108
+server/pkg/agent/codex_test.go
+  h_302ffad9615063 743,747-749,754-755,760-795,1834-1839,1851-1875,1957-2124,2143,2706-2813,3856,4915-4919,5059-5144,5490-5729
+server/pkg/agent/explicit_skills.go
+  h_302ffad9615063 178-181,191,193
+server/pkg/agent/hook_relay.go
+  h_302ffad9615063 24
+server/pkg/agent/pi.go
+  h_302ffad9615063 427-431,437-456,459,507,520,541,552,631,957,986,990
+server/pkg/agent/pi_session_cwd.go
+  h_302ffad9615063 1-109
+server/pkg/agent/pi_session_cwd_test.go
+  h_302ffad9615063 1-139
+server/pkg/agent/pi_session_lock_unix.go
+  h_302ffad9615063 6,21-24,32-47,58-69
+server/pkg/agent/pi_session_lock_windows.go
+  h_302ffad9615063 60-62
+server/pkg/agent/pi_worktree_resume_unix_test.go
+  h_302ffad9615063 1-168
+server/pkg/agent/qoder.go
+  h_302ffad9615063 7,9-10,459-507
+server/pkg/agent/qoder_config_test.go
+  h_302ffad9615063 1-42
+server/pkg/db/generated/account_deletion.sql.go
+  h_302ffad9615063 1-811
+server/pkg/db/generated/agent.sql.go
+  h_302ffad9615063 35,116-118,130,171-174,186,241-321,341,399-402,422,495-497,563,650-652,672,756-758,772,854-856,877,959-961,982,1064-1066,1089,1170-1172,1193,1272-1274,1296,1394-1396,1419,1504-1506,1531,1618-1620,1653,1734-1736,1769,1868-1870,1890,1963,2061-2063,2076,2149-2151,2163,2205-2208,2217,2219,2255-2258,2269,2307-2310,2321,2360-2363,2382,2484-2486,2534-2535,2542-2543,2545,2569-2571,2596-2598,2631-2634,2652,2712-2715,2790,2949-2951,2984,3112-3114,3180,3314-3316,3350,3444-3446,3494,3607-3609,3665,3781-3783,3802,3878-3881,3975,4065-4067,4090,4171-4173,4196,4304-4306,4357,4447-4449,4474-4484,4489-4494,4496,4533-4539,4624-4766,4783,4820-4823,4832,4873-4876,4885-4887,4899-4902,4936-4939,4948,4986-4989,4998,5038-5041,5050,5092-5095,5136,5208-5210,5220,5296-5298,5308,5393-5395,5444-5474,5477,5649-5656,5992,6075-6077,6113,6210-6212,6935,6985-6988,7004,7056-7059,7153,7238-7240,7429-7431,7531-7533,7625-7627,7644,7688-7691,7707,7759-7762,7778,7822-7825,7841,7895-7898,7914,7965-7968,7984,8073-8075,8092,8147-8150,8166,8221-8224,8394,8473-8475,8492,8597-8599,8616,8723-8725,8742,8830-8832,8849,8896-8899,8915,8994-8996,9021,9120-9122,9175,9225-9228,9244,9252,9256-9268,9270,9309-9319,9394-9396,9630,9682-9685,9694,9732-9735,9761,9843-9845,9854-9880,9887,9974-9976,9989,10062-10064,10130,10277-10279,10311,10400-10402,10448,10554-10556,10596,10703-10705,10772,10845-10847,10897,10994-10996,11053,11138-11140,11207,11271-11274,11297-11298,11337,11343,11347-11353,11359-11363,11371,11440-11442,11457-11458,11460-11461,11497,11500,11507,11511-11517,11525-11528,11536,11538,11614-11616,11656,11747-11749,11767,11850-12014,12042,12083-12086,12189,12275-12277,12305,12388-12390,12421,12431,12514-12516,12528,12564-12567,12877,12950-12952,12991-13066,13089-13106,13109,13128-13129,13131,13137,13163-13164,13166,13172,13205-13208,13226,13269-13272,13282,13284,13288-13290,13299,13331-13334,13346,13387-13390,13401,13442-13445
+server/pkg/db/generated/agent_secret.sql.go
+  h_302ffad9615063 1-528
+server/pkg/db/generated/ant_antcode_pr_merge_status.sql.go
+  h_302ffad9615063 1-264
+server/pkg/db/generated/ant_issue_summaries.sql.go
+  h_302ffad9615063 1-107
+server/pkg/db/generated/antcc_routing.sql.go
+  h_302ffad9615063 35,121-123
+server/pkg/db/generated/autopilot.sql.go
+  h_302ffad9615063 95-106,351,477-479,1218,1294-1296,2031-2032,2087-2090,2381-2440
+server/pkg/db/generated/autopilot_antcode.sql.go
+  h_302ffad9615063 380,465-467,706,795-797
+server/pkg/db/generated/channel_context.sql.go
+  h_302ffad9615063 500,506,516,539,559
+server/pkg/db/generated/chat.sql.go
+  h_302ffad9615063 416,534-536,622,699-701,1060-1068,3126,3209-3211,3651,3729-3731
+server/pkg/db/generated/chat_supplement.sql.go
+  h_302ffad9615063 173,252-254
+server/pkg/db/generated/chat_wakeup.sql.go
+  h_302ffad9615063 244-267
+server/pkg/db/generated/data_encryption_key.sql.go
+  h_302ffad9615063 1-54
+server/pkg/db/generated/doc_task.sql.go
+  h_302ffad9615063 19,98-100,122,205-207,247,361-363,436-443,489,573-575,614,705-707,736,837-839
+server/pkg/db/generated/github_snapshot.sql.go
+  h_302ffad9615063 25-76,304-413,419-423,511-516,560-563
+server/pkg/db/generated/inbox.sql.go
+  h_302ffad9615063 805-806,848,914,937-938,987,1040
+server/pkg/db/generated/inbox_archive.sql.go
+  h_302ffad9615063 296,352,425
+server/pkg/db/generated/issue.sql.go
+  h_302ffad9615063 2158-2179,2181-2184,2188,2191,2203-2206,2209
+server/pkg/db/generated/issue_label.sql.go
+  h_302ffad9615063 287-302
+server/pkg/db/generated/market.sql.go
+  h_302ffad9615063 58,108-111,1610,1683-1686,3198,3239-3242,3371,3413-3416,3586,3627-3630
+server/pkg/db/generated/member.sql.go
+  h_302ffad9615063 15-20,22,29,32-36,38,218-267
+server/pkg/db/generated/member_limit.sql.go
+  h_302ffad9615063 25-35,39-42,45-47,51-56,65-67
+server/pkg/db/generated/memory_next_generation.sql.go
+  h_302ffad9615063 39,126-128,212,297-299
+server/pkg/db/generated/models.go
+  h_302ffad9615063 14-29,101-107,285-295,321-332,1375-1381,3323,3414-3422,3624-3625,3689-3701
+server/pkg/db/generated/native_channel.sql.go
+  h_302ffad9615063 385,470-472,681,758-760,777,861-863,1276,1352-1354
+server/pkg/db/generated/runtime.sql.go
+  h_302ffad9615063 20,124-240,270,364-366,492,582-584,1100,1192-1194,1211,1304-1306,2195,2245-2248,2289,2341-2344
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  h_302ffad9615063 295,386-388
+server/pkg/db/generated/runtime_profile.sql.go
+  h_302ffad9615063 296
+server/pkg/db/generated/squad.sql.go
+  h_302ffad9615063 140-161
+server/pkg/db/generated/squad_session.sql.go
+  h_302ffad9615063 83,166-168
+server/pkg/db/generated/supplement.sql.go
+  h_302ffad9615063 910,991-993
+server/pkg/db/generated/task_cleanup.sql.go
+  h_302ffad9615063 34,113-115,135,216-218
+server/pkg/db/generated/task_context.sql.go
+  h_302ffad9615063 16,54,147-149
+server/pkg/db/generated/task_message.sql.go
+  h_302ffad9615063 64-86,93-102,107,118-119,127,156-173,215,257,262-287,501-652
+server/pkg/db/generated/task_token.sql.go
+  h_302ffad9615063 73-76,80,82-86,90,101-112,120-121,134-136
+server/pkg/db/generated/user.sql.go
+  h_302ffad9615063 23,58,76,117,146,177,222,253,263,289,299,325,335,361,371,398,407-419,466-469,503,611,647,664,696,740-777,782,808,822,847,861-864,898,914,939,1002,1037,1051,1081-1135,1157-1160,1213,1240,1285
+server/pkg/db/generated/verification_code.sql.go
+  h_302ffad9615063 14-53,55-58,63,65,68-70,72-77,87-88,93-103,114-124,126,128,133-139,149-150,156,158,166-172,182-183,188-205,207-210,213-219,223,227-282,285-286
+server/pkg/db/generated/wakeup.sql.go
+  h_302ffad9615063 40,117-119,137,214-216,459,604-606,658-675,688-706,717,788-790,1749,1825-1827,1981,2058-2060,2087,2165-2167
+server/pkg/db/generated/webhook_delivery.sql.go
+  h_302ffad9615063 251-271
+server/pkg/db/generated/workflow_node_hook.sql.go
+  h_302ffad9615063 80,157-159
+server/pkg/db/generated/workflow_run.sql.go
+  h_302ffad9615063 908,983-985,1034,1143-1145,2110,2198-2200,2277,2355-2357
+server/pkg/db/generated/workspace.sql.go
+  h_302ffad9615063 51,85,294-296,354,375,395,416,566-567,595,610-611,649,664-665,695,832,854,894,920,974,1014,1029,1054,1069,1094,1114,1139,1149,1174,1192,1219
+server/pkg/db/generated/workspace_delete.sql.go
+  h_302ffad9615063 79-110,306-309,315-317,353-378
+server/pkg/db/generated/workspace_mcp.sql.go
+  h_302ffad9615063 68-70,74-78,87,98,133,153,159,167-174,193,209,217-220,235-240,252,277,373-376,379,383-388,399,401,412
+server/pkg/db/generated/workspace_object_purge.sql.go
+  h_302ffad9615063 1-205
+server/pkg/db/queries/account_deletion.sql
+  h_302ffad9615063 1-276
+server/pkg/db/queries/agent.sql
+  h_302ffad9615063 85-86,93-94,174,176-185,191,209-226,254,265,298-322,489-491,1401,1517-1529,1558,1574-1578,1593-1594,1647-1650,1659,1662-1663,1711-1798,2083-2090,2369-2375,2389-2399,2404-2409,3717-3727,3736-3748,3952-3955,3957-3958
+server/pkg/db/queries/agent_secret.sql
+  h_302ffad9615063 1-145
+server/pkg/db/queries/ant_antcode_pr_merge_status.sql
+  h_302ffad9615063 1-107
+server/pkg/db/queries/ant_issue_summaries.sql
+  h_302ffad9615063 1-29
+server/pkg/db/queries/autopilot.sql
+  h_302ffad9615063 8-11,76-77,222-236,612-615
+server/pkg/db/queries/chat.sql
+  h_302ffad9615063 1313-1321
+server/pkg/db/queries/chat_wakeup.sql
+  h_302ffad9615063 173-182
+server/pkg/db/queries/data_encryption_key.sql
+  h_302ffad9615063 1-9
+server/pkg/db/queries/doc_task.sql
+  h_302ffad9615063 151-158
+server/pkg/db/queries/github_snapshot.sql
+  h_302ffad9615063 48-51,61-66,104-108,133-205
+server/pkg/db/queries/inbox.sql
+  h_302ffad9615063 15-16,114-115
+server/pkg/db/queries/inbox_archive.sql
+  h_302ffad9615063 99
+server/pkg/db/queries/issue.sql
+  h_302ffad9615063 159-184,186-189
+server/pkg/db/queries/issue_label.sql
+  h_302ffad9615063 80-89
+server/pkg/db/queries/member.sql
+  h_302ffad9615063 6-29,77-87,89
+server/pkg/db/queries/member_limit.sql
+  h_302ffad9615063 1,4-5,9-11,22-32
+server/pkg/db/queries/runtime.sql
+  h_302ffad9615063 392-407
+server/pkg/db/queries/runtime_profile.sql
+  h_302ffad9615063 155
+server/pkg/db/queries/squad.sql
+  h_302ffad9615063 153-163
+server/pkg/db/queries/task_message.sql
+  h_302ffad9615063 9-26,66-88,120-121,159,163-212
+server/pkg/db/queries/task_token.sql
+  h_302ffad9615063 12-17,21,23-27,31
+server/pkg/db/queries/user.sql
+  h_302ffad9615063 146-148,167-169,219-254
+server/pkg/db/queries/verification_code.sql
+  h_302ffad9615063 1-4,6-7,10-16,19-20,27,29-42,44,46-48,52-53,57-61,65-100
+server/pkg/db/queries/wakeup.sql
+  h_302ffad9615063 72-75,378-384
+server/pkg/db/queries/webhook_delivery.sql
+  h_302ffad9615063 199-206
+server/pkg/db/queries/workspace.sql
+  h_302ffad9615063 17-18,25-26,464-466,512-513
+server/pkg/db/queries/workspace_delete.sql
+  h_302ffad9615063 10-34,258-272,922-928
+server/pkg/db/queries/workspace_mcp.sql
+  h_302ffad9615063 42-43,52-55,72,82
+server/pkg/db/queries/workspace_object_purge.sql
+  h_302ffad9615063 1-85
+server/pkg/protocol/events.go
+  h_302ffad9615063 71-75
+server/pkg/protocol/messages.go
+  h_302ffad9615063 401-420
+server/pkg/publicapi/v1/openapi.yaml
+  h_302ffad9615063 438-443
+server/pkg/redact/redact.go
+  h_302ffad9615063 6,8-9,174-177,181-290
+server/pkg/redact/redact_base64_test.go
+  h_302ffad9615063 1-157
+server/pkg/taskfailure/bun_fetch_network_test.go
+  h_302ffad9615063 1-66
+server/pkg/taskfailure/classify.go
+  h_302ffad9615063 59-71,117-127,191-196,378-382,385,752-764,802-811,833-843,884-889,955-964
+server/pkg/taskfailure/content_filter_test.go
+  h_302ffad9615063 1-81
+server/pkg/taskfailure/failure.go
+  h_302ffad9615063 253-257,348
+server/pkg/taskfailure/resume.go
+  h_302ffad9615063 8-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "96d7e0e736603ee5bdebdc565bbae0e4fd215c35",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

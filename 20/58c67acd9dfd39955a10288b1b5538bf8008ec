@@ -1,0 +1,18 @@
+server/cmd/migrate/main.go
+  h_33a1bf155b9880 1630,1635-1638
+server/cmd/migrate/upstream013_primary_keys.go
+  h_33a1bf155b9880 50,109
+server/migrations/ant_20261130_003_upstream013_mixed_version_guard.up.sql
+  h_33a1bf155b9880 33-35,39,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2058c67acd9dfd39955a10288b1b5538bf8008ec",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

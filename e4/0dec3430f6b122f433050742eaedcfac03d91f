@@ -1,0 +1,34 @@
+server/internal/handler/webhook_delivery_receipts_ant_test.go
+  s_b7a1649c69ed4f::t_03d9d7ddc30a52 1-89
+server/internal/handler/webhook_delivery.go
+  s_b7a1649c69ed4f::t_52fdd463b7f33b 228,230-231,234-235,237-238
+server/cmd/server/router.go
+  s_b7a1649c69ed4f::t_9196a0b4ddef1f 3301
+server/pkg/db/queries/webhook_delivery.sql
+  s_b7a1649c69ed4f::t_03170c778b1e1b 186
+server/internal/handler/ant_webhook_delivery_receipts.go
+  s_b7a1649c69ed4f::t_be7270e5c74a9a 1-48
+server/pkg/db/queries/ant_webhook_delivery_receipts.sql
+  s_b7a1649c69ed4f::t_be7270e5c74a9a 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e40dec3430f6b122f433050742eaedcfac03d91f",
+  "prompts": {},
+  "sessions": {
+    "s_b7a1649c69ed4f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a87-70ac-7850-bba3-f87163b9d1e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "仙希 <yating.pyt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_03d9d7ddc30a52": 104,
+    "t_200c299e81a57c": 104,
+    "t_be7270e5c74a9a": 104
+  }
+}

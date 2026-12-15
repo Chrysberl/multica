@@ -1,0 +1,32 @@
+.aci/harness/pipeline.md
+  h_33a1bf155b9880 36,42
+.aci/harness/stable-deploy.yml
+  h_33a1bf155b9880 5-6
+.aci/stable-deploy.yml
+  h_33a1bf155b9880 5-6
+apps/docs/content/docs/environment-variables.mdx
+  h_33a1bf155b9880 298
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_33a1bf155b9880 298
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_33a1bf155b9880 266-267
+server/internal/service/squad_new_session.go
+  h_33a1bf155b9880 124-125
+server/internal/service/workflow_v2_new_session.go
+  h_33a1bf155b9880 151-153,155-188,242-244
+server/pkg/db/generated/agent.sql.go
+  h_33a1bf155b9880 9093,9096
+server/pkg/db/queries/agent.sql
+  h_33a1bf155b9880 2538,2540
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5efd1b8f252d0e060ec372b971475de021198d83",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

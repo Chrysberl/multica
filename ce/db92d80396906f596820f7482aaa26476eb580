@@ -1,0 +1,19 @@
+server/internal/daemon/muse_desktop_probe_ant_test.go
+  s_4c5ba332d4d33f::t_205aaba2523b07 9,11,75,85-86,90,93,98-118,124-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cedb92d80396906f596820f7482aaa26476eb580",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  }
+}

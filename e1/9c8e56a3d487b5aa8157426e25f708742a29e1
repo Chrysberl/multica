@@ -1,0 +1,33 @@
+apps/docs/content/docs/agent-memory.mdx
+  s_8ac7eb2ac01ed0::t_3e4e6dddaab4c5 188-189
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_8ac7eb2ac01ed0::t_010f056fb89c06 188-189
+apps/docs/content/docs/skills.mdx
+  s_8ac7eb2ac01ed0::t_33c828225d73f8 161
+apps/docs/content/docs/skills.zh.mdx
+  s_8ac7eb2ac01ed0::t_899fd0df97f48d 159
+packages/views/agents/components/tabs/memory-tab.test.tsx
+  s_8ac7eb2ac01ed0::t_768367e18df0e5 381-406
+packages/views/agents/components/tabs/memory-tab.tsx
+  s_8ac7eb2ac01ed0::t_1f6de37deb0b37 309-310,315
+packages/views/skills/components/skills-page.test.tsx
+  s_8ac7eb2ac01ed0::t_9b2ad4c5cef5b9 184,191-207
+packages/views/skills/components/skills-page.tsx
+  s_8ac7eb2ac01ed0::t_43b8ed5a5c9d60 103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e19c8e56a3d487b5aa8157426e25f708742a29e1",
+  "prompts": {},
+  "sessions": {
+    "s_8ac7eb2ac01ed0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa7-c698-7472-9319-b01ce5479ecb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

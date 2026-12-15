@@ -1,0 +1,19 @@
+.cr-smoke-test.md
+  s_0375276575982a::t_61a03faf8ea73b 6-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7c29d9462a53605b51db989f44922635b9341a6a",
+  "prompts": {},
+  "sessions": {
+    "s_0375276575982a": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "a455a38b-8814-47fa-96a1-c969844697c7",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "柏珊分身 <ce526377-dcdc-4e78-b250-5ed9bfaa6537@multica.agent>"
+    }
+  }
+}

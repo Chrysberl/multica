@@ -1,0 +1,26 @@
+package.json
+  s_a643084374cc80::t_1c108273e9548f 70-71
+apps/mobile/scripts/partner-ipa.sh
+  s_a643084374cc80::t_1c108273e9548f 11
+pnpm-lock.yaml
+  s_a643084374cc80::t_fe79b8829c4185 233,8524-8525,20802,20809
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6c7994b21d35683e5909444b20f479e650b17768",
+  "prompts": {},
+  "sessions": {
+    "s_a643084374cc80": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f39-e189-7353-916e-1301656a3b4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1c108273e9548f": 15
+  }
+}

@@ -1,0 +1,27 @@
+apps/desktop/src/shared/runtime-config.test.ts
+  s_c469700d300d04::t_4300567a557bc6 4,11,14-16
+apps/desktop/src/shared/runtime-config.ts
+  s_c469700d300d04::t_b596988f492947 18-20
+apps/desktop/src/main/runtime-config-loader.test.ts
+  s_c469700d300d04::t_4300567a557bc6 43,55-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4728c3b35175e013c219ae928e85253c17aad556",
+  "prompts": {},
+  "sessions": {
+    "s_c469700d300d04": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ef0-4c27-75a0-98af-bb4af9a1b965",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4300567a557bc6": 63,
+    "t_b596988f492947": 63
+  }
+}

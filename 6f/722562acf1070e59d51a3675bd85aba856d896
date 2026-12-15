@@ -1,0 +1,21 @@
+apps/docs/content/docs/workspace-docs.zh.mdx
+  s_ccd11cc6fd69cf::t_e912551dd349b5 38-39
+apps/docs/content/docs/workspace-docs.mdx
+  s_ccd11cc6fd69cf::t_e912551dd349b5 38-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6f722562acf1070e59d51a3675bd85aba856d896",
+  "prompts": {},
+  "sessions": {
+    "s_ccd11cc6fd69cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259ea-7009-7b90-8e58-ee953b5ba068",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

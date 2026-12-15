@@ -1,0 +1,31 @@
+apps/docs/content/docs/mobile-app.mdx
+  s_83cd4bbb7bb394::t_c559a1023d097b 17-18
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_83cd4bbb7bb394::t_f50559b534df6c 17-18
+apps/mobile/app/(app)/[workspace]/issue/[id]/picker/due-date.tsx
+  s_83cd4bbb7bb394::t_732aadbe6266e7 12,15,29,35-39
+apps/mobile/app/(app)/[workspace]/new-issue-picker/due-date.tsx
+  s_83cd4bbb7bb394::t_951eb16bdbcf67 9,11,26-29
+apps/mobile/components/issue/pickers/android-due-date-dialog.tsx
+  s_83cd4bbb7bb394::t_55e2791eb16350 1-15
+apps/mobile/lib/android-due-date-dialog.test.ts
+  s_83cd4bbb7bb394::t_dd63c168935f67 1-28
+apps/mobile/lib/android-due-date-dialog.ts
+  s_83cd4bbb7bb394::t_2238f73a433db3 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "339b2f16c2c382e0aa4d54d0434b0b48b19d222c",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

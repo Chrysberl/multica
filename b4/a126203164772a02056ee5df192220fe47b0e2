@@ -1,0 +1,24 @@
+server/internal/service/workflow_v2_confirmation.go
+  s_8ad6fe5de7b502::t_70e82a1d385da9 183-186,188,256,459-485,500-502,504
+server/internal/service/workflow_v2_reconcile.go
+  s_8ad6fe5de7b502::t_08e312c016fb1f 570-575,577-578,580-585
+server/internal/service/workflow_v2_park_pending_reply_test.go
+  s_8ad6fe5de7b502::t_dd451dfc19fbb4 6,9-11,73-155
+  s_8ad6fe5de7b502::t_98338a083bc650 156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b4a126203164772a02056ee5df192220fe47b0e2",
+  "prompts": {},
+  "sessions": {
+    "s_8ad6fe5de7b502": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2406b-9fe2-70c4-82dd-602662d0db79",
+        "model": "glm-5.4"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

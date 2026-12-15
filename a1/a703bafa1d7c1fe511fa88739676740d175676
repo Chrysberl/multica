@@ -1,0 +1,25 @@
+apps/mobile/components/brand/ant_brand_mark.test.ts
+  s_83cd4bbb7bb394::t_bf93cef2e33489 3-9,23-25
+apps/mobile/locales/zh-Hans/common.json
+  s_83cd4bbb7bb394::t_b49769d820f8fe 2
+apps/mobile/components/brand/ant_brand_mark.tsx
+  s_83cd4bbb7bb394::t_bf93cef2e33489 3,16,28
+apps/mobile/locales/en/common.json
+  s_83cd4bbb7bb394::t_b49769d820f8fe 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a1a703bafa1d7c1fe511fa88739676740d175676",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

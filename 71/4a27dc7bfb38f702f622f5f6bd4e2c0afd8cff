@@ -1,0 +1,28 @@
+server/cmd/server/runtime_pool_dispatcher.go
+  h_302ffad9615063 30-34
+server/cmd/server/runtime_pool_storage.go
+  h_302ffad9615063 119,121,123-129
+server/cmd/server/runtime_pool_tenant_test.go
+  h_302ffad9615063 18-19,26,32,38,54,58,62-63,65-66,68,70-72,75-78,80-82,84-96,100-186
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_302ffad9615063 755,759-763,767-768,771
+server/internal/poolab/spec.go
+  h_302ffad9615063 56,63-65,83,85,90,93,97,106,112-113,117,119,122,166-167
+server/internal/poolab/spec_test.go
+  h_302ffad9615063 189-239
+server/internal/poolab/tenant.go
+  h_302ffad9615063 50
+server/internal/service/runtime_pool_dispatcher.go
+  h_302ffad9615063 52-54,420-421
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "714a27dc7bfb38f702f622f5f6bd4e2c0afd8cff",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

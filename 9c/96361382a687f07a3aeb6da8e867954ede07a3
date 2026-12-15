@@ -1,0 +1,47 @@
+server/internal/daemon/daemon.go
+  s_4c5ba332d4d33f::t_83e66e8c7a4d1f 5748,5801,5965-5973
+  s_4c5ba332d4d33f::t_9636d62e56f1fa 632-633,1961-1963,5786-5796,5804,5855-5856,5860,5867
+  s_4c5ba332d4d33f::t_db5ad457b62823 1285-1289,1310-1314,2731-2733,2735,3287,3320-3331
+server/internal/daemon/muse_admission_ant_test.go
+  s_4c5ba332d4d33f::t_79894018232468 1-6,8-11,13-15,17-188
+server/internal/daemon/ant_muse_admission.go
+  s_4c5ba332d4d33f::t_9636d62e56f1fa 1-27,29-31,39-77,79-98,100-113
+  s_4c5ba332d4d33f::t_83e66e8c7a4d1f 28,32-38,78,99
+server/internal/daemon/agents_refresh.go
+  s_4c5ba332d4d33f::t_9636d62e56f1fa 6,497-508,525-530
+packages/views/runtimes/components/runtime-profiles-dialog.ant.test.tsx
+  s_4c5ba332d4d33f::t_b1ae174ecd3c63 1-27
+packages/views/runtimes/components/runtime-profiles-dialog.test-utils.tsx
+  s_4c5ba332d4d33f::t_de68e8d965027c 1-110
+packages/views/runtimes/components/runtime-profiles-dialog.test.tsx
+  s_4c5ba332d4d33f::t_b0a8f7530580e1 4,7,9
+server/internal/daemon/agents_probe.go
+  s_4c5ba332d4d33f::t_12dfb59dcf5f96 237-238,280
+server/internal/daemon/ant_muse_desktop_probe.go
+  s_4c5ba332d4d33f::t_e0e6e3dadbcad8 31-88,90-96
+server/internal/daemon/muse_desktop_probe_ant_test.go
+  s_4c5ba332d4d33f::t_18822908a28b95 10,136-238
+server/pkg/agent/muse_desktop_ant_test.go
+  s_4c5ba332d4d33f::t_f4a399f503c0a6 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9c96361382a687f07a3aeb6da8e867954ede07a3",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_79894018232468": 187,
+    "t_83e66e8c7a4d1f": 187,
+    "t_9636d62e56f1fa": 187
+  }
+}

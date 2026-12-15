@@ -1,0 +1,20 @@
+apps/mobile/scripts/partner-hermes-toolchain.py
+  s_83cd4bbb7bb394::t_e9006b6e87207d 49,54
+  s_83cd4bbb7bb394::t_37a16357fe6878 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "727d3731039c6250c1b8572ac43de73a835e42fd",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

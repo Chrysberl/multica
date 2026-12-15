@@ -1,0 +1,21 @@
+apps/docs/content/docs/inbox.zh.mdx
+  s_3590c57316e0cd::t_8d0f926937a650 88
+apps/docs/content/docs/inbox.mdx
+  s_3590c57316e0cd::t_8d0f926937a650 88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2f7223886b4d094c1dcaa41325aef2da5634fd83",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

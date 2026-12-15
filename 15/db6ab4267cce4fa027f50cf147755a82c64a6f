@@ -1,0 +1,20 @@
+server/internal/cli/errors.go
+  s_8ad6fe5de7b502::t_a3423c55e0f5f8 539,548-599
+  s_8ad6fe5de7b502::t_273a76b89a065f 600
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "15db6ab4267cce4fa027f50cf147755a82c64a6f",
+  "prompts": {},
+  "sessions": {
+    "s_8ad6fe5de7b502": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2406b-9fe2-70c4-82dd-602662d0db79",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}
