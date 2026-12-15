@@ -1,0 +1,23 @@
+e2e/mobile-responsive.css
+  s_7624b8ffd375c9::t_b921b5aa3bf4a5 7
+packages/ui/styles/ant-navigation.css
+  s_7624b8ffd375c9::t_2604bc725b3cd2 209-232
+packages/views/layout/ant_collection_header.tsx
+  s_7624b8ffd375c9::t_e7821c5a050eef 62,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ef211959195dc7a869b2238b42ab2f363f1c0168",
+  "prompts": {},
+  "sessions": {
+    "s_7624b8ffd375c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26e80-134c-79a3-b1c6-e518c14498dd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
