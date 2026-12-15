@@ -21,7 +21,7 @@ server/internal/integrations/dingtalk/inbox_notifier.go
 apps/mobile/README.md
   s_83cd4bbb7bb394::t_2375751dd1ef4c 21,21
 packages/views/ant-dingtalk/agent-tab.test.tsx
-  h_dd9f7e963c6b73 210-212
+  h_dd9f7e963c6b73 210-212,211-212
 packages/views/settings/components/global-admins-tab.test.tsx
   h_dd9f7e963c6b73 26
 server/internal/integrations/dingtalk/card_template_config_test.go

@@ -1,0 +1,14 @@
+conf/docker/scripts/admin/bin/collab-entrypoint.sh
+  h_302ffad9615063 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fb861a4bf30c9b20da534efc98384bfb8dd3b339",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

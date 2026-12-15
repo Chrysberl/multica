@@ -1,0 +1,24 @@
+docs/antmultica-internal-features.md
+  h_302ffad9615063 39
+packages/core/feature-flags/keys.ts
+  h_302ffad9615063 17-20
+packages/views/docs/components/ant-doc-tree-personal-docs.ant.test.tsx
+  h_302ffad9615063 142-149
+server/internal/featureflags/keys.go
+  h_302ffad9615063 92-94,157,171
+server/internal/featureflags/keys_test.go
+  h_302ffad9615063 113-130
+server/internal/handler/ant_v015_decisions_test.go
+  h_302ffad9615063 43-44,47,49,51-53,101-116,120,128,134,187-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8875181a2310427bdc3f8a9b785ae8bfa38b840d",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

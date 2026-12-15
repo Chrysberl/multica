@@ -1,0 +1,27 @@
+scripts/publish-ios-oss.test.py
+  s_18dddfebcc8b1d::t_98be21f1bd8cd0 73-87
+scripts/publish-ios-oss.py
+  s_18dddfebcc8b1d::t_d4714b67604197 46-47
+.aci/ios-oss-publish.yml
+  s_18dddfebcc8b1d::t_d4714b67604197 4,19,32-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e74cb05ea20c25329efaddd57985c1d9a1511c08",
+  "prompts": {},
+  "sessions": {
+    "s_18dddfebcc8b1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273fe-ec16-7653-815d-63de4c2b7c1e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_98be21f1bd8cd0": 18,
+    "t_d4714b67604197": 18
+  }
+}

@@ -1,0 +1,54 @@
+apps/desktop/src/main/external-url.test.ts
+  s_103f4101ef9374::t_6cbdd8f905f175 68-76
+apps/docs/content/docs/workspaces.zh.mdx
+  s_103f4101ef9374::t_09f08977d2e03b 114,130-132
+packages/core/constants/community.ts
+  s_103f4101ef9374::t_8eecb0a2c3e9e8 1-3
+apps/desktop/electron.vite.config.ts
+  s_103f4101ef9374::t_0f4b31cfaa690a 8-9
+  s_103f4101ef9374::t_a6372b281060b5 19-23
+packages/views/locales/zh-Hans/layout.json
+  s_103f4101ef9374::t_8eecb0a2c3e9e8 51-52
+  s_103f4101ef9374::t_2d7201b03b37d8 50
+packages/views/locales/en/layout.json
+  s_103f4101ef9374::t_8eecb0a2c3e9e8 50-52
+apps/desktop/scripts/main-bundle.test.mjs
+  s_103f4101ef9374::t_160b9dc2b775c7 7,47,52
+packages/views/layout/help-launcher.internal.test.tsx
+  s_103f4101ef9374::t_2d7201b03b37d8 7,17-18,124-125
+  s_103f4101ef9374::t_6cbdd8f905f175 116-117,122-123
+apps/desktop/src/main/external-url.ts
+  s_103f4101ef9374::t_0f4b31cfaa690a 2,4-5,16-20,32
+packages/views/layout/help-launcher.tsx
+  s_103f4101ef9374::t_a6372b281060b5 23,115-119
+  s_103f4101ef9374::t_160b9dc2b775c7 10,19,112-114,120-124
+packages/views/layout/help-launcher.test.tsx
+  s_103f4101ef9374::t_6cbdd8f905f175 20-22,27-30,33
+apps/docs/content/docs/workspaces.mdx
+  s_103f4101ef9374::t_09f08977d2e03b 111,129-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7ff7137c7f9f3014dfc68092ba804a0fd47b3ca3",
+  "prompts": {},
+  "sessions": {
+    "s_103f4101ef9374": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27886-e3f6-7c71-9c23-ec45d9f65208",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_09f08977d2e03b": 5,
+    "t_0f4b31cfaa690a": 5,
+    "t_160b9dc2b775c7": 5,
+    "t_2d7201b03b37d8": 5,
+    "t_6cbdd8f905f175": 5,
+    "t_8eecb0a2c3e9e8": 5,
+    "t_a6372b281060b5": 5
+  }
+}
