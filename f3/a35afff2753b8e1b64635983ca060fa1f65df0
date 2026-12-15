@@ -1,0 +1,42 @@
+.env.example
+  h_33a1bf155b9880 553-556
+server/cmd/server/realtime_frame_guard.go
+  h_33a1bf155b9880 4-5,30,34-42,65-66,70,158,162-164,168-183,246,249-251,273-303
+server/cmd/server/realtime_frame_guard_test.go
+  h_33a1bf155b9880 250-322
+server/cmd/server/router.go
+  h_33a1bf155b9880 614-625,628-629
+server/internal/handler/daemon.go
+  h_33a1bf155b9880 26,37,1854-1863,1956-1958,1983-1985,2011-2013,2066-2068
+server/internal/handler/heartbeat_redis_pipeline.go
+  h_33a1bf155b9880 8,102-125,127-131,134-137,180-185,191-196,202-207,213-218
+server/internal/handler/liveness_resilience_test.go
+  h_33a1bf155b9880 14,215-303
+server/internal/handler/runtime_local_skills_redis_store.go
+  h_33a1bf155b9880 75-76,83-89,277-278,285-291
+server/internal/handler/runtime_models_redis_store.go
+  h_33a1bf155b9880 45-46,53-59
+server/internal/handler/runtime_update_redis_store.go
+  h_33a1bf155b9880 65-66,73-79
+server/internal/realtime/frame_guard.go
+  h_33a1bf155b9880 5-6,11-16,18-37,41-49,51-52,54-74,79-91,100,102,105-150,155-158,189-191
+server/internal/realtime/frame_guard_test.go
+  h_33a1bf155b9880 36-38,42-43,49,51-53,66-67,137,140,160,169-548
+server/internal/realtime/redis_relay.go
+  h_33a1bf155b9880 304-310,313-319,329-335,338-342,345-347
+server/internal/realtime/relay_lifecycle.go
+  h_33a1bf155b9880 8,94-102,106-114
+server/internal/realtime/sharded_stream_relay.go
+  h_33a1bf155b9880 20-21,280-286,290-296,307-313,316-320,323-325
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f3a35afff2753b8e1b64635983ca060fa1f65df0",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
