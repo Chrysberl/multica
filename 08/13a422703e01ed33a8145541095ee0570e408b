@@ -1,0 +1,21 @@
+server/internal/daemon/daemon.go
+  s_0b838203a40c52::t_8b933e3cd17ca5 196,205
+server/cmd/multica/cmd_dingtalk.go
+  s_0b838203a40c52::t_8b933e3cd17ca5 60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0813a422703e01ed33a8145541095ee0570e408b",
+  "prompts": {},
+  "sessions": {
+    "s_0b838203a40c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3b3-b7a2-7f00-b738-bbed87909ece",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

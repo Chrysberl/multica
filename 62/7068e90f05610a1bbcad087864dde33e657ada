@@ -1,0 +1,314 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 428-461
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 434-467
+docs/superpowers/specs/2026-10-19-issue-event-webhook-design.md
+  h_d9dee50117b31f 1-470
+docs/verification/2026-10-21-issue-event-automation/README.md
+  h_d9dee50117b31f 1-119
+docs/verification/2026-10-21-issue-event-automation/backend-result.json
+  h_d9dee50117b31f 1-26
+docs/verification/2026-10-21-issue-event-automation/baseline-head-handler-result.json
+  h_d9dee50117b31f 1-16
+docs/verification/2026-10-21-issue-event-automation/baseline-head-result.json
+  h_d9dee50117b31f 1-16
+docs/verification/2026-10-21-issue-event-automation/current-local/PRIORITY-ACCEPTANCE.md
+  h_d9dee50117b31f 1-60
+docs/verification/2026-10-21-issue-event-automation/current-local/README.md
+  h_d9dee50117b31f 1-73
+docs/verification/2026-10-21-issue-event-automation/current-local/TEST-MATRIX.md
+  h_d9dee50117b31f 1-218
+docs/verification/2026-10-21-issue-event-automation/current-local/UI-BOUNDARIES.md
+  h_d9dee50117b31f 1-33
+docs/verification/2026-10-21-issue-event-automation/current-local/api-check.py
+  h_d9dee50117b31f 1-75
+docs/verification/2026-10-21-issue-event-automation/current-local/api-result.json
+  h_d9dee50117b31f 1-1064
+docs/verification/2026-10-21-issue-event-automation/current-local/api-setup-attempt.json
+  h_d9dee50117b31f 1-34
+docs/verification/2026-10-21-issue-event-automation/current-local/boundary-long-label.json
+  h_d9dee50117b31f 1-5
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-boundaries-result.json
+  h_d9dee50117b31f 1-62
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-boundaries.cjs
+  h_d9dee50117b31f 1-22
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-create-issue.cjs
+  h_d9dee50117b31f 1-22
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-create.cjs
+  h_d9dee50117b31f 1-79
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-created-issue.json
+  h_d9dee50117b31f 1-5
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-created.json
+  h_d9dee50117b31f 1-5
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-edit.cjs
+  h_d9dee50117b31f 1-37
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-extra-result.json
+  h_d9dee50117b31f 1-34
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-history-text.txt
+  h_d9dee50117b31f 1-48
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-history.cjs
+  h_d9dee50117b31f 1-18
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-more-result.json
+  h_d9dee50117b31f 1-44
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-result.json
+  h_d9dee50117b31f 1-69
+docs/verification/2026-10-21-issue-event-automation/current-local/browser-variables.cjs
+  h_d9dee50117b31f 1-38
+docs/verification/2026-10-21-issue-event-automation/current-local/cases.json
+  h_d9dee50117b31f 1-1460
+docs/verification/2026-10-21-issue-event-automation/current-local/continuation-api-result.json
+  h_d9dee50117b31f 1-656
+docs/verification/2026-10-21-issue-event-automation/current-local/continuation-api.py
+  h_d9dee50117b31f 1-65
+docs/verification/2026-10-21-issue-event-automation/current-local/continuation-browser-result.json
+  h_d9dee50117b31f 1-14
+docs/verification/2026-10-21-issue-event-automation/current-local/continuation-browser.cjs
+  h_d9dee50117b31f 1-25
+docs/verification/2026-10-21-issue-event-automation/current-local/continuation-webhook-result.json
+  h_d9dee50117b31f 1-63
+docs/verification/2026-10-21-issue-event-automation/current-local/continuation-webhook.py
+  h_d9dee50117b31f 1-38
+docs/verification/2026-10-21-issue-event-automation/current-local/desktop-boundaries-result.json
+  h_d9dee50117b31f 1-15
+docs/verification/2026-10-21-issue-event-automation/current-local/desktop-boundaries.cjs
+  h_d9dee50117b31f 1-2
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/README.md
+  h_d9dee50117b31f 1-94
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/lock-repro.go.txt
+  h_d9dee50117b31f 1-7
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/transport-api-check.py
+  h_d9dee50117b31f 1-55
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/transport-api-drain-result.json
+  h_d9dee50117b31f 1-1178
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/transport-api-first-attempt.json
+  h_d9dee50117b31f 1-886
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/transport-api-result.json
+  h_d9dee50117b31f 1-1216
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/transport-drain-overlay.diff.txt
+  h_d9dee50117b31f 1-9
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/transport-minimal-result.json
+  h_d9dee50117b31f 1-86
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/transport-minimal-write-result.json
+  h_d9dee50117b31f 1-1062
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/transport-minimal.go.txt
+  h_d9dee50117b31f 1-3
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/transport-minimal.py
+  h_d9dee50117b31f 1-17
+docs/verification/2026-10-21-issue-event-automation/current-local/diagnosis/wakeup-diagnosis-test.go.txt
+  h_d9dee50117b31f 1-6
+docs/verification/2026-10-21-issue-event-automation/current-local/finish-check.py
+  h_d9dee50117b31f 1-45
+docs/verification/2026-10-21-issue-event-automation/current-local/finish-result.json
+  h_d9dee50117b31f 1-46
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/boundaries-first-result.json
+  h_d9dee50117b31f 1-31
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/boundaries-second-result.json
+  h_d9dee50117b31f 1-58
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/browser-extra-failure.json
+  h_d9dee50117b31f 1-30
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/browser-failure.json
+  h_d9dee50117b31f 1-20
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/browser-more-failure.json
+  h_d9dee50117b31f 1-20
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/continuation-browser-failure.json
+  h_d9dee50117b31f 1-4
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/priority-isolated-first-result.json
+  h_d9dee50117b31f 1-61
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/priority-isolated-second-result.json
+  h_d9dee50117b31f 1-102
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/priority-isolated-third-result.json
+  h_d9dee50117b31f 1-62
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/real-agent-extra-setup-attempt.json
+  h_d9dee50117b31f 1-62
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/real-agent-matrix-capture-timeout.json
+  h_d9dee50117b31f 1-399
+docs/verification/2026-10-21-issue-event-automation/current-local/harness-attempts/real-agent-matrix-first-attempt.json
+  h_d9dee50117b31f 1-149
+docs/verification/2026-10-21-issue-event-automation/current-local/priority-browser-result.json
+  h_d9dee50117b31f 1-34
+docs/verification/2026-10-21-issue-event-automation/current-local/priority-browser.cjs
+  h_d9dee50117b31f 1-2
+docs/verification/2026-10-21-issue-event-automation/current-local/priority-isolated-recovery-result.json
+  h_d9dee50117b31f 1-107
+docs/verification/2026-10-21-issue-event-automation/current-local/priority-isolated-recovery.py
+  h_d9dee50117b31f 1-74
+docs/verification/2026-10-21-issue-event-automation/current-local/priority-real-agent-result.json
+  h_d9dee50117b31f 1-452
+docs/verification/2026-10-21-issue-event-automation/current-local/priority-real-agent.py
+  h_d9dee50117b31f 1-87
+docs/verification/2026-10-21-issue-event-automation/current-local/real-agent-browser-result.json
+  h_d9dee50117b31f 1-34
+docs/verification/2026-10-21-issue-event-automation/current-local/real-agent-browser.cjs
+  h_d9dee50117b31f 1-2
+docs/verification/2026-10-21-issue-event-automation/current-local/real-agent-continuation-result.json
+  h_d9dee50117b31f 1-940
+docs/verification/2026-10-21-issue-event-automation/current-local/real-agent-continuation.py
+  h_d9dee50117b31f 1-81
+docs/verification/2026-10-21-issue-event-automation/current-local/real-agent-cross-retry.json
+  h_d9dee50117b31f 1-6
+docs/verification/2026-10-21-issue-event-automation/current-local/real-agent-extra-result.json
+  h_d9dee50117b31f 1-277
+docs/verification/2026-10-21-issue-event-automation/current-local/real-agent-extra.py
+  h_d9dee50117b31f 1-66
+docs/verification/2026-10-21-issue-event-automation/current-local/real-agent-matrix-result.json
+  h_d9dee50117b31f 1-916
+docs/verification/2026-10-21-issue-event-automation/current-local/real-agent-matrix.py
+  h_d9dee50117b31f 1-92
+docs/verification/2026-10-21-issue-event-automation/current-local/real-local-runtime.json
+  h_d9dee50117b31f 1-9
+docs/verification/2026-10-21-issue-event-automation/current-local/review-page-check.json
+  h_d9dee50117b31f 1-7
+docs/verification/2026-10-21-issue-event-automation/current-local/review.html
+  h_d9dee50117b31f 1-3
+docs/verification/2026-10-21-issue-event-automation/current-local/summary.json
+  h_d9dee50117b31f 1-53
+docs/verification/2026-10-21-issue-event-automation/diff-result.json
+  h_d9dee50117b31f 1-11
+docs/verification/2026-10-21-issue-event-automation/feature-backend-result.json
+  h_d9dee50117b31f 1-22
+docs/verification/2026-10-21-issue-event-automation/harness-attempts/http-smoke-attempt1-result.json
+  h_d9dee50117b31f 1-28
+docs/verification/2026-10-21-issue-event-automation/harness-attempts/http-smoke-attempt2-result.json
+  h_d9dee50117b31f 1-68
+docs/verification/2026-10-21-issue-event-automation/harness-attempts/http-smoke-attempt3-result.json
+  h_d9dee50117b31f 1-68
+docs/verification/2026-10-21-issue-event-automation/harness-attempts/http-smoke-attempt4-result.json
+  h_d9dee50117b31f 1-96
+docs/verification/2026-10-21-issue-event-automation/http-run-history.json
+  h_d9dee50117b31f 1-106
+docs/verification/2026-10-21-issue-event-automation/http-smoke-result.json
+  h_d9dee50117b31f 1-111
+docs/verification/2026-10-21-issue-event-automation/http-smoke.py
+  h_d9dee50117b31f 1-166
+docs/verification/2026-10-21-issue-event-automation/lint-result.json
+  h_d9dee50117b31f 1-19
+docs/verification/2026-10-21-issue-event-automation/locale-result.json
+  h_d9dee50117b31f 1-10
+docs/verification/2026-10-21-issue-event-automation/migrations-result.json
+  h_d9dee50117b31f 1-13
+docs/verification/2026-10-21-issue-event-automation/run-http-smoke.sh
+  h_d9dee50117b31f 1-50
+docs/verification/2026-10-21-issue-event-automation/schema-result.json
+  h_d9dee50117b31f 1-13
+docs/verification/2026-10-21-issue-event-automation/source-manifest.json
+  h_d9dee50117b31f 1-59
+docs/verification/2026-10-21-issue-event-automation/views-result.json
+  h_d9dee50117b31f 1-19
+docs/verification/2026-10-21-issue-event-automation/views-source-tsconfig.json
+  h_d9dee50117b31f 1-10
+docs/verification/2026-10-21-issue-event-automation/views-source-typecheck-result.json
+  h_d9dee50117b31f 1-15
+docs/verification/2026-10-21-issue-event-automation/visible-local-result.json
+  h_d9dee50117b31f 1-120
+packages/core/api/issue-event-schema.test.ts
+  h_d9dee50117b31f 1-34
+packages/core/api/schemas.ts
+  h_d9dee50117b31f 3419-3426,3428
+packages/core/types/autopilot.ts
+  h_d9dee50117b31f 13,26,281-294,296,404,419
+packages/core/types/index.ts
+  h_d9dee50117b31f 334-336
+packages/views/autopilots/components/add-trigger-dialog-state.ts
+  h_d9dee50117b31f 8,12,14
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  h_d9dee50117b31f 3,75,207,330,335,405,432,437-439,618-619,625-626,635-636,640,647,672-673,698-703,749,755,763,773,777,783,816-830,860,863,927,1243,1327,1333,1337-1339
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 68,89,243,247,253-257,432-435,471-472,598-605,775,785,852,880,915-916,1095,1099,1145,1190,1196,1206-1209,1354,1356-1357,1359,1376
+packages/views/autopilots/components/autopilot-list-toolbar.tsx
+  h_d9dee50117b31f 74
+packages/views/autopilots/components/autopilots-page.tsx
+  h_d9dee50117b31f 327
+packages/views/autopilots/components/issue-event-add-trigger.test.tsx
+  h_d9dee50117b31f 1-92
+packages/views/autopilots/components/issue-event-trigger-section.test.tsx
+  h_d9dee50117b31f 1-213
+packages/views/autopilots/components/issue-event-trigger-section.tsx
+  h_d9dee50117b31f 1-843
+packages/views/autopilots/components/issue-event-variables.test.tsx
+  h_d9dee50117b31f 1-50
+packages/views/autopilots/components/issue-event-variables.tsx
+  h_d9dee50117b31f 1-182
+packages/views/locales/en/autopilots.json
+  h_d9dee50117b31f 146-147,177-178,746-845
+packages/views/locales/zh-Hans/autopilots.json
+  h_d9dee50117b31f 146-147,177-178,742-841
+server/cmd/server/main.go
+  h_d9dee50117b31f 983-985
+server/internal/daemon/daemon_script_test.go
+  h_d9dee50117b31f 5-6,12,191-224
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 142-151,275-280,464-469,498-503,1311-1323,1860,1866-1873,2059-2062,2064-2073,2447-2462,2503-2505,2665-2666
+server/internal/handler/autopilot_issue_event.go
+  h_d9dee50117b31f 1-33
+server/internal/handler/autopilot_issue_event_test.go
+  h_d9dee50117b31f 1-97
+server/internal/handler/autopilot_webhook_handler_test.go
+  h_d9dee50117b31f 1224
+server/internal/handler/daemon.go
+  h_d9dee50117b31f 3544-3553
+server/internal/handler/handler.go
+  h_d9dee50117b31f 617
+server/internal/handler/issue_wakeup_close_test.go
+  h_d9dee50117b31f 35,38-42
+server/internal/scheduler/jobs_autopilot_issue_event.go
+  h_d9dee50117b31f 1-23
+server/internal/service/autopilot.go
+  h_d9dee50117b31f 49,739-740,758-759,1332-1338,1340
+server/internal/service/autopilot_issue_event.go
+  h_d9dee50117b31f 1-470
+server/internal/service/autopilot_issue_event_test.go
+  h_d9dee50117b31f 1-424
+server/internal/service/autopilot_quota.go
+  h_d9dee50117b31f 73
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_d9dee50117b31f 51-57
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_d9dee50117b31f 64-70
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_d9dee50117b31f 30
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  h_d9dee50117b31f 26-32
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  h_d9dee50117b31f 177-183
+server/migrations/ant_20261021_002_autopilot_issue_event.down.sql
+  h_d9dee50117b31f 1-26
+server/migrations/ant_20261021_002_autopilot_issue_event.up.sql
+  h_d9dee50117b31f 1-217
+server/migrations/ant_20261021_003_autopilot_issue_event_identity.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261021_003_autopilot_issue_event_identity.up.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261021_004_autopilot_issue_event_pending.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261021_004_autopilot_issue_event_pending.up.sql
+  h_d9dee50117b31f 1
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 305,317,338,377,452,461-464,468-485,503,534,600-601,609-620,1164,1195,1201,1247,1253,1284,1320,1346,1373-1397,1440,1657,1698,2164,2202,2343,2383,2393,2433,2975,2978,2982-2993,3009,3036
+server/pkg/db/generated/autopilot_counted.sql.go
+  h_d9dee50117b31f 48,78,145,195,251,281,288,330
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  h_d9dee50117b31f 65,191,227
+server/pkg/db/generated/autopilot_once.sql.go
+  h_d9dee50117b31f 35,65,204,249,262,292,307,339,355,391
+server/pkg/db/generated/models.go
+  h_d9dee50117b31f 620-636,725-730
+server/pkg/db/generated/workspace_delete.sql.go
+  h_d9dee50117b31f 124
+server/pkg/db/queries/autopilot.sql
+  h_d9dee50117b31f 200,209,252,258-259,653,665,895-897
+server/pkg/db/queries/autopilot_lifecycle.sql
+  h_d9dee50117b31f 63
+server/pkg/db/queries/workspace_delete.sql
+  h_d9dee50117b31f 713
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "627068e90f05610a1bbcad087864dde33e657ada",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

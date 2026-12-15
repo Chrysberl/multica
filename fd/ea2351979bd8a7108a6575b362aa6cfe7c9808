@@ -1,0 +1,40 @@
+server/internal/antdingtalk/dingtalk/ant_shared.go
+  h_dd9f7e963c6b73 27,38
+server/internal/antdingtalk/dingtalk/dingtalk_channel.go
+  h_dd9f7e963c6b73 30,94,154-158,163-165,172-180,203,266-271
+server/internal/antdingtalk/dingtalk/dispatch.go
+  h_dd9f7e963c6b73 81,87,93,99,112
+server/internal/antdingtalk/dingtalk/group_card.go
+  h_dd9f7e963c6b73 84,92,96-99,131,140-142,145,150,153-161,165-166,170-172
+server/internal/antdingtalk/dingtalk/group_card_test.go
+  h_dd9f7e963c6b73 131
+server/internal/antdingtalk/dingtalk/message_observation.go
+  h_dd9f7e963c6b73 1-87
+server/internal/antdingtalk/dingtalk/message_observation_test.go
+  h_dd9f7e963c6b73 1-201
+server/internal/antdingtalk/dingtalk/outbound.go
+  h_dd9f7e963c6b73 130
+server/internal/antdingtalk/dingtalk/outbound_send.go
+  h_dd9f7e963c6b73 42-46,65-66,74,78-80,90,147,151-160,166,179-181,183-186
+server/internal/antdingtalk/dingtalk/outbound_send_test.go
+  h_dd9f7e963c6b73 332-336
+server/internal/antdingtalk/dingtalk/replier.go
+  h_dd9f7e963c6b73 218
+server/internal/antdingtalk/dingtalk/replier_test.go
+  h_dd9f7e963c6b73 30
+server/internal/antdingtalk/dingtalk/ws_connector.go
+  h_dd9f7e963c6b73 403-409
+server/internal/antdingtalk/install.go
+  h_dd9f7e963c6b73 261,354
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "fdea2351979bd8a7108a6575b362aa6cfe7c9808",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

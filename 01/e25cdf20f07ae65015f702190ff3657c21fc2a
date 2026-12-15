@@ -1,0 +1,19 @@
+.agents/skills/antcode-pr/SKILL.md
+  s_742c5ee1727d8b::t_b0e148ba8ed59e 64,91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "01e25cdf20f07ae65015f702190ff3657c21fc2a",
+  "prompts": {},
+  "sessions": {
+    "s_742c5ee1727d8b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210b5-1415-7492-82f6-a5483e7fb0fc",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

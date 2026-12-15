@@ -1,0 +1,31 @@
+server/internal/hrorg/department_test.go
+  s_f5990153f650b8::t_53b8a526d5fe40 68-72,75-77,79-80,82-84,88-89,92-94
+  s_f5990153f650b8::t_9bde48ad174899 65
+  s_fd22b9c3877db7::t_cc57839d17e6bc 66-67,81,85-87,90-91
+server/internal/hrorg/department.go
+  s_f5990153f650b8::t_2140cbc12872a8 85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "e853dc0b7dd3808c6d8eb7a9efac4d24b4aa3c22",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_fd22b9c3877db7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a64c-65d2-7661-a8ab-6b7dfed346af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+apps/web/platform/navigation.test.tsx
+  s_c5697ccf70d79a::t_f51b7f67599d78 172-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7a9bf36be744863632f1a6550130fd13e54f9526",
+  "prompts": {},
+  "sessions": {
+    "s_c5697ccf70d79a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18577-8260-74b0-a7b9-07f2bdf1c904",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+server/internal/antdingtalk/dingtalk/ws_connector.go
+  h_dd9f7e963c6b73 301,303-312
+server/internal/antdingtalk/dingtalk/ws_connector_test.go
+  h_dd9f7e963c6b73 515
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "476d95e2b06fc5a725fbc211a670003dcb76e3b4",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

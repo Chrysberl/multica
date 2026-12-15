@@ -1,0 +1,37 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_e4ecd34f8706ed::t_3b932e4ece7ee1 14,52-53
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_e4ecd34f8706ed::t_9e66c787c8eb32 67-68,111
+packages/views/ant-dingtalk/group-configuration.tsx
+  s_e4ecd34f8706ed::t_5f28798413c2c7 115-116
+packages/views/ant-dingtalk/installation-panel.test.tsx
+  s_e4ecd34f8706ed::t_cb5b936c40684c 980
+packages/views/locales/en/ant-dingtalk.json
+  s_e4ecd34f8706ed::t_5f35f6b61cd544 93,97
+packages/views/locales/en/settings.json
+  s_e4ecd34f8706ed::t_94a06e4e99e9b8 1119
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  s_e4ecd34f8706ed::t_11444418f54f7a 93,97
+packages/views/locales/zh-Hans/settings.json
+  s_e4ecd34f8706ed::t_3f04410a621557 1159
+packages/views/settings/components/dingtalk-tab.test.tsx
+  s_e4ecd34f8706ed::t_3eaea514c0414c 646
+server/internal/antdingtalk/dingtalk/group_card.go
+  s_e4ecd34f8706ed::t_65aec31e0ade89 118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "fa0560ccad4e0ad9e2069650921edd84521044ee",
+  "prompts": {},
+  "sessions": {
+    "s_e4ecd34f8706ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c875-9735-76d1-a50d-dcd01afa033b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

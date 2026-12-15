@@ -1,0 +1,76 @@
+server/internal/handler/runtime_pool_capacity_test.go
+  s_0bdbb27d9ddf0b::t_7c39bb6cd39af6 45-52,56,68,79,83-84,103-111,116,151-154,156
+  s_0bdbb27d9ddf0b::t_47dc418c86bfdd 6,8
+packages/views/runtime-pools/pool-settings.test.tsx
+  s_0bdbb27d9ddf0b::t_413d173b7dbc5a 229,235,237,240,253,258,270,294,297,302,305-306,316,348,351,355
+packages/views/locales/en/runtimes.json
+  s_0bdbb27d9ddf0b::t_7c39bb6cd39af6 794-795
+  s_0bdbb27d9ddf0b::t_d832829ccf2def 801
+server/internal/handler/runtime_pool_workspace_test.go
+  s_0bdbb27d9ddf0b::t_7d6e0a9607c59f 80,88-90
+  s_0bdbb27d9ddf0b::t_3ca312084e40f1 78-79,91,106-121
+packages/views/locales/en/settings.json
+  s_0bdbb27d9ddf0b::t_413d173b7dbc5a 2096,2107-2108,2128
+server/pkg/db/generated/runtime_pool_workspace.sql.go
+  s_0bdbb27d9ddf0b::t_fd36f45265a301 201
+  s_0bdbb27d9ddf0b::t_fb530d2bd0860b 202-208,210-218,220-221,226-248
+  s_0bdbb27d9ddf0b::t_e79176a3758dc4 219
+  s_0bdbb27d9ddf0b::t_59b14526fe4c00 209,222-225
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_413d173b7dbc5a 70,106,204,206,227
+  s_0bdbb27d9ddf0b::t_59bc6f5a1478d9 920,923
+packages/views/locales/zh-Hans/runtimes.json
+  s_0bdbb27d9ddf0b::t_7c39bb6cd39af6 773-774
+  s_0bdbb27d9ddf0b::t_83b939d817df3d 780
+packages/views/locales/zh-Hans/settings.json
+  s_0bdbb27d9ddf0b::t_413d173b7dbc5a 2081,2092-2093,2113
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  s_0bdbb27d9ddf0b::t_413d173b7dbc5a 44-45,51-52,55
+server/pkg/db/queries/runtime_pool_workspace.sql
+  s_0bdbb27d9ddf0b::t_fb530d2bd0860b 42-48,50-58,60
+  s_0bdbb27d9ddf0b::t_e79176a3758dc4 59
+  s_0bdbb27d9ddf0b::t_59b14526fe4c00 49,61-65
+  s_0bdbb27d9ddf0b::t_fd36f45265a301 41
+server/internal/handler/runtime_pool_capacity.go
+  s_0bdbb27d9ddf0b::t_9e520e10092484 75-91
+  s_0bdbb27d9ddf0b::t_9b675d6650ca3e 44
+  s_0bdbb27d9ddf0b::t_4d78d9fdcf1a2d 54-56,60,63-68,71-74
+  s_0bdbb27d9ddf0b::t_bb7e0bee8b116f 53
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_0bdbb27d9ddf0b::t_413d173b7dbc5a 107,113,148-152
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_413d173b7dbc5a 46,98,204,206,227
+  s_0bdbb27d9ddf0b::t_ce685003494c59 759,761
+server/internal/service/runtime_pool_workspace.go
+  s_0bdbb27d9ddf0b::t_290171274446f2 135,178,184,202-204,206
+  s_0bdbb27d9ddf0b::t_7d313fc2022a97 166,170-176
+  s_0bdbb27d9ddf0b::t_e9844a4b2bab6c 177
+packages/views/runtime-pools/pool-capacity.test.tsx
+  s_0bdbb27d9ddf0b::t_3e0d1130014c28 66
+server/internal/handler/runtime_pool_dispatch_test.go
+  s_0bdbb27d9ddf0b::t_b23a7d547ec797 27-28,46-49
+server/internal/service/runtime_pool_dispatcher.go
+  s_0bdbb27d9ddf0b::t_0a3ba3ef5ecd3a 31,342-343,349-351,529-533
+server/internal/service/runtime_pool_identity_test.go
+  s_0bdbb27d9ddf0b::t_0dcc4ed78f760e 90-93
+server/internal/service/runtime_pool_storage_test.go
+  s_0bdbb27d9ddf0b::t_289bab66e3871b 89
+server/internal/service/runtime_pool_workspace_test.go
+  s_0bdbb27d9ddf0b::t_c742e3006759a5 5-6,9-10,12-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "afbd0f676658d2512a6071dcad3428d919390cfa",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

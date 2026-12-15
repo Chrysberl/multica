@@ -1,0 +1,14 @@
+.aci/dev-deploy.yml
+  h_d9dee50117b31f 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "8d37917bf244eda54836d39278efaf7529d2bcd9",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

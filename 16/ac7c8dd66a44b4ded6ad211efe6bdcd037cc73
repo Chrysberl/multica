@@ -1,0 +1,61 @@
+server/cmd/server/runtime_pool_config.go
+  s_0bdbb27d9ddf0b::t_95aec456e97c7d 6,14,27-31
+server/internal/poolab/worker_release_test.go
+  s_0bdbb27d9ddf0b::t_95aec456e97c7d 7-8,12-25,29-74
+  s_0bdbb27d9ddf0b::t_8544e8b5f7c09b 1-3,9-11,26-28,75
+  s_0bdbb27d9ddf0b::t_1b21295dccb130 4-6
+scripts/pool-worker-bootstrap.sh
+  s_0bdbb27d9ddf0b::t_50692c51c4f615 46-52,65,121,146
+server/internal/poolab/worker_release.go
+  s_0bdbb27d9ddf0b::t_50692c51c4f615 1-3,8-10,12-16,24-28,43
+  s_0bdbb27d9ddf0b::t_95aec456e97c7d 4-7,11,17-23,29-42
+server/migrations/ant_20261118_001_pool_worker_contract.up.sql
+  s_0bdbb27d9ddf0b::t_50692c51c4f615 1-160
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_f2ec09763e877d 419-421
+server/migrations/ant_20261118_001_pool_worker_contract.down.sql
+  s_0bdbb27d9ddf0b::t_50692c51c4f615 1-2
+server/internal/migrations/pool_latest_worker_test.go
+  s_0bdbb27d9ddf0b::t_95aec456e97c7d 39
+server/internal/service/runtime_pool_dispatcher.go
+  s_0bdbb27d9ddf0b::t_95aec456e97c7d 51
+server/internal/service/runtime_pool_binding.go
+  s_0bdbb27d9ddf0b::t_50692c51c4f615 169
+  s_0bdbb27d9ddf0b::t_95aec456e97c7d 170-173
+.aci/pipeline.md
+  s_0bdbb27d9ddf0b::t_f2ec09763e877d 16-27
+.aci/stable-deploy.yml
+  s_0bdbb27d9ddf0b::t_50692c51c4f615 7-9,46-47
+.aci/harness/stable-deploy.yml
+  s_0bdbb27d9ddf0b::t_50692c51c4f615 7-9,46-47
+server/cmd/server/runtime_pool_dispatcher.go
+  s_0bdbb27d9ddf0b::t_95aec456e97c7d 32
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_f2ec09763e877d 366-368
+.aci/harness/pipeline.md
+  s_0bdbb27d9ddf0b::t_f2ec09763e877d 51-56
+scripts/pool-worker-bootstrap.test.sh
+  s_0bdbb27d9ddf0b::t_6779c228c05acc 181-196
+server/cmd/server/runtime_pool_dispatcher_test.go
+  s_0bdbb27d9ddf0b::t_4881b9ee6338fa 141-154
+server/cmd/server/runtime_pool_quota.go
+  s_0bdbb27d9ddf0b::t_a3dd8cdcc891ce 44
+server/internal/migrations/pool_worker_contract_test.go
+  s_0bdbb27d9ddf0b::t_c53748601e0f90 1-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "16ac7c8dd66a44b4ded6ad211efe6bdcd037cc73",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

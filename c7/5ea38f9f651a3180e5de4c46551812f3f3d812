@@ -1,0 +1,26 @@
+server/internal/service/autopilot_retry_settlement_test.go
+  s_c5697ccf70d79a::t_e70d1993f39b26 129-166
+  s_c5697ccf70d79a::t_133bd53b718f80 1-128
+apps/docs/content/docs/autopilots.mdx
+  s_c5697ccf70d79a::t_e70d1993f39b26 324
+apps/docs/content/docs/autopilots.zh.mdx
+  s_c5697ccf70d79a::t_3063f4b17e2dbc 334
+server/internal/service/autopilot.go
+  s_c5697ccf70d79a::t_d049e73568950f 1489,1594,1599-1600,1620-1628,1635-1638,1640-1644,1646-1648,1650,1652-1656,1659,1661-1664,1666-1679,1681-1686,1689-1692,1694-1701,1751,1755,1761,1774
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c75ea38f9f651a3180e5de4c46551812f3f3d812",
+  "prompts": {},
+  "sessions": {
+    "s_c5697ccf70d79a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18577-8260-74b0-a7b9-07f2bdf1c904",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

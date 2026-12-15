@@ -1,0 +1,28 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 29-30,100
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 20-21
+server/internal/service/autopilot.go
+  h_33a1bf155b9880 1342,1371-1373
+server/internal/service/runtime_admission.go
+  h_33a1bf155b9880 8,11,24-97,123-125
+server/internal/service/runtime_admission_test.go
+  h_33a1bf155b9880 1-259
+server/internal/service/runtime_selector.go
+  h_33a1bf155b9880 82-83,86-88
+server/internal/service/task.go
+  h_33a1bf155b9880 360-361,1387-1418,1535,1562-1564,1755-1757,1765-1767,1863-1867,5835-5839,6991,7012-7014
+server/internal/service/workflow_v2_task_failure.go
+  h_33a1bf155b9880 200-205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "70e913f40f3a865ca078a85230bfb98be552f0a7",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

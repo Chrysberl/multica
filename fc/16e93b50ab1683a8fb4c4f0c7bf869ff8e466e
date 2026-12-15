@@ -1,0 +1,22 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 485
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 490
+packages/views/autopilots/components/dima-trigger-section.tsx
+  h_d9dee50117b31f 707
+packages/views/autopilots/components/issue-event-trigger-section.test.tsx
+  h_d9dee50117b31f 213,238
+packages/views/autopilots/components/issue-event-trigger-section.tsx
+  h_d9dee50117b31f 360-405
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fc16e93b50ab1683a8fb4c4f0c7bf869ff8e466e",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

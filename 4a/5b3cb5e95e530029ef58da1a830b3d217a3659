@@ -1,0 +1,26 @@
+apps/desktop/electron.vite.config.ts
+  s_34ae052d24a158::t_0db37a37e27779 8-9,11-15
+apps/desktop/src/main/daemon-http.ts
+  s_34ae052d24a158::t_0db37a37e27779 14-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4a5b3cb5e95e530029ef58da1a830b3d217a3659",
+  "prompts": {},
+  "sessions": {
+    "s_34ae052d24a158": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ede-0a9c-7300-9c52-366941bafb97",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0db37a37e27779": 11,
+    "t_45ab50a3d91482": 10,
+    "t_6d88ec0f49c389": 10
+  }
+}

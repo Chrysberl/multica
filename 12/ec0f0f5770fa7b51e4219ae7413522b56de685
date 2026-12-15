@@ -1,0 +1,27 @@
+packages/views/runtimes/components/runtimes-page.tsx
+  s_e304e5bf3b1ae0::t_9a6c9ce5ff65cf 4,24,531-542,546,551-554,559,562
+docs/ui-design-contract.md
+  s_e304e5bf3b1ae0::t_dd75df861a57e1 3
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_e304e5bf3b1ae0::t_492b7e569c7191 8
+packages/views/runtimes/components/runtimes-page.pools.test.tsx
+  s_e304e5bf3b1ae0::t_13f1457a5ea8b5 49,56-58
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_e304e5bf3b1ae0::t_492b7e569c7191 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "12ec0f0f5770fa7b51e4219ae7413522b56de685",
+  "prompts": {},
+  "sessions": {
+    "s_e304e5bf3b1ae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec8f-dbd9-7cb3-b22f-5198d48eaeaa",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

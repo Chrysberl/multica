@@ -1,0 +1,16 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 51-76,255,322
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 43-65,189,250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ecc4bd2cff33b141eecbc01dbfe7e7f946c9483c",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

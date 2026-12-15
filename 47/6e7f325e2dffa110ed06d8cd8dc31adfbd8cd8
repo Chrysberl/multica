@@ -1,0 +1,21 @@
+apps/docs/content/docs/autopilots.mdx
+  s_f3428f5ac89180::t_f2fcba235bd418 294
+apps/docs/content/docs/autopilots.zh.mdx
+  s_f3428f5ac89180::t_f2fcba235bd418 307
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "476e7f325e2dffa110ed06d8cd8dc31adfbd8cd8",
+  "prompts": {},
+  "sessions": {
+    "s_f3428f5ac89180": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18087-af46-7420-91f0-be896b25ac45",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

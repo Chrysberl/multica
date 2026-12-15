@@ -1,0 +1,102 @@
+apps/docs/content/docs/squads.mdx
+  s_be806f1519e3cf::t_e408a104939ab0 146,179
+  s_be806f1519e3cf::t_3b3887ca4f4590 155-156
+  s_be806f1519e3cf::t_894b5cbc7e03d0 153-154
+  s_be806f1519e3cf::t_57222793ed0e11 52-53
+server/pkg/db/queries/market.sql
+  s_be806f1519e3cf::t_53331a727c8fcf 284,290,296,302
+  s_be806f1519e3cf::t_3766576414c6f5 283,285-287,294-295,297-301,303-306
+  s_be806f1519e3cf::t_5ea24f3013d5d3 307-308
+packages/views/locales/zh-Hans/market.json
+  s_be806f1519e3cf::t_f8ef43fa4880e2 352
+  s_be806f1519e3cf::t_3766576414c6f5 460-461
+  s_be806f1519e3cf::t_1317e59d2f7dfe 462
+  s_be806f1519e3cf::t_742de8393816c3 109-110
+packages/views/market/market-card.tsx
+  s_be806f1519e3cf::t_742de8393816c3 15
+server/internal/handler/market_managed_test.go
+  s_be806f1519e3cf::t_b890cc6ddf26f6 23-24,51,62-67
+  s_be806f1519e3cf::t_8f3b82598f7be8 49-50,52-53
+packages/views/market/personal-market-agent-dialog.tsx
+  s_be806f1519e3cf::t_f8ef43fa4880e2 997,999
+apps/docs/content/docs/squads.zh.mdx
+  s_be806f1519e3cf::t_c81864b2e80a40 148,181
+  s_be806f1519e3cf::t_57222793ed0e11 54-55
+  s_be806f1519e3cf::t_894b5cbc7e03d0 155-156
+  s_be806f1519e3cf::t_3b3887ca4f4590 157-158
+server/internal/service/builtin_skills/multica-platform/references/squads-source-map.md
+  s_be806f1519e3cf::t_23f78dbe0bd20e 20
+server/pkg/db/generated/market.sql.go
+  s_be806f1519e3cf::t_512a761fe2d45f 1660-1664,1667,1691-1692,1723-1724,1876-1956,1961,1963-1964,1966
+  s_be806f1519e3cf::t_cd5644fbe3bc44 1957-1960,1962,1965,1967
+packages/views/market/market-squad-detail-header.tsx
+  s_be806f1519e3cf::t_9ee37d41eeefc3 175
+  s_be806f1519e3cf::t_460c91cfaa7153 90
+packages/views/market/managed-market-listings.tsx
+  s_be806f1519e3cf::t_0d327cecda4b07 10,21,23,36
+packages/views/market/personal-market-agent-dialog.render.test.tsx
+  s_be806f1519e3cf::t_f8ef43fa4880e2 67,94-110,112-113
+  s_be806f1519e3cf::t_8eabbe804947b4 111
+packages/views/locales/en/market.json
+  s_be806f1519e3cf::t_742de8393816c3 109-110
+  s_be806f1519e3cf::t_1317e59d2f7dfe 463
+  s_be806f1519e3cf::t_3766576414c6f5 461-462
+  s_be806f1519e3cf::t_f8ef43fa4880e2 352
+packages/core/types/market.ts
+  s_be806f1519e3cf::t_53331a727c8fcf 186
+  s_be806f1519e3cf::t_3766576414c6f5 185
+packages/core/api/schemas.ts
+  s_be806f1519e3cf::t_3766576414c6f5 153
+  s_be806f1519e3cf::t_53331a727c8fcf 154
+packages/views/market/personal-market-squad-dialog.tsx
+  s_be806f1519e3cf::t_57222793ed0e11 253-254
+packages/core/api/schemas.test.ts
+  s_be806f1519e3cf::t_3766576414c6f5 180-181
+  s_be806f1519e3cf::t_53331a727c8fcf 178-179
+packages/views/market/market-detail-page.tsx
+  s_be806f1519e3cf::t_53331a727c8fcf 1567
+  s_be806f1519e3cf::t_9784372b0e449d 1558,1572
+  s_be806f1519e3cf::t_460c91cfaa7153 1565
+  s_be806f1519e3cf::t_55fbe6acdb0888 1554-1557,1559-1564,1568-1571
+  s_be806f1519e3cf::t_1317e59d2f7dfe 1566
+  s_be806f1519e3cf::t_0edc2ac892da9e 1666
+packages/views/market/market-detail-page.render.test.tsx
+  s_be806f1519e3cf::t_1317e59d2f7dfe 165-168
+  s_be806f1519e3cf::t_894b5cbc7e03d0 16,108,185-191,193-194
+  s_be806f1519e3cf::t_1dfc3e1fdf83d7 62
+  s_be806f1519e3cf::t_0732b8c098f1be 63,156-157,164,169-173
+  s_be806f1519e3cf::t_3b3887ca4f4590 161-163,184,192,251,328
+apps/docs/content/docs/agents.zh.mdx
+  s_be806f1519e3cf::t_3b3887ca4f4590 144-145
+  s_be806f1519e3cf::t_def2f824dfca93 216-217
+apps/docs/content/docs/agents.mdx
+  s_be806f1519e3cf::t_3b3887ca4f4590 140-141
+  s_be806f1519e3cf::t_b1318a8186529a 213-214
+packages/views/market/market-page.tsx
+  s_be806f1519e3cf::t_bc587c8e1cc3fc 49,532,537,561
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  s_be806f1519e3cf::t_f751f210bf7442 281,287
+  s_be806f1519e3cf::t_1317e59d2f7dfe 285-286
+server/internal/handler/market.go
+  s_be806f1519e3cf::t_3766576414c6f5 275
+packages/views/market/personal-market-squad-dialog.test.tsx
+  s_be806f1519e3cf::t_b56ba5786f5b49 69-71,73,75-83
+  s_be806f1519e3cf::t_b4084985d64439 72,74
+  s_be806f1519e3cf::t_57222793ed0e11 260-261
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bade0ec0e19831ab942954d6450647e4eb1a1309",
+  "prompts": {},
+  "sessions": {
+    "s_be806f1519e3cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1884c-1916-7d41-a864-13507773cc70",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

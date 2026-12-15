@@ -1,0 +1,44 @@
+docs/workflow-skill-source-map.md
+  h_33a1bf155b9880 5-7,11,13-14,17,22,24,26,32,36,44,50
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_33a1bf155b9880 3,22-23,28-31,38-39,50-51,61
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_33a1bf155b9880 33-37,42
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  h_33a1bf155b9880 17,62,83-84,87,92-93
+server/internal/service/builtin_skills/multica-memory/SKILL.md
+  h_33a1bf155b9880 1-234
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 3,22-24,26-29,64-72,78
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_33a1bf155b9880 75-78,80,84-87,94-99,466-468
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  h_33a1bf155b9880 23-24
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_33a1bf155b9880 6,10,28-32,43,45-46,48-52,55-56,59-89,100-102,105-106,123,149-152,226-229,255-257,340-345,359-360,367-370
+server/internal/service/builtin_skills/multica-platform/references/mentions.md
+  h_33a1bf155b9880 80-82,109,125-133,152-155,223-224
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 74
+server/internal/service/builtin_skills/multica-platform/references/skill-import.md
+  h_33a1bf155b9880 72-74,281
+server/internal/service/builtin_skills/multica-platform/references/squads.md
+  h_33a1bf155b9880 25-26,92,186-187
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_33a1bf155b9880 14-16,40-150
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_33a1bf155b9880 3,25,27,34,39-44,47-50,52-53
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_33a1bf155b9880 16,34-36,40,89,106-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b225fbaddb81e3d0e9d64eb4925616699e7a62a7",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

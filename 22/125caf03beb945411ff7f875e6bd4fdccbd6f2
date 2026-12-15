@@ -1,0 +1,24 @@
+.env.example
+  h_dd9f7e963c6b73 701-702,704
+server/internal/issuecompletion/config_test.go
+  h_dd9f7e963c6b73 3-7,44-61
+server/internal/service/task.go
+  h_dd9f7e963c6b73 7389-7390
+server/internal/service/workflow_issue_msgbroker_test.go
+  h_dd9f7e963c6b73 1-132
+server/pkg/db/generated/workflow_run.sql.go
+  h_dd9f7e963c6b73 74,202,1865-1867
+server/pkg/db/queries/workflow_run.sql
+  h_dd9f7e963c6b73 84-86,265,278
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "22125caf03beb945411ff7f875e6bd4fdccbd6f2",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

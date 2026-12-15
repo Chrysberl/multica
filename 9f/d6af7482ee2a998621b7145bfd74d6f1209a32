@@ -1,0 +1,31 @@
+apps/docs/content/docs/members-roles.zh.mdx
+  s_e69756f3c1cbfe::t_91afdb9b4a3730 65
+packages/views/locales/en/workspace.json
+  s_e69756f3c1cbfe::t_91afdb9b4a3730 49-51,59,62-65
+apps/docs/content/docs/members-roles.mdx
+  s_e69756f3c1cbfe::t_91afdb9b4a3730 64
+packages/views/locales/zh-Hans/workspace.json
+  s_e69756f3c1cbfe::t_91afdb9b4a3730 49-51,59,62-65
+packages/views/workspace/join-request-form.test.tsx
+  s_e69756f3c1cbfe::t_146ae0b903bb23 136,198,213,240,259,267
+  s_e69756f3c1cbfe::t_a923e5f1f5f716 137-139,206,214-217,247,261-263,270-282
+  s_e69756f3c1cbfe::t_9b9ebe6a7dd0b4 283
+packages/views/workspace/join-request-form.tsx
+  s_e69756f3c1cbfe::t_dc272249b3efdc 38,65-76,79,218-219,221-222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9fd6af7482ee2a998621b7145bfd74d6f1209a32",
+  "prompts": {},
+  "sessions": {
+    "s_e69756f3c1cbfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1b4-94a2-7343-9b83-cd06cd8ec422",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

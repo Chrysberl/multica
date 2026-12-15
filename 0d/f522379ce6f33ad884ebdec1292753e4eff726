@@ -1,0 +1,29 @@
+server/internal/daemon/daemon.go
+  s_0bdbb27d9ddf0b::t_d5272da05287f8 731,3314,3365-3367,3369-3374,3376-3384,3386-3387,3417-3419,7960
+server/internal/daemon/daemon_test.go
+  s_0bdbb27d9ddf0b::t_9a2f57f6f3b269 5114,5161,5188,5192
+server/internal/daemon/health_test.go
+  s_0bdbb27d9ddf0b::t_4b588c79d84712 414,451,678
+server/internal/daemon/pool_worker.go
+  s_0bdbb27d9ddf0b::t_1ca3e867acd8e9 171-174,205,216-217
+server/internal/daemon/repo_checkout_history_test.go
+  s_0bdbb27d9ddf0b::t_fe81b06663a0f5 4,56
+server/internal/daemon/repo_initialization_test.go
+  s_0bdbb27d9ddf0b::t_b26f7f9b2624ab 6-8,11,16,56,135,153-341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0df522379ce6f33ad884ebdec1292753e4eff726",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

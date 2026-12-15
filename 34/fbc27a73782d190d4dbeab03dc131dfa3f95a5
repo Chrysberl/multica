@@ -1,0 +1,47 @@
+server/internal/service/builtin_skills/multica-platform/references/runtimes-source-map.md
+  s_8ebb69de74a6a8::t_6da1376153212d 1-5
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_8ebb69de74a6a8::t_3d86a7f4ce8fe7 184-187
+apps/docs/content/docs/runtime-pools.mdx
+  s_8ebb69de74a6a8::t_3d86a7f4ce8fe7 198-203
+server/pkg/db/generated/runtime_pool_run.sql.go
+  s_8ebb69de74a6a8::t_e6cdd8ea7f8253 156-159,161-186
+  s_8ebb69de74a6a8::t_a67f158de843df 160
+server/pkg/db/queries/runtime_pool_run.sql
+  s_8ebb69de74a6a8::t_e7ab090883faef 32-36,38-42
+  s_8ebb69de74a6a8::t_19b5a74d7c4a4e 37
+server/internal/handler/runtime_pool_agent_test.go
+  s_8ebb69de74a6a8::t_6da1376153212d 354-363
+  s_8ebb69de74a6a8::t_fc599a827ab351 168,221,233-236,317-320,322,324-348
+  s_8ebb69de74a6a8::t_e7ab090883faef 349-353
+  s_8ebb69de74a6a8::t_525f5efbd45c4e 316
+  s_8ebb69de74a6a8::t_534140e84b3cd1 321
+  s_8ebb69de74a6a8::t_8cf87fb882845c 323
+server/internal/handler/daemon.go
+  s_8ebb69de74a6a8::t_e7ab090883faef 1322-1341
+server/internal/middleware/runtime_pool_worker.go
+  s_8ebb69de74a6a8::t_b4e1694b118e07 49,72
+  s_8ebb69de74a6a8::t_e7ab090883faef 80-82
+server/internal/middleware/runtime_pool_worker_test.go
+  s_8ebb69de74a6a8::t_fc599a827ab351 58,92-97,103
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_8ebb69de74a6a8::t_6da1376153212d 40
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  s_8ebb69de74a6a8::t_6da1376153212d 126-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "34fbc27a73782d190d4dbeab03dc131dfa3f95a5",
+  "prompts": {},
+  "sessions": {
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

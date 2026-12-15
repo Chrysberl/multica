@@ -1,0 +1,44 @@
+packages/views/issues/components/issue-detail.tsx
+  s_5261ecf0aaee65::t_a047ea930ddb08 1821-1830,3102,3110-3112,3494
+packages/views/issues/components/retry-run-button.tsx
+  s_5261ecf0aaee65::t_a047ea930ddb08 20
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_5261ecf0aaee65::t_b367c7955f9caa 337-338
+server/internal/handler/workflow_leader_start_failure_test.go
+  s_5261ecf0aaee65::t_528f1b10d351c2 80-108,111,122-123,127-137
+apps/docs/content/docs/squads.zh.mdx
+  s_5261ecf0aaee65::t_b367c7955f9caa 349,725-726
+apps/docs/content/docs/squads.mdx
+  s_5261ecf0aaee65::t_b367c7955f9caa 340,761-762
+packages/views/locales/zh-Hans/issues.json
+  s_5261ecf0aaee65::t_a047ea930ddb08 1141
+server/internal/service/task.go
+  s_5261ecf0aaee65::t_a047ea930ddb08 6023-6027
+packages/views/issues/components/issue-detail.test.tsx
+  s_5261ecf0aaee65::t_528f1b10d351c2 4555-4562,4601,4614-4618
+  s_5261ecf0aaee65::t_8660b7a1e16328 4602-4603,4606,4647-4648,4656
+packages/views/issues/components/inline-comment-run.test.tsx
+  s_5261ecf0aaee65::t_528f1b10d351c2 480-487
+packages/views/issues/components/inline-comment-run.tsx
+  s_5261ecf0aaee65::t_a047ea930ddb08 3-4,198,203,224
+docs/workflow-skill-source-map.md
+  s_5261ecf0aaee65::t_b367c7955f9caa 118-119
+packages/views/locales/en/issues.json
+  s_5261ecf0aaee65::t_a047ea930ddb08 1182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d75025eb9ae724420211f767be5c021118e562f6",
+  "prompts": {},
+  "sessions": {
+    "s_5261ecf0aaee65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1873a-ddf8-7fc2-820b-5635407fd192",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

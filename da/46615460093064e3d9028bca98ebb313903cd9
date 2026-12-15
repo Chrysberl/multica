@@ -1,0 +1,20 @@
+specs/codefuse-one/dev-verification-20261117.md
+  s_3590c57316e0cd::t_15b29cc713c11e 113-116
+  s_3590c57316e0cd::t_72deb300679fca 48,117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "da46615460093064e3d9028bca98ebb313903cd9",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

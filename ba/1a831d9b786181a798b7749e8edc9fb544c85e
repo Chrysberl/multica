@@ -1,0 +1,30 @@
+apps/docs/content/docs/issues.zh.mdx
+  s_94d712c2087b59::t_4d5aa316e0eafb 35-36
+packages/ui/markdown/linkify.ts
+  s_94d712c2087b59::t_2dc573f31f11eb 360-365,381
+  s_94d712c2087b59::t_4d5aa316e0eafb 345
+  s_94d712c2087b59::t_60d20c74376765 382
+packages/ui/markdown/linkify.test.ts
+  s_94d712c2087b59::t_0c1d1ccf0fcc38 1-26
+apps/docs/content/docs/issues.mdx
+  s_94d712c2087b59::t_4d5aa316e0eafb 34-35
+packages/views/editor/readonly-content.test.tsx
+  s_94d712c2087b59::t_0c1d1ccf0fcc38 101-107,111-115
+  s_94d712c2087b59::t_2455c09ee720ed 108-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ba1a831d9b786181a798b7749e8edc9fb544c85e",
+  "prompts": {},
+  "sessions": {
+    "s_94d712c2087b59": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a15-7cc5-7241-b078-cc3b7042d4c3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

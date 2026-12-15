@@ -1,0 +1,44 @@
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  s_775b421d01cc38::t_e5d8be4437ac1c 786
+  s_775b421d01cc38::t_b036e8b86d5467 749-785,787-789
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  s_775b421d01cc38::t_b036e8b86d5467 730-732,735-754,760,765
+server/internal/daemon/autopilot_trigger_env.go
+  s_77f3bcc7b0d259::t_0dfb2d196702d0 62-64,85-87
+  s_77f3bcc7b0d259::t_b5c7220ca2a706 27-31,33-34
+apps/docs/content/docs/autopilots.zh.mdx
+  s_77f3bcc7b0d259::t_0dfb2d196702d0 125,127
+  s_77f3bcc7b0d259::t_b5c7220ca2a706 124,126
+server/internal/daemon/autopilot_trigger_env_test.go
+  s_77f3bcc7b0d259::t_7388158435839e 116-137
+  s_77f3bcc7b0d259::t_8cd65ead15d98d 138-166,180-182
+  s_77f3bcc7b0d259::t_0dfb2d196702d0 96-115,167-179
+  s_77f3bcc7b0d259::t_89bb4f915837be 186
+apps/docs/content/docs/autopilots.mdx
+  s_77f3bcc7b0d259::t_0dfb2d196702d0 107,109
+  s_77f3bcc7b0d259::t_b5c7220ca2a706 106,108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "255ae329b1833504339f17ef7f8348a03a5b9b2f",
+  "prompts": {},
+  "sessions": {
+    "s_775b421d01cc38": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a92c-0177-73c1-9900-c8b1e6223492",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    },
+    "s_77f3bcc7b0d259": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0a92d-af5d-7f32-ad61-1e37d2d808b5",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

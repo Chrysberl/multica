@@ -1,0 +1,43 @@
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_a63d07c8640304::t_42bd19938b4bd4 339,341,343,353,355
+server/internal/daemon/workflow_checkout_path.go
+  s_a63d07c8640304::t_c6c9ff37566919 10-11,18-21,34-42,45-48,50-51,53,56-59,61-68,71-72,77-78,80,84,93-96,98-108,110-112,114,117-122,126-127,130-137,139,143-147,150-158,169-213,216-218,223,226-227,234-236,239-240,246-249,251,253-255,257-259,262-263,265-267,269-296,299-302,306-321,324,328-329,332-333,337,341-342
+  s_a63d07c8640304::t_6820d6706310df 12
+  s_a63d07c8640304::t_2133676c94e978 148-149,159-168
+server/internal/daemon/workflow_resources_test.go
+  s_a63d07c8640304::t_42bd19938b4bd4 458-461
+  s_a63d07c8640304::t_efd548e18b3f63 36,44,101-105,107-110,115-116,121-123,127-129,131-134,136,141,146-158,161,163,168-171,173,178,190,272-286,289-296,314-315,318,330-331,438-439,481,543-545,547,565-566,571,573-574,578-579,582-585,588,591-595,597-598,625-626
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_a63d07c8640304::t_42bd19938b4bd4 339,341,343,353,355
+server/internal/daemon/daemon.go
+  s_a63d07c8640304::t_13b03c0e39b2e7 8187
+server/internal/daemon/workflow_resources.go
+  s_a63d07c8640304::t_13b03c0e39b2e7 83-84,86-87,93,108-112,129,152-154,164,166-173,177-180,185-193,195-196,212-214,224-228,230-232,241,244-246,249-251,253,256-257,260,264,266,268-274,276,279,281-282,284-286,288,296,298,302-304,309-313,315-317,319,323-334,377-384,420,426,432,449,547
+  s_a63d07c8640304::t_c6c9ff37566919 28-41,45-49,55-63
+  s_a63d07c8640304::t_6820d6706310df 143
+  s_a63d07c8640304::t_74ec1bc90d20b9 240
+server/internal/daemon/gc.go
+  s_a63d07c8640304::t_c6c9ff37566919 228-230
+server/internal/daemon/execenv/execenv.go
+  s_a63d07c8640304::t_1cc925231bfd1d 1464,1466
+server/internal/daemon/workflow_resources_process_test.go
+  s_a63d07c8640304::t_7b419eba557d46 249-250,396-397,400
+server/internal/handler/daemon.go
+  s_a63d07c8640304::t_92206f1512564a 2943
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "49aee19a57dcb1e346a8ad0c63e3ba966bd082d7",
+  "prompts": {},
+  "sessions": {
+    "s_a63d07c8640304": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c58-a180-77c3-86b8-640b104eaec4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 478
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 483
+server/internal/handler/autopilot_issue_event_test.go
+  h_d9dee50117b31f 98-164
+server/internal/handler/issue.go
+  h_d9dee50117b31f 3640
+server/internal/service/issue.go
+  h_d9dee50117b31f 145-148,289-293,300-307
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "102deae095ee6c444c4b4c15f6777dcb01a60535",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

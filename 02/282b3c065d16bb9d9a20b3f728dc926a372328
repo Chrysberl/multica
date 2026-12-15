@@ -1,0 +1,36 @@
+server/pkg/agent/pre_start_output.go
+  s_331d9389a76a9b::t_992c2c62444fa2 1-66
+server/pkg/agent/pre_start_script.go
+  s_331d9389a76a9b::t_992c2c62444fa2 7,178,230-232,240-248
+  s_331d9389a76a9b::t_0fd5f8bab96401 249
+apps/docs/content/docs/agents.zh.mdx
+  s_331d9389a76a9b::t_992c2c62444fa2 134
+server/pkg/agent/pre_start_script_test.go
+  s_331d9389a76a9b::t_992c2c62444fa2 224-246,258-259
+server/internal/daemon/pre_start_script_test.go
+  s_331d9389a76a9b::t_992c2c62444fa2 37,156-161
+docs/references/agent-pre-start-source-map.md
+  s_331d9389a76a9b::t_992c2c62444fa2 16
+apps/docs/content/docs/agents.mdx
+  s_331d9389a76a9b::t_992c2c62444fa2 130
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_331d9389a76a9b::t_992c2c62444fa2 382,384
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_331d9389a76a9b::t_992c2c62444fa2 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "02282b3c065d16bb9d9a20b3f728dc926a372328",
+  "prompts": {},
+  "sessions": {
+    "s_331d9389a76a9b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed63-f5c8-78a3-bc5b-cddcb9e9742d",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,330 @@
+.aci/dev-deploy.yml
+  h_dd9f7e963c6b73 28
+.aci/stable-deploy.yml
+  h_dd9f7e963c6b73 27
+.dockerignore
+  h_dd9f7e963c6b73 52-53
+apps/docs/content/docs/agents.mdx
+  h_dd9f7e963c6b73 129-130,145-149,173-175,212,214
+apps/docs/content/docs/agents.zh.mdx
+  h_dd9f7e963c6b73 14,16,133-134,149-153,177-179
+apps/docs/content/docs/channels.mdx
+  h_dd9f7e963c6b73 114,122,125,137
+apps/docs/content/docs/channels.zh.mdx
+  h_dd9f7e963c6b73 114,122,125,137
+apps/docs/content/docs/cli.mdx
+  h_dd9f7e963c6b73 242
+apps/docs/content/docs/cli.zh.mdx
+  h_dd9f7e963c6b73 224
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 42-47,101-102,126,153,208-209,216-217,226-227,292-302
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 44-49,103-105,154,235-236,243-244,271-273,296-300
+apps/docs/content/docs/environment-variables.mdx
+  h_dd9f7e963c6b73 12-13
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_dd9f7e963c6b73 12-13
+apps/docs/content/docs/issues.mdx
+  h_dd9f7e963c6b73 27-28,41,142-149,194-195,202-203
+apps/docs/content/docs/issues.zh.mdx
+  h_dd9f7e963c6b73 28-29,42,145-152,198-199,205-206
+apps/docs/content/docs/skills.mdx
+  h_dd9f7e963c6b73 140-141,144-147
+apps/docs/content/docs/skills.zh.mdx
+  h_dd9f7e963c6b73 138-139,142-145
+apps/docs/content/docs/squads.mdx
+  h_dd9f7e963c6b73 152-153,282-283
+apps/docs/content/docs/squads.zh.mdx
+  h_dd9f7e963c6b73 165-166,289-290
+conf/docker/Dockerfile
+  h_dd9f7e963c6b73 140-141,143,178
+conf/docker/scripts/admin/bin/mirror-dingtalk-log.sh
+  h_dd9f7e963c6b73 6-11,13
+conf/docker/scripts/admin/bin/start.sh
+  h_dd9f7e963c6b73 300-312,315-316
+docs/dingtalk-source-map.md
+  h_dd9f7e963c6b73 22
+docs/references/issues-source-map.md
+  h_dd9f7e963c6b73 41-47
+docs/review/pr348-split/A/README.md
+  h_dd9f7e963c6b73 1-9
+docs/workflow-skill-source-map.md
+  h_dd9f7e963c6b73 11,28,64-65
+docs/workflow-wakeup-compatibility-audit.md
+  h_dd9f7e963c6b73 1-64
+knip.jsonc
+  h_dd9f7e963c6b73 69-72
+packages/core/agents/task-trigger.ts
+  h_dd9f7e963c6b73 1-6
+packages/core/api/client.test.ts
+  h_dd9f7e963c6b73 62,69-84
+packages/core/api/issue-wakeup.test.ts
+  h_dd9f7e963c6b73 99-107
+packages/core/api/schemas.ts
+  h_dd9f7e963c6b73 2438,3255-3259
+packages/core/issue-views/mutations.test.tsx
+  h_dd9f7e963c6b73 1-175
+packages/core/issue-views/mutations.ts
+  h_dd9f7e963c6b73 6-10,57-67
+packages/core/issues/stores/create-mode-store.test.ts
+  h_dd9f7e963c6b73 11-14
+packages/core/issues/stores/create-mode-store.ts
+  h_dd9f7e963c6b73 29
+packages/core/package.json
+  h_dd9f7e963c6b73 85
+packages/core/permissions/rules.test.ts
+  h_dd9f7e963c6b73 317-332
+packages/core/permissions/rules.ts
+  h_dd9f7e963c6b73 113
+packages/core/types/agent.ts
+  h_dd9f7e963c6b73 308-309
+packages/core/types/autopilot.ts
+  h_dd9f7e963c6b73 218-223,229
+packages/core/types/index.ts
+  h_dd9f7e963c6b73 349
+packages/views/agents/components/agent-activity-hover-content.tsx
+  h_dd9f7e963c6b73 3,116
+packages/views/ant-dingtalk/group-configuration.tsx
+  h_dd9f7e963c6b73 1-78
+packages/views/ant-dingtalk/installation-panel.test.tsx
+  h_dd9f7e963c6b73 314,503,544,730-803,832,843,853-858,865-962,1014,1026-1032
+packages/views/ant-dingtalk/installation-panel.tsx
+  h_dd9f7e963c6b73 60,85,241,291,322,331,334,345,437-440,562-564,566-593,595-602,604-612,614-625,627,629-633,635-650,671-672,862,869,884-885,894-896,902-903,910,912,914,1303,1324-1328,1352-1360,1388,1398,1401,1408,1422,1440,1458-1462,1472-1489
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  h_dd9f7e963c6b73 326-338
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  h_dd9f7e963c6b73 3,1192
+packages/views/issues/components/execution-log-section.tsx
+  h_dd9f7e963c6b73 3,569,696
+packages/views/issues/components/issue-agent-activity-indicator.tsx
+  h_dd9f7e963c6b73 3,148
+packages/views/issues/components/issue-runs-dialog.test.tsx
+  h_dd9f7e963c6b73 252,257
+packages/views/issues/components/issue-runs-dialog.tsx
+  h_dd9f7e963c6b73 3,524,671
+packages/views/issues/components/issues-page.test.tsx
+  h_dd9f7e963c6b73 728,809,813,828,831,840,844-878,886
+packages/views/issues/components/issues-page.tsx
+  h_dd9f7e963c6b73 102,104-106,108-109,119-121
+packages/views/issues/components/task-run-labels.ts
+  h_dd9f7e963c6b73 1,40
+packages/views/issues/components/wakeup-source-chip.tsx
+  h_dd9f7e963c6b73 3,26-28,31
+packages/views/locales/en/ant-dingtalk.json
+  h_dd9f7e963c6b73 8,16,58-60,74-87,110,113-115,242-245,278,280
+packages/views/locales/en/settings.json
+  h_dd9f7e963c6b73 1062,1112-1114,1128-1138,1161,1164-1166,1315-1318
+packages/views/locales/en/workflows.json
+  h_dd9f7e963c6b73 269
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  h_dd9f7e963c6b73 8,16,58-60,74-87,110,113-115,242-245,278,280
+packages/views/locales/zh-Hans/settings.json
+  h_dd9f7e963c6b73 1101,1151-1153,1167-1177,1200,1203-1205,1353-1356
+packages/views/locales/zh-Hans/workflows.json
+  h_dd9f7e963c6b73 269
+packages/views/market/market-page.render.test.tsx
+  h_dd9f7e963c6b73 1-88
+packages/views/market/market-page.tsx
+  h_dd9f7e963c6b73 6,174,198,213,215-217,220,246-256
+packages/views/settings/components/dingtalk-group-configuration.tsx
+  h_dd9f7e963c6b73 1-78
+packages/views/settings/components/dingtalk-tab.test.tsx
+  h_dd9f7e963c6b73 271-296,462,925,970,981,998-1040,1067,1076,1117,1128,1152,1346
+packages/views/settings/components/dingtalk-tab.tsx
+  h_dd9f7e963c6b73 60,732-733,737,963,1152,1159,1174-1175,1184-1186,1192-1193,1200,1202,1204,1643,1664-1668,1692-1700,1728,1738,1741,1751,1765,1783,1811-1828
+packages/views/skills/components/skill-lock-indicator.test.tsx
+  h_dd9f7e963c6b73 61-65
+packages/views/skills/hooks/use-can-edit-skill.test.ts
+  h_dd9f7e963c6b73 96-105
+packages/views/skills/lib/origin.ts
+  h_dd9f7e963c6b73 63
+packages/views/squads/components/squad-detail-page.tsx
+  h_dd9f7e963c6b73 1426,1434
+packages/views/workflows/components/editor-strip.tsx
+  h_dd9f7e963c6b73 16,27,52-57
+packages/views/workflows/components/editor-yaml.tsx
+  h_dd9f7e963c6b73 7,11,18-20,25
+packages/views/workflows/components/workflow-editor.test.tsx
+  h_dd9f7e963c6b73 108-127
+packages/views/workflows/components/workflow-editor.tsx
+  h_dd9f7e963c6b73 38,92,101,160,218,239-245,287,312,315,318,323-325,327-328,330,335,338-347,351-352
+packages/views/workflows/components/workflow-job-flow.tsx
+  h_dd9f7e963c6b73 3-7
+scripts/build-docs-runtime.sh
+  h_dd9f7e963c6b73 1-19
+scripts/build-docs-runtime.test.sh
+  h_dd9f7e963c6b73 1-30
+scripts/dingtalk-deploy-config.test.sh
+  h_dd9f7e963c6b73 187-210
+server/cmd/migrate/migrate_agent_task_history_index_test.go
+  h_dd9f7e963c6b73 20-21,25,63-64,66
+server/cmd/multica/cmd_notification_group.go
+  h_dd9f7e963c6b73 38,48-51,151-153,185-186,188-193
+server/cmd/multica/cmd_notification_group_test.go
+  h_dd9f7e963c6b73 99-100,153-156
+server/cmd/server/router.go
+  h_dd9f7e963c6b73 2390-2391
+server/internal/antdingtalk/dingtalk/auth_diagnostics.go
+  h_dd9f7e963c6b73 1-96
+server/internal/antdingtalk/dingtalk/auth_diagnostics_test.go
+  h_dd9f7e963c6b73 1-170
+server/internal/antdingtalk/dingtalk/client.go
+  h_dd9f7e963c6b73 42-44,52,113-114
+server/internal/antdingtalk/dingtalk/dingtalk_channel.go
+  h_dd9f7e963c6b73 127-129,259
+server/internal/antdingtalk/dingtalk/inbound.go
+  h_dd9f7e963c6b73 76,112-113,150,158,162,168,172,175,209,211,227,287,291,310-318
+server/internal/antdingtalk/dingtalk/inbound_card.go
+  h_dd9f7e963c6b73 1-149
+server/internal/antdingtalk/dingtalk/inbound_card_test.go
+  h_dd9f7e963c6b73 1-162
+server/internal/antdingtalk/dingtalk/inbound_opaque_test.go
+  h_dd9f7e963c6b73 1-101
+server/internal/antdingtalk/dingtalk/inbound_quote.go
+  h_dd9f7e963c6b73 1-397
+server/internal/antdingtalk/dingtalk/inbound_quote_aliases_test.go
+  h_dd9f7e963c6b73 1-95
+server/internal/antdingtalk/dingtalk/inbound_quote_author_test.go
+  h_dd9f7e963c6b73 1-103
+server/internal/antdingtalk/dingtalk/inbound_quote_contract_test.go
+  h_dd9f7e963c6b73 1-102
+server/internal/antdingtalk/dingtalk/inbound_quote_router_test.go
+  h_dd9f7e963c6b73 1-133
+server/internal/antdingtalk/dingtalk/inbound_quote_test.go
+  h_dd9f7e963c6b73 1-41
+server/internal/antdingtalk/dingtalk/media_quote_test.go
+  h_dd9f7e963c6b73 1-140
+server/internal/antdingtalk/dingtalk/stream_health.go
+  h_dd9f7e963c6b73 1-94
+server/internal/antdingtalk/dingtalk/stream_health_test.go
+  h_dd9f7e963c6b73 1-190
+server/internal/antdingtalk/dingtalk/stream_metrics.go
+  h_dd9f7e963c6b73 11,13-15,24-27
+server/internal/antdingtalk/dingtalk/testdata/quoted_bot_channels.json
+  h_dd9f7e963c6b73 1-122
+server/internal/antdingtalk/dingtalk/testdata/quoted_card_link_group.json
+  h_dd9f7e963c6b73 1-68
+server/internal/antdingtalk/dingtalk/testdata/quoted_card_link_private.json
+  h_dd9f7e963c6b73 1-60
+server/internal/antdingtalk/dingtalk/testdata/quoted_interactive_card.json
+  h_dd9f7e963c6b73 1-45
+server/internal/antdingtalk/dingtalk/token.go
+  h_dd9f7e963c6b73 40-42
+server/internal/antdingtalk/dingtalk/ws_connector.go
+  h_dd9f7e963c6b73 70-75,110-111,113,120-129,143-150,165-166,176-180,230,242,271,287
+server/internal/antdingtalk/dingtalk/ws_connector_test.go
+  h_dd9f7e963c6b73 116
+server/internal/antdingtalk/dingtalk/ws_endpoint.go
+  h_dd9f7e963c6b73 12,63-66,70,112-115,123-130
+server/internal/antdingtalk/install.go
+  h_dd9f7e963c6b73 159-163,183-196,201,203-207,224-227,233,244-245,248
+server/internal/handler/agent.go
+  h_dd9f7e963c6b73 860,876-880,914
+server/internal/handler/agent_task_history_test.go
+  h_dd9f7e963c6b73 30,32,51-60
+server/internal/handler/daemon.go
+  h_dd9f7e963c6b73 3909
+server/internal/handler/daemon_workflow_wakeup_test.go
+  h_dd9f7e963c6b73 1-51
+server/internal/handler/dingtalk_issue_notification.go
+  h_dd9f7e963c6b73 145-177
+server/internal/handler/issue_external_link.go
+  h_dd9f7e963c6b73 184-186,188-193
+server/internal/handler/issue_external_link_test.go
+  h_dd9f7e963c6b73 130,141-144,152-154
+server/internal/handler/issue_system_wakeup.go
+  h_dd9f7e963c6b73 127
+server/internal/handler/market.go
+  h_dd9f7e963c6b73 1387-1420,1568-1590,1593,1600-1610,1629-1632,1637,1654,1695-1696,1698-1700,1705-1710,1718-1724,1727,1738-1743,1769-1771,1899,1926,2142,2170
+server/internal/handler/market_agent_avatar_test.go
+  h_dd9f7e963c6b73 1-142
+server/internal/handler/market_skill_copy_test.go
+  h_dd9f7e963c6b73 1-201
+server/internal/handler/market_skill_latest_test.go
+  h_dd9f7e963c6b73 1-256
+server/internal/handler/market_skill_permission_test.go
+  h_dd9f7e963c6b73 1-129
+server/internal/handler/market_unit_test.go
+  h_dd9f7e963c6b73 86,116,132,146,228,317-318,324-327,329,335,340,343-378
+server/internal/handler/market_upgrade_worker.go
+  h_dd9f7e963c6b73 205
+server/internal/handler/project_notification_create_test.go
+  h_dd9f7e963c6b73 7,11,206-290
+server/internal/handler/skill.go
+  h_dd9f7e963c6b73 648
+server/internal/integrations/channel/engine/supervisor.go
+  h_dd9f7e963c6b73 639-641,662-681,683-694,696-699,703,706,708-715,718-729,732-735
+server/internal/integrations/channel/engine/supervisor_retry_lease_test.go
+  h_dd9f7e963c6b73 1-130
+server/internal/integrations/channel/engine/supervisor_test.go
+  h_dd9f7e963c6b73 711-712
+server/internal/integrations/dima/types.go
+  h_dd9f7e963c6b73 506-515,517-531,562-566,606-612
+server/internal/integrations/dima/types_test.go
+  h_dd9f7e963c6b73 289,304-313
+server/internal/metrics/dingtalk_stream.go
+  h_dd9f7e963c6b73 4,14-16,27-28,59,136-189
+server/internal/metrics/dingtalk_stream_freshness_test.go
+  h_dd9f7e963c6b73 1-94
+server/internal/metrics/dingtalk_stream_test.go
+  h_dd9f7e963c6b73 72
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_dd9f7e963c6b73 22
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_dd9f7e963c6b73 33-36
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  h_dd9f7e963c6b73 101-107
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_dd9f7e963c6b73 22,24
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_dd9f7e963c6b73 5,21-25
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_dd9f7e963c6b73 534-545
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_dd9f7e963c6b73 390-398,495,528,536-538,541-553
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_dd9f7e963c6b73 24-26,86-93
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_dd9f7e963c6b73 13-22,182-196
+server/internal/service/issue.go
+  h_dd9f7e963c6b73 690-722,737
+server/internal/service/issue_wakeup_collaboration_test.go
+  h_dd9f7e963c6b73 10-11,21-43,65
+server/internal/service/issue_wakeup_join.go
+  h_dd9f7e963c6b73 131-147,246,366-381,386-390,416-420,473,475,508-517
+server/internal/service/issue_wakeup_join_test.go
+  h_dd9f7e963c6b73 186-217
+server/internal/service/issue_wakeup_system.go
+  h_dd9f7e963c6b73 77-91,379-383,388,418-433,436,443-446,456-477,499,506-516,531,652-735
+server/internal/service/issue_wakeup_system_test.go
+  h_dd9f7e963c6b73 7,92-107
+server/internal/service/issue_wakeup_workflow_compatibility_test.go
+  h_dd9f7e963c6b73 1-302
+server/internal/service/issue_wakeup_workflow_test.go
+  h_dd9f7e963c6b73 1-241
+server/internal/service/workflow_v2_leader.go
+  h_dd9f7e963c6b73 23,49,51,67-116,122,128,134,141,146,153,160-167,169-172
+server/pkg/db/generated/agent.sql.go
+  h_dd9f7e963c6b73 6574
+server/pkg/db/generated/ant_dingtalk_runtime.sql.go
+  h_dd9f7e963c6b73 1950-1986
+server/pkg/db/generated/workflow_wakeup.sql.go
+  h_dd9f7e963c6b73 1-37
+server/pkg/db/queries/agent.sql
+  h_dd9f7e963c6b73 386
+server/pkg/db/queries/ant_dingtalk_runtime.sql
+  h_dd9f7e963c6b73 185-191
+server/pkg/db/queries/workflow_wakeup.sql
+  h_dd9f7e963c6b73 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "88ec4b9b95a3067d17a5aed666eb27b073def773",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

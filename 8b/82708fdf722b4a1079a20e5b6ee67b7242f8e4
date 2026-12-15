@@ -1,0 +1,35 @@
+server/cmd/server/main.go
+  s_2d1ad9e8015d36::t_6c36418ae48ac2 948,960-964,986-992
+server/cmd/server/autopilot_background_test.go
+  s_2d1ad9e8015d36::t_6c36418ae48ac2 101-102,107,111-113,123-125,144-145
+server/internal/handler/dima_msgbroker.go
+  s_2d1ad9e8015d36::t_6c36418ae48ac2 30,63-72,82,174-176,233-235
+docs/design-docs/active/2026-08-05-dima-autopilot-trigger.md
+  s_2d1ad9e8015d36::t_6e208000211892 323
+apps/docs/content/docs/dima-integration.zh.mdx
+  s_2d1ad9e8015d36::t_9f2cbf65fca5ca 63
+specs/multica-ad-684/TECH.md
+  s_2d1ad9e8015d36::t_6e208000211892 108
+apps/docs/content/docs/dima-integration.mdx
+  s_2d1ad9e8015d36::t_9f2cbf65fca5ca 63
+server/internal/handler/dima_sync_test.go
+  s_2d1ad9e8015d36::t_5f4860abc9bd19 158,162-169,171-187
+  s_2d1ad9e8015d36::t_6e208000211892 170
+  s_2d1ad9e8015d36::t_e076258a68520b 159-161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8b82708fdf722b4a1079a20e5b6ee67b7242f8e4",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+apps/docs/content/docs/agents.mdx
+  s_c5697ccf70d79a::t_71f62534287937 41-42
+apps/docs/content/docs/agents.zh.mdx
+  s_c5697ccf70d79a::t_71f62534287937 47
+  s_c5697ccf70d79a::t_bcd8e14e4d23f6 48
+server/internal/handler/agent.go
+  s_c5697ccf70d79a::t_4a41ed5eca63b4 2465-2467,2471
+  s_c5697ccf70d79a::t_43c03076e53b6a 2468-2470
+server/internal/handler/runtime_dynamic_settings_test.go
+  s_c5697ccf70d79a::t_71f62534287937 81
+  s_c5697ccf70d79a::t_43c03076e53b6a 1-62,66-68,80,84,86-87
+  s_c5697ccf70d79a::t_5884ee0db33591 63-65,69-79,82-83,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c313d3b03bd25423913b9beca1f0615a18f7aaa0",
+  "prompts": {},
+  "sessions": {
+    "s_c5697ccf70d79a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18577-8260-74b0-a7b9-07f2bdf1c904",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

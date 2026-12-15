@@ -1,0 +1,26 @@
+apps/docs/content/docs/antcode-integration.mdx
+  h_33a1bf155b9880 58
+apps/docs/content/docs/antcode-integration.zh.mdx
+  h_33a1bf155b9880 58
+apps/docs/content/docs/github-integration.mdx
+  h_33a1bf155b9880 97-98
+apps/docs/content/docs/github-integration.zh.mdx
+  h_33a1bf155b9880 98-99
+server/internal/handler/pr_auto_complete_reference_test.go
+  h_33a1bf155b9880 1-110
+server/pkg/db/generated/pr_automation.sql.go
+  h_33a1bf155b9880 182,188
+server/pkg/db/queries/pr_automation.sql
+  h_33a1bf155b9880 102,108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "0a7d774f25de5118dce69e31d695a2aa097771e1",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

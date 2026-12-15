@@ -1,0 +1,21 @@
+server/internal/handler/agent_memory.go
+  s_c5c7b679d34842::t_e10a85b54bba9b 477-480,681-697
+server/internal/handler/agent_memory_permission_test.go
+  s_c5c7b679d34842::t_e305f195d9fe77 164,190-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "38c8b0a903834e03af2068ef67e434e1299b629b",
+  "prompts": {},
+  "sessions": {
+    "s_c5c7b679d34842": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21144-85be-7561-811a-23c28fdb4e97",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

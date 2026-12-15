@@ -1,0 +1,25 @@
+server/cmd/server/notification_listeners.go
+  s_e83d6843ed8b8b::t_33073106dae680 722
+  s_e83d6843ed8b8b::t_fdc07f485f0a85 7,479,549,658,665,699-711,734,941,1001
+server/cmd/server/notification_mentions_test.go
+  s_e83d6843ed8b8b::t_33073106dae680 117-135,137-150
+  s_e83d6843ed8b8b::t_7d4a8c7e70e2e4 136
+.aci/stable-deploy.yml
+  s_e83d6843ed8b8b::t_d061e8cd5af9bc 7,46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "15145579a9a751957f277dce7adacef1694e093f",
+  "prompts": {},
+  "sessions": {
+    "s_e83d6843ed8b8b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b21-6581-7181-95d0-0b1a7a191f9e",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

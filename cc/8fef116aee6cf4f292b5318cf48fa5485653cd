@@ -1,0 +1,20 @@
+server/internal/migrations/stable_context_attachment_test.go
+  h_dd9f7e963c6b73 1-82
+server/migrations/ant_20260908_901_stable_context_attachment_cleanup.down.sql
+  h_dd9f7e963c6b73 1-2
+server/migrations/ant_20260908_901_stable_context_attachment_cleanup.up.sql
+  h_dd9f7e963c6b73 1-53
+server/migrations/ant_20260922_901_stable_history_window.up.sql
+  h_dd9f7e963c6b73 11-13,28-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "cc8fef116aee6cf4f292b5318cf48fa5485653cd",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

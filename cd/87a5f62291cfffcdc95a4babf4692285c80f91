@@ -1,0 +1,20 @@
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_33a1bf155b9880 308-317
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_33a1bf155b9880 309-314
+server/internal/daemon/execenv/antsec_test.go
+  h_33a1bf155b9880 25-36,39-40,88-95,102-105,115-118,124-127
+server/internal/daemon/execenv/execenv.go
+  h_33a1bf155b9880 1799,1818-1829
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "cd87a5f62291cfffcdc95a4babf4692285c80f91",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

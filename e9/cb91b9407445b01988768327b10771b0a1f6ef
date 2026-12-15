@@ -1,0 +1,67 @@
+server/internal/handler/comment.go
+  s_604d69e5f7cb1f::t_953a975913f73c 2249-2252
+packages/views/issues/components/inline-comment-run.test.tsx
+  s_604d69e5f7cb1f::t_f2a02e4da729ec 480,485-488
+  s_604d69e5f7cb1f::t_0c76f0f450f5bc 489
+  s_604d69e5f7cb1f::t_67ffbe0763a7da 481-484,490-491
+packages/views/issues/components/comment-runs.test.ts
+  s_604d69e5f7cb1f::t_67ffbe0763a7da 18-28
+server/pkg/db/queries/agent.sql
+  s_604d69e5f7cb1f::t_73dc3d2ca3aef4 609,612-638
+  s_604d69e5f7cb1f::t_a50518ed51352a 639
+server/internal/handler/workflow_leader_start_failure_test.go
+  s_604d69e5f7cb1f::t_612f9ad06d9282 1-5,7-11,13-61,104-105
+  s_604d69e5f7cb1f::t_de47ffc28982e3 127-129
+  s_604d69e5f7cb1f::t_5e55a195745f73 106-126,130-153
+  s_604d69e5f7cb1f::t_7aadebef63d4df 6,12,62-103
+packages/views/locales/zh-Hans/agents.json
+  s_604d69e5f7cb1f::t_bd3b3ec3e7c761 1183
+packages/views/agents/components/tabs/task-failure.ts
+  s_604d69e5f7cb1f::t_bd3b3ec3e7c761 22
+server/pkg/db/generated/agent.sql.go
+  s_c0f19ecf083ed5::t_7e4eb6a55ae01b 6139,9961-10077
+  s_c0f19ecf083ed5::t_ace8fa93034240 10078
+docs/workflow-skill-source-map.md
+  s_604d69e5f7cb1f::t_8c46fa8a545e42 116-117
+server/internal/service/workflow_v2_leader.go
+  s_604d69e5f7cb1f::t_35fbbf0a3d7c2f 81
+  s_604d69e5f7cb1f::t_0c68cedd15eecf 15-16,39-64,66-80,82-96
+  s_604d69e5f7cb1f::t_953a975913f73c 65
+  s_604d69e5f7cb1f::t_5c5b31be576d81 97-98
+apps/docs/content/docs/squads.zh.mdx
+  s_604d69e5f7cb1f::t_ad7791e6d54931 349
+  s_604d69e5f7cb1f::t_e064d1469c30c0 350
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_604d69e5f7cb1f::t_8c46fa8a545e42 333-336
+packages/views/locales/en/agents.json
+  s_604d69e5f7cb1f::t_bd3b3ec3e7c761 1204
+apps/docs/content/docs/squads.mdx
+  s_604d69e5f7cb1f::t_ad7791e6d54931 340
+  s_604d69e5f7cb1f::t_62d7279a17eb24 341
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_604d69e5f7cb1f::t_8c46fa8a545e42 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e9cb91b9407445b01988768327b10771b0a1f6ef",
+  "prompts": {},
+  "sessions": {
+    "s_604d69e5f7cb1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18a92-611b-7140-a578-38ba3753f9d3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    },
+    "s_c0f19ecf083ed5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18bf1-ed71-7f50-add2-084cf5b765af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

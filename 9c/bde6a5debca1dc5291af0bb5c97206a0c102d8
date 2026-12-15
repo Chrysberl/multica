@@ -1,0 +1,14 @@
+server/migrations/ant_20261021_002_autopilot_issue_event.up.sql
+  h_d9dee50117b31f 24,94-96,106,109,113,149-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "9cbde6a5debca1dc5291af0bb5c97206a0c102d8",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 341
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 331
+conf/docker/scripts/admin/bin/start.sh
+  h_dd9f7e963c6b73 125-127,132-133
+scripts/dingtalk-deploy-config.test.sh
+  h_dd9f7e963c6b73 147,154-159,165,169-180
+server/internal/antdingtalk/stream_owner_test.go
+  h_dd9f7e963c6b73 32,38-43,84-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "208b6baba13857ddd8de448310f296f8531ad90a",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

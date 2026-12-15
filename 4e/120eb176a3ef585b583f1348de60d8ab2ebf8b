@@ -1,0 +1,16 @@
+apps/docs/content/docs/self-host-quickstart.mdx
+  h_33a1bf155b9880 458-461
+apps/docs/content/docs/self-host-quickstart.zh.mdx
+  h_33a1bf155b9880 441-443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "4e120eb176a3ef585b583f1348de60d8ab2ebf8b",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

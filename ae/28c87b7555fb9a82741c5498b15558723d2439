@@ -1,0 +1,32 @@
+packages/views/personal/personal-chat.tsx
+  s_1089c966905a24::t_86d8a7e46af695 4-5,19,25,27
+packages/views/personal/personal-assistant-page.test.tsx
+  s_1089c966905a24::t_86d8a7e46af695 131-132,135,143-145
+  s_1089c966905a24::t_457d217b70ddc5 120-122
+apps/docs/content/docs/personal-assistant.mdx
+  s_1089c966905a24::t_9237502f4c611d 126,130
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_1089c966905a24::t_5a7ecf3e87ca88 126,130,132
+docs/specs/personal-agent-canonical-session.md
+  s_1089c966905a24::t_9333c0ba0db747 119
+packages/views/locales/en/personal.json
+  s_1089c966905a24::t_1ee2cd7caaa2cc 255
+packages/views/locales/zh-Hans/personal.json
+  s_1089c966905a24::t_798e2283c12b7a 255
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ae28c87b7555fb9a82741c5498b15558723d2439",
+  "prompts": {},
+  "sessions": {
+    "s_1089c966905a24": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ceee-7689-7ce0-8177-aac194611026",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

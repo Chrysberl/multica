@@ -1,0 +1,34 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 199
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 212
+docs/workflow-design-philosophy.md
+  h_736e25de75185c 164-166,206-211
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 21,56
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_736e25de75185c 160-165
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  h_736e25de75185c 58-60
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_736e25de75185c 141-146
+server/internal/service/workflow_dag_advance.go
+  h_736e25de75185c 87,125-127,229,339,405,423-466
+server/internal/service/workflow_dag_pending_test.go
+  h_736e25de75185c 32-211
+server/internal/service/workflow_v2_pending_rerun_test.go
+  h_736e25de75185c 1-175
+specs/workflow-node-hooks/VALIDATION.md
+  h_736e25de75185c 173-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "17eb3dbb87550f674050c3d0eb0be195b7926e6c",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

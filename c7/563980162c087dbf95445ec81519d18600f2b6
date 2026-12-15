@@ -1,0 +1,42 @@
+apps/docs/content/docs/cli.mdx
+  h_d9dee50117b31f 803
+apps/docs/content/docs/cli.zh.mdx
+  h_d9dee50117b31f 774
+docs/references/multica-antinternal/autopilots-source-map.md
+  h_d9dee50117b31f 51
+packages/views/autopilots/components/antcode-event-filters.tsx
+  h_d9dee50117b31f 98,100
+packages/views/autopilots/components/antcode-pr-actions.test.tsx
+  h_d9dee50117b31f 30,71-72
+packages/views/autopilots/components/webhook-deliveries-section.tsx
+  h_d9dee50117b31f 512
+packages/views/locales/en/autopilots.json
+  h_d9dee50117b31f 1026
+packages/views/locales/zh-Hans/autopilots.json
+  h_d9dee50117b31f 1020
+server/cmd/multica/cmd_autopilot_antcode.go
+  h_d9dee50117b31f 20
+server/internal/integrations/antcode/automation_event.go
+  h_d9dee50117b31f 207-208
+server/internal/integrations/antcode/pr_actions_test.go
+  h_d9dee50117b31f 15-17
+server/internal/service/autopilot_antcode_actions_test.go
+  h_d9dee50117b31f 14,24-25,86
+server/internal/service/autopilot_antcode_filters.go
+  h_d9dee50117b31f 85
+server/internal/service/autopilot_antcode_pr.go
+  h_d9dee50117b31f 358
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_d9dee50117b31f 46,66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c7563980162c087dbf95445ec81519d18600f2b6",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+apps/docs/content/docs/agents.mdx
+  s_be806f1519e3cf::t_27489e5d68a69a 209
+apps/docs/content/docs/squads.mdx
+  s_be806f1519e3cf::t_27489e5d68a69a 179
+apps/docs/content/docs/agents.zh.mdx
+  s_be806f1519e3cf::t_27489e5d68a69a 212
+apps/docs/content/docs/squads.zh.mdx
+  s_be806f1519e3cf::t_27489e5d68a69a 81,181
+packages/ui/styles/tokens.css
+  s_be806f1519e3cf::t_27489e5d68a69a 262,342,404,459
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bcaea45202a3a0ef82a5691f011b2ec8cc46b53d",
+  "prompts": {},
+  "sessions": {
+    "s_be806f1519e3cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1884c-1916-7d41-a864-13507773cc70",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

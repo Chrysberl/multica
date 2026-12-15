@@ -1,0 +1,19 @@
+packages/views/agents/components/agent-storage-details.tsx
+  s_b45a6b20da395d::t_b076779efb88d0 24-25,298,300-302,305,319,332,336
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "44c9a5fb658811ddf88647f529e66e88401b6b7b",
+  "prompts": {},
+  "sessions": {
+    "s_b45a6b20da395d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216b2-accf-7331-b2f3-a11c4da0a18a",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

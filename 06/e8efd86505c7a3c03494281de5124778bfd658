@@ -1,0 +1,23 @@
+.aci/cli-release-formal.yml
+  s_2ab1ee2dbea0f0::t_50bafa28ce6c48 67-70
+.aci/harness/prod-release.yml
+  s_2ab1ee2dbea0f0::t_5d1d1e7ead28c0 226-229
+scripts/harness-release-pipelines.test.py
+  s_2ab1ee2dbea0f0::t_74cfd45a2d8e2a 147-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "06e8efd86505c7a3c03494281de5124778bfd658",
+  "prompts": {},
+  "sessions": {
+    "s_2ab1ee2dbea0f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2085e-fc55-7df3-b88c-eacc065cc021",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

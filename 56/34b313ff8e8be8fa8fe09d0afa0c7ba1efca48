@@ -1,0 +1,53 @@
+server/cmd/multica/cmd_personal_auth.go
+  s_158807af2b6563::t_f03a883c8fb9f8 57
+  s_158807af2b6563::t_faf3384f36c542 36,347
+server/cmd/multica/cmd_skill.go
+  s_158807af2b6563::t_f03a883c8fb9f8 193
+server/cmd/multica/cmd_pat_auth.go
+  s_158807af2b6563::t_faf3384f36c542 25
+server/internal/cli/client_test.go
+  s_158807af2b6563::t_2c989d28eb81cb 244-246,251-252
+server/cmd/multica/main.go
+  s_158807af2b6563::t_f03a883c8fb9f8 120
+server/cmd/multica/cmd_daemon_auth_test.go
+  s_158807af2b6563::t_faf3384f36c542 87,573
+server/internal/cli/agentpass_resources_test.go
+  s_158807af2b6563::t_cc984fe2e97682 64,88
+server/cmd/multica/cmd_daemon_auth.go
+  s_158807af2b6563::t_faf3384f36c542 53,250,461
+server/internal/cli/agentpass.go
+  s_158807af2b6563::t_2d41710d2e7622 84
+  s_158807af2b6563::t_f03a883c8fb9f8 62
+server/cmd/multica/cmd_personal_auth_test.go
+  s_158807af2b6563::t_faf3384f36c542 270,277,284
+  s_158807af2b6563::t_5912070b9d5467 51-54
+  s_158807af2b6563::t_16ef3471974d9a 477-488
+server/cmd/multica/cmd_personal_pat.go
+  s_158807af2b6563::t_faf3384f36c542 65
+server/cmd/multica/cmd_setup_unified_test.go
+  s_158807af2b6563::t_2c989d28eb81cb 208-209
+  s_158807af2b6563::t_faf3384f36c542 154,191
+server/internal/cli/client.go
+  s_158807af2b6563::t_956f2ea1cd64a8 67-68
+  s_158807af2b6563::t_cc984fe2e97682 63,325,385,442,472,559,637,697,767,805,849
+server/cmd/multica/cmd_personal_resources_test.go
+  s_158807af2b6563::t_cc984fe2e97682 4,6,8,10-13,19-21,24-130,134-151,153-157
+  s_158807af2b6563::t_0f33f0be978a93 9,161-164,166-167,169-173,175-189
+  s_158807af2b6563::t_af3fd1c4247490 168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5634b313ff8e8be8fa8fe09d0afa0c7ba1efca48",
+  "prompts": {},
+  "sessions": {
+    "s_158807af2b6563": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1a9-5713-78e1-b179-a81348c7025e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

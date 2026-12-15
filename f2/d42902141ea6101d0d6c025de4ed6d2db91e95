@@ -1,0 +1,75 @@
+server/internal/inboxmsgbroker/event.go
+  s_3590c57316e0cd::t_84c3b9e0c3cd3d 13-14
+  s_3590c57316e0cd::t_cbd2105f51c7fa 37-47
+server/internal/service/workflow_v2_eject.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 47
+server/internal/events/bus.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 32-34
+server/internal/service/workflow_v2_activation.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 66
+server/internal/inbox/create.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 14,17,20
+server/internal/inboxmsgbroker/worker.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 90,102
+  s_3590c57316e0cd::t_e6d8b0bb234594 91-101
+server/internal/inboxmsgbroker/worker_test.go
+  s_3590c57316e0cd::t_a31994850180aa 71
+  s_3590c57316e0cd::t_e6d8b0bb234594 52,69-70
+server/internal/handler/runtime.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 18,1094
+server/internal/service/workflow_v2_notifications.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 12,26,48,192,242,258,268,273
+server/internal/service/autopilot.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 1230
+server/cmd/server/autopilot_failure_notification.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 93
+server/internal/service/task.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 7105,7219,8776,8880
+server/cmd/server/inbox_msgbroker_test.go
+  s_3590c57316e0cd::t_06574c8d9c4005 79-82,86-87,89-91
+  s_3590c57316e0cd::t_853ded7659383d 21,26,33-42,46,49-50,61,75-78,83-85,88,92,103-106,119
+  s_3590c57316e0cd::t_e6d8b0bb234594 51-53
+server/internal/integrations/wecom/outbound_test.go
+  s_3590c57316e0cd::t_06574c8d9c4005 914
+server/internal/inbox/event.go
+  s_3590c57316e0cd::t_e6d8b0bb234594 37-40
+  s_3590c57316e0cd::t_cbd2105f51c7fa 1-36,41-44
+server/internal/service/issue_wakeup_system.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 590,874,878
+server/pkg/db/queries/inbox.sql
+  s_3590c57316e0cd::t_11587294f8dba9 106-109
+server/internal/service/autopilot_quota_notifications.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 64,124,158,179,184
+server/cmd/server/notification_listeners.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 523-525,585,696
+server/pkg/db/generated/inbox.sql.go
+  s_3590c57316e0cd::t_1c10120b22925d 271-274,292-310,313,328,345
+server/internal/integrations/wecom/outbound.go
+  s_3590c57316e0cd::t_06574c8d9c4005 1015
+apps/docs/content/docs/inbox.zh.mdx
+  s_3590c57316e0cd::t_84c3b9e0c3cd3d 88
+  s_3590c57316e0cd::t_e6d8b0bb234594 89
+server/cmd/server/autopilot_failure_monitor.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 276
+apps/docs/content/docs/inbox.mdx
+  s_3590c57316e0cd::t_e6d8b0bb234594 93
+  s_3590c57316e0cd::t_84c3b9e0c3cd3d 92
+server/internal/service/workflow_v2_execute.go
+  s_3590c57316e0cd::t_cbd2105f51c7fa 81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f2d42902141ea6101d0d6c025de4ed6d2db91e95",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}

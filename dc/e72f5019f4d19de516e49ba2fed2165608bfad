@@ -1,0 +1,50 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 389,391,393,415-416,421,427
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 395,397,399,421-422,427,433
+apps/docs/content/docs/cli.mdx
+  h_d9dee50117b31f 445,447,449-451,453
+apps/docs/content/docs/cli.zh.mdx
+  h_d9dee50117b31f 415,417,419-421,423
+packages/views/autopilots/components/autopilot-dialog.project.test.tsx
+  h_d9dee50117b31f 186,190-192,213,220
+packages/views/autopilots/components/autopilot-dialog.schedule.test.tsx
+  h_d9dee50117b31f 266-286
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 3,380,467,638,860,863,921
+server/cmd/multica/cmd_autopilot.go
+  h_d9dee50117b31f 505
+server/cmd/multica/cmd_autopilot_counted_test.go
+  h_d9dee50117b31f 8,10-11,14-23
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 944-945
+server/internal/handler/autopilot_counted.go
+  h_d9dee50117b31f 68
+server/internal/handler/autopilot_counted_test.go
+  h_d9dee50117b31f 13,21,126
+server/internal/handler/autopilot_lifecycle_test.go
+  h_d9dee50117b31f 122
+server/internal/handler/autopilot_once.go
+  h_d9dee50117b31f 30-36
+server/internal/handler/autopilot_once_test.go
+  h_d9dee50117b31f 11,19
+server/internal/handler/autopilot_schedule_retired_test.go
+  h_d9dee50117b31f 1-132
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_d9dee50117b31f 18-20,28
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_d9dee50117b31f 6-7,13-16
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_d9dee50117b31f 33-38,53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "dce72f5019f4d19de516e49ba2fed2165608bfad",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

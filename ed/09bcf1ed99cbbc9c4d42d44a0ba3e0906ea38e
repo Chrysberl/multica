@@ -1,0 +1,368 @@
+server/internal/poolab/storage.go
+  s_2328bb477f0aa2::t_58875ccf4b6a96 1-16,18-38,40-49
+  s_2328bb477f0aa2::t_2934fa68b4e219 17,39
+server/cmd/server/router.go
+  s_2328bb477f0aa2::t_d02779004c56dd 2756-2758
+  s_2328bb477f0aa2::t_fe3edb8467bf4d 2755
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_2328bb477f0aa2::t_43b2ffecb9e0ee 11,176-179,183-199,202-209,211-216,219,221
+  s_2328bb477f0aa2::t_b06d036fd31812 15,72,180-182,200-201,210,217-218
+  s_2328bb477f0aa2::t_ac1ff54cd3fada 220
+server/internal/handler/runtime_pool_storage.go
+  s_2328bb477f0aa2::t_fe3edb8467bf4d 1-56
+packages/views/locales/zh-Hans/runtimes.json
+  s_2328bb477f0aa2::t_132a1e5717159d 827,856
+  s_2328bb477f0aa2::t_ce3267e2e85676 831-832
+  s_2328bb477f0aa2::t_d3922bf985ce78 791-798
+  s_2328bb477f0aa2::t_19a269e419bb6f 821-822,829-830,834-848,850-853,857-880
+  s_2328bb477f0aa2::t_392180a7d1759e 849,854-855
+  s_2328bb477f0aa2::t_63a38c5636ec1e 823-826,833
+  s_2328bb477f0aa2::t_6fa28a05ed2bba 828
+server/migrations/ant_20261109_003_pool_storage_directory_path.up.sql
+  s_2328bb477f0aa2::t_36746f99fe0c08 1
+packages/views/locales/en/agents.json
+  s_2328bb477f0aa2::t_63aaec00417a57 333
+  s_2328bb477f0aa2::t_43b2ffecb9e0ee 640
+server/internal/handler/runtime_pool_storage_test.go
+  s_2328bb477f0aa2::t_4417322b7cad08 34-36,51-54,58-60,62-68,70-72,76-80,127
+  s_2328bb477f0aa2::t_6b3ae7a61f7da7 96-99,113-118,121,123-125
+  s_2328bb477f0aa2::t_cb2a0def7475cc 16,81-95,100-112,119-120,122,126
+  s_2328bb477f0aa2::t_652d9c39dd4a24 1-15,17-33,37-50,55-57,61,69,73-75,128
+packages/core/api/pool-storage-schema.test.ts
+  s_2328bb477f0aa2::t_0b3d1e18b806f7 1-25
+packages/core/api/schemas.ts
+  s_2328bb477f0aa2::t_d3b44a7c4b744e 2979,2982
+  s_2328bb477f0aa2::t_a3d035c7d7b87e 4,2980-2981
+packages/views/agents/components/agent-storage-usage.test.tsx
+  s_2328bb477f0aa2::t_20d5f65c347b00 1-8,10-18,20-26,28-38,40-52
+  s_2328bb477f0aa2::t_7e0f0ca35f86ce 9,19,27,39
+server/internal/handler/runtime_pool_agent_credentials.go
+  s_2328bb477f0aa2::t_a3d035c7d7b87e 16-31,57,60,87-88,127
+  s_2328bb477f0aa2::t_d3b44a7c4b744e 11,37-56,58-59,61-86,89-90
+  s_2328bb477f0aa2::t_10a607c0c45e07 91
+server/internal/aaf/tasks.go
+  s_2328bb477f0aa2::t_8cfb70d73e5867 1-15,19-20,28-32,40-45,49,57-60,64,71-72
+  s_2328bb477f0aa2::t_8e624174af7c65 16-18,21-27,33-39,46-48,50-56,61-63,65-70
+server/pkg/db/generated/runtime_pool_storage.sql.go
+  s_2328bb477f0aa2::t_fdda313182ac06 19
+  s_2328bb477f0aa2::t_efc7bde5f97375 1-13,23,26-28,32-33,35-36,38-54,56-135,137-297,300-305,307-381,384,386-414,416,418,421-423,427-428,431,434-435,438-441,444-445,456,459-461,465-539,542-586
+  s_2328bb477f0aa2::t_f18f08d926d3d1 14-18,20-22,24-25,29-31,34,37,55,136,298-299,306,382-383,385,415,417,419-420,424-426,429-430,432-433,436-437,442-443,446-455,457-458,462-464,540-541
+server/internal/poolstorage/retention.go
+  s_2328bb477f0aa2::t_dadf17b2ee7899 19-21
+  s_2328bb477f0aa2::t_054465e327bb64 1-18,22-26
+server/migrations/ant_20261109_002_pool_storage_directory_id.down.sql
+  s_2328bb477f0aa2::t_36746f99fe0c08 1
+server/internal/handler/agent.go
+  s_2328bb477f0aa2::t_d3b44a7c4b744e 102-106,233,1994,2323-2324,2852-2854,2857-2862
+packages/views/agents/create/use-create-agent-submit.test.tsx
+  s_2328bb477f0aa2::t_274b3cc189a17b 229-231,235
+server/internal/service/runtime_pool_storage_test.go
+  s_2328bb477f0aa2::t_80fb654b668ae1 122-124,129-131
+  s_2328bb477f0aa2::t_ec0056c3358d5e 28-102,104-115,117-120,126-127,132-134,154-165,167-244,249-251,258,261,265,271,274,281-284,286-287,295,298-299,301,305
+  s_2328bb477f0aa2::t_ef31bbf078034f 138-153,245,291,296,300,304,308,311
+  s_2328bb477f0aa2::t_11ed2023258e8b 21
+  s_2328bb477f0aa2::t_635ed66d614ada 166
+  s_2328bb477f0aa2::t_5d6f21c89f8220 252-253
+  s_2328bb477f0aa2::t_a2fd7aaf8ce79c 24
+  s_2328bb477f0aa2::t_5769c4beef7952 1-20,22-23,135-137,246,312
+  s_2328bb477f0aa2::t_21726dc6c3acbc 25-27,103,116,121,125,128
+  s_2328bb477f0aa2::t_895fbd9a3b9c47 247-248,254-257,259-260,262-264,266-270,272-273,275-280,285,288-290,292-294,297,302-303,306-307,309-310
+packages/core/types/agent.ts
+  s_2328bb477f0aa2::t_fcfd258e0d8ddb 823
+  s_2328bb477f0aa2::t_d3b44a7c4b744e 555-556,824
+packages/core/api/pool-storage-details-schema.test.ts
+  s_2328bb477f0aa2::t_d5948c2aa7b22f 1-18,24
+  s_2328bb477f0aa2::t_f71bd4c58a0837 19-23
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_9527197dd94ddb 506
+  s_2328bb477f0aa2::t_b06d036fd31812 104,322
+  s_2328bb477f0aa2::t_132a1e5717159d 129
+  s_2328bb477f0aa2::t_afd38da87937f5 128,130,132-136
+  s_2328bb477f0aa2::t_2a22a4dc0a8fa9 126
+  s_2328bb477f0aa2::t_63aaec00417a57 61,127,165
+  s_2328bb477f0aa2::t_3c1f990a75ccef 131,507
+server/cmd/server/main.go
+  s_2328bb477f0aa2::t_ee8b892928333e 845
+  s_2328bb477f0aa2::t_fe3edb8467bf4d 838
+  s_2328bb477f0aa2::t_dadf17b2ee7899 7,840-842
+  s_2328bb477f0aa2::t_1bdc206a0c0a6e 873
+  s_2328bb477f0aa2::t_8e624174af7c65 26,844
+  s_2328bb477f0aa2::t_7d2a70cbe571cb 843
+  s_2328bb477f0aa2::t_52204a4b025fe5 839
+server/migrations/ant_20261109_004_pool_storage_cleanup_id.up.sql
+  s_2328bb477f0aa2::t_36746f99fe0c08 1
+packages/views/agents/components/agent-overview-pane.tsx
+  s_2328bb477f0aa2::t_d377b05256bc11 6-7,41,46,51,111,123,163-165,249,253,284,349,414-417,419,421
+  s_2328bb477f0aa2::t_ff41a4abc922c7 40,418,420
+  s_2328bb477f0aa2::t_60a4bc583f04d8 103
+  s_2328bb477f0aa2::t_5dde52b868fe36 422
+server/migrations/ant_20261109_003_pool_storage_directory_path.down.sql
+  s_2328bb477f0aa2::t_36746f99fe0c08 1
+server/internal/poolstorage/identity_windows.go
+  s_2328bb477f0aa2::t_03c8a2ddd55c6a 1-3
+server/internal/aaf/client.go
+  s_2328bb477f0aa2::t_2954c658121d80 44
+  s_2328bb477f0aa2::t_616430afe5fee8 24-25,27
+  s_2328bb477f0aa2::t_2934fa68b4e219 82
+  s_2328bb477f0aa2::t_8e624174af7c65 95,110-112,121-123
+  s_2328bb477f0aa2::t_8cfb70d73e5867 5,49,65-72,85,90-94,96-102,106-109,114,119,133,136,142
+  s_2328bb477f0aa2::t_58875ccf4b6a96 2-4,6-23,26,28-43,45-48,50-64,73-81,83-84,86-89,103-105,113,115-118,120,124-132,134-135,139-141,143-149
+  s_2328bb477f0aa2::t_a8ec98d268dba2 1
+  s_2328bb477f0aa2::t_1daab8cb1f487d 137-138
+server/internal/daemon/types.go
+  s_2328bb477f0aa2::t_a3a5e86ccc2078 5
+  s_2328bb477f0aa2::t_8e624174af7c65 92
+packages/views/locales/en/runtimes.json
+  s_2328bb477f0aa2::t_132a1e5717159d 848,877
+  s_2328bb477f0aa2::t_ce3267e2e85676 852-853
+  s_2328bb477f0aa2::t_392180a7d1759e 870,875-876
+  s_2328bb477f0aa2::t_63a38c5636ec1e 844-847,854
+  s_2328bb477f0aa2::t_d3922bf985ce78 812-819
+  s_2328bb477f0aa2::t_19a269e419bb6f 842-843,850-851,855-869,871-874,878-901
+  s_2328bb477f0aa2::t_b61489b01d43b9 849
+packages/core/api/pool-storage-details-schema.ts
+  s_2328bb477f0aa2::t_6e6fc28910b4f7 14-15
+  s_2328bb477f0aa2::t_0e7b5bd867abec 1-13,16-18,20-36
+  s_2328bb477f0aa2::t_e5a0e6d2de3ad8 19
+server/internal/handler/handler.go
+  s_2328bb477f0aa2::t_8e624174af7c65 525
+  s_2328bb477f0aa2::t_fe3edb8467bf4d 524
+  s_2328bb477f0aa2::t_68dfdcf12378ed 22
+server/internal/poolab/storage_test.go
+  s_2328bb477f0aa2::t_616430afe5fee8 12-14,22-24,26-28,34-36
+  s_2328bb477f0aa2::t_2934fa68b4e219 1-11,15-21,25,29-33,37-38
+server/internal/service/runtime_pool_storage_cleanup.go
+  s_2328bb477f0aa2::t_dd536c3d1cfd4c 125-127,283-284,314,359,363-368,403,407-409,413-414,424-426,430-433,441-442
+  s_2328bb477f0aa2::t_987cadfeea4ee4 1-10,12-13,15-18,21-24,27-31,35-37,45-46,60-61,63,179-183,200-202,211,298-299,306,379,388,400-401,464
+  s_2328bb477f0aa2::t_1927398cc8a4bf 428-429,440,443-446
+  s_2328bb477f0aa2::t_dadf17b2ee7899 11,14,105-107,110-112,259
+  s_2328bb477f0aa2::t_86b1f04970e697 64,258,267,307,375
+  s_2328bb477f0aa2::t_c9c92b86d50a2c 315-317,360-362,404-406,410-412,416-417,419-423,434-439
+  s_2328bb477f0aa2::t_6e6fc28910b4f7 141-154
+  s_2328bb477f0aa2::t_635ed66d614ada 291-293
+  s_2328bb477f0aa2::t_71f93782319d4e 297
+  s_2328bb477f0aa2::t_17f562d268d179 80,174,240,244
+  s_2328bb477f0aa2::t_edbf1b13572250 415,418
+  s_2328bb477f0aa2::t_0b08baa0521455 67
+  s_2328bb477f0aa2::t_2954c658121d80 38-44,49-53,117-124,128,285-288,308-313,318-358,447-463
+  s_2328bb477f0aa2::t_285f2a4bde9124 101-104,108-109,113,223
+  s_2328bb477f0aa2::t_8e624174af7c65 19-20,25-26,32-34,47-48,54-59,62,65-66,68-79,81-100,114-116,129-140,155-173,175-178,184-199,203-210,212-222,224-232,234-239,241-243,245-257,260-266,268-282,289-290,294-296,300-305,369-374,376-378,380-387,389-399,402,427
+  s_2328bb477f0aa2::t_a1ff4599e282fe 233
+server/internal/daemon/config.go
+  s_2328bb477f0aa2::t_dadf17b2ee7899 6,75-83
+  s_2328bb477f0aa2::t_52204a4b025fe5 565,569,578
+server/internal/poolstorage/identity_unix.go
+  s_2328bb477f0aa2::t_2954c658121d80 18-20,22-24,27-29,34-36,38-40,42-44
+  s_2328bb477f0aa2::t_03c8a2ddd55c6a 1-17,21,25-26,30-33,37,41,45-47
+docs/design-docs/active/2026-11-05-agent-storage-cleanup.md
+  s_2328bb477f0aa2::t_33158c2cdc3fdc 1,3,5,9,11,13-18,20,22,26,28,30,32,34,36,38,40-46,48,50,52,54,56,58,60,62
+  s_2328bb477f0aa2::t_104f89ca5670ce 2,4,6,8,10,49,51,53,55,59,61
+  s_2328bb477f0aa2::t_132a1e5717159d 7,23-24
+  s_2328bb477f0aa2::t_c3164af58ef8b7 12,19,21,25,27,29,31,33,35,37,39,47,57
+server/migrations/ant_20261109_001_pool_storage.down.sql
+  s_2328bb477f0aa2::t_36746f99fe0c08 1-2
+server/internal/poolstorage/registration_test.go
+  s_2328bb477f0aa2::t_5769c4beef7952 1-32
+  s_2328bb477f0aa2::t_3ba5761c66ce15 33-48
+packages/views/agents/components/agent-storage-details.test.tsx
+  s_2328bb477f0aa2::t_765aff8c040964 42,101-110,113,115-125,128,133-135,141,146-150,156
+  s_2328bb477f0aa2::t_68e445853cc4a7 30,35-36,56,58,60,77,81-88,90-94,96-99,139
+  s_2328bb477f0aa2::t_17f562d268d179 43-45
+  s_2328bb477f0aa2::t_6c6fb58c9538ab 111-112,126-127,153
+  s_2328bb477f0aa2::t_d5948c2aa7b22f 1-4,6-29,31-34,37-41,46-55,57,59,61-76,78-80,100
+  s_2328bb477f0aa2::t_4bc23f62e03781 5,89,95,114,129-132,136-138,140,142-145,151-152,154-155
+server/internal/service/runtime_pool_dispatcher.go
+  s_2328bb477f0aa2::t_dadf17b2ee7899 408-413
+  s_2328bb477f0aa2::t_07672ca2c75960 407
+server/migrations/ant_20261109_001_pool_storage.up.sql
+  s_2328bb477f0aa2::t_36746f99fe0c08 1-8,10-32
+  s_2328bb477f0aa2::t_86b1f04970e697 9
+server/internal/handler/runtime_pool_agent_credentials_test.go
+  s_2328bb477f0aa2::t_35f0142a4ef702 10,12,74
+  s_2328bb477f0aa2::t_b06d036fd31812 25-26,33,81,84-85,99-110
+  s_2328bb477f0aa2::t_fcfd258e0d8ddb 80,86-89
+  s_2328bb477f0aa2::t_e1b17fe5fc3364 1-9,11,13-24,27-32,34-73,76-79,82,90-98,111-112
+  s_2328bb477f0aa2::t_a8db49b5b26e5e 75,83
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_2328bb477f0aa2::t_a8db49b5b26e5e 40
+  s_2328bb477f0aa2::t_a3d035c7d7b87e 5,52-53,92
+  s_2328bb477f0aa2::t_d3b44a7c4b744e 17,29,34,51,54-55,69,88,91,93-94,109,140
+server/internal/daemon/daemon.go
+  s_2328bb477f0aa2::t_1927398cc8a4bf 8768
+  s_2328bb477f0aa2::t_a3a5e86ccc2078 33,8766-8767,8776
+  s_2328bb477f0aa2::t_2954c658121d80 8769-8775
+server/migrations/ant_20261109_005_pool_storage_cleanup_active.up.sql
+  s_2328bb477f0aa2::t_36746f99fe0c08 1
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_2328bb477f0aa2::t_a3d035c7d7b87e 5,67,74
+  s_2328bb477f0aa2::t_d3b44a7c4b744e 16-17,26-27
+packages/core/agents/model-credentials.test.ts
+  s_2328bb477f0aa2::t_b06d036fd31812 3,18,21-22,24-33
+  s_2328bb477f0aa2::t_43b2ffecb9e0ee 1,15-17,19-20,23
+packages/core/api/pool-storage-schema.ts
+  s_2328bb477f0aa2::t_68dfdcf12378ed 1-16
+server/migrations/ant_20261109_005_pool_storage_cleanup_active.down.sql
+  s_2328bb477f0aa2::t_36746f99fe0c08 1
+packages/core/api/client.ts
+  s_2328bb477f0aa2::t_7a0693b8dfbf9b 3,2513-2528
+  s_2328bb477f0aa2::t_68dfdcf12378ed 4,2508-2511
+  s_2328bb477f0aa2::t_4dc128cef36cda 2512,2529
+packages/core/runtime-pools/index.ts
+  s_2328bb477f0aa2::t_7a0693b8dfbf9b 99,130-160
+  s_2328bb477f0aa2::t_68dfdcf12378ed 93-98,100-104
+server/internal/aaf/client_test.go
+  s_2328bb477f0aa2::t_616430afe5fee8 32-34,61-63,69-77
+  s_2328bb477f0aa2::t_2934fa68b4e219 1-31,35-60,64-68,78-79
+server/internal/aaf/measurements.go
+  s_2328bb477f0aa2::t_8cfb70d73e5867 1-19,24-25,29-30,34-38,40,73-74,95-96,100,104,106-107,114,119-120,124-130,149
+  s_2328bb477f0aa2::t_aba44bb485d5db 41-42
+  s_2328bb477f0aa2::t_2954c658121d80 137
+  s_2328bb477f0aa2::t_dd536c3d1cfd4c 43-45
+  s_2328bb477f0aa2::t_c9c92b86d50a2c 46-72,78-91
+  s_2328bb477f0aa2::t_a8ec98d268dba2 148
+  s_2328bb477f0aa2::t_e7db22dfe3eaf9 75-77,92-94
+  s_2328bb477f0aa2::t_8e624174af7c65 20-23,26-28,31-33,39,97-99,101-103,105,108-113,115-118,121-123,131-136,138-147
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_b06d036fd31812 22,373
+  s_2328bb477f0aa2::t_132a1e5717159d 145
+  s_2328bb477f0aa2::t_afd38da87937f5 144,146,148-152
+  s_2328bb477f0aa2::t_616430afe5fee8 599
+  s_2328bb477f0aa2::t_2a22a4dc0a8fa9 142
+  s_2328bb477f0aa2::t_63aaec00417a57 88,143,178
+  s_2328bb477f0aa2::t_050b229b0d0807 147,600
+server/internal/service/runtime_pool_workspace.go
+  s_2328bb477f0aa2::t_ee8b892928333e 123
+  s_2328bb477f0aa2::t_8e624174af7c65 124-134,138-139
+  s_2328bb477f0aa2::t_dadf17b2ee7899 135-137
+packages/core/agents/model-credentials.ts
+  s_2328bb477f0aa2::t_a3d035c7d7b87e 1-9,26-27
+  s_2328bb477f0aa2::t_d3b44a7c4b744e 10,24-25
+packages/views/agents/components/agent-storage-details.tsx
+  s_2328bb477f0aa2::t_63a38c5636ec1e 10,109-115,117-122,125,130-139,167,182-183,185-186
+  s_2328bb477f0aa2::t_f0b8d2a2d60bbd 95,105
+  s_2328bb477f0aa2::t_6e6fc28910b4f7 116,123-124,126-127,129
+  s_2328bb477f0aa2::t_80e4112f1466be 128
+  s_2328bb477f0aa2::t_b127148b809ab1 69
+  s_2328bb477f0aa2::t_e5a0e6d2de3ad8 70,201
+  s_2328bb477f0aa2::t_6c6fb58c9538ab 175,190
+  s_2328bb477f0aa2::t_fdfc02d03a85b4 166
+  s_2328bb477f0aa2::t_955835dca8e409 1-9,11-14,16-24,26-30,32-68,71-73,75-79,81-85,97,100-101,104,140-145,148,150-151,154-156,158-160,162-165,187-189,191-200,202-207
+  s_2328bb477f0aa2::t_ce3267e2e85676 25,74,80,86-90,98-99,103,107-108,161,168,170-171,173-174
+  s_2328bb477f0aa2::t_c61dfcfe13d4a5 15,146-147,149,152-153,157,172
+  s_2328bb477f0aa2::t_9928cfb637dc76 31,91-94,96,102,106,169,176-181,184
+packages/views/agents/components/agent-storage-usage.tsx
+  s_2328bb477f0aa2::t_20d5f65c347b00 1-5,7-15,17-25,41
+  s_2328bb477f0aa2::t_60a4bc583f04d8 16,29-32,34-39
+  s_2328bb477f0aa2::t_dcc827bb9d490b 26
+  s_2328bb477f0aa2::t_3eeb64d3e0da69 6,27-28,33,40
+server/internal/handler/daemon.go
+  s_2328bb477f0aa2::t_8e624174af7c65 4905-4908
+  s_2328bb477f0aa2::t_71f93782319d4e 4993-4995,4997-5000
+  s_2328bb477f0aa2::t_ee8b892928333e 34
+  s_2328bb477f0aa2::t_1f3146ad13fa52 4996
+server/cmd/server/runtime_pool_storage.go
+  s_2328bb477f0aa2::t_2954c658121d80 137-139
+  s_2328bb477f0aa2::t_ee8b892928333e 14,88,96-100,103,108,111,114,118,131
+  s_2328bb477f0aa2::t_fe3edb8467bf4d 1-13,15-36,38-54,56-72,74-87,101-102,104-107,109-110,112-113,115-117,119-130,132,134
+  s_2328bb477f0aa2::t_8e624174af7c65 89-95,133
+  s_2328bb477f0aa2::t_7d2a70cbe571cb 135-136,140
+  s_2328bb477f0aa2::t_cc75845d0791d5 37,55,73
+server/cmd/server/runtime_pool_storage_test.go
+  s_2328bb477f0aa2::t_4417322b7cad08 25-27,32-34,46,51-53,57-59,65-67,77-79
+  s_2328bb477f0aa2::t_652d9c39dd4a24 1-24,28-31,35-45,47-50,54-56,60-64,68-76,80
+packages/core/api/schemas.test.ts
+  s_2328bb477f0aa2::t_b06d036fd31812 3369
+  s_2328bb477f0aa2::t_43b2ffecb9e0ee 3365-3368,3370-3376
+server/pkg/db/generated/models.go
+  s_2328bb477f0aa2::t_efc7bde5f97375 2183-2215
+packages/views/locales/zh-Hans/agents.json
+  s_2328bb477f0aa2::t_63aaec00417a57 323
+  s_2328bb477f0aa2::t_43b2ffecb9e0ee 626
+server/pkg/db/queries/runtime_pool_launch.sql
+  s_2328bb477f0aa2::t_07672ca2c75960 24
+server/internal/aaf/tasks_test.go
+  s_2328bb477f0aa2::t_5769c4beef7952 1-13,17-21,25,29-32,39-44,48,52-53
+  s_2328bb477f0aa2::t_ec0056c3358d5e 54-82
+  s_2328bb477f0aa2::t_a2fd7aaf8ce79c 14-16,22-24,26-28,33-38,45-47,49-51
+packages/views/agents/components/agent-overview-pane.test.tsx
+  s_2328bb477f0aa2::t_4f61fcd0411109 516
+  s_2328bb477f0aa2::t_9df6c16d4df448 7,34,147,154,183,213,506,508-511,513-515,517-531
+  s_2328bb477f0aa2::t_dcc827bb9d490b 507
+  s_2328bb477f0aa2::t_2a22a4dc0a8fa9 512
+server/pkg/db/queries/runtime_pool_storage.sql
+  s_2328bb477f0aa2::t_86b1f04970e697 2-3,5
+  s_2328bb477f0aa2::t_1bdc206a0c0a6e 84,86,88
+  s_2328bb477f0aa2::t_8d73f548ddf4b1 13,16
+  s_2328bb477f0aa2::t_d5a845498b6807 105-107,115-118
+  s_2328bb477f0aa2::t_36746f99fe0c08 1,4,6-7,10-12,14-15,17-19,21-25,27-52,61-67,69-83,85
+  s_2328bb477f0aa2::t_07672ca2c75960 8-9,56,58-60
+  s_2328bb477f0aa2::t_a3a5e86ccc2078 53-55,57
+  s_2328bb477f0aa2::t_74ce66cb876a94 108,114
+  s_2328bb477f0aa2::t_aba44bb485d5db 122-124
+  s_2328bb477f0aa2::t_fbb04248d5fa90 109-113,119-120
+  s_2328bb477f0aa2::t_edbf1b13572250 121
+  s_2328bb477f0aa2::t_dd536c3d1cfd4c 87,89-90
+  s_2328bb477f0aa2::t_987cadfeea4ee4 20,26
+  s_2328bb477f0aa2::t_1927398cc8a4bf 91-104
+  s_2328bb477f0aa2::t_078df2cd3c07da 68
+server/internal/handler/runtime_pool_storage_cleanup.go
+  s_2328bb477f0aa2::t_d02779004c56dd 1-5,7-15,18,57-58,79-80,121-122,143
+  s_2328bb477f0aa2::t_7d2a70cbe571cb 67,108
+  s_2328bb477f0aa2::t_2954c658121d80 6,96-99,109-110
+  s_2328bb477f0aa2::t_8e624174af7c65 16-17,19-56,59-66,68-78,81-95,100-107,111-120,123-142
+server/cmd/server/runtime_pool_config.go
+  s_2328bb477f0aa2::t_fe3edb8467bf4d 20
+server/migrations/ant_20261109_004_pool_storage_cleanup_id.down.sql
+  s_2328bb477f0aa2::t_36746f99fe0c08 1
+docs/design-docs/active/2026-11-08-agent-storage-cleanup-ux.md
+  s_2328bb477f0aa2::t_132a1e5717159d 5,7
+  s_2328bb477f0aa2::t_33158c2cdc3fdc 1-4,6,9-13
+  s_2328bb477f0aa2::t_48322f72e748d1 8
+server/internal/service/runtime_pool_storage.go
+  s_2328bb477f0aa2::t_6e6fc28910b4f7 64-65
+  s_2328bb477f0aa2::t_8e624174af7c65 13,23,28-29,31-33,43-52,57-59,73-75,81-87,89,92-93,99-105,111-112,114-116,118-120,122-132,134-135,139-145,147-148,154-163,165-167,169,171-180,183-189,191-192,198,201,205,207,269-275,277
+  s_2328bb477f0aa2::t_987cadfeea4ee4 12
+  s_2328bb477f0aa2::t_7d2a70cbe571cb 34,170
+  s_2328bb477f0aa2::t_c0dcb864b7185b 36-39,110,133,146,214-216,223-224,229-233,239-251,255-258,262-266
+  s_2328bb477f0aa2::t_dadf17b2ee7899 66-69,211-213,217-222,225-228,234-238,252-254,259-261
+  s_2328bb477f0aa2::t_80e4112f1466be 190
+  s_2328bb477f0aa2::t_a3a5e86ccc2078 1-11,14-22,24-27,30,40-42,54-56,60-63,70-72,76-79,88,90,94-98,113,117,121,136-138,149-153,164,181-182,202-204,206,208-210,267-268,276
+  s_2328bb477f0aa2::t_a8ec98d268dba2 91,109,168
+  s_2328bb477f0aa2::t_2954c658121d80 35,53,106-108,194
+  s_2328bb477f0aa2::t_20884dceee5683 80,193,195-197,199-200
+server/internal/poolstorage/registration.go
+  s_2328bb477f0aa2::t_e83f91e7719fef 1-10,15-16,18-23,27,33-34,39,42-43,48-49
+  s_2328bb477f0aa2::t_2954c658121d80 11-14
+  s_2328bb477f0aa2::t_8e624174af7c65 17,25-26,28-32,35-38,40-41,45-47
+  s_2328bb477f0aa2::t_896d72162501f7 24
+  s_2328bb477f0aa2::t_1bdc206a0c0a6e 44
+server/internal/daemon/client.go
+  s_2328bb477f0aa2::t_a3a5e86ccc2078 517,521,525
+  s_2328bb477f0aa2::t_8e624174af7c65 522-524
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_2a22a4dc0a8fa9 42
+  s_2328bb477f0aa2::t_b5843ea5620940 46
+  s_2328bb477f0aa2::t_63aaec00417a57 43
+  s_2328bb477f0aa2::t_caf3feb914119d 45
+  s_2328bb477f0aa2::t_c2f023dab0e837 44
+server/migrations/ant_20261109_002_pool_storage_directory_id.up.sql
+  s_2328bb477f0aa2::t_36746f99fe0c08 1
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  s_2328bb477f0aa2::t_444f02dbf90283 203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ed09bcf1ed99cbbc9c4d42d44a0ba3e0906ea38e",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

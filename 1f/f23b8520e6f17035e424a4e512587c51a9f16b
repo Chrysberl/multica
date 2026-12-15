@@ -1,0 +1,516 @@
+server/third_party/antoneid-go/antoneid.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-337
+conf/docker/Dockerfile.base-go
+  s_2328bb477f0aa2::t_56f66370feea32 17
+server/pkg/db/queries/workspace_delete.sql
+  s_2328bb477f0aa2::t_56f66370feea32 824-826
+server/pkg/db/queries/runtime_usage.sql
+  s_2328bb477f0aa2::t_56f66370feea32 87,103-104
+apps/docs/content/docs/squads.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 41
+server/pkg/db/generated/workspace_delete.sql.go
+  s_2328bb477f0aa2::t_56f66370feea32 78-80
+server/pkg/db/generated/models.go
+  s_2328bb477f0aa2::t_56f66370feea32 144,2748-2761
+  s_2328bb477f0aa2::t_6f898b70e2df93 2762-2763
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 86-87,195-198,268-269,327,356-361,365,370,387-389,396-402,454-458
+docs/ui-design-contract.md
+  s_2328bb477f0aa2::t_56f66370feea32 107-109,171-172
+packages/views/runtimes/components/runtime-alert.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 143-144,246,388-389,459-469
+server/migrations/ant_20261104_001_workspace_join_request.down.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1
+apps/web/app/[workspaceSlug]/layout.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 37-41,119-120
+apps/docs/content/docs/agents-create.zh.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 37,42,47,60
+apps/docs/content/docs/cli.zh.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 477
+packages/core/runtimes/queue-alert-store.ts
+  s_2328bb477f0aa2::t_56f66370feea32 9,15-17,34-37,45-55,77
+packages/views/agents/create/agent-created-page.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 1-43
+packages/views/runtimes/components/runtime-list.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 458
+server/internal/handler/dashboard.go
+  s_2328bb477f0aa2::t_56f66370feea32 8,154,214,218,241,347,351
+conf/docker/Dockerfile
+  s_2328bb477f0aa2::t_56f66370feea32 16
+server/internal/handler/workspace_join_request.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-671
+packages/ui/styles/base.css
+  s_2328bb477f0aa2::t_56f66370feea32 69,88,106-108
+  s_2328bb477f0aa2::t_9b94dfc7c717e3 109-110
+server/cmd/multica/cmd_issue_pr_link_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-63
+server/internal/handler/workspace_join_callback_log.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-62
+packages/views/issues/components/pull-request-list.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 27,59,115,120-132,508
+server/internal/modelpricing/pricing_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-293
+packages/views/agents/create/runtime-choice-list.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 5,125-155,535-536,564,608,770
+packages/views/locales/zh-Hans/settings.json
+  s_2328bb477f0aa2::t_56f66370feea32 2195-2208,2227-2238
+server/internal/service/workflow_v2_context_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 51-73,177
+server/internal/handler/github_pr_link.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-61
+packages/views/runtimes/utils.ts
+  s_2328bb477f0aa2::t_56f66370feea32 4,181,183-185,660,781-800,815,843,907,934,1030-1031,1055
+server/internal/hrorg/department.go
+  s_2328bb477f0aa2::t_56f66370feea32 85
+server/internal/service/runtime_pool_git_binding_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-255
+server/migrations/ant_20261104_002_join_request_id.down.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1
+packages/core/api/workspace-join-schema.ts
+  s_2328bb477f0aa2::t_56f66370feea32 1-69
+packages/views/locales/zh-Hans/runtimes.json
+  s_2328bb477f0aa2::t_56f66370feea32 557,609-610
+packages/core/agents/draft.ts
+  s_2328bb477f0aa2::t_56f66370feea32 100-111
+server/internal/antdingtalk/iam_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-184
+server/third_party/antoneid-go/README.md
+  s_2328bb477f0aa2::t_56f66370feea32 1-9
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 209,213,219,223,225,231,261-271
+  s_2328bb477f0aa2::t_fe449b907a52cf 272
+packages/views/locales/zh-Hans/agents.json
+  s_2328bb477f0aa2::t_56f66370feea32 471-472,476,479-480,511-512
+packages/views/locales/zh-Hans/autopilots.json
+  s_2328bb477f0aa2::t_56f66370feea32 13
+apps/docs/content/docs/issues.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 34-35
+packages/core/package.json
+  s_2328bb477f0aa2::t_56f66370feea32 25,35
+server/migrations/ant_20261109_001_pool_antcode_user_home.up.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1-103
+packages/views/agents/create/manual-create-agent-page.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 10,13-14,51-53,58,67,114,129-139,144-145,262
+server/internal/service/builtin_skills/multica-platform/references/workspace-join-source-map.md
+  s_2328bb477f0aa2::t_56f66370feea32 1-17
+apps/docs/content/docs/workflows.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 23,87-88,99
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 55-58,95-98
+packages/views/issues/components/issue-description-collapse.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 1-74
+server/migrations/ant_20261104_003_join_request_pending.up.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1
+packages/views/locales/en/agents.json
+  s_2328bb477f0aa2::t_56f66370feea32 481-482,486,489-490,524-525
+packages/views/locales/zh-Hans/issues.json
+  s_2328bb477f0aa2::t_56f66370feea32 1244-1245,1654,1656,1678-1682
+packages/views/common/cost-estimate-tooltip.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 1-25
+packages/views/locales/zh-Hans/squads.json
+  s_2328bb477f0aa2::t_56f66370feea32 140
+packages/views/workspace/no-access-page.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 3,5-6,8-9,11,13-15,17,21-30,32,37-44,50-83
+server/migrations/ant_20261104_001_workspace_join_request.up.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1-15
+packages/views/issues/components/issue-runs-dialog.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 90-102
+server/internal/poolab/startup_scripts_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 66,80-227
+server/third_party/antoneid-go/constants/constants.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-39
+server/internal/handler/pr_auto_complete.go
+  s_2328bb477f0aa2::t_56f66370feea32 404,461-462,481-486,494-504,536,561-570
+packages/views/issues/components/issue-runs-dialog.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 47,189-193,206,210,215-217,243,612,782
+packages/core/api/model-pricing.test.ts
+  s_2328bb477f0aa2::t_56f66370feea32 1-39
+server/internal/featureflags/project_workflows_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-33
+packages/views/issues/components/issue-detail.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 66,4826-4842,4844-4857,4860-4861,4863,4865-4905
+server/internal/service/workflow_v2_context.go
+  s_2328bb477f0aa2::t_56f66370feea32 488
+server/pkg/db/generated/runtime_usage.sql.go
+  s_2328bb477f0aa2::t_56f66370feea32 59,75-76,87,120
+packages/views/settings/components/model-pricing-settings-section.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 1-40
+packages/views/locales/en/issues.json
+  s_2328bb477f0aa2::t_56f66370feea32 1293-1294,1708,1710,1733-1737
+packages/views/locales/en/squads.json
+  s_2328bb477f0aa2::t_56f66370feea32 141
+apps/docs/content/docs/members-roles.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 62-79
+Dockerfile
+  s_2328bb477f0aa2::t_56f66370feea32 10
+packages/views/runtimes/components/runtime-alert-entry.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 123
+server/third_party/antoneid-go/client/client.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-497
+packages/core/api/model-pricing-schema.ts
+  s_2328bb477f0aa2::t_56f66370feea32 1-11
+packages/views/locales/en/runtimes.json
+  s_2328bb477f0aa2::t_56f66370feea32 574,629-630
+packages/views/locales/en/workspace.json
+  s_2328bb477f0aa2::t_56f66370feea32 34-37,39-64
+packages/views/agents/create/use-create-agent-form.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 96-126
+packages/views/settings/components/model-pricing-settings-section.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 1-40
+packages/views/issues/components/execution-log-section.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 478
+packages/core/api/workspace-join-schema.test.ts
+  s_2328bb477f0aa2::t_56f66370feea32 1-104
+server/internal/antdingtalk/callback_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-60
+server/internal/antdingtalk/iam.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-216
+packages/views/market/market-detail-page.render.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 646-651,665,737,744-745,747-749
+packages/views/runtimes/components/usage-section.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 241,785
+server/internal/migrations/pool_antcode_user_home_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-84
+server/internal/poolab/git_setup_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-100
+.aci/stable-deploy.yml
+  s_2328bb477f0aa2::t_56f66370feea32 5-6
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 208,212,218,222,224,230,260-271
+  s_2328bb477f0aa2::t_9a2dde19456861 272
+server/internal/antdingtalk/callback.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-54
+server/internal/metrics/business_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 438-456
+packages/views/issues/components/pull-requests-section.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 7,28,54,87,93-95,99,129,133,154,161-162,164-178
+server/cmd/server/router.go
+  s_2328bb477f0aa2::t_56f66370feea32 572,1909-1910,1945-1946,2062-2065,2127-2128
+server/internal/handler/autopilot_usage.go
+  s_2328bb477f0aa2::t_56f66370feea32 26,30-31
+packages/views/settings/components/labs-tab.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 99-102
+server/internal/service/workflow_v2_task_failure.go
+  s_2328bb477f0aa2::t_56f66370feea32 90,145-170,213-235,340,356,360
+server/internal/modelpricing/pricing.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-322
+server/internal/service/runtime_pool_task_settlement_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-210
+apps/docs/content/docs/issues.zh.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 35-36
+packages/views/agents/create/manual-create-agent-page.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 4,7-9,19,64-67,91,104-140
+  s_2328bb477f0aa2::t_09f3bf47c10a04 141
+packages/core/runtimes/cli-update-alert-store.ts
+  s_2328bb477f0aa2::t_56f66370feea32 12-13
+packages/core/realtime/use-realtime-sync.ts
+  s_2328bb477f0aa2::t_56f66370feea32 1075-1078
+server/third_party/antoneid-go/go.mod
+  s_2328bb477f0aa2::t_56f66370feea32 1-15
+server/third_party/antoneid-go/context_holder.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-201
+packages/core/types/github.ts
+  s_2328bb477f0aa2::t_56f66370feea32 93-96
+server/migrations/ant_20261104_004_join_request_list.down.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1
+packages/views/agents/create/agent-created-page.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 10-11,38-45,83-85
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_2328bb477f0aa2::t_56f66370feea32 84-96
+packages/views/runtimes/components/runtime-alert-entry.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 128,141-143
+packages/views/workspace/join-request-form.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 1-290
+packages/views/agents/create/use-create-agent-form.ts
+  s_2328bb477f0aa2::t_56f66370feea32 6,14,63,132,134-135,137-146,152-156,183
+server/internal/handler/auth_buc.go
+  s_2328bb477f0aa2::t_56f66370feea32 301-318,327-329,333,337-341,350,354,360,363
+server/internal/handler/runtime.go
+  s_2328bb477f0aa2::t_56f66370feea32 19,90,147,151,203,206,250,254,278-279,325,329-330
+packages/core/api/client.test.ts
+  s_2328bb477f0aa2::t_56f66370feea32 908-922
+apps/docs/content/docs/workflows.zh.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 23,87-88,99
+packages/core/types/index.ts
+  s_2328bb477f0aa2::t_56f66370feea32 29
+packages/views/locales/zh-Hans/workspace.json
+  s_2328bb477f0aa2::t_56f66370feea32 34-37,39-64
+server/internal/handler/agent.go
+  s_2328bb477f0aa2::t_c149243d004732 105-108
+  s_2328bb477f0aa2::t_56f66370feea32 28,96-97,835
+server/internal/handler/workspace_join_callback_log_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-88
+server/pkg/agent/codex_antcodex_home_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 98-153
+server/internal/handler/model_pricing.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-92
+server/third_party/antoneid-go/types/idp.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-27
+packages/views/agents/create/use-manual-draft-sync.ts
+  s_2328bb477f0aa2::t_56f66370feea32 11,47,49,63-64,70
+packages/views/locales/en/settings.json
+  s_2328bb477f0aa2::t_56f66370feea32 2210-2223,2242-2253
+server/pkg/db/queries/issue_external_link.sql
+  s_2328bb477f0aa2::t_56f66370feea32 42-55
+server/third_party/antoneid-go/LEGAL.md
+  s_2328bb477f0aa2::t_56f66370feea32 1-7
+server/pkg/db/queries/runtime_pool_run.sql
+  s_2328bb477f0aa2::t_56f66370feea32 8-16,21-22
+server/third_party/antoneid-go/helper/jwt.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-282
+server/internal/handler/daemon.go
+  s_2328bb477f0aa2::t_56f66370feea32 6979,7009
+packages/views/runtimes/components/runtime-alert.interaction.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 137-213,516
+packages/views/runtimes/components/shared.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 180
+packages/core/api/client.ts
+  s_2328bb477f0aa2::t_56f66370feea32 1-3,1318-1335,3760-3792,6474
+packages/views/locales/en/usage.json
+  s_2328bb477f0aa2::t_56f66370feea32 14
+packages/views/issues/components/execution-log-section.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 47,250,252-255
+docs/workspace-join-requests.md
+  s_2328bb477f0aa2::t_56f66370feea32 1-209
+packages/views/settings/components/join-requests-list.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 1-122
+server/internal/poolab/startup_scripts.go
+  s_2328bb477f0aa2::t_56f66370feea32 50,58-63,65-66,68-69,74,95-99,113-179
+  s_2328bb477f0aa2::t_fbbb31b01bf164 180-181
+packages/core/model-pricing/index.ts
+  s_2328bb477f0aa2::t_56f66370feea32 1-20
+packages/core/types/agent.ts
+  s_2328bb477f0aa2::t_56f66370feea32 483-492,507,1037,1063,1082-1083,1104,1123
+packages/views/issues/utils/strip-mention-markdown.test.ts
+  s_2328bb477f0aa2::t_56f66370feea32 56-67
+packages/views/runtimes/utils.test.ts
+  s_2328bb477f0aa2::t_56f66370feea32 17,19,40-49,2063-2098
+scripts/dingtalk-deploy-config.test.sh
+  s_2328bb477f0aa2::t_56f66370feea32 193-195,209-211,217-245
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 108-109,209-215,310-311,381,431-433,436-440,443,448-449,466-471,480-490,548-554
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 219-242
+packages/views/workspace/join-request-form.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 1-200
+server/internal/handler/github.go
+  s_2328bb477f0aa2::t_56f66370feea32 969-972,1038-1048,1050-1054
+server/internal/handler/runtime_pool_agent_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 7,169,222-228,240-243,323-393
+packages/views/autopilots/components/autopilot-token-usage.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 27
+apps/desktop/scripts/partner-tools.json
+  s_2328bb477f0aa2::t_56f66370feea32 14,16-21
+server/third_party/antoneid-go/helper/utils.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-84
+server/pkg/db/queries/workspace_join_request.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1-64
+server/internal/poolab/client.go
+  s_2328bb477f0aa2::t_56f66370feea32 28-29,279-288
+server/internal/hrorg/department_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 65-72,75-77,79-94
+server/migrations/ant_20261109_001_pool_antcode_user_home.down.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1-3
+server/third_party/antoneid-go/types/subject.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-48
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  s_2328bb477f0aa2::t_56f66370feea32 80-83
+server/migrations/ant_20261109_001_model_pricing.down.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1
+server/internal/metrics/business.go
+  s_2328bb477f0aa2::t_56f66370feea32 682-687
+packages/views/runtimes/components/runtime-alert.updates.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 186,270,278
+e2e/codefuse-pricing.spec.ts
+  s_2328bb477f0aa2::t_56f66370feea32 1-136
+server/internal/service/task.go
+  s_2328bb477f0aa2::t_56f66370feea32 28,42,951-970
+server/third_party/antoneid-go/helper/spiffe.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-239
+conf/docker/scripts/admin/bin/start.sh
+  s_2328bb477f0aa2::t_56f66370feea32 308-311
+packages/views/market/delete-market-squad-action.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 19-20
+apps/docs/content/docs/github-integration.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 18-33,77
+  s_2328bb477f0aa2::t_6b3a534a09b17a 78
+conf/docker/scripts/admin/bin/mirror-dingtalk-log.sh
+  s_2328bb477f0aa2::t_56f66370feea32 12,14
+packages/views/locales/en/autopilots.json
+  s_2328bb477f0aa2::t_56f66370feea32 13
+docs/codefuse-pricing.md
+  s_2328bb477f0aa2::t_56f66370feea32 1-29
+packages/views/settings/components/global-admins-tab.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 40,286
+packages/views/issues/components/pull-request-list.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 88,102,119-121,150-164
+  s_2328bb477f0aa2::t_684aaa3a7fbdc3 165-168
+server/internal/antdingtalk/user_card_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-194
+server/third_party/antoneid-go/identity_context.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-306
+apps/docs/content/docs/environment-variables.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 232-237
+server/cmd/migrate/main.go
+  s_2328bb477f0aa2::t_56f66370feea32 175-177
+apps/web/app/[workspaceSlug]/layout.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 77-78,269-277
+packages/views/agents/create/agent-configuration-panel.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 9,245-246,261,272
+server/internal/handler/workspace_join_request_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-547
+apps/docs/content/docs/agents.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 24-25
+server/pkg/db/generated/workspace_join_request.sql.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-442
+packages/views/agents/create/choose-runtime-page.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 1-172
+server/cmd/server/main.go
+  s_2328bb477f0aa2::t_56f66370feea32 1039-1041
+server/internal/handler/github_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1410
+packages/views/agents/create/choose-runtime-page.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 4-5,8-10,28,31,34,68-69,81-88,122-130,206-207,216-221,284-285,290-291,293,296-301,307-320,337,354-380
+  s_2328bb477f0aa2::t_d25772456b1596 381
+server/internal/featureflags/keys.go
+  s_2328bb477f0aa2::t_56f66370feea32 84-85,147
+packages/views/issues/components/pull-requests-section.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 9,11,39-40,56,63-64,80,125-134,157,159-172,198-213,220
+server/migrations/ant_20261104_002_join_request_id.up.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1
+server/pkg/db/queries/provider_model.sql
+  s_2328bb477f0aa2::t_56f66370feea32 19-31
+server/cmd/server/listeners_scope_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 254-263
+server/migrations/ant_20261104_004_join_request_list.up.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1
+server/pkg/db/generated/issue_external_link.sql.go
+  s_2328bb477f0aa2::t_56f66370feea32 30-77,151-168
+  s_2328bb477f0aa2::t_b22ecbea0f31e9 169
+server/internal/poolab/client_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 68-69,116,121-202
+  s_2328bb477f0aa2::t_a9a074f2b86377 203
+server/pkg/db/generated/provider_model.sql.go
+  s_2328bb477f0aa2::t_56f66370feea32 10-11,15,37,42-95,97,126,137-150
+apps/docs/content/docs/agents.zh.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 30-31
+packages/views/squads/components/squad-detail-page.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 8-10,145,269-273,345,1220,1243,1317,1477,1494,1559
+packages/views/workspace/no-access-page.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 2-5,8,11-13,16-18,21,23-30,33-55,58-62,64-73,75-79,81-89,91-106,108-118,120-134
+server/migrations/ant_20261104_003_join_request_pending.down.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1
+apps/docs/content/docs/squads.zh.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 41
+server/go.mod
+  s_2328bb477f0aa2::t_56f66370feea32 34,77,87-88
+packages/views/dashboard/components/dashboard-page.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 29,531-536
+server/pkg/protocol/events.go
+  s_2328bb477f0aa2::t_56f66370feea32 5
+packages/views/locales/zh-Hans/usage.json
+  s_2328bb477f0aa2::t_56f66370feea32 14
+packages/core/api/schemas.ts
+  s_2328bb477f0aa2::t_56f66370feea32 712-716,2416-2435,2437,2455,2469,2538,2559,2564,2573,2626-2627,2636,3732,3739
+packages/views/squads/components/squad-detail-page.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 276-344
+packages/views/agents/create/squad-param.ts
+  s_2328bb477f0aa2::t_56f66370feea32 16,21
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 232-237
+server/third_party/antoneid-go/types/jwt.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-24
+apps/docs/content/docs/cli.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 506
+apps/web/app/legacy-color-fallback.test.ts
+  s_2328bb477f0aa2::t_56f66370feea32 63-75
+server/internal/service/runtime_pool_dispatcher_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 6,337-348
+  s_2328bb477f0aa2::t_08acfba88fdffb 349-350
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_2328bb477f0aa2::t_56f66370feea32 36-44
+packages/core/types/events.ts
+  s_2328bb477f0aa2::t_56f66370feea32 13,631
+server/internal/service/runtime_pool_dispatcher.go
+  s_2328bb477f0aa2::t_56f66370feea32 364-369,860-861,864-866
+server/pkg/db/generated/runtime_pool_run.sql.go
+  s_2328bb477f0aa2::t_56f66370feea32 111-112,135,154,158-186
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_2328bb477f0aa2::t_56f66370feea32 34-35
+packages/views/issues/utils/strip-mention-markdown.ts
+  s_2328bb477f0aa2::t_56f66370feea32 12,16
+packages/views/settings/components/members-tab.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 9-10,52,278-284
+  s_2328bb477f0aa2::t_25c9540e1e8fdc 285-286
+scripts/poolab-git-setup.sh
+  s_2328bb477f0aa2::t_56f66370feea32 12-13,18
+server/internal/handler/handler.go
+  s_2328bb477f0aa2::t_56f66370feea32 48,274,517,656-657
+server/internal/middleware/runtime_pool_worker.go
+  s_2328bb477f0aa2::t_56f66370feea32 7,27,50,54-59,79-84,86,92-94,96-97
+server/internal/service/builtin_skills/multica-platform/references/workspace-join.md
+  s_2328bb477f0aa2::t_56f66370feea32 1-55
+server/internal/middleware/runtime_pool_worker_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 58,74,77,92-97,101-116,119
+packages/core/runtimes/queue-alert-store.test.ts
+  s_2328bb477f0aa2::t_56f66370feea32 15-28
+server/internal/antdingtalk/testdata/user_card_sdk_wire.json
+  s_2328bb477f0aa2::t_56f66370feea32 1-24
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 116-126,144,151,162,171,184,191
+apps/docs/content/docs/agents-create.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 37,42,47,60
+server/cmd/server/listeners.go
+  s_2328bb477f0aa2::t_56f66370feea32 280,284
+packages/views/agents/create/use-manual-draft-sync.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 38-64
+packages/views/issues/components/issue-timeline-view.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 155
+server/internal/handler/github_pr_link_test.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-67
+packages/views/settings/components/members-tab.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 3,103,428,902,911-913,919
+server/internal/service/issue_wakeup_condition.go
+  s_2328bb477f0aa2::t_56f66370feea32 65-66
+server/internal/scheduler/jobs_model_pricing.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-23
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_2328bb477f0aa2::t_56f66370feea32 472-478
+server/migrations/ant_20261109_001_model_pricing.up.sql
+  s_2328bb477f0aa2::t_56f66370feea32 1
+server/pkg/agent/codex.go
+  s_2328bb477f0aa2::t_56f66370feea32 397-398,400-402,410
+apps/docs/content/docs/github-integration.zh.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 19-34,78
+  s_2328bb477f0aa2::t_aaa77a8f41fe79 79
+server/cmd/multica/cmd_issue.go
+  s_2328bb477f0aa2::t_56f66370feea32 255,633-635,1069-1077,1092-1102,1110-1116,1118-1125
+apps/docs/content/docs/members-roles.zh.mdx
+  s_2328bb477f0aa2::t_56f66370feea32 63-80
+server/internal/antdingtalk/user_card.go
+  s_2328bb477f0aa2::t_56f66370feea32 1-214
+packages/views/dashboard/components/dashboard-page.test.tsx
+  s_2328bb477f0aa2::t_56f66370feea32 373
+packages/core/workspace/join-requests.ts
+  s_2328bb477f0aa2::t_56f66370feea32 1-69
+server/go.sum
+  s_2328bb477f0aa2::t_b27f48a19f5ae7 195-196
+server/third_party/antoneid-go/go.sum
+  s_2328bb477f0aa2::t_8036b024fe194b 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1ff23b8520e6f17035e424a4e512587c51a9f16b",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

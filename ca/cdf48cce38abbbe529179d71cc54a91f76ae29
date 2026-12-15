@@ -1,0 +1,74 @@
+server/internal/integrations/msgbroker/publisher.go
+  s_3590c57316e0cd::t_46c438b425e630 33-34,107-111
+  s_3590c57316e0cd::t_4e42dc4e357aff 35
+server/internal/inboxmsgbroker/event.go
+  s_3590c57316e0cd::t_327b11df404c24 41-45,50,101-105,107-110
+  s_3590c57316e0cd::t_f3b76c3bfd4d5c 67-68,73-75
+  s_3590c57316e0cd::t_9e3adb921e5138 1-40,51-66,69-72,76-91,99-100,106,111-112
+  s_3590c57316e0cd::t_e290dd70409b77 46-49
+  s_3590c57316e0cd::t_64e782b35c14fd 92-98
+server/internal/inboxmsgbroker/config.go
+  s_3590c57316e0cd::t_4e42dc4e357aff 74
+  s_3590c57316e0cd::t_327b11df404c24 13-15
+  s_3590c57316e0cd::t_f3cbdfacdc6cd3 49-51,55-57,62-64
+  s_3590c57316e0cd::t_f39f4aee276efe 67-72
+  s_3590c57316e0cd::t_46c438b425e630 73
+  s_3590c57316e0cd::t_9e3adb921e5138 1-12,16-48,52-54,58-61,65-66,75-119
+.env.example
+  s_3590c57316e0cd::t_d6a5a60acebbfb 714-729
+conf/docker/scripts/admin/bin/start.sh
+  s_3590c57316e0cd::t_d6a5a60acebbfb 289-303
+server/internal/inboxmsgbroker/event_test.go
+  s_3590c57316e0cd::t_327b11df404c24 41-42,45
+  s_3590c57316e0cd::t_f3b76c3bfd4d5c 43-44
+  s_3590c57316e0cd::t_54dda5a62802ee 48
+  s_3590c57316e0cd::t_8f34c2542f355b 39
+  s_3590c57316e0cd::t_32d03dddf313fa 1-38,40,46-47,49-50
+server/migrations/ant_20261113_002_inbox_notification_delivery_uidx.up.sql
+  s_3590c57316e0cd::t_1348bce8eedc66 1-2
+server/cmd/server/main.go
+  s_3590c57316e0cd::t_d1ae229545cc30 27,429-433,784-789,1155
+server/pkg/db/generated/inbox_notification_delivery.sql.go
+  s_3590c57316e0cd::t_5926e04366a9c5 1-112
+server/internal/inboxmsgbroker/worker.go
+  s_3590c57316e0cd::t_f3b76c3bfd4d5c 64-66
+  s_3590c57316e0cd::t_7fbb28133c8694 13,83,114-115,162-163
+  s_3590c57316e0cd::t_9e3adb921e5138 1-12,14-63,67-82,84-113,116-161,164-181
+server/internal/inboxmsgbroker/config_test.go
+  s_3590c57316e0cd::t_248dc3fd4e373c 17-19,21,40-42,44-45
+  s_3590c57316e0cd::t_32d03dddf313fa 1-16,20,22-39,43,46-50
+server/internal/issuecompletion/config.go
+  s_3590c57316e0cd::t_f39f4aee276efe 52-57
+  s_3590c57316e0cd::t_4e42dc4e357aff 58-59
+server/pkg/db/queries/inbox_notification_delivery.sql
+  s_3590c57316e0cd::t_7615ccd9e2891d 13
+  s_3590c57316e0cd::t_1348bce8eedc66 1-12,14-33
+server/migrations/ant_20261113_001_inbox_notification_delivery.down.sql
+  s_3590c57316e0cd::t_1348bce8eedc66 1
+server/pkg/db/generated/models.go
+  s_3590c57316e0cd::t_5926e04366a9c5 1352-1364
+server/cmd/migrate/main.go
+  s_3590c57316e0cd::t_fc88383197ae24 175
+server/migrations/ant_20261113_001_inbox_notification_delivery.up.sql
+  s_3590c57316e0cd::t_1348bce8eedc66 1-17
+server/migrations/ant_20261113_002_inbox_notification_delivery_uidx.down.sql
+  s_3590c57316e0cd::t_1348bce8eedc66 1
+server/cmd/server/inbox_msgbroker.go
+  s_3590c57316e0cd::t_d1ae229545cc30 1-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cacdf48cce38abbbe529179d71cc54a91f76ae29",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

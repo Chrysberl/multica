@@ -1,0 +1,31 @@
+server/internal/service/workflow_v2_leader.go
+  s_79313fc9a54b97::t_53ffb974cd84b4 44-51,54-63,92,98
+server/internal/handler/comment.go
+  s_79313fc9a54b97::t_7a2899f8a2f2a6 1838-1845
+  s_79313fc9a54b97::t_94731cd06f6487 2276,2284-2287,2291,2297-2302
+server/pkg/db/generated/agent.sql.go
+  s_79313fc9a54b97::t_793c8e085544ad 10178,10192-10199,10204-10208,10213,10218
+server/pkg/db/queries/agent.sql
+  s_79313fc9a54b97::t_793c8e085544ad 657-661,668,675
+server/internal/handler/workflow_leader_start_failure_test.go
+  s_79313fc9a54b97::t_2947d02c1c3905 7
+  s_79313fc9a54b97::t_069b1ccc5e53fb 198-238
+  s_79313fc9a54b97::t_845f230d8328cf 13,74,142,189
+  s_79313fc9a54b97::t_898aa53741c840 239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "037627ea8158ce6599e3b0c936d8d39256579d2d",
+  "prompts": {},
+  "sessions": {
+    "s_79313fc9a54b97": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1f197-2431-77de-b6ef-7a5a284b963e",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

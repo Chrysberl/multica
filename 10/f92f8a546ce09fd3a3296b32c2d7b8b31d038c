@@ -1,0 +1,23 @@
+packages/views/locales/en/issues.json
+  s_0e3fb1dad7cbda::t_0ef303232cded7 699
+packages/views/locales/zh-Hans/issues.json
+  s_0e3fb1dad7cbda::t_0ef303232cded7 680
+packages/views/issues/hooks/use-issue-timeline.ts
+  s_0e3fb1dad7cbda::t_ef03e048092c72 333-340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "10f92f8a546ce09fd3a3296b32c2d7b8b31d038c",
+  "prompts": {},
+  "sessions": {
+    "s_0e3fb1dad7cbda": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a22b8e-5b96-77e4-acc0-814f3acf4e3a",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

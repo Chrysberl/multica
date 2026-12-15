@@ -1,0 +1,145 @@
+packages/views/market/managed-market-listings.tsx
+  s_355efa27872896::t_b1df3f8e0ecca3 40
+packages/views/market/personal-market-agent-dialog.render.test.tsx
+  s_355efa27872896::t_7317ff1611a35e 486-491
+  s_355efa27872896::t_e185b9ba195c6c 19-21,29-31,57-59,106-107,136,157-158,278,293,299-300,318-319,321-322,352,356-357,363,369,377-378,388,393-395,402-405,422,504,516,526,535,542-543,556-557,559
+  s_355efa27872896::t_2b0420433681a5 7,40-44,102,153,228-234,236,248,251-252,255,261,310,335-336,342,346-351,353-355,358-360,362,364-368,370-376,380-383,385-387,389-390,398,484-485,497,499,502-503,509,511,515,518,527,529,534,544,548,553-555,561
+  s_355efa27872896::t_7046f4366bfb99 413
+  s_355efa27872896::t_b2972fbfc58be3 379,384,481-483,492-496,498,500-501,505-508,510,512-514,517,519-525,528,530-533,536-541,545-547,549-552,558,560,562
+packages/views/market/market-agent-example-prompts-field.test.tsx
+  s_355efa27872896::t_bb5fbff8c50a23 14,17,29,31-32
+packages/views/locales/en/market.json
+  s_355efa27872896::t_887a0e848db7e2 6
+  s_355efa27872896::t_f61e76182a0ab8 484-485
+  s_355efa27872896::t_7317ff1611a35e 441-442
+  s_355efa27872896::t_1ba2406b908403 483
+  s_355efa27872896::t_2b0420433681a5 378-379,381-382
+  s_355efa27872896::t_07e8d9463b5685 380,475-482
+apps/docs/content/docs/agents.zh.mdx
+  s_0105f8d9ff489b::t_352a130143a3e6 176,198,204
+  s_355efa27872896::t_6e4f45dcc82721 240
+  s_355efa27872896::t_1ba2406b908403 238,242,244,248,252-254
+  s_355efa27872896::t_c428fe8c643a6a 250
+  s_355efa27872896::t_f21bbe34e165f1 266
+  s_355efa27872896::t_2b0420433681a5 13,246,279
+  s_355efa27872896::t_dc948accb941a1 249,251,262
+packages/views/agents/components/agents-page.test.tsx
+  s_355efa27872896::t_2b0420433681a5 314,317
+packages/views/market/personal-market-runtime-capabilities-editor.tsx
+  s_355efa27872896::t_2b0420433681a5 120
+packages/views/locales/zh-Hans/market.json
+  s_355efa27872896::t_19ea8772edfa94 7
+  s_355efa27872896::t_7317ff1611a35e 441-442
+  s_355efa27872896::t_2b0420433681a5 378-379,381-382
+  s_355efa27872896::t_887a0e848db7e2 6
+  s_355efa27872896::t_1ba2406b908403 481
+  s_355efa27872896::t_f61e76182a0ab8 482-483
+  s_355efa27872896::t_559623aaefeedd 380,474-480
+packages/views/market/market-agent-example-prompts-field.tsx
+  s_355efa27872896::t_c428fe8c643a6a 15
+  s_355efa27872896::t_d8076ca34033c8 21
+  s_355efa27872896::t_42b445134458ef 16-17,29-39,41-44
+server/internal/handler/market_personal_draft_test.go
+  s_355efa27872896::t_2b0420433681a5 1-17,19-21,23-24,26-50,52-64
+  s_355efa27872896::t_c8b1ba2d41eec9 22
+  s_355efa27872896::t_c34ef563be5269 18,25,51
+packages/views/market/market-detail-page.tsx
+  s_0105f8d9ff489b::t_9a69b8e6905fcb 1388-1403,1405-1455,1457-1479,1481-1500
+  s_0105f8d9ff489b::t_352a130143a3e6 1037,1313,1387,1404,1456,1480,1501,1518,1521,1612,1627,1690
+  s_0105f8d9ff489b::t_97007e990b3d49 1527
+  s_355efa27872896::t_b1df3f8e0ecca3 965-966,1131,1175,1558,1569,1604,1610-1611,1869
+packages/views/market/market-detail-page.render.test.tsx
+  s_355efa27872896::t_b1df3f8e0ecca3 157-158
+  s_355efa27872896::t_1b22a32934ae42 132-140,142,144-156,159-160
+  s_0105f8d9ff489b::t_352a130143a3e6 281-283
+  s_0105f8d9ff489b::t_6b8dc9de41f551 291,293-294
+  s_0105f8d9ff489b::t_0f0bbd43166e28 288-290,292
+  s_355efa27872896::t_f21bbe34e165f1 141
+  s_355efa27872896::t_6e4f45dcc82721 143
+packages/views/market/market-page.render.test.tsx
+  s_355efa27872896::t_2539e0e3f765cb 443
+  s_355efa27872896::t_d325733fce09ed 454
+  s_355efa27872896::t_1b22a32934ae42 591-599
+apps/docs/content/docs/agents.mdx
+  s_355efa27872896::t_f21bbe34e165f1 263
+  s_0105f8d9ff489b::t_352a130143a3e6 172,191,197
+  s_355efa27872896::t_1ba2406b908403 233,237,239,248-251
+  s_355efa27872896::t_2b0420433681a5 13,241,247,274
+  s_355efa27872896::t_6e4f45dcc82721 235
+  s_355efa27872896::t_c428fe8c643a6a 245
+  s_355efa27872896::t_4fcb2d2edd2c9a 243,246,259
+packages/core/types/market.ts
+  s_355efa27872896::t_2b0420433681a5 125-126
+  s_355efa27872896::t_fe9b7b7b565ec8 138
+docs/ui-design-contract.md
+  s_355efa27872896::t_6e4f45dcc82721 15-16
+  s_0105f8d9ff489b::t_6b8dc9de41f551 3-4
+  s_355efa27872896::t_4f0a7af4e9ddfe 24
+  s_355efa27872896::t_4ee3bcd11dec0f 25
+  s_355efa27872896::t_426e494278123b 23
+apps/web/next.config.ts
+  s_355efa27872896::t_2b0420433681a5 49-56
+server/internal/handler/market_personal.go
+  s_355efa27872896::t_4f0a7af4e9ddfe 35
+  s_355efa27872896::t_2b0420433681a5 36,38-51,701-713,715-718,812
+  s_355efa27872896::t_818391ef3070ea 37,714
+packages/views/market/market-agent-introduction.tsx
+  s_355efa27872896::t_426e494278123b 19,21
+  s_355efa27872896::t_9f2389dcea80f5 4,18
+packages/views/market/department-picker.tsx
+  s_355efa27872896::t_42ed3665db356b 20,28,68-71,73,95
+packages/views/market/market-squad-detail-header.tsx
+  s_0105f8d9ff489b::t_352a130143a3e6 78,84,86
+packages/views/market/market-squad-like-button.tsx
+  s_355efa27872896::t_7d2d0d70e1f422 25
+e2e/personal-market-publication.spec.ts
+  s_355efa27872896::t_f61e76182a0ab8 31-70
+  s_355efa27872896::t_53df10777c99d7 28-30
+  s_355efa27872896::t_735b0cc983cfef 71-73
+packages/views/market/personal-market-agent-dialog.tsx
+  s_355efa27872896::t_ebbe3c3c37b7bf 657
+  s_355efa27872896::t_fe9b7b7b565ec8 467
+  s_355efa27872896::t_f61e76182a0ab8 741
+  s_355efa27872896::t_4f0a7af4e9ddfe 559
+  s_355efa27872896::t_42ed3665db356b 3,405,442,468,525,538,540,542,551-557,574,579,584,631-632,646,648-650,652,656,662,669,671-672,677,688-689,691,701,705,725-726,728-735,737-740,742-743,745-774,877,887,893-894,899,901-902,907-912,915-916,918
+  s_355efa27872896::t_1ba2406b908403 287,297,300,309,334,878
+  s_355efa27872896::t_7317ff1611a35e 727,736,896,900
+  s_355efa27872896::t_2b0420433681a5 28-30,77,381-384,386,413,474-477,520,541,587-588,634-637,702-704,706-707,710-712,714-722,776,781,831-838,895,897-898,917,919-921
+  s_355efa27872896::t_b823a1a783e255 321,332,892
+  s_355efa27872896::t_c428fe8c643a6a 775
+  s_355efa27872896::t_4ee3bcd11dec0f 824,846
+  s_355efa27872896::t_e357e9e1cd0fb2 316,647,744,823
+packages/views/skills/components/skill-market-dialog.test.tsx
+  s_355efa27872896::t_1ba2406b908403 682
+  s_355efa27872896::t_c76ed1fbe249f8 52,673-681,683-686
+packages/views/locales/en/skills.json
+  s_355efa27872896::t_c5f85d12b2d84b 86-87
+packages/views/locales/zh-Hans/skills.json
+  s_355efa27872896::t_05ff6722d3b203 83-84
+packages/views/skills/components/skill-market-dialog.tsx
+  s_355efa27872896::t_5b1be18ccc02af 72,75,189,210,213,263,294,309,353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c13cb00c7cf7df477b5a393d19656acddc5f2ede",
+  "prompts": {},
+  "sessions": {
+    "s_0105f8d9ff489b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2033b-0d00-77f3-98b2-78b103832468",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_355efa27872896": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f7e8-60ae-7731-8e2a-16ae1db206c0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

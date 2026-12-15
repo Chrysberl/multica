@@ -1,0 +1,26 @@
+server/internal/service/workflow_v2_activation.go
+  h_736e25de75185c 305-315
+server/internal/service/workflow_v2_control.go
+  h_736e25de75185c 376,378-380,382-384
+server/internal/service/workflow_v2_legacy_activation.go
+  h_736e25de75185c 10,22,111-121,124,155-157,210,214,217-223,225-247,249,253,257,261,266,270,273,275,279,282,286,289,293,297,303,308,312
+server/internal/service/workflow_v2_legacy_activation_test.go
+  h_736e25de75185c 38,354,368-377,395-496
+server/pkg/db/generated/workflow_run.sql.go
+  h_736e25de75185c 307-347,1684-1765
+server/pkg/db/queries/workflow_run.sql
+  h_736e25de75185c 429-457
+specs/multica-ad-390/TECH.md
+  h_736e25de75185c 49,56-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "0ff81c2688ee6147351dc591d4ff09164c5963b1",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

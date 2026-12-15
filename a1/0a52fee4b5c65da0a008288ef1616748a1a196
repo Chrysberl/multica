@@ -1,0 +1,48 @@
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_2026a10e325ba1::t_eec5c5b8b28f12 40,47-50,53-55,57,62,65-66,68-90
+  s_2026a10e325ba1::t_a92b87c253ea9c 7,12-14,18,39,41-46,51-52,56,58-61,63-64,67
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  s_2026a10e325ba1::t_8baf2b6b31527b 36-40
+  s_2026a10e325ba1::t_9e63d6aaba0f54 20,28,252-270
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_2026a10e325ba1::t_f6636c52b79d8e 6,8,45-54,72,83,96-102,133,138-140
+server/internal/handler/runtime_pool_agent.go
+  s_2026a10e325ba1::t_f6636c52b79d8e 91,140-144,157-159
+server/internal/handler/runtime_pool_templates_test.go
+  s_2026a10e325ba1::t_2c9fc33fbc5411 18,22,24,28-32,37-40,85-105,107-122
+  s_2026a10e325ba1::t_a49f30e9febe69 106
+apps/docs/content/docs/runtime-pools.mdx
+  s_2026a10e325ba1::t_eef208017f163b 430
+  s_2026a10e325ba1::t_ddde567a3812f1 167,465
+  s_2026a10e325ba1::t_f4f8c94c072e80 466
+packages/core/types/agent.ts
+  s_2026a10e325ba1::t_f6636c52b79d8e 844-847
+packages/core/runtime-pools/index.ts
+  s_2026a10e325ba1::t_f6636c52b79d8e 166-170
+packages/views/agents/create/use-create-agent-form.ts
+  s_2026a10e325ba1::t_f6636c52b79d8e 23,108
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2026a10e325ba1::t_eef208017f163b 376
+  s_2026a10e325ba1::t_ddde567a3812f1 170,411
+  s_2026a10e325ba1::t_9ee9470736b45d 412
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_2026a10e325ba1::t_f6636c52b79d8e 10,39
+packages/views/agents/components/agent-detail-inspector.tsx
+  s_2026a10e325ba1::t_4751b6ac6840c9 532
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a10a52fee4b5c65da0a008288ef1616748a1a196",
+  "prompts": {},
+  "sessions": {
+    "s_2026a10e325ba1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b52-4c85-7ad2-b2f4-f729d8dbb872",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

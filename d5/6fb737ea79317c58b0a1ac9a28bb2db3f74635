@@ -1,0 +1,49 @@
+apps/docs/content/docs/chat.mdx
+  s_0bdbb27d9ddf0b::t_1e9d7bce5a48ab 28-29
+apps/docs/content/docs/chat.zh.mdx
+  s_0bdbb27d9ddf0b::t_69cae64a59bc86 28-29
+packages/core/agents/derive-presence.test.ts
+  s_0bdbb27d9ddf0b::t_998d2b1d4ddac3 206-214
+packages/core/agents/derive-presence.ts
+  s_0bdbb27d9ddf0b::t_027fd70e8dd1e1 83
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  s_2cd722caa47f6c::t_33b6ea8cc9f4cd 13,78-107
+packages/core/realtime/use-realtime-sync.test.ts
+  s_2cd722caa47f6c::t_8ca8de10773ce0 538-561,572
+packages/core/realtime/use-realtime-sync.ts
+  s_0bdbb27d9ddf0b::t_3bb24131da3933 8,154-160,179,674,679,971
+packages/views/chat/components/chat-thread-list.test.tsx
+  s_0bdbb27d9ddf0b::t_13e37bcf63b7b9 4,20,55,117-154
+packages/views/chat/components/chat-thread-list.tsx
+  s_0bdbb27d9ddf0b::t_64517824e85115 44,48-55,60,152-161,232-233,241,243-252
+server/internal/handler/issue_wakeup_test.go
+  s_0bdbb27d9ddf0b::t_fa0e7f5c48012a 204-210,225-226,231
+server/pkg/db/generated/agent.sql.go
+  s_0bdbb27d9ddf0b::t_52abb0ca5387b4 8108,8126,8147
+server/pkg/db/queries/agent.sql
+  s_0bdbb27d9ddf0b::t_61dc29d199470a 3270,3291,3298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d56fb737ea79317c58b0a1ac9a28bb2db3f74635",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    },
+    "s_2cd722caa47f6c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1dcf7-4b0d-70d3-9fa6-9658cefa4b33",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

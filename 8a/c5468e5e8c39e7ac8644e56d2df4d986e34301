@@ -1,0 +1,19 @@
+packages/views/personal/personal-assistant-settings.tsx
+  s_a309811e803e9c::t_e458dd81efdd7d 89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8ac5468e5e8c39e7ac8644e56d2df4d986e34301",
+  "prompts": {},
+  "sessions": {
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

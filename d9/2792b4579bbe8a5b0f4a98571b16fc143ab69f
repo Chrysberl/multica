@@ -1,0 +1,41 @@
+apps/docs/content/docs/members-roles.mdx
+  s_b45a6b20da395d::t_1d7fe4324d2e5e 78-80
+apps/docs/content/docs/members-roles.zh.mdx
+  s_b45a6b20da395d::t_1d7fe4324d2e5e 79-81
+packages/core/api/workspace-join-schema.test.ts
+  s_b45a6b20da395d::t_aac6b89ea5b9e6 64-74
+packages/core/api/workspace-join-schema.ts
+  s_b45a6b20da395d::t_983f6f99d3689f 8,26
+packages/views/locales/en/settings.json
+  s_b45a6b20da395d::t_a42ca9b85937f2 2234
+packages/views/locales/zh-Hans/settings.json
+  s_b45a6b20da395d::t_82a6671ef6f5fc 2219
+packages/views/settings/components/join-requests-list.tsx
+  s_b45a6b20da395d::t_8036ff6bf07c7e 61,92-98
+packages/views/workspace/join-request-form.test.tsx
+  s_b45a6b20da395d::t_36b9828df6199d 31,171,187,192-202
+server/internal/handler/workspace_join_request.go
+  s_b45a6b20da395d::t_962bdddfc1ca4f 27,257-259
+server/internal/handler/workspace_join_request_test.go
+  s_b45a6b20da395d::t_1400eb4cfdbc43 154-175
+server/pkg/db/generated/workspace_join_request.sql.go
+  s_b45a6b20da395d::t_be699e640dc8d4 246-247,275,302
+server/pkg/db/queries/workspace_join_request.sql
+  s_b45a6b20da395d::t_e82508bfb971db 18-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d92792b4579bbe8a5b0f4a98571b16fc143ab69f",
+  "prompts": {},
+  "sessions": {
+    "s_b45a6b20da395d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a216b2-accf-7331-b2f3-a11c4da0a18a",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

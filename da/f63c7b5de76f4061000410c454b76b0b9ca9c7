@@ -1,0 +1,24 @@
+conf/docker/build-step.sh
+  s_7994cf11bc97ef::t_9a81bb21ebc368 1-40
+conf/docker/build-step.test.mjs
+  s_7994cf11bc97ef::t_b645f231854d58 58-67
+  s_7994cf11bc97ef::t_9d0fb4d5f77a88 1-57
+conf/docker/Dockerfile
+  s_7994cf11bc97ef::t_9a81bb21ebc368 8-11,27,31,41,45,51,63-65,74,80,128,141,143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "daf63c7b5de76f4061000410c454b76b0b9ca9c7",
+  "prompts": {},
+  "sessions": {
+    "s_7994cf11bc97ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0b3f5-f9e9-71f3-a47a-9cc3f2c8acb4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

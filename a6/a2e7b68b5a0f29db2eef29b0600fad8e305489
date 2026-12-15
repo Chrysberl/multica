@@ -1,0 +1,54 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 151-152,156-203
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 119-158,199-200
+server/cmd/server/main.go
+  h_33a1bf155b9880 788
+server/cmd/server/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 90-102
+server/cmd/server/runtime_pool_dispatcher_test.go
+  h_33a1bf155b9880 5-7,13-14,66-91
+server/internal/daemon/repocache/identity_test.go
+  h_33a1bf155b9880 176
+server/internal/handler/runtime_pool_agent_test.go
+  h_33a1bf155b9880 6,20,33,41,89-107
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_33a1bf155b9880 86,96,148-158,160-170,275
+server/internal/handler/runtime_pool_execution_test.go
+  h_33a1bf155b9880 182
+server/internal/poolab/authorization.go
+  h_33a1bf155b9880 1-52
+server/internal/poolab/authorization_test.go
+  h_33a1bf155b9880 1-56
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 28
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_33a1bf155b9880 71-74
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 266-283
+server/internal/service/runtime_pool_authorization.go
+  h_33a1bf155b9880 1-42
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 137-139,202-204
+server/internal/service/runtime_pool_selector.go
+  h_33a1bf155b9880 141-143
+server/internal/service/runtime_pool_selector_test.go
+  h_33a1bf155b9880 15,25-28,67,80,82-108
+server/internal/service/runtime_pool_workflow_test.go
+  h_33a1bf155b9880 5,10,18,25-36,50-59
+server/internal/service/runtime_selector.go
+  h_33a1bf155b9880 40-42,46
+server/internal/service/task.go
+  h_33a1bf155b9880 61-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a6a2e7b68b5a0f29db2eef29b0600fad8e305489",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

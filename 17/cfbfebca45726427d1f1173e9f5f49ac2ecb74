@@ -1,0 +1,51 @@
+specs/codefuse-one/TECH.md
+  s_3590c57316e0cd::t_dbb288846cc3dd 125-126,173-210
+  s_3590c57316e0cd::t_721d41cb296f95 27-33,91,122-124,130-132,134,152-153,172
+server/internal/inboxmsgbroker/config.go
+  s_3590c57316e0cd::t_3d97fed236ddae 3,10-15
+server/internal/inboxmsgbroker/worker_test.go
+  s_3590c57316e0cd::t_3d97fed236ddae 28
+apps/docs/content/docs/inbox.zh.mdx
+  s_3590c57316e0cd::t_bf5b45aff81db7 86
+specs/codefuse-one/dev-verification-20261117.md
+  s_3590c57316e0cd::t_bf5b45aff81db7 5,8-9,86,116,118,120-121,160,163
+server/cmd/server/inbox_msgbroker_test.go
+  s_3590c57316e0cd::t_3d97fed236ddae 13-14,57,106,116-141,144
+  s_e0f7a67e772bed::t_b3c78b3148844d 142-143
+specs/codefuse-one/PRODUCT.md
+  s_3590c57316e0cd::t_b649074fba73cb 17-18
+  s_3590c57316e0cd::t_721d41cb296f95 16
+server/cmd/server/inbox_msgbroker.go
+  s_3590c57316e0cd::t_3d97fed236ddae 13,22,24,28
+server/internal/inboxmsgbroker/config_test.go
+  s_3590c57316e0cd::t_b649074fba73cb 7,11-15
+  s_3590c57316e0cd::t_721d41cb296f95 3-5,8,10,16-17,19,21-26,28-29
+apps/docs/content/docs/inbox.mdx
+  s_3590c57316e0cd::t_bf5b45aff81db7 86,90
+server/cmd/server/main.go
+  s_3590c57316e0cd::t_3d97fed236ddae 778
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "17cfbfebca45726427d1f1173e9f5f49ac2ecb74",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_e0f7a67e772bed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ee8d-9b40-75f0-9f42-35a01974ab40",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

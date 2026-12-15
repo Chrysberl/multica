@@ -1,0 +1,14 @@
+docs/design-docs/active/2026-09-16-antcode-pr-webhook-task-continuity.md
+  h_d9dee50117b31f 164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "19e5874e82ffb3a46d7b21273190d7fdad107577",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

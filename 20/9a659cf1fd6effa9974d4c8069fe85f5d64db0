@@ -1,0 +1,14 @@
+e2e/workflow-step-outputs.spec.ts
+  h_9bd5a639df3eb2 158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "209a659cf1fd6effa9974d4c8069fe85f5d64db0",
+  "prompts": {},
+  "humans": {
+    "h_9bd5a639df3eb2": {
+      "author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

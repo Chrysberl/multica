@@ -1,0 +1,38 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 34,40
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 69,75
+packages/core/autopilots/antcode-queries.test.ts
+  h_d9dee50117b31f 1-32
+packages/core/autopilots/antcode-queries.ts
+  h_d9dee50117b31f 10-12
+packages/views/autopilots/components/antcode-trigger-section.test.tsx
+  h_d9dee50117b31f 1-32
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  h_d9dee50117b31f 54-57
+packages/views/autopilots/components/autopilot-dialog.project.test.tsx
+  h_d9dee50117b31f 6,140,142,157,160,170-172,183,305-339
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 437-440,448,455,534
+packages/views/locales/en/autopilots.json
+  h_d9dee50117b31f 760-761
+packages/views/locales/zh-Hans/autopilots.json
+  h_d9dee50117b31f 756-757
+server/internal/handler/autopilot_antcode_hooks_test.go
+  h_d9dee50117b31f 420-449
+server/internal/handler/project.go
+  h_d9dee50117b31f 693-703,711-716
+server/internal/service/autopilot_issue_recovery_test.go
+  h_d9dee50117b31f 94,107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "1c02d59f3c97be74482c4f6f7cc05988dc9380f3",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

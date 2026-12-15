@@ -1,0 +1,42 @@
+apps/docs/content/docs/environment-variables.mdx
+  h_33a1bf155b9880 58-60
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_33a1bf155b9880 58-60
+server/cmd/server/main.go
+  h_33a1bf155b9880 767-768
+server/cmd/server/router.go
+  h_33a1bf155b9880 287-288
+server/cmd/server/router_wakeup_config_test.go
+  h_33a1bf155b9880 6,8,10,15,19,22,25-29,35-42,49-51,54-59,62-66,68-69,71-126,130-151
+server/cmd/server/wakeup_config.go
+  h_33a1bf155b9880 1-56
+server/internal/service/issue_wakeup.go
+  h_33a1bf155b9880 706-707,1048,1059
+server/internal/service/issue_wakeup_activity.go
+  h_33a1bf155b9880 16-18,228-232,234
+server/internal/service/issue_wakeup_hourly_config_test.go
+  h_33a1bf155b9880 18,89-111
+server/internal/service/issue_wakeup_safety_test.go
+  h_33a1bf155b9880 55
+server/internal/service/issue_wakeup_system.go
+  h_33a1bf155b9880 408-409,673,680,797,804
+server/internal/service/issue_wakeup_workflow_test.go
+  h_33a1bf155b9880 75
+server/internal/service/task.go
+  h_33a1bf155b9880 49-50
+server/migrations/ant_20261020_001_issue_wakeup_hourly_limit.down.sql
+  h_33a1bf155b9880 1-6
+server/migrations/ant_20261020_001_issue_wakeup_hourly_limit.up.sql
+  h_33a1bf155b9880 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "d67648c261f847461848383a49e39f51688e5f45",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

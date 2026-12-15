@@ -1,0 +1,25 @@
+server/migrations/ant_20261130_001_dima_sync_schema.up.sql
+  s_2d1ad9e8015d36::t_6a5f62ff61940b 1-54
+server/cmd/migrate/migrate_invalid_index_test.go
+  s_2d1ad9e8015d36::t_6a5f62ff61940b 117-125
+server/cmd/migrate/main.go
+  s_2d1ad9e8015d36::t_6a5f62ff61940b 176-185
+server/cmd/migrate/dima_sync_migration_test.go
+  s_2d1ad9e8015d36::t_6a5f62ff61940b 27-31,34-35,49-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c5a92cc9459bfdaaae2e718a99875080c9270a1f",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

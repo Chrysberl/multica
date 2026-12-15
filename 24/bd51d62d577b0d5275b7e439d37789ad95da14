@@ -1,0 +1,27 @@
+server/internal/antdingtalk/iam.go
+  s_e69756f3c1cbfe::t_d23acffd2f40ed 38-68,80,85-87,106,114,118-125,129,134-144
+  s_e69756f3c1cbfe::t_b90ddd753fdae0 145
+server/internal/antdingtalk/iam_test.go
+  s_e69756f3c1cbfe::t_790e863c161b9b 78-81,83-91,98,118-151
+  s_e69756f3c1cbfe::t_20fc877f9b8520 58-72
+server/internal/handler/workspace_join_request.go
+  s_e69756f3c1cbfe::t_d23acffd2f40ed 502,514,615
+server/internal/handler/workspace_join_request_test.go
+  s_e69756f3c1cbfe::t_790e863c161b9b 359,385,391-394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "24bd51d62d577b0d5275b7e439d37789ad95da14",
+  "prompts": {},
+  "sessions": {
+    "s_e69756f3c1cbfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1b4-94a2-7343-9b83-cd06cd8ec422",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

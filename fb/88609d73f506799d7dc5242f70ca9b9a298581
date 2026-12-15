@@ -1,0 +1,35 @@
+apps/docs/content/docs/cli.mdx
+  s_bb52f421b3553b::t_faf495085bc5fe 305,492
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_bb52f421b3553b::t_faf495085bc5fe 99
+apps/docs/content/docs/cli.zh.mdx
+  s_bb52f421b3553b::t_faf495085bc5fe 465
+apps/docs/content/docs/agents.mdx
+  s_bb52f421b3553b::t_faf495085bc5fe 310
+server/cmd/multica/cmd_agent_test.go
+  s_bb52f421b3553b::t_3f3f31b3b11d31 80,82-92,97-119,121-124,126-128
+apps/docs/content/docs/agents.zh.mdx
+  s_bb52f421b3553b::t_faf495085bc5fe 28
+server/cmd/multica/cmd_agent.go
+  s_bb52f421b3553b::t_faf495085bc5fe 69-73,236,990,1003-1005,1007-1011
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  s_bb52f421b3553b::t_faf495085bc5fe 7
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_bb52f421b3553b::t_faf495085bc5fe 633,636-637,640
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fb88609d73f506799d7dc5242f70ca9b9a298581",
+  "prompts": {},
+  "sessions": {
+    "s_bb52f421b3553b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207d7-e334-70a2-a4dd-ea93175271d6",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

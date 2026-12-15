@@ -1,0 +1,39 @@
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_b00b641ca4de70::t_bd7979cfb6b57e 15
+  s_b00b641ca4de70::t_99ce10349344de 42-46
+server/internal/handler/daemon.go
+  s_b00b641ca4de70::t_301f1a80696fba 5732-5736,5760-5762
+server/internal/handler/workflow_leader_agent_reply_test.go
+  s_b00b641ca4de70::t_d7b9b7c7bc11d2 1-58
+server/internal/handler/workflow_leader_agent_reply_db_test.go
+  s_b00b641ca4de70::t_97e1b9ace4751e 1-135
+server/internal/service/workflow_v2_leader.go
+  s_b00b641ca4de70::t_acfb981dee1189 20-28
+docs/workflow-design-philosophy.md
+  s_b00b641ca4de70::t_9f4a314fa7080d 347-352
+server/internal/handler/comment.go
+  s_b00b641ca4de70::t_10ded9a6170560 1831-1838,1841
+  s_b00b641ca4de70::t_a619f9857a7def 1800-1830,1839-1840,1842-1854
+  s_b00b641ca4de70::t_d3a363f7ceb6ee 2273-2291
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_b00b641ca4de70::t_aabacb907666ac 136-171
+server/internal/handler/workflow_v2.go
+  s_b00b641ca4de70::t_399851f5e00696 202-206
+  s_b00b641ca4de70::t_2b458fbdc940c5 869-885
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d12511c44cd4f747945be1d49b89079ed4c8a6dd",
+  "prompts": {},
+  "sessions": {
+    "s_b00b641ca4de70": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1ed5d-9a1f-76c2-808d-05be432c097d",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

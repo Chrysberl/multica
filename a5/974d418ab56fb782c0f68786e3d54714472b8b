@@ -1,0 +1,56 @@
+apps/docs/content/docs/environment-variables.mdx
+  h_33a1bf155b9880 56-72
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_33a1bf155b9880 56-72
+docs/engineering/issue-wakeups.md
+  h_33a1bf155b9880 473-474,632-633,668-678
+packages/views/autopilots/components/workspace-wakeups.test.tsx
+  h_33a1bf155b9880 340
+packages/views/locales/en/issues.json
+  h_33a1bf155b9880 1580,1604
+packages/views/locales/zh-Hans/issues.json
+  h_33a1bf155b9880 1530,1553
+server/cmd/multica/cmd_issue_wakeup.go
+  h_33a1bf155b9880 24
+server/cmd/server/router.go
+  h_33a1bf155b9880 566
+server/cmd/server/router_wakeup_config_test.go
+  h_33a1bf155b9880 1-19
+server/internal/handler/handler.go
+  h_33a1bf155b9880 610
+server/internal/service/builtin_skills/multica-antinternal/references/issues-source-map.md
+  h_33a1bf155b9880 20-25
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 101-103
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_33a1bf155b9880 558-565
+server/internal/service/issue_wakeup.go
+  h_33a1bf155b9880 706-712,1049-1051,1056,1067
+server/internal/service/issue_wakeup_activity.go
+  h_33a1bf155b9880 16
+server/internal/service/issue_wakeup_config.go
+  h_33a1bf155b9880 1-30
+server/internal/service/issue_wakeup_config_test.go
+  h_33a1bf155b9880 1-185
+server/internal/service/issue_wakeup_hourly_config_test.go
+  h_33a1bf155b9880 1-88
+server/internal/service/issue_wakeup_safety_test.go
+  h_33a1bf155b9880 55
+server/internal/service/issue_wakeup_system.go
+  h_33a1bf155b9880 408-410,670-673,677,684,797-799,804,811
+server/internal/service/issue_wakeup_workflow_test.go
+  h_33a1bf155b9880 6,17,70-83,122,141-150
+server/internal/service/task.go
+  h_33a1bf155b9880 29,49-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a5974d418ab56fb782c0f68786e3d54714472b8b",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

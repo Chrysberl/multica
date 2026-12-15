@@ -1,0 +1,21 @@
+server/pkg/memorykernel/kernel.go
+  s_2382d5a3773130::t_beac7be0aa92e8 70,94-101
+server/pkg/memorykernel/kernel_test.go
+  s_2382d5a3773130::t_a4beb69c0ea949 103-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "c4939f9acee14a0275368489914045f528d8410e",
+  "prompts": {},
+  "sessions": {
+    "s_2382d5a3773130": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e246-f9c0-7a33-abaf-9d3b01f7812c",
+        "model": "GPT-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

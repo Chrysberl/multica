@@ -1,0 +1,21 @@
+packages/views/market/market-detail-page.render.test.tsx
+  s_f5990153f650b8::t_fd8a03d3aad542 646-651,665,737,744-745,747-749
+packages/views/market/delete-market-squad-action.test.tsx
+  s_f5990153f650b8::t_fd8a03d3aad542 19-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "13e4a9fa1e9f9a01dbb84f371e939bb68f74da50",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,1168 @@
+.aci/base-images.yml
+  h_d9dee50117b31f 12,23,34
+.aci/cli-release-formal.yml
+  h_d9dee50117b31f 24,142
+.aci/cli-release-test.yml
+  h_d9dee50117b31f 21
+.aci/desktop-homebrew-promote.yml
+  h_d9dee50117b31f 19
+.aci/dev-deploy.yml
+  h_d9dee50117b31f 24
+.aci/mirror-base-images.yml
+  h_d9dee50117b31f 1-29
+.aci/pre-release.yml
+  h_d9dee50117b31f 60-61,65,73,105
+.aci/prod-release.yml
+  h_d9dee50117b31f 45,75,78,113
+.aci/stable-deploy.yml
+  h_d9dee50117b31f 23-24,28
+.dockerignore
+  h_d9dee50117b31f 54
+.env.example
+  h_d9dee50117b31f 714,817-819
+apps/desktop/eslint.config.mjs
+  h_d9dee50117b31f 8,13-19
+apps/desktop/scripts/anc-build-all.mjs
+  h_d9dee50117b31f 1-256
+apps/desktop/scripts/anc-build-all.test.mjs
+  h_d9dee50117b31f 1-67
+apps/desktop/scripts/bootstrap-partner-tools.cjs
+  h_d9dee50117b31f 1-297
+apps/desktop/scripts/bootstrap-partner-tools.test.mjs
+  h_d9dee50117b31f 1-268
+apps/desktop/scripts/bundle-cli.mjs
+  h_d9dee50117b31f 16,18,77,90,116-117,140-142,151,160-163,173
+apps/desktop/scripts/bundle-cli.test.mjs
+  h_d9dee50117b31f 1-118
+apps/desktop/scripts/notarize-partner.mjs
+  h_d9dee50117b31f 1-70
+apps/desktop/scripts/notarize-partner.test.mjs
+  h_d9dee50117b31f 1-157
+apps/desktop/scripts/package-antcli.mjs
+  h_d9dee50117b31f 4,8
+apps/desktop/scripts/package.mjs
+  h_d9dee50117b31f 367,376-378,395-402,442,511-515,529,536,546
+apps/desktop/scripts/package.test.mjs
+  h_d9dee50117b31f 600-635
+apps/desktop/scripts/partner-tools.json
+  h_d9dee50117b31f 1-28
+apps/docs/app/[lang]/layout.tsx
+  h_d9dee50117b31f 4,17-20,24-27,36-40
+apps/docs/content/docs/aci-pipeline-integration.mdx
+  h_d9dee50117b31f 33,35,37-42,89
+apps/docs/content/docs/aci-pipeline-integration.zh.mdx
+  h_d9dee50117b31f 33,35,37-42,89
+apps/docs/content/docs/agent-memory.mdx
+  h_d9dee50117b31f 3,6,8,10,12,14,16,18
+apps/docs/content/docs/agent-memory.zh.mdx
+  h_d9dee50117b31f 3,6,8,10,12,14,16,18
+apps/docs/content/docs/antcode-integration.mdx
+  h_d9dee50117b31f 20,54,56,58,60-62
+apps/docs/content/docs/antcode-integration.zh.mdx
+  h_d9dee50117b31f 20,54,56,58,60-62
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 102-141,197-198,237-238,401,403,405,427-428,433,439
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 121-154,210-211,250-251,406,408,410,432-433,438,444
+apps/docs/content/docs/chat.mdx
+  h_d9dee50117b31f 18-19
+apps/docs/content/docs/chat.zh.mdx
+  h_d9dee50117b31f 18-19
+apps/docs/content/docs/cli.mdx
+  h_d9dee50117b31f 116-117,126-129,282,334-335,355,386,451,453,455-457,459
+apps/docs/content/docs/cli.zh.mdx
+  h_d9dee50117b31f 115-116,125-128,263,307-308,328,359,421,423,425-427,429
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_d9dee50117b31f 14,28,34,48,50,54,164,166,168,172-173
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_d9dee50117b31f 8,28,34,48,50,54,169,171,173,177-178
+apps/docs/content/docs/desktop-app.mdx
+  h_d9dee50117b31f 33-34,37-38
+apps/docs/content/docs/desktop-app.zh.mdx
+  h_d9dee50117b31f 33-34,37-38
+apps/docs/content/docs/developers/contributing.mdx
+  h_d9dee50117b31f 10-15,38-39,149-169,268-273
+apps/docs/content/docs/developers/contributing.zh.mdx
+  h_d9dee50117b31f 10-15,38-39,135-155,254-259
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_d9dee50117b31f 141-154,167-168
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_d9dee50117b31f 175,181-182,264-277
+apps/docs/content/docs/environment-variables.mdx
+  h_d9dee50117b31f 56-61
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_d9dee50117b31f 56-61
+apps/docs/content/docs/github-integration.mdx
+  h_d9dee50117b31f 64
+apps/docs/content/docs/github-integration.zh.mdx
+  h_d9dee50117b31f 62
+apps/docs/content/docs/issues.mdx
+  h_d9dee50117b31f 27-28,43,49,51,156,162-163,174,182-184,186,190,196-199,202-203,220-221
+apps/docs/content/docs/issues.zh.mdx
+  h_d9dee50117b31f 26-28,46,50,52,159,165-166,177,185-187,189,193,199-202,205-206,224-225
+apps/docs/content/docs/mentioning-agents.mdx
+  h_d9dee50117b31f 71,102
+apps/docs/content/docs/mentioning-agents.zh.mdx
+  h_d9dee50117b31f 71,102
+apps/docs/content/docs/meta.json
+  h_d9dee50117b31f 22
+apps/docs/content/docs/meta.zh.json
+  h_d9dee50117b31f 23
+apps/docs/content/docs/project-resources.mdx
+  h_d9dee50117b31f 28
+apps/docs/content/docs/project-resources.zh.mdx
+  h_d9dee50117b31f 28
+apps/docs/content/docs/providers.mdx
+  h_d9dee50117b31f 67-70
+apps/docs/content/docs/providers.zh.mdx
+  h_d9dee50117b31f 67-70
+apps/docs/content/docs/self-host-quickstart.mdx
+  h_d9dee50117b31f 507-587
+apps/docs/content/docs/self-host-quickstart.zh.mdx
+  h_d9dee50117b31f 476-545
+apps/docs/content/docs/squads.mdx
+  h_d9dee50117b31f 184,186-197,202,222,225-226,269-272,307-314,317-319,326,332-336,343-344
+apps/docs/content/docs/squads.zh.mdx
+  h_d9dee50117b31f 197,199-210,215,235,238-239,310-317,320-322,329,335-339,346-347,430-433
+apps/docs/content/docs/tasks.mdx
+  h_d9dee50117b31f 63-64,69
+apps/docs/content/docs/tasks.zh.mdx
+  h_d9dee50117b31f 86,105-106
+apps/docs/content/docs/workspaces.mdx
+  h_d9dee50117b31f 66-85
+apps/docs/content/docs/workspaces.zh.mdx
+  h_d9dee50117b31f 46,71-90
+apps/mobile/lib/markdown/markdown-style.ts
+  h_d9dee50117b31f 181-189,360
+apps/mobile/lib/markdown/markdown.tsx
+  h_d9dee50117b31f 5-10,28-29,36-39
+apps/mobile/lib/markdown/preprocess.test.ts
+  h_d9dee50117b31f 8-45
+apps/mobile/lib/markdown/preprocess.ts
+  h_d9dee50117b31f 26-41,140-142,144
+apps/web/app/(landing)/layout.tsx
+  h_d9dee50117b31f 1,11-12,14-15
+apps/web/app/[workspaceSlug]/(dashboard)/layout.test.tsx
+  h_d9dee50117b31f 1-30
+apps/web/app/[workspaceSlug]/(dashboard)/layout.tsx
+  h_d9dee50117b31f 23
+apps/web/app/layout.tsx
+  h_d9dee50117b31f 3,22,37-50,57-60,68-82
+apps/web/components/page-view-tracker.test.tsx
+  h_d9dee50117b31f 13,15-16,25-34
+apps/web/components/page-view-tracker.tsx
+  h_d9dee50117b31f 20-22,47
+apps/web/next.config.test.ts
+  h_d9dee50117b31f 80-111
+apps/web/next.config.ts
+  h_d9dee50117b31f 28-30,57-59,68-71
+apps/web/tsconfig.build.json
+  h_d9dee50117b31f 1-12
+buildconfig.json
+  h_d9dee50117b31f 9
+conf/docker/Dockerfile
+  h_d9dee50117b31f 1-2,8-11,33,52,54,60-62,81,114,122-123,144,146-147
+conf/docker/Dockerfile.base-go
+  h_d9dee50117b31f 2
+conf/docker/Dockerfile.base-web
+  h_d9dee50117b31f 2
+conf/docker/Dockerfile.mirror
+  h_d9dee50117b31f 1-3
+conf/docker/scripts/admin/bin/resolve-database-url.sh
+  h_d9dee50117b31f 13,17,33
+conf/docker/scripts/admin/bin/start.sh
+  h_d9dee50117b31f 164
+dev.sh
+  h_d9dee50117b31f 19-22,35
+docs/design-docs/active/2026-08-11-antcode-repositories-and-pull-requests.md
+  h_d9dee50117b31f 19-28
+docs/design-docs/active/2026-08-26-aci-issue-pipeline-integration.md
+  h_d9dee50117b31f 192-193,199-202,455-484
+docs/desktop-oss-distribution.md
+  h_d9dee50117b31f 131-134,143-204,269-286
+docs/dingtalk-source-map.md
+  h_d9dee50117b31f 22-23
+docs/memory/1.0.0-agent-context.md
+  h_d9dee50117b31f 1,3,5,7,9,11,13,15,19,21-22,25-28,30,34,36,38,40,42-46,48,50,52,54,56-61,63
+docs/memory/1.4.0-memory-retirement.md
+  h_d9dee50117b31f 1,3,5,7,9-16,18,20,22,24-29,31,33,35-44,46,48,50,52-61,63,65,67,69,71,73,75,77-83,85,87-92,94,96,98-101,103,105,107,109,111,113-123,125,127,129-135,137,139-144,146
+docs/memory/agent-memory-retirement-announcement.md
+  h_d9dee50117b31f 1-28
+docs/memory/phase-one-stability-review-20261010.md
+  h_d9dee50117b31f 1-103
+docs/references/default-runtime-source-map.md
+  h_d9dee50117b31f 6,11,24
+docs/release-policy.md
+  h_d9dee50117b31f 210
+docs/workflow-design-philosophy.md
+  h_d9dee50117b31f 93-98,152-159,170,277-280,282-286,290-293,313-315
+docs/workflow-skill-source-map.md
+  h_d9dee50117b31f 11,26,37,67-70
+e2e/fixtures.ts
+  h_d9dee50117b31f 9,118-144
+e2e/workflow-step-retry.spec.ts
+  h_d9dee50117b31f 1-240
+packages/core/announcements/dismissal-store.test.ts
+  h_d9dee50117b31f 1-38
+packages/core/announcements/dismissal-store.ts
+  h_d9dee50117b31f 1-44
+packages/core/announcements/index.ts
+  h_d9dee50117b31f 2,4-6,8-14
+packages/core/announcements/schema.test.ts
+  h_d9dee50117b31f 1-22
+packages/core/announcements/schema.ts
+  h_d9dee50117b31f 1-26
+packages/core/api/autopilot-once.test.ts
+  h_d9dee50117b31f 1-2,10-16,18-23,26-36,52-89
+packages/core/api/client.test.ts
+  h_d9dee50117b31f 14-22,120,126,131,146,155,4351-4378
+packages/core/api/client.ts
+  h_d9dee50117b31f 3,1382-1385,1456-1459,3418-3420,3591,3609,5006,5009,5074,5086,5101,5309,5315
+packages/core/api/schema.test.ts
+  h_d9dee50117b31f 1203-1209
+packages/core/api/schemas.test.ts
+  h_d9dee50117b31f 56,610-619,1125-1129,2270-2278
+packages/core/api/schemas.ts
+  h_d9dee50117b31f 1-2,976-978,1133,1446,1795,2094,2450,2485,3211,3668
+packages/core/api/workflow-schemas.test.ts
+  h_d9dee50117b31f 58-66,69-84
+packages/core/api/workflow-schemas.ts
+  h_d9dee50117b31f 73,217,253,306
+packages/core/autopilots/dima-queries.test.ts
+  h_d9dee50117b31f 1-21
+packages/core/autopilots/dima-queries.ts
+  h_d9dee50117b31f 113-115,118-119
+packages/core/chat/store.test.ts
+  h_d9dee50117b31f 177-192
+packages/core/chat/store.ts
+  h_d9dee50117b31f 59,325-326,360,407-410,619-625
+packages/core/issue-views/active-view-store.ts
+  h_d9dee50117b31f 51
+packages/core/issue-views/baseline.ts
+  h_d9dee50117b31f 23-24,84-85,117-118,131-132
+packages/core/issues/attachment-delete.test.tsx
+  h_d9dee50117b31f 1-51
+packages/core/issues/mutations.ts
+  h_d9dee50117b31f 1,178-184,220-226,991-1005
+packages/core/issues/queries.test.ts
+  h_d9dee50117b31f 2,21,334-343,642-654
+packages/core/issues/queries.ts
+  h_d9dee50117b31f 1,124,131,242-243,406,414,448,451-452,459-463
+packages/core/issues/run-steering.test.ts
+  h_d9dee50117b31f 4,15-25
+packages/core/issues/run-steering.ts
+  h_d9dee50117b31f 49-54
+packages/core/issues/stores/index.ts
+  h_d9dee50117b31f 3
+packages/core/issues/stores/time-format-store.test.ts
+  h_d9dee50117b31f 1-40
+packages/core/issues/stores/time-format-store.ts
+  h_d9dee50117b31f 1-30
+packages/core/issues/stores/view-store-subscriber-filter.test.ts
+  h_d9dee50117b31f 1-46
+packages/core/issues/stores/view-store.ts
+  h_d9dee50117b31f 130-131,147,255-256,333-334,387-388,465-479,550-551,562-567,579-580,744-745,884-889
+packages/core/issues/surface/repository.ts
+  h_d9dee50117b31f 1,17,24
+packages/core/issues/timestamp.test.ts
+  h_d9dee50117b31f 1-2,4-8,11-14,17-20,22
+packages/core/issues/timestamp.ts
+  h_d9dee50117b31f 1-7
+packages/core/issues/ws-updaters.ts
+  h_d9dee50117b31f 6,682
+packages/core/labels/mutations.ts
+  h_d9dee50117b31f 128,150
+packages/core/labels/queries.ts
+  h_d9dee50117b31f 35
+packages/core/package.json
+  h_d9dee50117b31f 25,33,51
+packages/core/permissions/index.ts
+  h_d9dee50117b31f 15
+packages/core/permissions/rules.ts
+  h_d9dee50117b31f 3,145-158
+packages/core/platform/auth-initializer.test.tsx
+  h_d9dee50117b31f 43
+packages/core/platform/auth-initializer.tsx
+  h_d9dee50117b31f 14,63
+packages/core/properties/mutations.test.tsx
+  h_d9dee50117b31f 13,61-91
+packages/core/properties/mutations.ts
+  h_d9dee50117b31f 1,5,108-109,123-126,139,170,191,201
+packages/core/properties/pending-writes.test.ts
+  h_d9dee50117b31f 1-34
+packages/core/properties/pending-writes.ts
+  h_d9dee50117b31f 1-32
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  h_d9dee50117b31f 613-636
+packages/core/realtime/use-realtime-sync.ts
+  h_d9dee50117b31f 1121,1267-1274,1279-1286,1314-1319
+packages/core/tracert/index.test.ts
+  h_d9dee50117b31f 38-47,67,211-244
+packages/core/tracert/index.ts
+  h_d9dee50117b31f 4,12-14,31-33,133,139-141,146-147,153-155,168,171,224-225,235,249,252,258-259
+packages/core/tracert/pages.test.ts
+  h_d9dee50117b31f 6-7,18-21,25,29,33,40,47,56,60,64,89,96-105
+packages/core/tracert/pages.ts
+  h_d9dee50117b31f 1,4-8,18,24-37,39-48,54
+packages/core/tracert/tabs.ts
+  h_d9dee50117b31f 1-5,11-13,15-18,20-26,28-31,33-37,39-57
+packages/core/types/agent.ts
+  h_d9dee50117b31f 312-313,389-390
+packages/core/types/api.ts
+  h_d9dee50117b31f 1,40-41,195-196,278-279,338-339,504
+packages/core/types/autopilot.ts
+  h_d9dee50117b31f 179,245
+packages/core/types/issue.ts
+  h_d9dee50117b31f 1,239
+packages/core/types/property.ts
+  h_d9dee50117b31f 158-160
+packages/core/types/workspace.ts
+  h_d9dee50117b31f 160
+packages/core/workflows/graph.test.ts
+  h_d9dee50117b31f 1-138
+packages/core/workflows/graph.ts
+  h_d9dee50117b31f 1-112
+packages/core/workflows/index.ts
+  h_d9dee50117b31f 14-16,19-21
+packages/core/workflows/mutations.ts
+  h_d9dee50117b31f 19,25,31
+packages/core/workflows/run-timeline.test.ts
+  h_d9dee50117b31f 1-101
+packages/core/workflows/run-timeline.ts
+  h_d9dee50117b31f 1-130
+packages/core/workflows/source.test.ts
+  h_d9dee50117b31f 29,39,47
+packages/core/workflows/source.ts
+  h_d9dee50117b31f 271-275
+packages/core/workspace/align-project-selection.test.tsx
+  h_d9dee50117b31f 1-112
+packages/core/workspace/align-project-selection.ts
+  h_d9dee50117b31f 1-88
+packages/core/workspace/align-project-snapshot.ts
+  h_d9dee50117b31f 1-20
+packages/core/workspace/alignment.test.ts
+  h_d9dee50117b31f 1-120
+packages/core/workspace/alignment.ts
+  h_d9dee50117b31f 1-252
+packages/core/workspace/mutations.ts
+  h_d9dee50117b31f 34-35
+packages/ui/components/ui/popover.tsx
+  h_d9dee50117b31f 23-24,29,43-44
+packages/ui/fonts/README.md
+  h_d9dee50117b31f 1-14
+packages/ui/fonts/geist-mono-LICENSE.txt
+  h_d9dee50117b31f 1-93
+packages/ui/fonts/instrument-serif-LICENSE.txt
+  h_d9dee50117b31f 1-93
+packages/ui/fonts/inter-LICENSE.txt
+  h_d9dee50117b31f 1-93
+packages/ui/fonts/manifest.json
+  h_d9dee50117b31f 1-46
+packages/ui/fonts/source-serif-4-LICENSE.txt
+  h_d9dee50117b31f 1-93
+packages/views/agents/components/agent-overview-pane.test.tsx
+  h_d9dee50117b31f 155,207-220
+packages/views/agents/components/agent-overview-pane.tsx
+  h_d9dee50117b31f 60,75
+packages/views/ant-dingtalk/installation-panel.tsx
+  h_d9dee50117b31f 896
+packages/views/autopilots/components/autopilot-dialog.project.test.tsx
+  h_d9dee50117b31f 158,169,186,190-192,195-211,213,220
+packages/views/autopilots/components/autopilot-dialog.schedule.test.tsx
+  h_d9dee50117b31f 266-286
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 3,388,481,656,748-755,878,881,941
+packages/views/autopilots/components/dima-multi-select.tsx
+  h_d9dee50117b31f 5,41,60,153,196-216
+packages/views/autopilots/components/dima-scope-picker.tsx
+  h_d9dee50117b31f 21,24-27,30-31,33,43,54,56,61,93-96,108,231,287,291,293,295,298,302,305,307,318-320
+packages/views/autopilots/components/dima-trigger-activity.test.tsx
+  h_d9dee50117b31f 3-4,19,21-29,31,60-61,64-80,82-222
+packages/views/autopilots/components/dima-trigger-section.test.ts
+  h_d9dee50117b31f 45-47
+packages/views/autopilots/components/dima-trigger-section.tsx
+  h_d9dee50117b31f 23-29,46,52,87,90-105,130-131,177,206,215-219,221-228,230,233,236,238-241,243,245-247,250-266,268-271,295-297,303,313-316,324,335-340,358,460,476,486-493,501,504,514,576,593,650,680,691,698-704,757-797,801,810,818,824-828
+packages/views/chat/components/chat-fab.tsx
+  h_d9dee50117b31f 3-9,37-55,75-140,154-181
+packages/views/common/align-project-select.test.tsx
+  h_d9dee50117b31f 1-81
+packages/views/common/align-project-select.tsx
+  h_d9dee50117b31f 1-160
+packages/views/common/align-query-error.tsx
+  h_d9dee50117b31f 1-12
+packages/views/common/task-steering-upgrade-notice.tsx
+  h_d9dee50117b31f 3,5-8
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  h_d9dee50117b31f 15-16,27,30-37,328,338-398,463,528-545,858
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  h_d9dee50117b31f 22-23,77-78,86,407,801,836-852,906,1587,1726-1737,1752-1761,1784-1788,1935,1957,1986-1987,1994,1996-2000,2003-2004,2071,2130,2196
+packages/views/common/task-transcript/build-steps.test.ts
+  h_d9dee50117b31f 179-199
+packages/views/common/task-transcript/build-steps.ts
+  h_d9dee50117b31f 1-2,172,206-211
+packages/views/common/use-align-project-label.ts
+  h_d9dee50117b31f 1-20
+packages/views/editor/content-editor.tsx
+  h_d9dee50117b31f 52,135-136,262-263,375,568,602,604,617,931-936,941,951
+packages/views/editor/extensions/image-view.test.tsx
+  h_d9dee50117b31f 1-117
+packages/views/editor/extensions/image-view.tsx
+  h_d9dee50117b31f 13-16,19-34,41-73,75,77-82
+packages/views/editor/extensions/index.ts
+  h_d9dee50117b31f 38,149-150,302
+packages/views/editor/extensions/submit-shortcut.test.ts
+  h_d9dee50117b31f 136-159
+packages/views/editor/extensions/submit-shortcut.ts
+  h_d9dee50117b31f 55,71
+packages/views/editor/styles/code.css
+  h_d9dee50117b31f 180-252
+packages/views/editor/styles/prose.css
+  h_d9dee50117b31f 435-450
+packages/views/editor/styles/shell.css
+  h_d9dee50117b31f 38-44
+packages/views/editor/title-editor.tsx
+  h_d9dee50117b31f 42-43,130,178,181
+packages/views/issues/components/comment-card-actions-menu.test.tsx
+  h_d9dee50117b31f 13-20,45
+packages/views/issues/components/comment-card-copy-link.test.tsx
+  h_d9dee50117b31f 13-20,45,137
+packages/views/issues/components/comment-card-deleted.test.tsx
+  h_d9dee50117b31f 14-21,46
+packages/views/issues/components/comment-card.test.tsx
+  h_d9dee50117b31f 10-17
+packages/views/issues/components/comment-card.tsx
+  h_d9dee50117b31f 47-48,218-219,225-226,244-245,252-257,725,756,774-775,1094,1312,1336-1337
+packages/views/issues/components/comment-composers.test.tsx
+  h_d9dee50117b31f 487-522
+packages/views/issues/components/comment-trigger-chips.test.tsx
+  h_d9dee50117b31f 98-112
+packages/views/issues/components/comment-trigger-chips.tsx
+  h_d9dee50117b31f 28,263-270
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  h_d9dee50117b31f 46,49-52,58-59,148,162,164,166-169,171-182,184-191,193-197,200,205-215
+packages/views/issues/components/dima-work-item-picker.tsx
+  h_d9dee50117b31f 48,134,151,173,175,222,227,427,435,506-514
+packages/views/issues/components/execution-log-section.test.tsx
+  h_d9dee50117b31f 5,7,17-27,38-49,103,533-562
+packages/views/issues/components/execution-log-section.tsx
+  h_d9dee50117b31f 75,92,156,160,224,227,229
+packages/views/issues/components/filter-chips-bar.tsx
+  h_d9dee50117b31f 196-197,212-213,239,243,277-278,301-303,350-355,454-465
+packages/views/issues/components/inline-comment-run.focus.test.tsx
+  h_d9dee50117b31f 18-25
+packages/views/issues/components/inline-comment-run.test.tsx
+  h_d9dee50117b31f 16-23,430-435
+packages/views/issues/components/inline-comment-run.tsx
+  h_d9dee50117b31f 26-27,81,184,218
+packages/views/issues/components/issue-align-projects.tsx
+  h_d9dee50117b31f 1-29
+packages/views/issues/components/issue-attachment-delete-dialog.test.tsx
+  h_d9dee50117b31f 1-77
+packages/views/issues/components/issue-attachment-delete-dialog.tsx
+  h_d9dee50117b31f 1-71
+packages/views/issues/components/issue-attachments-view.tsx
+  h_d9dee50117b31f 50-51,73,102,540-542
+packages/views/issues/components/issue-detail.test.tsx
+  h_d9dee50117b31f 19,21-23,124-127,234,238,411,848,1794-1821,2617-2676,2747
+packages/views/issues/components/issue-detail.tsx
+  h_d9dee50117b31f 44,51,111-113,154,160,741,761,889,942-943,1562,1599-1607,1873,3299-3307,3616,3645,3691,3810-3811,3912-3926,4066,4207,4635-4636,4776,4780-4781,5079-5083
+packages/views/issues/components/issue-timeline-geometry.test.ts
+  h_d9dee50117b31f 307-322
+packages/views/issues/components/issue-timeline-geometry.ts
+  h_d9dee50117b31f 109,111,123-127,248,250
+packages/views/issues/components/issue-timeline-view.test.tsx
+  h_d9dee50117b31f 13-15,25-27,31,51-55,61-63,72-73,75,113,117-336,630,647-648,667,681
+packages/views/issues/components/issue-timeline-view.tsx
+  h_d9dee50117b31f 13-14,18-19,29-40,42-48,91-92,94,100-101,130-147,149-152,158,160,167,169,176,181-323,325-356,375,385-389,415,417-420,437,528-564,567-571,584-590,592,596-598,615-617,620-621,628-632,648-652,719-777,779-781,866,868-869,884-885,889,892-893,919-921,930-938,940-942,948,951-1026,1032-1037,1039-1046,1075-1076,1078,1080,1083,1090-1110,1128-1218,1309,1481,1509,1582
+packages/views/issues/components/issues-header.subscriber-filter.test.tsx
+  h_d9dee50117b31f 1-3,5-15,17-37,39,41-64,66-76
+packages/views/issues/components/issues-header.tsx
+  h_d9dee50117b31f 96,139-140,163-166,213-214,233-241,252-253,261,311,328,341,382,392,1205,1221,1339-1350,1456-1457,1494-1495,1693-1725,1973-1974,2040-2041
+packages/views/issues/components/issues-page.tsx
+  h_d9dee50117b31f 18,36,45,72-81,197
+packages/views/issues/components/pickers/align-property-picker.test.tsx
+  h_d9dee50117b31f 1-37
+packages/views/issues/components/pickers/align-property-picker.tsx
+  h_d9dee50117b31f 1-65
+packages/views/issues/components/pickers/assignee-picker.tsx
+  h_d9dee50117b31f 244-251,285-290
+packages/views/issues/components/pickers/custom-property-picker.tsx
+  h_d9dee50117b31f 3-4,31-33,35,91-92,99-100,108-112,120-121,139-160,175,185,243-244,529-530
+packages/views/issues/components/retry-run-button.tsx
+  h_d9dee50117b31f 17-19
+packages/views/issues/components/save-view-dialog.tsx
+  h_d9dee50117b31f 593-594
+packages/views/issues/components/table-view.tsx
+  h_d9dee50117b31f 1079
+packages/views/issues/components/thread-minimap.test.tsx
+  h_d9dee50117b31f 7-14,431
+packages/views/issues/components/thread-minimap.tsx
+  h_d9dee50117b31f 9-10,300,627
+packages/views/issues/components/time-format-toggle.test.tsx
+  h_d9dee50117b31f 1-65
+packages/views/issues/components/time-format-toggle.tsx
+  h_d9dee50117b31f 1-38
+packages/views/issues/components/wakeup-create.test.tsx
+  h_d9dee50117b31f 193,200
+packages/views/issues/hooks/use-issue-timestamp.ts
+  h_d9dee50117b31f 1-31
+packages/views/issues/hooks/use-recipient-actions.ts
+  h_d9dee50117b31f 9,28,102
+packages/views/issues/surface/issue-surface.tsx
+  h_d9dee50117b31f 101,191,212,286
+packages/views/issues/surface/types.ts
+  h_d9dee50117b31f 29-30
+packages/views/issues/surface/use-issue-surface-controller.test.tsx
+  h_d9dee50117b31f 210-224
+packages/views/issues/surface/use-issue-surface-controller.ts
+  h_d9dee50117b31f 224-225,403-404,484-485,513-514,698-699,715-716,754-755
+packages/views/issues/surface/use-issue-surface-data.ts
+  h_d9dee50117b31f 3-4,115-116,148-149,163-166
+packages/views/layout/app-sidebar.test.tsx
+  h_d9dee50117b31f 49-50
+packages/views/layout/app-sidebar.tsx
+  h_d9dee50117b31f 10,935
+packages/views/layout/help-launcher.test.tsx
+  h_d9dee50117b31f 16,68,73,77,82,127-137
+packages/views/layout/help-launcher.tsx
+  h_d9dee50117b31f 20,23-26,38,77
+packages/views/layout/join-dingtalk-card.tsx
+  h_d9dee50117b31f 7,19,21-24
+packages/views/layout/platform-announcement.test.tsx
+  h_d9dee50117b31f 1,3-11,13-14,16-21,23-29,32-34,36-43,45-46,48-60,62-67,69-70,72-99,101-108
+packages/views/layout/platform-announcement.tsx
+  h_d9dee50117b31f 3-12,16,20-32,34-38,42-44,46-47,49-64,66-74,76-87
+packages/views/layout/sidebar-notice-card.tsx
+  h_d9dee50117b31f 1-32
+packages/views/locales/en/agents.json
+  h_d9dee50117b31f 314,1066
+packages/views/locales/en/autopilots.json
+  h_d9dee50117b31f 289,330-332,364-365,369,397
+packages/views/locales/en/issues.json
+  h_d9dee50117b31f 128-129,360-367,423,802-806,1091,1147-1165,1477
+packages/views/locales/en/layout.json
+  h_d9dee50117b31f 45
+packages/views/locales/en/modals.json
+  h_d9dee50117b31f 236
+packages/views/locales/en/projects.json
+  h_d9dee50117b31f 93
+packages/views/locales/en/runtimes.json
+  h_d9dee50117b31f 211,238,570
+packages/views/locales/en/settings.json
+  h_d9dee50117b31f 724,729,950-951,1944-2005
+packages/views/locales/en/workflows.json
+  h_d9dee50117b31f 29,101-108,202-207,214-217,223,243-252,255-256,270,292,304-337
+packages/views/locales/zh-Hans/agents.json
+  h_d9dee50117b31f 304,1045
+packages/views/locales/zh-Hans/autopilots.json
+  h_d9dee50117b31f 289,330-332,364-365,369,397
+packages/views/locales/zh-Hans/issues.json
+  h_d9dee50117b31f 127-128,357-364,417,770-774,1051,1107-1124,1429
+packages/views/locales/zh-Hans/layout.json
+  h_d9dee50117b31f 45
+packages/views/locales/zh-Hans/modals.json
+  h_d9dee50117b31f 234
+packages/views/locales/zh-Hans/projects.json
+  h_d9dee50117b31f 92
+packages/views/locales/zh-Hans/runtimes.json
+  h_d9dee50117b31f 199,225,553
+packages/views/locales/zh-Hans/settings.json
+  h_d9dee50117b31f 720,725,946-947,1933-1994
+packages/views/locales/zh-Hans/workflows.json
+  h_d9dee50117b31f 29,101-108,202-207,214-217,223,243-252,255-256,270,292,304-337
+packages/views/modals/create-issue.tsx
+  h_d9dee50117b31f 57,106-107,926-933,996-999,1012
+packages/views/my-issues/components/my-issues-page.tsx
+  h_d9dee50117b31f 6-7,21,26,31-43,60
+packages/views/projects/components/project-detail.tsx
+  h_d9dee50117b31f 5,18,424-433,502
+packages/views/projects/components/project-resources-github-ref.test.tsx
+  h_d9dee50117b31f 62-66,92-95
+packages/views/projects/components/project-resources-section.test.tsx
+  h_d9dee50117b31f 13,62,69-72,130,199-216,244
+packages/views/projects/components/project-resources-section.tsx
+  h_d9dee50117b31f 28,69,127-128,541-557
+packages/views/runtimes/components/poolab-runtime-step.tsx
+  h_d9dee50117b31f 3-4,29,177,302-306
+packages/views/runtimes/components/poolab-setup-feedback.tsx
+  h_d9dee50117b31f 3-5,7-49,52-58,60-65,67-68,70,72-107,109-121,125-138,141-147,149-166,168-183
+packages/views/runtimes/components/runtime-alert.interaction.test.tsx
+  h_d9dee50117b31f 36,149-150,153,163-164,166,173,179,189-206,356,363,369
+packages/views/runtimes/components/runtime-alert.tsx
+  h_d9dee50117b31f 42-44,119-125,196,217,290,342-343,360-365,377,460-461,491-498,521-532,539,544,558-564
+packages/views/runtimes/components/runtime-alert.updates.test.tsx
+  h_d9dee50117b31f 13,18,27,52-54,63-96,99,101,115-118,122,127,134,138,155-156,163-164,175
+packages/views/runtimes/components/update-section.test.tsx
+  h_d9dee50117b31f 215-230
+packages/views/runtimes/components/update-section.tsx
+  h_d9dee50117b31f 56-58,74-76,132,135,148-156,215-216,258-268,334
+packages/views/settings/components/align-domain-select.tsx
+  h_d9dee50117b31f 1-77
+packages/views/settings/components/align-projects-row.test.tsx
+  h_d9dee50117b31f 1-2,4-5,7-8,10-11,13-15,17-47,50-69,72-91
+packages/views/settings/components/align-projects-row.tsx
+  h_d9dee50117b31f 1-94
+packages/views/settings/components/antcode-repositories-tab.tsx
+  h_d9dee50117b31f 223,384-398,465,547-551,650-655,668,967-986
+packages/views/settings/components/dingtalk-tab.tsx
+  h_d9dee50117b31f 1174
+packages/views/settings/components/labels-tab.test.tsx
+  h_d9dee50117b31f 42,51
+packages/views/settings/components/labs-tab.test.tsx
+  h_d9dee50117b31f 26,135,137,141-147
+packages/views/settings/components/labs-tab.tsx
+  h_d9dee50117b31f 3,70-78
+packages/views/settings/components/properties-tab.tsx
+  h_d9dee50117b31f 130,263,338-339
+packages/views/settings/components/repositories-tab.test.tsx
+  h_d9dee50117b31f 1171-1271
+packages/views/settings/components/responsible-team-row.tsx
+  h_d9dee50117b31f 1-52
+packages/views/settings/components/settings-page.test.tsx
+  h_d9dee50117b31f 4-6,98,436-462
+packages/views/settings/components/settings-page.tsx
+  h_d9dee50117b31f 31,304-308
+packages/views/settings/components/use-auto-save.test.tsx
+  h_d9dee50117b31f 2,20,25,27,33,36,106-127
+packages/views/settings/components/use-auto-save.ts
+  h_d9dee50117b31f 13-14,37,68,75,91,118,120-122,138
+packages/views/settings/components/workspace-tab.test.tsx
+  h_d9dee50117b31f 12,31,52,89-95,117,147-156
+packages/views/settings/components/workspace-tab.tsx
+  h_d9dee50117b31f 36,60-61,96,410-411,484
+packages/views/squads/components/squad-detail-page.test.tsx
+  h_d9dee50117b31f 18,21-32,72-87
+packages/views/squads/components/squad-detail-page.tsx
+  h_d9dee50117b31f 1226,1329,1357,1422
+packages/views/workflows/components/editor-step-inspector.tsx
+  h_d9dee50117b31f 1-2,8-18,22,24,35,45,53-55,61,66-67,70-76,111-116,118-153,157-179,181-182,192-200,202-203,243-253,255,262-271,329-355,372-383,400,405-573,589-592,595-597,607,613-614,644-645
+packages/views/workflows/components/editor-strip.tsx
+  h_d9dee50117b31f 1,5,14-22,33,44,52,61,65-74
+packages/views/workflows/components/use-editor-selection.ts
+  h_d9dee50117b31f 34-39,76,90,93-94
+packages/views/workflows/components/workflow-canvas.test.tsx
+  h_d9dee50117b31f 1,3-16,18-52,54-63,66-94,96-101,103-106,108-110,113-116,118,120-131,134-137,139-143,145-151,153-154,156-158,160-164,166-170,172,175-198,200-215,217-219,222-226,228-230,232-235,237,240-244,246-256,258-269,271-291
+packages/views/workflows/components/workflow-canvas.tsx
+  h_d9dee50117b31f 4-9,11-26,28-34,45-53,55-83,85-131,133-142,144-214,216-226,228-239,242-256,258-259,261-283,285-286,288-305,307-317,319-385,388-403,405-521,523-636,638-752,755,758-785,787-868,870,872,877-879,881-883,887,890-893,896,901-966
+packages/views/workflows/components/workflow-dag-board.tsx
+  h_d9dee50117b31f 157,169,275,369,374,385,399-407
+packages/views/workflows/components/workflow-dag-routing.test.tsx
+  h_d9dee50117b31f 5-6,8-15,39-51,79-81,89,100,102-103
+packages/views/workflows/components/workflow-dag.tsx
+  h_d9dee50117b31f 29,59-63,108-109,111-112,117-118,127,130
+packages/views/workflows/components/workflow-editor.test.tsx
+  h_d9dee50117b31f 3,5,10,43-46,51-53,67-89,109,114-117,154,241,244,248,255,278-279,290-434,439,441,455,459,467-470,477,481,484,498,517-519,523,526-527,533,537-544,566-593,604-715,759,764,785-786,788,792-898
+packages/views/workflows/components/workflow-editor.tsx
+  h_d9dee50117b31f 14-15,20,108-110,117,119,135,168,196-208,210-221,226,232,241-242,246-248,253-258,272,282,296,298,315,318,321,327-328,331,338,344-351,353,360-361,367-386
+packages/views/workflows/components/workflow-output-references.tsx
+  h_d9dee50117b31f 1-3,5-31,34-38,41-55,57-61,63-85,87-118,120,122-141,143,145-146
+packages/views/workflows/components/workflow-status-badge.tsx
+  h_d9dee50117b31f 8-9,27-30
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  h_d9dee50117b31f 166-167,171-210
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  h_d9dee50117b31f 10,112-114,162-183,304-325,328-346
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  h_d9dee50117b31f 19,159,200-248
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  h_d9dee50117b31f 74-76,102
+scripts/mist-database-config.test.sh
+  h_d9dee50117b31f 56-66,326,410-411
+scripts/release-pipelines.test.sh
+  h_d9dee50117b31f 16-17,50,53-64,72-74,76-79,125-127
+server/cmd/migrate/main.go
+  h_d9dee50117b31f 180
+server/cmd/multica/cmd_agent_memory.go
+  h_d9dee50117b31f 18
+server/cmd/multica/cmd_agent_memory_phase_one_test.go
+  h_d9dee50117b31f 1-30
+server/cmd/multica/cmd_autopilot.go
+  h_d9dee50117b31f 146,160,505
+server/cmd/multica/cmd_autopilot_counted_test.go
+  h_d9dee50117b31f 8,10-11,14-23
+server/cmd/multica/cmd_autopilot_dima.go
+  h_d9dee50117b31f 17,25,92-95,118,127,173,180,197,229,241
+server/cmd/multica/cmd_autopilot_dima_test.go
+  h_d9dee50117b31f 35,49,85-92,94-157,159-160,162-164,166-182,185-187,189
+server/cmd/multica/cmd_issue.go
+  h_d9dee50117b31f 629-630,1476-1482,1660,1691
+server/cmd/multica/cmd_issue_dima.go
+  h_d9dee50117b31f 15,18-20,56,76,93,106-124,130-133,153,159,183,186-188,201-203,225,315
+server/cmd/multica/cmd_issue_dima_tenant_test.go
+  h_d9dee50117b31f 1-166
+server/cmd/multica/cmd_issue_dima_test.go
+  h_d9dee50117b31f 23,57-58,697,710,717-720,764-771,831-838,853-855,864-865
+server/cmd/multica/cmd_issue_test.go
+  h_d9dee50117b31f 1027
+server/cmd/multica/cmd_notification_group.go
+  h_d9dee50117b31f 18
+server/cmd/multica/cmd_notification_group_rules.go
+  h_d9dee50117b31f 1,3-10,12,14-15,17-27,29-34,36-38,40-64,66-75,77-79,81-102,104-115,117-129,131-168
+server/cmd/multica/cmd_notification_group_rules_test.go
+  h_d9dee50117b31f 1-181
+server/cmd/multica/cmd_property.go
+  h_d9dee50117b31f 136,532-540,678,691-696
+server/cmd/server/main.go
+  h_d9dee50117b31f 767-768,778,780,986-988
+server/cmd/server/router.go
+  h_d9dee50117b31f 286-289,570,1978-1980,2021-2024
+server/cmd/server/router_context_injection_test.go
+  h_d9dee50117b31f 5,66-112
+server/cmd/server/router_wakeup_config_test.go
+  h_d9dee50117b31f 1-152
+server/cmd/server/wakeup_config.go
+  h_d9dee50117b31f 1-56
+server/internal/announcement/config.go
+  h_d9dee50117b31f 1-43
+server/internal/announcement/config_test.go
+  h_d9dee50117b31f 1-39
+server/internal/antdingtalk/dingtalk/ant_shared.go
+  h_d9dee50117b31f 27,38
+server/internal/antdingtalk/dingtalk/dingtalk_channel.go
+  h_d9dee50117b31f 30,94,154-158,163-165,172-180,203,266-271
+server/internal/antdingtalk/dingtalk/dispatch.go
+  h_d9dee50117b31f 81,87,93,99,112
+server/internal/antdingtalk/dingtalk/group_card.go
+  h_d9dee50117b31f 62,84,92,96-99,122,131,136,140-142,145,150,153-161,164-170,172-174,176-178
+server/internal/antdingtalk/dingtalk/group_card_test.go
+  h_d9dee50117b31f 32-34,43-45,137
+server/internal/antdingtalk/dingtalk/message_observation.go
+  h_d9dee50117b31f 1-87
+server/internal/antdingtalk/dingtalk/message_observation_test.go
+  h_d9dee50117b31f 1-206
+server/internal/antdingtalk/dingtalk/outbound.go
+  h_d9dee50117b31f 130
+server/internal/antdingtalk/dingtalk/outbound_send.go
+  h_d9dee50117b31f 42-46,65-66,74,78-80,90,147,151-160,166,179-181,183-186
+server/internal/antdingtalk/dingtalk/outbound_send_test.go
+  h_d9dee50117b31f 332-336
+server/internal/antdingtalk/dingtalk/replier.go
+  h_d9dee50117b31f 218
+server/internal/antdingtalk/dingtalk/replier_test.go
+  h_d9dee50117b31f 30
+server/internal/antdingtalk/dingtalk/ws_connector.go
+  h_d9dee50117b31f 403-409
+server/internal/antdingtalk/install.go
+  h_d9dee50117b31f 261,354
+server/internal/antdingtalk/notification.go
+  h_d9dee50117b31f 36,117-132,155-161
+server/internal/antdingtalk/notification_test.go
+  h_d9dee50117b31f 98,109,119,143,145,150,155,160-216
+server/internal/daemon/client_test.go
+  h_d9dee50117b31f 465-466
+server/internal/daemon/daemon.go
+  h_d9dee50117b31f 4749-4751,7768-7771
+server/internal/daemon/daemon_test.go
+  h_d9dee50117b31f 1044-1046
+server/internal/daemon/model_list_binary_test.go
+  h_d9dee50117b31f 182-254
+server/internal/daemon/model_qualify_test.go
+  h_d9dee50117b31f 168-216
+server/internal/daemon/prompt.go
+  h_d9dee50117b31f 124-128
+server/internal/daemon/skill_bundle_resolve_test.go
+  h_d9dee50117b31f 16-17,21-113
+server/internal/handler/aci_pipeline.go
+  h_d9dee50117b31f 45-63,406-411,476,498
+server/internal/handler/aci_pipeline_poll.go
+  h_d9dee50117b31f 1-28
+server/internal/handler/aci_pipeline_poll_test.go
+  h_d9dee50117b31f 1-104
+server/internal/handler/aci_pipeline_test.go
+  h_d9dee50117b31f 9,646-658,661-728
+server/internal/handler/aci_pipeline_wakeup_test.go
+  h_d9dee50117b31f 9,14,38-41,43-46,48,58-62,89-97
+server/internal/handler/agent.go
+  h_d9dee50117b31f 248,483-503
+server/internal/handler/agent_memory_permission_test.go
+  h_d9dee50117b31f 208-213
+server/internal/handler/agent_pre_start_script_test.go
+  h_d9dee50117b31f 321-323,352-360
+server/internal/handler/announcement_test.go
+  h_d9dee50117b31f 1-62
+server/internal/handler/antcode_checks.go
+  h_d9dee50117b31f 73,106
+server/internal/handler/antcode_checks_test.go
+  h_d9dee50117b31f 12,193-254
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 953-954,988-993,1311-1324
+server/internal/handler/autopilot_counted.go
+  h_d9dee50117b31f 68
+server/internal/handler/autopilot_counted_test.go
+  h_d9dee50117b31f 13,21,126
+server/internal/handler/autopilot_lifecycle_test.go
+  h_d9dee50117b31f 122
+server/internal/handler/autopilot_once.go
+  h_d9dee50117b31f 30-36
+server/internal/handler/autopilot_once_test.go
+  h_d9dee50117b31f 11,19
+server/internal/handler/autopilot_schedule_retired_test.go
+  h_d9dee50117b31f 1-131
+server/internal/handler/autopilot_title_template_test.go
+  h_d9dee50117b31f 1-63
+server/internal/handler/comment.go
+  h_d9dee50117b31f 1611
+server/internal/handler/comment_new_session_test.go
+  h_d9dee50117b31f 20
+server/internal/handler/config.go
+  h_d9dee50117b31f 9,12,17-18,142-143,145-149,170-176
+server/internal/handler/config_test.go
+  h_d9dee50117b31f 686-710
+server/internal/handler/context_injection_resolver.go
+  h_d9dee50117b31f 1-21
+server/internal/handler/context_injection_resolver_test.go
+  h_d9dee50117b31f 5-6,11-19,22-41
+server/internal/handler/dima_directory.go
+  h_d9dee50117b31f 234-238,245,258,285
+server/internal/handler/dima_msgbroker.go
+  h_d9dee50117b31f 158-162,166,171,180,390,531-532,579,593
+server/internal/handler/dima_msgbroker_test.go
+  h_d9dee50117b31f 809-817,819-845,849-899,901-906,1279-1377
+server/internal/handler/dingtalk_comment_mentions_test.go
+  h_d9dee50117b31f 8-9,26-27,138,145-149,230-246,250-346,348-349,351-352,354-356,358-359,363-429
+server/internal/handler/dingtalk_notification_channel.go
+  h_d9dee50117b31f 8,13,19,201,247,426,430,499,512,518,521,525,535-543
+server/internal/handler/dingtalk_notification_channel_test.go
+  h_d9dee50117b31f 416
+server/internal/handler/dingtalk_project_notification.go
+  h_d9dee50117b31f 638,644,742-763
+server/internal/handler/dingtalk_project_notification_test.go
+  h_d9dee50117b31f 20
+server/internal/handler/handler.go
+  h_d9dee50117b31f 33,486
+server/internal/handler/issue.go
+  h_d9dee50117b31f 9,97-100,1659-1664,2261-2266,2554-2567,3202-3203,3636
+server/internal/handler/issue_dima_inheritance_test.go
+  h_d9dee50117b31f 25,52-54,186-197
+server/internal/handler/issue_external_link.go
+  h_d9dee50117b31f 98-103
+server/internal/handler/issue_external_link_test.go
+  h_d9dee50117b31f 128,138,155-164
+server/internal/handler/issue_subscriber_filter.go
+  h_d9dee50117b31f 1,3-7,9-25,28-35
+server/internal/handler/issue_subscriber_filter_test.go
+  h_d9dee50117b31f 1-126
+server/internal/handler/issue_table_facets.go
+  h_d9dee50117b31f 61-63,203-206
+server/internal/handler/issue_table_query.go
+  h_d9dee50117b31f 125-134,312,633-645
+server/internal/handler/memory_phase_one_test.go
+  h_d9dee50117b31f 1-213
+server/internal/handler/native_channel_test.go
+  h_d9dee50117b31f 84,100-101
+server/internal/handler/property.go
+  h_d9dee50117b31f 21,98-101,441-451,476-486,608-610,698-699,710,725,744-771,773,801-803,844-845,855-866
+server/internal/handler/source_context.go
+  h_d9dee50117b31f 727
+server/internal/handler/task_supplement.go
+  h_d9dee50117b31f 15,63,66-68,70,82-113,115-116
+server/internal/handler/task_supplement_test.go
+  h_d9dee50117b31f 665-719
+server/internal/handler/workflow_openapi.yaml
+  h_d9dee50117b31f 153,381,403-405,465-466
+server/internal/handler/workflow_v2.go
+  h_d9dee50117b31f 76,125,190-197,286,292-293,335-336,537-540,569-574,595,623-624
+server/internal/handler/workflow_v2_retry_test.go
+  h_d9dee50117b31f 1-186
+server/internal/handler/workspace.go
+  h_d9dee50117b31f 1714
+server/internal/handler/workspace_align.go
+  h_d9dee50117b31f 1-218
+server/internal/handler/workspace_alignment_test.go
+  h_d9dee50117b31f 1-401
+server/internal/handler/workspace_labs.go
+  h_d9dee50117b31f 9,13-16,61-62,100,106,112-116,122,145
+server/internal/handler/workspace_labs_memory_retired_test.go
+  h_d9dee50117b31f 1-41
+server/internal/handler/workspace_team.go
+  h_d9dee50117b31f 1-171
+server/internal/hrorg/client.go
+  h_d9dee50117b31f 53-57,59-70,286-288,290-301
+server/internal/hrorg/department.go
+  h_d9dee50117b31f 1-118
+server/internal/hrorg/department_test.go
+  h_d9dee50117b31f 1-47
+server/internal/integrations/aci/client.go
+  h_d9dee50117b31f 1-158
+server/internal/integrations/aci/client_test.go
+  h_d9dee50117b31f 1-139
+server/internal/integrations/align/align.go
+  h_d9dee50117b31f 1-145
+server/internal/integrations/align/align_test.go
+  h_d9dee50117b31f 1-99
+server/internal/integrations/align/snapshots.go
+  h_d9dee50117b31f 1-141
+server/internal/integrations/dima/activity.go
+  h_d9dee50117b31f 134,137
+server/internal/integrations/dima/activity_test.go
+  h_d9dee50117b31f 143-173,175-177,179-183
+server/internal/integrations/dima/agent_assignment.go
+  h_d9dee50117b31f 46,49
+server/internal/integrations/dima/agent_assignment_test.go
+  h_d9dee50117b31f 55,59-61,81-85,87-89
+server/internal/integrations/dima/client.go
+  h_d9dee50117b31f 391,438,445-447
+server/internal/integrations/dima/client_test.go
+  h_d9dee50117b31f 447-464,466-490
+server/internal/integrations/dima/tenant.go
+  h_d9dee50117b31f 21-34
+server/internal/integrations/dima/types.go
+  h_d9dee50117b31f 336,376-381,489-491
+server/internal/integrations/dima/types_test.go
+  h_d9dee50117b31f 335-353
+server/internal/integrations/dingtalk/notification_client.go
+  h_d9dee50117b31f 197
+server/internal/integrations/dingtalk/notification_client_test.go
+  h_d9dee50117b31f 70-71
+server/internal/issueproperty/value.go
+  h_d9dee50117b31f 18,180-189
+server/internal/migrations/agent_memory_retired_comment_test.go
+  h_d9dee50117b31f 1-75
+server/internal/scheduler/jobs_aci_pipeline.go
+  h_d9dee50117b31f 1-21
+server/internal/service/autopilot.go
+  h_d9dee50117b31f 4,886-889,1141,1179-1193,1235,2228,2231-2235,2240-2242,2244-2249,2251,2253-2282,2284-2288,2290,2292-2295,2302,2326
+server/internal/service/autopilot_test.go
+  h_d9dee50117b31f 127-130,187-188,222-226,243-246
+server/internal/service/autopilot_title_template_test.go
+  h_d9dee50117b31f 1-158
+server/internal/service/autopilot_workflow_squad_test.go
+  h_d9dee50117b31f 43,59-61,97-98,143-145
+server/internal/service/builtin_memory_retired_test.go
+  h_d9dee50117b31f 1-53
+server/internal/service/builtin_skills.go
+  h_d9dee50117b31f 80,89
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_d9dee50117b31f 3,18-20,25-28,78
+server/internal/service/builtin_skills/multica-antinternal/references/align-source-map.md
+  h_d9dee50117b31f 1-7
+server/internal/service/builtin_skills/multica-antinternal/references/align.md
+  h_d9dee50117b31f 1-8
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_d9dee50117b31f 8,10-11,17-20,48-49,51-54
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  h_d9dee50117b31f 33-38,53
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  h_d9dee50117b31f 35,41-42,65-66,72-76
+server/internal/service/builtin_skills/multica-antinternal/references/issues-source-map.md
+  h_d9dee50117b31f 1-23
+server/internal/service/builtin_skills/multica-antinternal/references/issues.md
+  h_d9dee50117b31f 1-40
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_d9dee50117b31f 3,22,26
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  h_d9dee50117b31f 3-8
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  h_d9dee50117b31f 41-56
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  h_d9dee50117b31f 1-14
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_d9dee50117b31f 5,24-39,52,55-56,59,546-548,576-577
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_d9dee50117b31f 14-15,149-156,195-212
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_d9dee50117b31f 51,77-80
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_d9dee50117b31f 124-128,132-138,152-179,196-197
+server/internal/service/builtin_skills_legacy/multica-memory/SKILL.md
+  h_d9dee50117b31f 1-25
+server/internal/service/builtin_skills_legacy/multica-memory/references/memory-operations.md
+  h_d9dee50117b31f 3-7,230-233
+server/internal/service/builtin_skills_legacy/multica-memory/references/memory-source-map.md
+  h_d9dee50117b31f 1-19
+server/internal/service/builtin_skills_test.go
+  h_d9dee50117b31f 895
+server/internal/service/chat_squad_routing_test.go
+  h_d9dee50117b31f 83
+server/internal/service/issue.go
+  h_d9dee50117b31f 19,68-77,91-92,293,754,792-812
+server/internal/service/issue_dima.go
+  h_d9dee50117b31f 45-46,88
+server/internal/service/issue_wakeup.go
+  h_d9dee50117b31f 105,454,706-707,1048,1059
+server/internal/service/issue_wakeup_aci_pipeline_test.go
+  h_d9dee50117b31f 85,102,107
+server/internal/service/issue_wakeup_aci_poll.go
+  h_d9dee50117b31f 1-164
+server/internal/service/issue_wakeup_aci_poll_test.go
+  h_d9dee50117b31f 1-351
+server/internal/service/issue_wakeup_activity.go
+  h_d9dee50117b31f 16-18,227-235
+server/internal/service/issue_wakeup_condition.go
+  h_d9dee50117b31f 28-29,48,302-303,317-321,364-365
+server/internal/service/issue_wakeup_condition_test.go
+  h_d9dee50117b31f 280-286,288-289,343-399,401-405,407-408,410-472,474-475
+server/internal/service/issue_wakeup_hourly_config_test.go
+  h_d9dee50117b31f 1-111
+server/internal/service/issue_wakeup_safety_test.go
+  h_d9dee50117b31f 55
+server/internal/service/issue_wakeup_system.go
+  h_d9dee50117b31f 408-409,669,673,680,797,804
+server/internal/service/issue_wakeup_workflow_test.go
+  h_d9dee50117b31f 6,17,70-83,122,141-150
+server/internal/service/memory_check_test.go
+  h_d9dee50117b31f 3-14,78-155
+server/internal/service/runtime_selector.go
+  h_d9dee50117b31f 9,24-31,93-94,97-98,109-120,122-164
+server/internal/service/runtime_selector_test.go
+  h_d9dee50117b31f 67-68,83,86,103,121-122,196-197,200,348-450
+server/internal/service/task.go
+  h_d9dee50117b31f 48-51,1351,1525,2208,2540,4390-4393,7850-7853,8197
+server/internal/service/task_workflow_v2.go
+  h_d9dee50117b31f 295-296
+server/internal/service/workflow_advance.go
+  h_d9dee50117b31f 81-82
+server/internal/service/workflow_dag_advance.go
+  h_d9dee50117b31f 331,397
+server/internal/service/workflow_def.go
+  h_d9dee50117b31f 183-187
+server/internal/service/workflow_dynamic_routing_test.go
+  h_d9dee50117b31f 194-265
+server/internal/service/workflow_execution_source.go
+  h_d9dee50117b31f 65-69
+server/internal/service/workflow_source_convert.go
+  h_d9dee50117b31f 45
+server/internal/service/workflow_v2_activation.go
+  h_d9dee50117b31f 51-57,75,95,98-101,121,123-125,292-305,314-332,366,368,371-373,385-390,419-436
+server/internal/service/workflow_v2_api.go
+  h_d9dee50117b31f 42-51,252,256-260,267,273
+server/internal/service/workflow_v2_completed_retry.go
+  h_d9dee50117b31f 1-76
+server/internal/service/workflow_v2_completed_retry_integration_test.go
+  h_d9dee50117b31f 1-289
+server/internal/service/workflow_v2_completed_retry_test.go
+  h_d9dee50117b31f 1-91
+server/internal/service/workflow_v2_confirmation.go
+  h_d9dee50117b31f 139,256-260
+server/internal/service/workflow_v2_context.go
+  h_d9dee50117b31f 28,132-133,178-181,183,215-243,334,344,357
+server/internal/service/workflow_v2_context_test.go
+  h_d9dee50117b31f 86,139,205,260,272,277,288-294,298,305
+server/internal/service/workflow_v2_control.go
+  h_d9dee50117b31f 20-21,23-33,85,231-234,237-247,273,279-281,355-358,361,433-444,470-513,543
+server/internal/service/workflow_v2_eject.go
+  h_d9dee50117b31f 136-137,139
+server/internal/service/workflow_v2_execute.go
+  h_d9dee50117b31f 40-53,169-175
+server/internal/service/workflow_v2_execute_test.go
+  h_d9dee50117b31f 922,966-967,969-970,974-975,977-979,984,993-994,1042-1043,1051-1052,1066,1104-1105,1171-1172,1247-1315,1544-1547,1869-1872,1952
+server/internal/service/workflow_v2_initial_park_test.go
+  h_d9dee50117b31f 1-81
+server/internal/service/workflow_v2_interrupted_test.go
+  h_d9dee50117b31f 1-113
+server/internal/service/workflow_v2_legacy_failure_test.go
+  h_d9dee50117b31f 1-44
+server/internal/service/workflow_v2_notifications.go
+  h_d9dee50117b31f 93
+server/internal/service/workflow_v2_reconcile.go
+  h_d9dee50117b31f 132-151,153-163,165-171,173-174,177,395,685
+server/internal/service/workflow_v2_reconcile_test.go
+  h_d9dee50117b31f 93,99
+server/internal/service/workflow_v2_recovery_test.go
+  h_d9dee50117b31f 61,100
+server/internal/service/workflow_v2_retry_context.go
+  h_d9dee50117b31f 1-71
+server/internal/service/workflow_v2_retry_permissions_test.go
+  h_d9dee50117b31f 1-94
+server/internal/service/workflow_v2_signal.go
+  h_d9dee50117b31f 172
+server/internal/service/workflow_v2_source.go
+  h_d9dee50117b31f 1-281
+server/internal/service/workflow_v2_source_evidence_test.go
+  h_d9dee50117b31f 1-175
+server/internal/service/workflow_v2_source_mixed_test.go
+  h_d9dee50117b31f 1-119
+server/internal/service/workflow_v2_source_rebind_test.go
+  h_d9dee50117b31f 1-155
+server/internal/service/workflow_v2_source_test.go
+  h_d9dee50117b31f 1-578
+server/internal/service/workflow_v2_store.go
+  h_d9dee50117b31f 365-373
+server/internal/service/workflow_v2_task_failure.go
+  h_d9dee50117b31f 35-38,43-44,144-152,188,219-232,238
+server/migrations/ant_20261009_001_agent_memory_retired_comment.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261009_001_agent_memory_retired_comment.up.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261015_001_platform_announcement.down.sql
+  h_d9dee50117b31f 1-22
+server/migrations/ant_20261015_001_platform_announcement.up.sql
+  h_d9dee50117b31f 1-22
+server/migrations/ant_20261019_001_workspace_alignment.down.sql
+  h_d9dee50117b31f 1-14
+server/migrations/ant_20261019_001_workspace_alignment.up.sql
+  h_d9dee50117b31f 1-14
+server/migrations/ant_20261019_002_align_project_snapshot_index.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261019_002_align_project_snapshot_index.up.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261020_001_issue_wakeup_hourly_limit.down.sql
+  h_d9dee50117b31f 1-6
+server/migrations/ant_20261020_001_issue_wakeup_hourly_limit.up.sql
+  h_d9dee50117b31f 1-5
+server/pkg/agent/thinking.go
+  h_d9dee50117b31f 335-339
+server/pkg/agent/thinking_test.go
+  h_d9dee50117b31f 12,486-514
+server/pkg/agent/version.go
+  h_d9dee50117b31f 312-343
+server/pkg/agent/version_test.go
+  h_d9dee50117b31f 345-365
+server/pkg/db/generated/align_project.sql.go
+  h_d9dee50117b31f 1-4,6,8-9,11-12,14-16,18-20,23-28,30-32,35-52,55-68,70-72
+server/pkg/db/generated/default_runtime.sql.go
+  h_d9dee50117b31f 14-64
+server/pkg/db/generated/issue_pipeline_run.sql.go
+  h_d9dee50117b31f 122-142,270-289,292,294-297,313-314
+server/pkg/db/generated/issue_property.sql.go
+  h_d9dee50117b31f 16,205-227,297-305
+server/pkg/db/generated/models.go
+  h_d9dee50117b31f 113,257-263
+server/pkg/db/generated/wakeup.sql.go
+  h_d9dee50117b31f 779-855
+server/pkg/db/generated/workflow_run.sql.go
+  h_d9dee50117b31f 1326-1350,1465-1530
+server/pkg/db/generated/workspace.sql.go
+  h_d9dee50117b31f 640-673,682-683,820-853
+server/pkg/db/queries/align_project.sql
+  h_d9dee50117b31f 1-17
+server/pkg/db/queries/default_runtime.sql
+  h_d9dee50117b31f 58-79
+server/pkg/db/queries/issue_pipeline_run.sql
+  h_d9dee50117b31f 108-114,117-118,124-143,146,148-151
+server/pkg/db/queries/issue_property.sql
+  h_d9dee50117b31f 22,90-95
+server/pkg/db/queries/wakeup.sql
+  h_d9dee50117b31f 279-296
+server/pkg/db/queries/workflow_run.sql
+  h_d9dee50117b31f 121-133,389-399
+server/pkg/db/queries/workspace.sql
+  h_d9dee50117b31f 76-77,401-414
+specs/autopilot-title-variables/TECH.md
+  h_d9dee50117b31f 1-42
+specs/multica-ad-245/TECH.md
+  h_d9dee50117b31f 1-102
+specs/workflow-creator-retry/PRODUCT.md
+  h_d9dee50117b31f 1-19
+specs/workflow-creator-retry/TECH.md
+  h_d9dee50117b31f 1-45
+specs/workflow-step-retry/PRODUCT.md
+  h_d9dee50117b31f 1-14
+specs/workflow-step-retry/TECH.md
+  h_d9dee50117b31f 1-31
+specs/workflow-step-retry/VALIDATION.md
+  h_d9dee50117b31f 1-96
+tools/mist-db-url/main.go
+  h_d9dee50117b31f 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "1a5ef0c58cc28d5f98cc85104f522e9529f0a2c3",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

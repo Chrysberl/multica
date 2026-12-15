@@ -1,0 +1,20 @@
+server/cmd/server/dingtalk_link_preview.go
+  h_dd9f7e963c6b73 10,23-24,31-38,46
+server/internal/antdingtalk/dingtalk/ws_connector.go
+  h_dd9f7e963c6b73 301
+server/internal/handler/dingtalk_link_preview.go
+  h_dd9f7e963c6b73 75,87,97-115,119-133,140-141,151-152,168,253
+server/internal/handler/dingtalk_link_preview_test.go
+  h_dd9f7e963c6b73 31,33-35,45-47,61,84,91,100-101,104-114,117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cd3b0aa33d7f3183d8cd07c5518b4847f83e41f8",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

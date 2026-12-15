@@ -1,0 +1,32 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 29-30
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 20-21
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  h_33a1bf155b9880 193
+packages/views/agents/create/agent-configuration-panel.tsx
+  h_33a1bf155b9880 228
+packages/views/agents/create/pool-runtime-fields.tsx
+  h_33a1bf155b9880 57
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 464
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 454
+server/internal/handler/agent.go
+  h_33a1bf155b9880 1591-1592,2225-2231
+server/internal/handler/runtime_pool_agent_test.go
+  h_33a1bf155b9880 521-523,538-583
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_33a1bf155b9880 617-618
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c96de933807133cb34da0a8e9fa451c44a488d8f",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

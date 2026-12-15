@@ -1,0 +1,188 @@
+.env.example
+  h_33a1bf155b9880 832-839
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 20-28,54,56,58,72,103,106,151,153,155-156,158,160,164,212,231,242,247-248,263,277,297,324,331
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 43,46,50,52,60,83-90,94-95,97,139,141,143-144,146,148,152,197,208,215,226,236,249,276,403
+conf/docker/scripts/admin/bin/start.sh
+  h_33a1bf155b9880 213-223
+packages/core/agents/draft.test.ts
+  h_33a1bf155b9880 375-394
+packages/core/agents/draft.ts
+  h_33a1bf155b9880 3,35-36,84,238,264-269
+packages/core/agents/index.ts
+  h_33a1bf155b9880 3
+packages/core/agents/model-credentials.test.ts
+  h_33a1bf155b9880 1-13
+packages/core/agents/model-credentials.ts
+  h_33a1bf155b9880 1-21
+packages/core/agents/stored-draft.test.ts
+  h_33a1bf155b9880 81-88
+packages/core/api/codefuse-authorization.test.ts
+  h_33a1bf155b9880 1-24
+packages/core/api/codefuse-authorization.ts
+  h_33a1bf155b9880 2,5-21,23,26-45
+packages/core/api/runtime-pool-schema.test.ts
+  h_33a1bf155b9880 60
+packages/core/api/runtime-pools.test.ts
+  h_33a1bf155b9880 9,37-38
+packages/core/auth/codefuse.test.tsx
+  h_33a1bf155b9880 1-44
+packages/core/auth/codefuse.ts
+  h_33a1bf155b9880 1-40
+packages/core/auth/index.ts
+  h_33a1bf155b9880 41-42
+packages/core/types/agent.ts
+  h_33a1bf155b9880 813-814
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_33a1bf155b9880 114-123,172,174,179,212,215
+packages/views/agents/components/agent-detail-inspector.tsx
+  h_33a1bf155b9880 45-46,108,371-384
+packages/views/agents/components/agent-detail-page.test.tsx
+  h_33a1bf155b9880 42,510-525
+packages/views/agents/components/agent-detail-page.tsx
+  h_33a1bf155b9880 175-176,178
+packages/views/agents/components/dynamic-execution-fields.test.tsx
+  h_33a1bf155b9880 149-150
+packages/views/agents/components/pool-routing-dialog.test.tsx
+  h_33a1bf155b9880 1-4,7-13,15-16,18-57
+packages/views/agents/components/pool-routing-dialog.tsx
+  h_33a1bf155b9880 3-7,9-11,13-14,16-52,54-55,57-58,60-67
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  h_33a1bf155b9880 14,18,49,57-62,66-67,72,93-114
+packages/views/agents/create/pool-runtime-fields.tsx
+  h_33a1bf155b9880 5,10-11,16-17,24-27,33,57-58,63-86
+packages/views/agents/create/use-create-agent-form.ts
+  h_33a1bf155b9880 17-18,164-165
+packages/views/agents/create/use-create-agent-submit.test.tsx
+  h_33a1bf155b9880 216-236
+packages/views/agents/create/use-create-agent-submit.ts
+  h_33a1bf155b9880 6,75-78
+packages/views/layout/dashboard-guard.tsx
+  h_33a1bf155b9880 4-6,31-33
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 542,544,552-563
+packages/views/locales/en/settings.json
+  h_33a1bf155b9880 2126-2142
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 531,533,541-552
+packages/views/locales/zh-Hans/settings.json
+  h_33a1bf155b9880 2112-2128
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  h_33a1bf155b9880 45
+packages/views/runtime-pools/pool-execution-config.tsx
+  h_33a1bf155b9880 13,77-78
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 3,13,30,215
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_33a1bf155b9880 8
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 18,121
+packages/views/runtime-pools/pool-settings.tsx
+  h_33a1bf155b9880 91
+packages/views/runtimes/components/provider-logo.tsx
+  h_33a1bf155b9880 391
+packages/views/settings/components/account-tab.tsx
+  h_33a1bf155b9880 17,177
+packages/views/settings/components/codefuse-authorization.test.tsx
+  h_33a1bf155b9880 1-28
+packages/views/settings/components/codefuse-authorization.tsx
+  h_33a1bf155b9880 1-52
+scripts/codefuse-deploy-config.test.sh
+  h_33a1bf155b9880 1-30
+server/cmd/migrate/main.go
+  h_33a1bf155b9880 175
+server/cmd/migrate/runtime_pool_run_upgrade_test.go
+  h_33a1bf155b9880 1-47
+server/cmd/server/router.go
+  h_33a1bf155b9880 1494-1502,1895-1897
+server/internal/daemon/pool_worker.go
+  h_33a1bf155b9880 83-84,99-107
+server/internal/daemon/pool_worker_codefuse.go
+  h_33a1bf155b9880 1-101
+server/internal/daemon/pool_worker_codefuse_test.go
+  h_33a1bf155b9880 1,4-5,10-43,46-48,50-51,53-56,58-59
+server/internal/handler/agent.go
+  h_33a1bf155b9880 1874,2162,2165-2166,2169-2191,2571-2594
+server/internal/handler/codefuse_authorization.go
+  h_33a1bf155b9880 8,12-13,17-21,24-28,30-33,35,37,39,41-42,44,47-48,52-54,57-63,66,69-70,74-75,78-83,85-86,89-90,93-94,96,99-102,104-105,108-109,112,115-116,120-121,124
+server/internal/handler/codefuse_authorization_test.go
+  h_33a1bf155b9880 12,14-15,19-32,36,41-42,44-47,50-51,53-54,56-58,60-61,63-84,86-138,141-170,172-173,175-176,178-179,181-183,185-187,189-190,192-193
+server/internal/handler/handler.go
+  h_33a1bf155b9880 252,486-496
+server/internal/handler/runtime_pool_agent_credentials.go
+  h_33a1bf155b9880 1,10-13,15-17,20-23,25,27-32,35,38-51,53,55-56,58,60-61,63-68,70-74
+server/internal/handler/runtime_pool_agent_test.go
+  h_33a1bf155b9880 45-53,181,201,223,227,329-444
+server/internal/handler/runtime_pool_dispatch_test.go
+  h_33a1bf155b9880 128,497-498
+server/internal/handler/runtime_pool_test.go
+  h_33a1bf155b9880 100
+server/internal/handler/runtime_pool_worker.go
+  h_33a1bf155b9880 13,63-76,110-112
+server/internal/handler/runtime_pool_workspace_test.go
+  h_33a1bf155b9880 52
+server/internal/handler/workspace_delete_manifest_test.go
+  h_33a1bf155b9880 130-131
+server/internal/poolab/client_test.go
+  h_33a1bf155b9880 33,49
+server/internal/poolab/config.go
+  h_33a1bf155b9880 13-20
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 32
+server/internal/service/builtin_skills/multica-platform/references/runtime-pools-source-map.md
+  h_33a1bf155b9880 11,47-48,52
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 193,206-214,341,349
+server/internal/service/codefuse_authorization.go
+  h_33a1bf155b9880 1-65
+server/internal/service/runtime_pool_binding_test.go
+  h_33a1bf155b9880 60-61
+server/internal/service/runtime_pool_delivery.go
+  h_33a1bf155b9880 40,72-73
+server/internal/service/runtime_pool_delivery_test.go
+  h_33a1bf155b9880 18
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 241-244
+server/migrations/ant_20261026_003_user_codefuse_authorization.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261026_003_user_codefuse_authorization.up.sql
+  h_33a1bf155b9880 1-6
+server/migrations/ant_20261026_004_user_codefuse_authorization_unique.down.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261026_004_user_codefuse_authorization_unique.up.sql
+  h_33a1bf155b9880 1
+server/migrations/ant_20261026_005_runtime_pool_run_optional_legacy_columns.down.sql
+  h_33a1bf155b9880 1-2
+server/migrations/ant_20261026_005_runtime_pool_run_optional_legacy_columns.up.sql
+  h_33a1bf155b9880 1-15
+server/pkg/db/generated/models.go
+  h_33a1bf155b9880 2359-2367
+server/pkg/db/generated/runtime_pool.sql.go
+  h_33a1bf155b9880 143-155
+server/pkg/db/generated/runtime_pool_run.sql.go
+  h_33a1bf155b9880 82,84,111-112,135,154
+server/pkg/db/generated/user_codefuse_authorization.sql.go
+  h_33a1bf155b9880 4,14-15,18-29,32-38,41-46,49-66,69-73,76-87,90-94,97-101,104-118,120
+server/pkg/db/queries/runtime_pool.sql
+  h_33a1bf155b9880 96-100
+server/pkg/db/queries/runtime_pool_run.sql
+  h_33a1bf155b9880 3,5,12-13
+server/pkg/db/queries/user_codefuse_authorization.sql
+  h_33a1bf155b9880 1-22
+tools/mist-db-url/main.go
+  h_33a1bf155b9880 23
+tools/mist-db-url/main_test.go
+  h_33a1bf155b9880 15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ab2e9395fb57ac73daacf292a5be49ccd0c547f3",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

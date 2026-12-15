@@ -1,0 +1,27 @@
+apps/docs/content/docs/troubleshooting.mdx
+  s_590911a4c4dd90::t_d417ec4b63a13f 39
+docs/ui-design-contract.md
+  s_590911a4c4dd90::t_d417ec4b63a13f 300
+e2e/mobile-responsive.spec.ts
+  s_590911a4c4dd90::t_b77cc3452bfee1 180-207
+packages/views/runtimes/components/runtimes-page.tsx
+  s_590911a4c4dd90::t_d417ec4b63a13f 1004-1021
+apps/docs/content/docs/troubleshooting.zh.mdx
+  s_590911a4c4dd90::t_d417ec4b63a13f 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d403b8c00cb62f7ec0232c71a2b2a46c63bac1e1",
+  "prompts": {},
+  "sessions": {
+    "s_590911a4c4dd90": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cb31-f754-70f2-bc71-0380ce12d1b5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

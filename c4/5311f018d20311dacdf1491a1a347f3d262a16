@@ -1,0 +1,16 @@
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 265-280
+packages/views/runtime-pools/pool-settings.tsx
+  h_33a1bf155b9880 125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c45311f018d20311dacdf1491a1a347f3d262a16",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

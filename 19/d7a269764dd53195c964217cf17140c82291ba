@@ -1,0 +1,26 @@
+packages/core/ant-dingtalk/mutations.ts
+  s_b4125774730c3d::t_21913f25402def 4,45-51,153-159
+packages/views/settings/components/dingtalk-tab.tsx
+  s_b4125774730c3d::t_21913f25402def 991
+packages/views/settings/components/dingtalk-tab.test.tsx
+  s_b4125774730c3d::t_d8679454b23f34 11,156,228,1133-1147
+  s_b4125774730c3d::t_5bf496b1333944 1148-1149
+packages/core/ant-dingtalk/mutations.test.tsx
+  s_b4125774730c3d::t_d8679454b23f34 9-10,13-15,26-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "19d7a269764dd53195c964217cf17140c82291ba",
+  "prompts": {},
+  "sessions": {
+    "s_b4125774730c3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0bd-0ce5-7b63-b5e4-c0c89ee5ad43",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

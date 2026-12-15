@@ -1,0 +1,21 @@
+packages/views/squads/components/ant_workflow_squad_page.ant.test.tsx
+  s_a3f69dce374f3e::t_acc6815ce079ec 1-345
+packages/views/squads/components/squad-detail-page.test.tsx
+  s_a3f69dce374f3e::t_acc6815ce079ec 192,204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9b7060ccd8e0aa7413dcd00bb38f1abb166e3427",
+  "prompts": {},
+  "sessions": {
+    "s_a3f69dce374f3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fbf-4290-7382-ab9e-ac6fac9bb48d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

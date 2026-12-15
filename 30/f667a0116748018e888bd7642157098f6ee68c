@@ -1,0 +1,20 @@
+server/internal/migrations/antcode_repository_events_migration_test.go
+  h_d9dee50117b31f 7,41-44,48-57,72-110
+server/migrations/ant_20261015_001_antcode_repository_events.up.sql
+  h_d9dee50117b31f 1-2,4
+server/migrations/ant_20261015_002_antcode_constraints_validate.down.sql
+  h_d9dee50117b31f 1-2
+server/migrations/ant_20261015_002_antcode_constraints_validate.up.sql
+  h_d9dee50117b31f 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "30f667a0116748018e888bd7642157098f6ee68c",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

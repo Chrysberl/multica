@@ -1,0 +1,19 @@
+docs/workflow-design-philosophy.md
+  s_79313fc9a54b97::t_22b713d1971b91 347-349
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5eaca6d981e71f5d7ac3331d41be89c34bea7381",
+  "prompts": {},
+  "sessions": {
+    "s_79313fc9a54b97": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a1f197-2431-77de-b6ef-7a5a284b963e",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

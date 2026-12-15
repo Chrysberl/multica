@@ -1,0 +1,41 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_2026a10e325ba1::t_49872f60f444e4 102-103
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_2026a10e325ba1::t_79c95e27618674 7,49-50,52,131
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  s_2026a10e325ba1::t_b5dcec0a890d1c 27,209,211,215
+packages/views/agents/create/agent-configuration-panel.tsx
+  s_2026a10e325ba1::t_709c4abebea59f 42,252
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  s_2026a10e325ba1::t_b5dcec0a890d1c 19,21
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_2026a10e325ba1::t_b5dcec0a890d1c 2,13-16
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2026a10e325ba1::t_49872f60f444e4 98-99
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_2026a10e325ba1::t_b5dcec0a890d1c 20-21,32,100
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  s_2026a10e325ba1::t_79c95e27618674 254
+packages/views/agents/create/use-create-agent-form.ts
+  s_2026a10e325ba1::t_79c95e27618674 23,105
+server/internal/featureflags/keys.go
+  s_2026a10e325ba1::t_e3c4ba16a6d242 69-71,142
+server/internal/featureflags/keys_test.go
+  s_2026a10e325ba1::t_62b7d4bd4fafd8 53-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "087da4032c1f62a2918528a682a03647a886a569",
+  "prompts": {},
+  "sessions": {
+    "s_2026a10e325ba1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b52-4c85-7ad2-b2f4-f729d8dbb872",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

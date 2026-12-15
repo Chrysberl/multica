@@ -1,0 +1,22 @@
+apps/docs/content/docs/self-host-quickstart.mdx
+  h_33a1bf155b9880 442-459,476-479
+apps/docs/content/docs/self-host-quickstart.zh.mdx
+  h_33a1bf155b9880 428-440,454-456
+conf/docker/scripts/admin/bin/start.sh
+  h_33a1bf155b9880 80-86
+scripts/v060-validation-start.test.mjs
+  h_33a1bf155b9880 26,53,72,76-77,91-112
+server/cmd/migrate/README.md
+  h_33a1bf155b9880 5-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ca59a3cfdfac451182a0095a467344ca1e720d1a",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

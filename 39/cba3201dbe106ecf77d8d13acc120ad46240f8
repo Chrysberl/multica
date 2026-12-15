@@ -1,0 +1,30 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 233,235-236
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 218-220
+server/internal/daemon/daemon.go
+  h_33a1bf155b9880 703,7571-7574,7588-7591
+server/internal/daemon/execenv/execenv.go
+  h_33a1bf155b9880 41-43,821
+server/internal/daemon/execenv/isolation.go
+  h_33a1bf155b9880 275,281,292,298-304
+server/internal/daemon/execenv/pool_codex_config.go
+  h_33a1bf155b9880 1-35
+server/internal/daemon/execenv/pool_codex_config_test.go
+  h_33a1bf155b9880 1-88
+server/internal/daemon/pool_worker.go
+  h_33a1bf155b9880 142,148,152
+server/internal/daemon/pool_worker_test.go
+  h_33a1bf155b9880 224,242,254-256,273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "39cba3201dbe106ecf77d8d13acc120ad46240f8",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

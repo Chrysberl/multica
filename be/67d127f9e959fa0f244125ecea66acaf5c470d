@@ -1,0 +1,33 @@
+packages/views/locales/en/runtimes.json
+  s_31d3eafe87c83c::t_448bfe77080d92 815
+server/internal/poolab/agents.go
+  s_31d3eafe87c83c::t_01f663fe9cc0d4 11
+  s_31d3eafe87c83c::t_448bfe77080d92 143-155
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  s_31d3eafe87c83c::t_01f663fe9cc0d4 206-211,214-220
+  s_31d3eafe87c83c::t_2aff43e4df23ba 212-213
+server/internal/handler/runtime_pool_templates.go
+  s_31d3eafe87c83c::t_448bfe77080d92 42-43
+server/internal/handler/runtime_pool_templates_test.go
+  s_31d3eafe87c83c::t_01f663fe9cc0d4 397-420
+packages/views/locales/zh-Hans/runtimes.json
+  s_31d3eafe87c83c::t_448bfe77080d92 795
+packages/views/runtime-pools/pool-template-dialog.tsx
+  s_31d3eafe87c83c::t_448bfe77080d92 36,261-265,267-268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "be67d127f9e959fa0f244125ecea66acaf5c470d",
+  "prompts": {},
+  "sessions": {
+    "s_31d3eafe87c83c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234b7-eefd-7db0-9f02-7b0952d14f6b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

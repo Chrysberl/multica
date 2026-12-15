@@ -1,0 +1,48 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 178
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 181
+apps/docs/content/docs/lark-bot-integration.mdx
+  h_dd9f7e963c6b73 61
+apps/docs/content/docs/lark-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 62
+apps/docs/content/docs/slack-bot-integration.mdx
+  h_dd9f7e963c6b73 168
+apps/docs/content/docs/slack-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 181
+apps/docs/content/docs/telegram-bot-integration.mdx
+  h_dd9f7e963c6b73 70
+apps/docs/content/docs/telegram-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 70
+apps/docs/content/docs/workspaces.mdx
+  h_dd9f7e963c6b73 41
+apps/docs/content/docs/workspaces.zh.mdx
+  h_dd9f7e963c6b73 46
+docs/upstream-sync.md
+  h_dd9f7e963c6b73 44-57
+packages/views/settings/ant-settings-policy.ts
+  h_dd9f7e963c6b73 1-13
+packages/views/settings/components/settings-navigation.test.ts
+  h_dd9f7e963c6b73 9-23,28,31,37
+packages/views/settings/components/settings-navigation.ts
+  h_dd9f7e963c6b73 1,7,24-30,60,62
+packages/views/settings/components/settings-page.test.tsx
+  h_dd9f7e963c6b73 210-256,272,393,396
+packages/views/settings/components/settings-page.tsx
+  h_dd9f7e963c6b73 41,136,284-290
+packages/views/settings/components/use-settings-search-index.test.tsx
+  h_dd9f7e963c6b73 1-2,4-22
+packages/views/settings/components/use-settings-search-index.ts
+  h_dd9f7e963c6b73 6,198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a16bc59bb2833ef69fc9545ded7625dc814976f0",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

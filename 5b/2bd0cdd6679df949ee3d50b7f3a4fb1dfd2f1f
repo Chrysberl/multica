@@ -1,0 +1,16 @@
+.aci/dev-deploy.yml
+  h_d9dee50117b31f 24,29
+conf/docker/Dockerfile
+  h_d9dee50117b31f 119,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5b2bd0cdd6679df949ee3d50b7f3a4fb1dfd2f1f",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

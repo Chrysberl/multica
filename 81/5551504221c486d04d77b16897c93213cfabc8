@@ -1,0 +1,42 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_002a99031e409f::t_1807a16c603f90 93,261
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_002a99031e409f::t_1807a16c603f90 87,289
+server/internal/handler/dingtalk_test.go
+  s_002a99031e409f::t_87ef607806601f 784-859
+packages/views/settings/components/dingtalk-tab.test.tsx
+  s_002a99031e409f::t_fc350dc0306ade 65,263-266,605-641
+  s_3299a3e5913b13::t_6b1079f2d39b7a 642-643
+server/cmd/server/router.go
+  s_002a99031e409f::t_62a474cb5fbb97 2197
+server/internal/handler/dingtalk.go
+  s_002a99031e409f::t_3f5a520f614681 751-752,785-805
+packages/views/settings/components/dingtalk-tab.tsx
+  s_002a99031e409f::t_949a75bc13306a 525-527,549-553,564-565,773
+  s_002a99031e409f::t_6d491493ab1819 536,538
+  s_002a99031e409f::t_07576707a5d934 1360,1374,1528,1539
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "815551504221c486d04d77b16897c93213cfabc8",
+  "prompts": {},
+  "sessions": {
+    "s_002a99031e409f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186c4-ecb7-76e0-b0c8-0c000e648950",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_3299a3e5913b13": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186b5-bac5-75e0-a1b1-f48fae2b8ae3",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

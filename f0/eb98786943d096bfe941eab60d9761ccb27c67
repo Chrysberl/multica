@@ -1,0 +1,16 @@
+packages/views/ant-integrations/integrations-tab.test.tsx
+  h_47ba07107010da 89,104-113
+packages/views/ant-integrations/integrations-tab.tsx
+  h_47ba07107010da 4,12,23-25,63-70,88-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f0eb98786943d096bfe941eab60d9761ccb27c67",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

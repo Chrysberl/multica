@@ -1,0 +1,32 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 26-27
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 123-124
+conf/docker/scripts/admin/bin/mirror-dingtalk-log.sh
+  h_dd9f7e963c6b73 8-9,12
+server/internal/antdingtalk/history.go
+  h_dd9f7e963c6b73 253-269,367-370,392-394
+server/internal/antdingtalk/history_test.go
+  h_dd9f7e963c6b73 379-425
+server/internal/handler/daemon.go
+  h_dd9f7e963c6b73 1721,1855-1862,1865-1868,1885,1887-1890,1892-1894,1947-1948,3998,4067-4069
+server/internal/handler/dws_group_context.go
+  h_dd9f7e963c6b73 17-40,66,76-78,85-89,129
+server/internal/handler/dws_group_context_test.go
+  h_dd9f7e963c6b73 128-131,134,171,174-182,206-268,543-566
+server/internal/service/task.go
+  h_dd9f7e963c6b73 4065-4069,4076-4082,4089-4090
+server/internal/service/task_finalize_failure_test.go
+  h_dd9f7e963c6b73 63-65,67,145-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "0404eccf9d80a95f1a559113dd1a182b0da9c783",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

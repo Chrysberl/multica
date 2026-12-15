@@ -1,0 +1,40 @@
+server/internal/daemon/daemon.go
+  s_0bdbb27d9ddf0b::t_7b8e9d40ae9ce2 439,731,3306,3354-3355,3357-3359,3361-3379,3409-3411,3925,3938,7952
+server/internal/daemon/health_test.go
+  s_0bdbb27d9ddf0b::t_107d071f9404e2 414,451,678,878-881,908-911
+server/internal/daemon/coauthor_enabled_test.go
+  s_0bdbb27d9ddf0b::t_13141022a98d90 148-151
+server/internal/daemon/repocache/ensure_test.go
+  s_0bdbb27d9ddf0b::t_9323ce7a7cb9cf 1-87
+server/internal/daemon/repo_checkout_history_test.go
+  s_0bdbb27d9ddf0b::t_4068ce2a5b91d7 4,56
+server/internal/daemon/repo_initialization_test.go
+  s_0bdbb27d9ddf0b::t_e3503fa05c67aa 1-310
+server/internal/daemon/git_ca_test.go
+  s_0bdbb27d9ddf0b::t_338424c2af639f 24-29
+server/internal/daemon/repocache/cache.go
+  s_0bdbb27d9ddf0b::t_e47936ccda1f27 370-376,380-383,404
+  s_0bdbb27d9ddf0b::t_cc25c6db0ea3e3 405-412
+server/internal/daemon/gc_test.go
+  s_0bdbb27d9ddf0b::t_8591c761755a16 2156-2159
+server/internal/daemon/pool_worker.go
+  s_0bdbb27d9ddf0b::t_dbeaa63b3e7e7e 152-155,186,197-198
+server/internal/daemon/daemon_test.go
+  s_0bdbb27d9ddf0b::t_d70892b9a08b9c 5114,5161,5188,5192,5270-5273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6b4d394946f2e84b892a2b1ed2ed462bb031f413",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+packages/views/runtimes/components/runtimes-page.tsx
+  s_590911a4c4dd90::t_8fe98383c4b59a 1000,1004,1022
+e2e/mobile-responsive.spec.ts
+  s_590911a4c4dd90::t_bbe43b8bc05cf5 154-163
+  s_590911a4c4dd90::t_8bd03dcd9b1676 101,164-179
+packages/core/projects/config.ts
+  s_590911a4c4dd90::t_8fe98383c4b59a 15,17
+packages/views/market/market-official-icon.tsx
+  s_590911a4c4dd90::t_8fe98383c4b59a 21
+apps/docs/content/docs/troubleshooting.mdx
+  s_590911a4c4dd90::t_4a658e6323b85b 39
+apps/docs/content/docs/troubleshooting.zh.mdx
+  s_590911a4c4dd90::t_3d5791382bab46 35
+docs/ui-design-contract.md
+  s_590911a4c4dd90::t_2da05a468bdafe 300,302-303
+packages/ui/styles/tokens.css
+  s_590911a4c4dd90::t_c574d74019bd86 11,167,339
+packages/views/agents/components/runtime-policy-picker.tsx
+  s_590911a4c4dd90::t_8fc6c532ce407d 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d69ce0e8dee8d75e43cd1d423a69dbdbad635979",
+  "prompts": {},
+  "sessions": {
+    "s_590911a4c4dd90": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cb31-f754-70f2-bc71-0380ce12d1b5",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

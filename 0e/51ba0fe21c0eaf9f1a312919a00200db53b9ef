@@ -1,0 +1,26 @@
+.aci/dev-deploy.yml
+  h_47ba07107010da 44-45
+.aci/stable-deploy.yml
+  h_47ba07107010da 43-44
+conf/docker/Dockerfile
+  h_47ba07107010da 186
+conf/docker/scripts/admin/bin/container-entrypoint.sh
+  h_47ba07107010da 1-42
+conf/docker/scripts/admin/bin/supervise-service.sh
+  h_47ba07107010da 71-72
+conf/docker/tests/supervise-service.test.py
+  h_47ba07107010da 87-98,122,125-148,202,209-217
+docker-compose.local.yml
+  h_47ba07107010da 113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "0e51ba0fe21c0eaf9f1a312919a00200db53b9ef",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

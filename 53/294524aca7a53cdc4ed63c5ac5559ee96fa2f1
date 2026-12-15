@@ -1,0 +1,18 @@
+server/internal/poolab/client.go
+  h_33a1bf155b9880 17-18,25-26,68-72,77-78,85-144,338,341-345
+server/internal/poolab/client_test.go
+  h_33a1bf155b9880 155-179
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 170-183
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "53294524aca7a53cdc4ed63c5ac5559ee96fa2f1",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

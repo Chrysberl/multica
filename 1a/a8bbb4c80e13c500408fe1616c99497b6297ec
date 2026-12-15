@@ -1,0 +1,18 @@
+.dockerignore
+  h_33a1bf155b9880 42-43
+conf/docker/Dockerfile
+  h_33a1bf155b9880 158
+scripts/ant_docker_docs_include.test.mjs
+  h_33a1bf155b9880 1-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1aa8bbb4c80e13c500408fe1616c99497b6297ec",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+apps/docs/content/docs/autopilots.mdx
+  s_4b0e82c6224101::t_d1afff1aa9d4be 72,113,117
+  s_4b0e82c6224101::t_b65758c64ec814 82
+packages/views/autopilots/components/antcode-pr-actions.test.tsx
+  s_4b0e82c6224101::t_0029bbdcbf152b 31
+apps/docs/content/docs/antcode-integration.mdx
+  s_4b0e82c6224101::t_b65758c64ec814 80
+server/internal/service/autopilot_antcode_filters.go
+  s_4b0e82c6224101::t_f8ede8cbf64282 114-116
+  s_4b0e82c6224101::t_6879ce2ac47c05 6,24,35-37,49-51,65,72,85,97-113,117-129,133-134,141-142,146-161,168,171-172,179,199
+  s_4b0e82c6224101::t_5d182e77512129 130-132,135-140,143-145,226-228
+server/internal/handler/autopilot_antcode_filters.go
+  s_4b0e82c6224101::t_6879ce2ac47c05 85,93-96,103-105,114,119
+  s_4b0e82c6224101::t_5d182e77512129 66-68,86-88
+packages/core/autopilots/antcode-config.test.ts
+  s_4b0e82c6224101::t_0029bbdcbf152b 4,36-49
+  s_4b0e82c6224101::t_b90c74d265c138 50
+  s_4b0e82c6224101::t_56846fb5879225 51
+packages/core/autopilots/antcode-schema.test.ts
+  s_4b0e82c6224101::t_8a9c942ab6bdc3 26
+server/internal/handler/autopilot_antcode_hooks.go
+  s_4b0e82c6224101::t_6879ce2ac47c05 248-249
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_4b0e82c6224101::t_40766132e5e423 95,97
+packages/views/locales/zh-Hans/autopilots.json
+  s_4b0e82c6224101::t_1f08ecd033edaa 938-940
+  s_4b0e82c6224101::t_40766132e5e423 889,942-946
+  s_4b0e82c6224101::t_6887e3f54899e2 907-908
+server/internal/integrations/antcode/automation_facts.go
+  s_4b0e82c6224101::t_6879ce2ac47c05 63-64,73,89,91,108,112
+  s_4b0e82c6224101::t_5d182e77512129 109-111,113-115
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_4b0e82c6224101::t_b65758c64ec814 80
+server/internal/service/autopilot_antcode_scope.go
+  s_4b0e82c6224101::t_6879ce2ac47c05 25
+specs/emerald-169/TECH.md
+  s_4b0e82c6224101::t_d59d857fd14a79 1-11
+packages/views/autopilots/components/antcode-event-filters.tsx
+  s_4b0e82c6224101::t_11d5fff1a0e0e7 5,15,20,22-23,26-29,52,56,59,62,67-68,71-72,74,80-83,90,112,116-117
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  s_4b0e82c6224101::t_11d5fff1a0e0e7 4,22-23,67-77
+packages/views/locales/en/autopilots.json
+  s_4b0e82c6224101::t_40766132e5e423 893,911-912,946-950
+  s_4b0e82c6224101::t_1f08ecd033edaa 942-944
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_4b0e82c6224101::t_6887e3f54899e2 59,442
+  s_4b0e82c6224101::t_a45e2212508618 241
+  s_3590c57316e0cd::t_8be5b50037fa9c 443-445
+server/internal/service/autopilot_antcode_comment_filters_test.go
+  s_4b0e82c6224101::t_bb4094adc3a66c 75-76
+  s_4b0e82c6224101::t_b1ced6e0be019c 70-72
+  s_4b0e82c6224101::t_5d182e77512129 17-21,34-36,39-41,45-47,53-55,57-62,67-69,73,77,80
+  s_4b0e82c6224101::t_e9980ac95f74f9 78-79
+  s_4b0e82c6224101::t_d59d857fd14a79 1-16,22-33,37-38,42-44,48-52,56,63-66,81-82
+  s_4b0e82c6224101::t_aeca57789850bc 74
+specs/emerald-169/PRODUCT.md
+  s_4b0e82c6224101::t_d59d857fd14a79 1-10
+server/pkg/db/queries/autopilot_antcode.sql
+  s_4b0e82c6224101::t_6879ce2ac47c05 15-17
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_4b0e82c6224101::t_a45e2212508618 623
+  s_4b0e82c6224101::t_6887e3f54899e2 29,659
+packages/core/autopilots/antcode-config.ts
+  s_4b0e82c6224101::t_11d5fff1a0e0e7 22-34,36-67
+  s_4b0e82c6224101::t_b90c74d265c138 35
+server/internal/handler/autopilot_antcode_webhook.go
+  s_4b0e82c6224101::t_6879ce2ac47c05 102
+apps/docs/content/docs/autopilots.zh.mdx
+  s_4b0e82c6224101::t_230ad92d978d21 151
+  s_4b0e82c6224101::t_b65758c64ec814 121
+  s_4b0e82c6224101::t_d1afff1aa9d4be 156
+  s_4b0e82c6224101::t_6887e3f54899e2 111
+packages/core/api/schemas.ts
+  s_4b0e82c6224101::t_b90c74d265c138 3597
+packages/core/autopilots/index.ts
+  s_4b0e82c6224101::t_11d5fff1a0e0e7 41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "151dd942b994411be4c3eb7eda9bfec1fc16a006",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    },
+    "s_4b0e82c6224101": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e78d-dbf8-7ca1-8225-610c2318e6e4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

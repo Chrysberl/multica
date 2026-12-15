@@ -1,0 +1,22 @@
+packages/views/agents/components/agent-card.test.tsx
+  h_33a1bf155b9880 59
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_33a1bf155b9880 260,266,271,274-276
+packages/views/agents/components/agent-overview-summary.test.tsx
+  h_33a1bf155b9880 17,19
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 195,200,202-205
+packages/views/runtime-pools/pool-settings.test.tsx
+  h_33a1bf155b9880 24-28,53,84,95,132,147,159,176,197,227,244,273,290,319,331,346,363,382,392
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a588c82bc39a4aa863efb9e1099d58933057c0fc",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

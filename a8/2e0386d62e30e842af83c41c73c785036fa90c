@@ -1,0 +1,43 @@
+server/internal/handler/agent.go
+  s_21d00530948cd0::t_ec3f5ec2a5d58c 1925,2162-2175,2177-2182,2196,2276-2279
+  s_21d00530948cd0::t_574dcb51089849 2176,2768-2783
+  s_21d00530948cd0::t_aad30c003d7561 2200,2631
+  s_21d00530948cd0::t_42de35d4ec1cb2 2784-2785
+apps/docs/content/docs/agents.zh.mdx
+  s_21d00530948cd0::t_b314b58ca3f296 31
+server/internal/handler/agent_owner_transfer_test.go
+  s_21d00530948cd0::t_0f67153b0c63f4 1-73
+packages/views/locales/zh-Hans/agents.json
+  s_21d00530948cd0::t_70838568470fa5 251-255
+server/pkg/db/generated/agent.sql.go
+  s_21d00530948cd0::t_25991b5cff6181 10983-10994,11011,11043
+server/pkg/db/queries/agent.sql
+  s_21d00530948cd0::t_ec3f5ec2a5d58c 151
+apps/docs/content/docs/agents.mdx
+  s_21d00530948cd0::t_b314b58ca3f296 25
+packages/views/agents/components/agent-detail-inspector.tsx
+  s_21d00530948cd0::t_f16d2c784ef8d9 26-32,34-43,118,185-205,346-369,410-419,421-425
+  s_21d00530948cd0::t_134171951d6d44 420
+packages/views/locales/en/agents.json
+  s_21d00530948cd0::t_70838568470fa5 260-264
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  s_21d00530948cd0::t_230a63aaf62ce5 95-98,106,118-129
+packages/core/types/agent.ts
+  s_21d00530948cd0::t_ec3f5ec2a5d58c 860-864
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a82e0386d62e30e842af83c41c73c785036fa90c",
+  "prompts": {},
+  "sessions": {
+    "s_21d00530948cd0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186d3-ebc3-7d42-987c-f85fadcae6c9",
+        "model": "gpt-5.5"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

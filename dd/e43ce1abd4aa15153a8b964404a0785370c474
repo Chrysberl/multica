@@ -1,0 +1,28 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 51-61
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 90-100
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 95,815-823,1226,1233,1243-1260,1284,1289
+packages/views/autopilots/components/autopilot-dialog.validation.test.tsx
+  h_d9dee50117b31f 6,125-129,140,251-280
+packages/views/autopilots/components/script-examples.test.ts
+  h_d9dee50117b31f 1-165
+packages/views/autopilots/components/script-examples.ts
+  h_d9dee50117b31f 1-93
+packages/views/locales/en/autopilots.json
+  h_d9dee50117b31f 476-480
+packages/views/locales/zh-Hans/autopilots.json
+  h_d9dee50117b31f 474-478
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "dde43ce1abd4aa15153a8b964404a0785370c474",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

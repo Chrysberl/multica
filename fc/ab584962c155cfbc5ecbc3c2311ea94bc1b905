@@ -1,0 +1,66 @@
+apps/docs/content/docs/agents-create.mdx
+  h_cee4b617ddf76c 83
+apps/docs/content/docs/agents-create.zh.mdx
+  h_cee4b617ddf76c 83
+apps/docs/content/docs/agents.mdx
+  h_cee4b617ddf76c 228
+apps/docs/content/docs/agents.zh.mdx
+  h_cee4b617ddf76c 232
+apps/docs/content/docs/skills.mdx
+  h_cee4b617ddf76c 78-80,92
+apps/docs/content/docs/skills.zh.mdx
+  h_cee4b617ddf76c 76-78,90
+packages/core/api/client.test.ts
+  h_cee4b617ddf76c 43-55
+packages/core/api/client.ts
+  h_cee4b617ddf76c 3804,3808
+packages/core/skills/market.ts
+  h_cee4b617ddf76c 77,85
+packages/views/agents/components/skill-multi-select.test.tsx
+  h_cee4b617ddf76c 38
+packages/views/agents/components/skill-multi-select.tsx
+  h_cee4b617ddf76c 85-86,99
+packages/views/locales/en/market.json
+  h_cee4b617ddf76c 296-309,311,313
+packages/views/locales/zh-Hans/market.json
+  h_cee4b617ddf76c 295-308,310,312
+packages/views/market/market-card.tsx
+  h_cee4b617ddf76c 5,85-93
+packages/views/market/market-install-dialog.render.test.tsx
+  h_cee4b617ddf76c 72,74,76-78,84-103
+packages/views/market/market-install-dialog.tsx
+  h_cee4b617ddf76c 513-515,519-548,551-562,564-576,578-594,596-624,627,629-637,639,641-653,655-665,667-670,672-673,675-691,693-694,696-699,701-891,894-907,909-923
+packages/views/market/market-page.render.test.tsx
+  h_cee4b617ddf76c 166-167
+packages/views/skills/components/market-skill-conflict-dialog.tsx
+  h_cee4b617ddf76c 3,7,11,24,26-29,36-39,43-56,59-60,62-71,73-94,99-105,107-121
+packages/views/skills/components/skill-market-dialog.test.tsx
+  h_cee4b617ddf76c 40,46,99-252,258,260-261,280,298,300,315-316,330,341,349
+packages/views/skills/components/skill-market-dialog.tsx
+  h_cee4b617ddf76c 82,89,136,142-148,168-174,183-259,261-268,270-352
+packages/views/skills/components/skill-name.test.tsx
+  h_cee4b617ddf76c 81-99
+server/internal/handler/market_skill_conflicts.go
+  h_cee4b617ddf76c 142-186
+server/internal/handler/market_skill_conflicts_test.go
+  h_cee4b617ddf76c 11,84,165,394-460
+server/internal/handler/skill_market.go
+  h_cee4b617ddf76c 493,508-511,583-591,624,634,697-698,701-704
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_cee4b617ddf76c 29
+server/internal/service/builtin_skills/multica-platform/references/skill-import-source-map.md
+  h_cee4b617ddf76c 13-16
+server/internal/service/builtin_skills/multica-platform/references/skill-import.md
+  h_cee4b617ddf76c 364-374
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "fcab584962c155cfbc5ecbc3c2311ea94bc1b905",
+  "prompts": {},
+  "humans": {
+    "h_cee4b617ddf76c": {
+      "author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

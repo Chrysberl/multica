@@ -1,0 +1,32 @@
+packages/views/autopilots/components/autopilots-page.test.tsx
+  s_2f03cdb8db5544::t_8f16d7c22785d2 69-74
+packages/core/autopilots/stores/index.ts
+  s_2f03cdb8db5544::t_8f16d7c22785d2 4
+apps/docs/content/docs/autopilots.mdx
+  s_2f03cdb8db5544::t_8f16d7c22785d2 17
+apps/docs/content/docs/autopilots.zh.mdx
+  s_2f03cdb8db5544::t_8f16d7c22785d2 17
+packages/core/autopilots/stores/view-store.ts
+  s_2f03cdb8db5544::t_8f16d7c22785d2 46-47,168-174
+packages/views/autopilots/components/autopilot-list-toolbar.tsx
+  s_2f03cdb8db5544::t_8f16d7c22785d2 13
+  s_2f03cdb8db5544::t_bb87acfdc39d68 267
+packages/core/autopilots/stores/view-store.test.ts
+  s_2f03cdb8db5544::t_1bf1ca552a0bba 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3135e9a9cecb9fc3942213a66dfd3e9539e2c5ca",
+  "prompts": {},
+  "sessions": {
+    "s_2f03cdb8db5544": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13eaa-81d5-73e1-a46b-da53378b2d09",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

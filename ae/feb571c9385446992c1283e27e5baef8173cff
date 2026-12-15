@@ -1,0 +1,25 @@
+server/internal/cli/outcomes.go
+  s_e44da4768eb093::t_a02af1d26017db 15-18,24-34
+server/cmd/multica/cmd_issue.go
+  s_e44da4768eb093::t_e58c3ef80028fc 2939-2946,2948,2966-2968,2970-2977,2990-3009
+server/cmd/multica/cmd_issue_comment_outcomes_test.go
+  s_e44da4768eb093::t_611b3471ec8b42 52-67,69-72,75-77,79,82-94
+server/internal/cli/outcomes_test.go
+  s_e44da4768eb093::t_8553ac2e9189a7 28,31,44-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aefeb571c9385446992c1283e27e5baef8173cff",
+  "prompts": {},
+  "sessions": {
+    "s_e44da4768eb093": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a24f0f-782c-7374-94de-fbd4f311d217",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+specs/codefuse-one/PRODUCT.md
+  s_3590c57316e0cd::t_354044b02018a3 9-10
+specs/codefuse-one/dev-verification-20261117.md
+  s_3590c57316e0cd::t_354044b02018a3 5-10,59
+specs/codefuse-one/TECH.md
+  s_3590c57316e0cd::t_354044b02018a3 33-34,93-94,100-104,136-143,243-245,249-271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "821222324a0a368114d2e16e94213fbc80079a08",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

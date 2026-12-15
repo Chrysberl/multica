@@ -1,0 +1,133 @@
+server/cmd/server/autopilot_listeners.go
+  s_d638afcf3864d7::t_a16f4a5ef914c1 44
+  s_d638afcf3864d7::t_6b0485f2ab5181 30-41,53-55,60,62
+  s_d638afcf3864d7::t_9f721ffb112caf 58-59
+  s_d638afcf3864d7::t_9277a67ca447ff 42-43
+server/internal/handler/autopilot_workflow_squad_test.go
+  s_d638afcf3864d7::t_44eca119913566 5,73-77,81-102,106-114
+  s_d638afcf3864d7::t_8bd05c1368a60d 78-80,103-105
+  s_d638afcf3864d7::t_69ad8ea346fcc0 1-4,6-72,115-134
+server/internal/service/builtin_skills/multica-autopilots/references/autopilots-source-map.md
+  s_d638afcf3864d7::t_0bc56c2461ae12 11-14
+  s_d638afcf3864d7::t_0ba16911dc330c 9-10
+server/internal/handler/antcode_webhook_test.go
+  s_d638afcf3864d7::t_ec7cab3334f93d 19
+  s_d638afcf3864d7::t_329d490ce4d3ed 604,624-625
+  s_d638afcf3864d7::t_3649d9cece8b93 566-597,626-640,650
+server/internal/handler/antcode.go
+  s_d638afcf3864d7::t_329d490ce4d3ed 752-842
+apps/docs/content/docs/antcode-integration.mdx
+  s_d638afcf3864d7::t_f79f018c3bf3d9 20
+  s_d638afcf3864d7::t_87395f920d3712 16,34
+server/internal/handler/antcode_authorization_test.go
+  s_d638afcf3864d7::t_329d490ce4d3ed 133-164
+server/internal/handler/autopilot.go
+  s_d638afcf3864d7::t_d78012873dc5b2 27
+  s_d638afcf3864d7::t_19dccf4634049b 1041,1115
+  s_d638afcf3864d7::t_ab7306fa96f863 1882-1883
+  s_d638afcf3864d7::t_c0c89d43b323ce 765,1117,1829,1831,1874-1881,1884-1902
+server/internal/service/builtin_skills/multica-squads/SKILL.md
+  s_d638afcf3864d7::t_0ba16911dc330c 251-253,275-277,285-287
+  s_d638afcf3864d7::t_fcfaa8a421e926 288
+packages/views/settings/components/repositories-tab.test.tsx
+  s_d638afcf3864d7::t_0c8192cc297413 556-561
+  s_d638afcf3864d7::t_18ba22681b7896 564-572
+  s_d638afcf3864d7::t_63b28bd8d4f04d 1176-1178
+  s_d638afcf3864d7::t_604e0a0ec6b159 543-555,562-563,573-575
+  s_d638afcf3864d7::t_1278ed80c38055 15,129,327-335,1156,1166,1172,1179-1189
+packages/views/locales/zh-Hans/settings.json
+  s_d638afcf3864d7::t_87395f920d3712 1223
+server/cmd/server/router.go
+  s_d638afcf3864d7::t_329d490ce4d3ed 1728
+apps/docs/content/docs/autopilots.zh.mdx
+  s_d638afcf3864d7::t_e82097dfcca743 22,36,38
+  s_d638afcf3864d7::t_4fd792c21b6c1f 28-29
+packages/views/locales/zh-Hans/autopilots.json
+  s_d638afcf3864d7::t_7fc9499fada57b 519
+server/internal/handler/handler.go
+  s_d638afcf3864d7::t_561b55a7d5f50c 511-512,533
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_d638afcf3864d7::t_b161b87cff71d0 942,953,967
+  s_d638afcf3864d7::t_2f4188550f144b 783
+  s_d638afcf3864d7::t_e1a90dbc62e423 321-327
+packages/core/types/autopilot.ts
+  s_d638afcf3864d7::t_11be6e191dc1fc 7-10
+apps/docs/content/docs/autopilots.mdx
+  s_d638afcf3864d7::t_e82097dfcca743 22,36,38
+  s_d638afcf3864d7::t_4fd792c21b6c1f 28-29
+server/internal/service/autopilot.go
+  s_d638afcf3864d7::t_17c5ca946788e6 1546,1549,1560,1566,1581,1588
+  s_d638afcf3864d7::t_ff318e143f7273 595-604,606-613
+  s_d638afcf3864d7::t_d0bbc258797e7a 1411-1413
+  s_d638afcf3864d7::t_e79c656f85f57d 348,1395,1397-1410,1414-1416
+  s_d638afcf3864d7::t_39957d36cdad22 281,306-314,317,321,329,333-338,342,345,349-357,361-369
+  s_d638afcf3864d7::t_f6c68b41fcdfa4 288,291,472
+  s_d638afcf3864d7::t_eba38aa9e3d68e 340,462-465,605,614,640-643,645
+  s_d638afcf3864d7::t_11e8898602a79d 713-715,847-848
+  s_d638afcf3864d7::t_c0c89d43b323ce 327,331-332,339,341,343-344,346-347
+  s_d638afcf3864d7::t_11be6e191dc1fc 117,120,717-719,1377-1380
+  s_d638afcf3864d7::t_dbc09d0546ac45 646,1557-1559,1561-1564
+  s_d638afcf3864d7::t_79dcfe37e02a96 1396
+  s_d638afcf3864d7::t_561b55a7d5f50c 41,721,723-736,780,872-874,876-877,879-887,1272-1275,1576-1580,1582-1587,1589-1592
+  s_d638afcf3864d7::t_dc8f0b66bc24e0 280,461
+  s_d638afcf3864d7::t_8e7fc6c6f5533e 218,571
+  s_d638afcf3864d7::t_7064fe05392980 644,875,878,909,912,916,919,1030-1033
+  s_d638afcf3864d7::t_5bb6353a95034e 888
+  s_d638afcf3864d7::t_a2b98e9914eb80 1034
+  s_d638afcf3864d7::t_dd1546ed619694 1593-1594
+packages/views/settings/components/antcode-repositories-tab.tsx
+  s_d638afcf3864d7::t_1ed28d15a9e63f 37-41,46-52,55-59,388,394-395,551
+  s_d638afcf3864d7::t_87395f920d3712 42,188-197,586-648,899-905,934
+  s_d638afcf3864d7::t_9cf49066e9908f 396
+  s_d638afcf3864d7::t_18ba22681b7896 555-558
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_d638afcf3864d7::t_87395f920d3712 16,34
+  s_d638afcf3864d7::t_f79f018c3bf3d9 20
+server/internal/service/builtin_skills/multica-autopilots/SKILL.md
+  s_d638afcf3864d7::t_0ba16911dc330c 31-33
+server/cmd/server/autopilot_listeners_test.go
+  s_d638afcf3864d7::t_9266fd7664acac 11,168
+  s_d638afcf3864d7::t_ab2538c8f6e530 13,127-149,153-167,169-175
+  s_d638afcf3864d7::t_fc3c67c65b3ee2 150-152
+  s_d638afcf3864d7::t_42b13ebbccdae7 176-177
+packages/views/locales/en/autopilots.json
+  s_d638afcf3864d7::t_7fc9499fada57b 519
+packages/core/api/client.test.ts
+  s_d638afcf3864d7::t_776efc084c311e 91-112
+packages/views/autopilots/components/pickers/agent-picker.tsx
+  s_d638afcf3864d7::t_412f569ba3a8ee 166-170
+  s_d638afcf3864d7::t_2f4188550f144b 11,56-58
+  s_d638afcf3864d7::t_e1a90dbc62e423 33,40,60
+server/internal/service/autopilot_workflow_squad_test.go
+  s_d638afcf3864d7::t_a0ef4b2eef9318 116-117,140
+  s_d638afcf3864d7::t_0bb35837b202c3 6,151-246
+  s_d638afcf3864d7::t_69ad8ea346fcc0 1-5,7-10,12-62,247-248
+  s_d638afcf3864d7::t_ec8c58543e4827 11
+  s_d638afcf3864d7::t_1aa2763b5848f2 63-65,67-89,98-115,118-139,141-150
+  s_d638afcf3864d7::t_15728947831b68 66,90-97
+packages/core/api/client.ts
+  s_d638afcf3864d7::t_87395f920d3712 4838-4851
+packages/views/locales/en/settings.json
+  s_d638afcf3864d7::t_87395f920d3712 1227
+packages/views/autopilots/components/autopilot-dialog.validation.test.tsx
+  s_d638afcf3864d7::t_087aff8ccc04dc 18-20,37-42,44-46,260-267,269-294
+  s_d638afcf3864d7::t_a700f223179f0d 43
+  s_d638afcf3864d7::t_0c8f6a7cdd36e4 268
+  s_d638afcf3864d7::t_0fe4fdfce0eb37 295
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "8780522a39fe7dde5e21a31ff327de2ce9500315",
+  "prompts": {},
+  "sessions": {
+    "s_d638afcf3864d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a06612-b68b-7761-ad4c-7964d389d03e",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

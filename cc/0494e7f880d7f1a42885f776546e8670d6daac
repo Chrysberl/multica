@@ -1,0 +1,20 @@
+conf/docker/scripts/admin/bin/start.sh
+  s_9fe9c924ae0424::t_1bc79b7eb39d29 243
+  s_9fe9c924ae0424::t_f0cde2a7ade22e 117,140,149,244-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cc0494e7f880d7f1a42885f776546e8670d6daac",
+  "prompts": {},
+  "sessions": {
+    "s_9fe9c924ae0424": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c860-d9dc-72b3-ae27-9026e14ba54c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

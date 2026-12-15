@@ -1,0 +1,20 @@
+apps/web/proxy.test.ts
+  s_f5990153f650b8::t_30240fdb73a64d 206
+  s_f5990153f650b8::t_751f0b62ea40b0 189-205,207-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "b475ebad84aecfd3371bb8187276d2a471e41fc7",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

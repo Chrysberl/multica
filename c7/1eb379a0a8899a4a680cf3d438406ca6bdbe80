@@ -1,0 +1,25 @@
+apps/docs/content/docs/autopilots.mdx
+  s_c78240255c0b8d::t_688b996af6fd21 485
+apps/docs/content/docs/autopilots.zh.mdx
+  s_c78240255c0b8d::t_393e29e6736c22 490
+packages/views/autopilots/components/issue-event-trigger-section.test.tsx
+  s_c78240255c0b8d::t_074fab0f917b30 213,216-222,225,227-229
+packages/views/autopilots/components/issue-event-trigger-section.tsx
+  s_c78240255c0b8d::t_925a356bd09c36 491-509
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c71eb379a0a8899a4a680cf3d438406ca6bdbe80",
+  "prompts": {},
+  "sessions": {
+    "s_c78240255c0b8d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1774c-58fd-7bf0-9e10-e6c40a359491",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

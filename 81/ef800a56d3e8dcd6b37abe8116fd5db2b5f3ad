@@ -1,0 +1,35 @@
+CLI_RELEASE.md
+  s_158807af2b6563::t_0a5dba9e5111c4 448-454
+  s_158807af2b6563::t_abf75916ef1ebb 446-447
+.aci/cli-release-formal.yml
+  s_158807af2b6563::t_539b0c22d21bd7 24,142
+.aci/cli-release-runner.yml
+  s_158807af2b6563::t_539b0c22d21bd7 16
+  s_158807af2b6563::t_34e9e270f009ac 15
+scripts/release-cli-aci.test.sh
+  s_158807af2b6563::t_539b0c22d21bd7 45
+scripts/check-cli-release-runner.sh
+  s_158807af2b6563::t_5e8ccd3ee3c880 48-51
+scripts/release-pipelines.test.sh
+  s_158807af2b6563::t_539b0c22d21bd7 18,49,52-53,55-59,76-88
+conf/docker/Dockerfile.cli-release-runner
+  s_158807af2b6563::t_539b0c22d21bd7 2-5,14-15,18-19,35
+.aci/cli-release-test.yml
+  s_158807af2b6563::t_539b0c22d21bd7 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "81ef800a56d3e8dcd6b37abe8116fd5db2b5f3ad",
+  "prompts": {},
+  "sessions": {
+    "s_158807af2b6563": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a1a9-5713-78e1-b179-a81348c7025e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

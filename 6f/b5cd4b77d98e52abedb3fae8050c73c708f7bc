@@ -1,0 +1,40 @@
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_47ba07107010da 140
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_47ba07107010da 145
+docs/design-docs/active/2026-10-08-poolab-container-upgrade.md
+  h_47ba07107010da 21,52,58
+packages/core/runtimes/poolab-upgrade.test.ts
+  h_47ba07107010da 8-10,21,28,43,49-51
+packages/core/runtimes/poolab-upgrade.ts
+  h_47ba07107010da 64-65,68,90,93,95
+packages/views/locales/en/runtimes.json
+  h_47ba07107010da 553
+packages/views/locales/zh-Hans/runtimes.json
+  h_47ba07107010da 537
+packages/views/runtimes/components/poolab-upgrade-dialog.test.tsx
+  h_47ba07107010da 22,60
+packages/views/runtimes/components/poolab-upgrade-dialog.tsx
+  h_47ba07107010da 45
+server/internal/handler/poolab.go
+  h_47ba07107010da 12,38,43,51,63-64,74-84,116,129-131,141,152
+server/internal/handler/poolab_test.go
+  h_47ba07107010da 6,24,26-27,43-44,65,93,106,134-141,150,155-174,183-187
+server/internal/integrations/poolab/client.go
+  h_47ba07107010da 60-67,71-74,87,91,107-109,138,142,180-190,200,206-207,211,219,225,231
+server/internal/integrations/poolab/client_test.go
+  h_47ba07107010da 185,197,249-258
+server/internal/integrations/poolab/ownership.go
+  h_47ba07107010da 6,16-17,21,23-26,28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "6fb5cd4b77d98e52abedb3fae8050c73c708f7bc",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

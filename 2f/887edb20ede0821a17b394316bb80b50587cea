@@ -1,0 +1,18 @@
+apps/docs/content/docs/inbox.mdx
+  h_d9dee50117b31f 84,86,88
+apps/docs/content/docs/inbox.zh.mdx
+  h_d9dee50117b31f 84,86,88
+server/internal/inboxmsgbroker/event.go
+  h_d9dee50117b31f 13-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2f887edb20ede0821a17b394316bb80b50587cea",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

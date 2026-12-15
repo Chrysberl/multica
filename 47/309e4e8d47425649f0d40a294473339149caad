@@ -1,0 +1,128 @@
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_2f03cdb8db5544::t_13c19fc122284f 38,40-44,46-49,51
+server/internal/service/autopilot_quota.go
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 122
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_2f03cdb8db5544::t_d746a373276e36 5,985,1044,1065,1072,1111-1112,1225,1243,1345
+server/internal/handler/autopilot_counted.go
+  s_2f03cdb8db5544::t_320e150be94200 84-85
+  s_2f03cdb8db5544::t_d746a373276e36 21-29,32,34
+  s_2f03cdb8db5544::t_61a996a9bdee00 59,68,71,74
+server/pkg/db/generated/autopilot.sql.go
+  s_2f03cdb8db5544::t_d9fa976ec276c7 1809
+  s_2f03cdb8db5544::t_4a1f1d29cb4f51 225-227
+packages/views/locales/zh-Hans/autopilots.json
+  s_2f03cdb8db5544::t_d746a373276e36 644
+  s_2f03cdb8db5544::t_13c19fc122284f 651-652
+server/internal/handler/autopilot_once.go
+  s_2f03cdb8db5544::t_320e150be94200 52,62-64,70,73,76,78,86-87
+  s_2f03cdb8db5544::t_e9761fe0309eed 30,32,38,57,60
+packages/views/autopilots/components/counted-schedule-panel.tsx
+  s_2f03cdb8db5544::t_13c19fc122284f 10-17,37,39
+  s_2f03cdb8db5544::t_d75f3922c99e08 3,6,18,20-36,38,40-45
+packages/views/autopilots/components/autopilot-list-actions.test.tsx
+  s_2f03cdb8db5544::t_899c10edbfabf8 233,235
+server/internal/service/autopilot_schedule_fixture_test.go
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 1-31
+server/internal/service/workflow_comment_continuation_test.go
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 68,73
+server/internal/service/autopilot_project_notification_test.go
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 26
+server/cmd/migrate/autopilot_retirement_test.go
+  s_2f03cdb8db5544::t_899c10edbfabf8 1-67
+packages/views/autopilots/components/once-schedule-panel.test.tsx
+  s_2f03cdb8db5544::t_899c10edbfabf8 1-2,8-9,12-13,16-20
+server/internal/handler/autopilot_schedule_retired_test.go
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 10,81
+  s_2f03cdb8db5544::t_899c10edbfabf8 123-193
+  s_2f03cdb8db5544::t_320e150be94200 82-93,98-102,108,111
+  s_2f03cdb8db5544::t_e1951ef2b5f140 112
+server/internal/service/builtin_skills/multica-platform/references/autopilots.md
+  s_2f03cdb8db5544::t_13c19fc122284f 55
+server/pkg/db/queries/autopilot.sql
+  s_2f03cdb8db5544::t_d9fa976ec276c7 27
+  s_2f03cdb8db5544::t_26ca8ba69f58e7 377-379
+server/cmd/multica/cmd_autopilot_test.go
+  s_2f03cdb8db5544::t_d746a373276e36 1125-1133,1145-1146
+  s_2f03cdb8db5544::t_65329e077b327e 1134-1144
+apps/docs/content/docs/cli.mdx
+  s_2f03cdb8db5544::t_d9fa976ec276c7 631,633
+apps/docs/content/docs/autopilots.mdx
+  s_2f03cdb8db5544::t_320e150be94200 396
+  s_2f03cdb8db5544::t_13c19fc122284f 506,508,510
+server/internal/handler/daemon_workflow_completion_reconcile_test.go
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 170,174
+packages/views/autopilots/components/autopilot-list-actions.tsx
+  s_2f03cdb8db5544::t_899c10edbfabf8 234,303,312,392,396
+  s_2f03cdb8db5544::t_14f1f6028dc5c0 3
+apps/docs/content/docs/autopilots.zh.mdx
+  s_2f03cdb8db5544::t_13c19fc122284f 398,512,514,516
+  s_2f03cdb8db5544::t_320e150be94200 411
+server/internal/service/autopilot_title_template_test.go
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 93
+server/internal/service/autopilot_runtime_grant_contention_test.go
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 24,30
+server/internal/service/builtin_skills/multica-platform/references/autopilots-source-map.md
+  s_2f03cdb8db5544::t_13c19fc122284f 22
+server/internal/handler/autopilot_lifecycle.go
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 15
+  s_2f03cdb8db5544::t_320e150be94200 46
+server/internal/service/autopilot_retired_test.go
+  s_2f03cdb8db5544::t_899c10edbfabf8 5,8-10,12-19,21-24,26-31,34-35,37-43,45,47-50,52-56
+  s_2f03cdb8db5544::t_ccf920aba32cde 1,4,25
+server/internal/service/autopilot.go
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 894-899
+  s_2f03cdb8db5544::t_320e150be94200 524-530
+apps/docs/content/docs/cli.zh.mdx
+  s_2f03cdb8db5544::t_d9fa976ec276c7 602,604
+packages/views/autopilots/components/counted-schedule-panel.test.tsx
+  s_2f03cdb8db5544::t_899c10edbfabf8 1-2,7-9,11-14
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_2f03cdb8db5544::t_13c19fc122284f 18,20
+server/internal/handler/autopilot_lifecycle_test.go
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 162,171,335
+  s_2f03cdb8db5544::t_320e150be94200 133-139
+server/internal/handler/autopilot.go
+  s_2f03cdb8db5544::t_320e150be94200 427,429-432,681,1689-1690
+  s_2f03cdb8db5544::t_b0c695ebfbc1cf 428
+  s_2f03cdb8db5544::t_d746a373276e36 3151,3154-3155
+packages/views/locales/en/autopilots.json
+  s_2f03cdb8db5544::t_d746a373276e36 647
+  s_2f03cdb8db5544::t_7988d8e2f7caa8 654-655
+docs/autopilot-counted-retirement.md
+  s_2f03cdb8db5544::t_5d373fe8cb4482 1-62
+packages/core/api/client.ts
+  s_2f03cdb8db5544::t_fe0916ecf0eb31 14
+packages/core/autopilots/lifecycle.test.ts
+  s_2f03cdb8db5544::t_ca5abe2dfade5a 1,11
+packages/core/autopilots/lifecycle.ts
+  s_2f03cdb8db5544::t_979edc87a1322a 3-10,12-16,18
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_2f03cdb8db5544::t_eeac220bbcb65a 243,252,386,693,926,986,1413-1414,1431
+packages/views/autopilots/components/once-schedule-panel.tsx
+  s_2f03cdb8db5544::t_565d503a3b135d 3,6,11-15,17-22,24-36
+server/migrations/ant_20261123_001_retire_autopilot_finite_schedules.down.sql
+  s_2f03cdb8db5544::t_62ea9c83aa6756 1-3
+server/migrations/ant_20261123_001_retire_autopilot_finite_schedules.up.sql
+  s_2f03cdb8db5544::t_cb419e2f4ac58a 1-14
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  s_2f03cdb8db5544::t_04f7b82a690277 171-173,176-178,182-184
+server/pkg/db/queries/autopilot_lifecycle.sql
+  s_2f03cdb8db5544::t_59b31dd2c33c21 74-76,80-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "47309e4e8d47425649f0d40a294473339149caad",
+  "prompts": {},
+  "sessions": {
+    "s_2f03cdb8db5544": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13eaa-81d5-73e1-a46b-da53378b2d09",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

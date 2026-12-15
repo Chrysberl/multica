@@ -1,0 +1,65 @@
+packages/views/layout/ant-classic-navigation/navigation.ant.test.tsx
+  s_546ae3daa94f25::t_d82215296c3815 140-141,143-151,156-165,173,179
+packages/views/layout/ant-classic-navigation/sidebar.tsx
+  s_546ae3daa94f25::t_1650b025489f37 6,12-13,40,56,79,81,100,116,122,145,159-160
+  s_546ae3daa94f25::t_24989ea62da992 41-44,69,74-75,77,80
+  s_546ae3daa94f25::t_a05ecf3832ce38 46,49-50,147-148,158
+packages/views/inbox/components/inbox-page.test.tsx
+  s_546ae3daa94f25::t_06f88112958cd5 374-377,384
+  s_546ae3daa94f25::t_6089f67436cfe6 3-4,341-373,378-383,385-387
+packages/views/layout/ant-classic-navigation/inbox-layout.tsx
+  s_546ae3daa94f25::t_bbbb28d76716a3 1-22
+apps/docs/content/docs/themes.zh.mdx
+  s_546ae3daa94f25::t_bb22c6b8c3565f 33-35
+packages/views/inbox/components/inbox-page.tsx
+  s_546ae3daa94f25::t_a8169051a1aa48 431-436,440-441,443,447,454,463-464,673
+  s_546ae3daa94f25::t_59005fff4bdd76 17,68,100,190-191,222,293-294,306,373,737,852,854,1113-1118,1129-1133,1135-1136,1233,1459-1461,1511,1513,1531,1536,1538
+  s_546ae3daa94f25::t_488e26daef8739 1442-1454,1456-1458,1462,1494,1532-1535,1541
+  s_546ae3daa94f25::t_a05ecf3832ce38 147,289,296-297,950,1500-1501
+docs/antmultica-internal-features.md
+  s_546ae3daa94f25::t_bb22c6b8c3565f 48
+.agents/memory/feedback-restore-historical-navigation.md
+  s_546ae3daa94f25::t_f0808141a71d61 11-12
+apps/docs/content/docs/themes.mdx
+  s_546ae3daa94f25::t_bb22c6b8c3565f 33-35
+packages/views/layout/ant-classic-navigation/more-menu.tsx
+  s_546ae3daa94f25::t_6501814eab8c60 5,18-36
+packages/views/layout/panels/guest-work-panel.tsx
+  s_546ae3daa94f25::t_487536071ee179 29,41,61-63,71,90-96
+  s_546ae3daa94f25::t_00f66aabedcfc9 97
+packages/views/layout/panels/guest-work-panel.test.tsx
+  s_546ae3daa94f25::t_72e891ef8a6693 86,105,131-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6cbfb18e2d867821cab6baf78af0a144a479a45d",
+  "prompts": {},
+  "sessions": {
+    "s_546ae3daa94f25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e46-7543-79e3-9aaf-59308faee9fe",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_06f88112958cd5": 12,
+    "t_1650b025489f37": 12,
+    "t_24989ea62da992": 12,
+    "t_487536071ee179": 12,
+    "t_488e26daef8739": 12,
+    "t_59005fff4bdd76": 12,
+    "t_6089f67436cfe6": 12,
+    "t_6501814eab8c60": 12,
+    "t_72e891ef8a6693": 12,
+    "t_a05ecf3832ce38": 12,
+    "t_a8169051a1aa48": 12,
+    "t_bb22c6b8c3565f": 12,
+    "t_bbbb28d76716a3": 12,
+    "t_d82215296c3815": 12,
+    "t_f0808141a71d61": 12
+  }
+}

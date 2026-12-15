@@ -1,0 +1,213 @@
+packages/views/issues/components/execution-log-section.test.tsx
+  s_aafbf3b32f2694::t_31ae90799ed19f 478
+packages/views/issues/components/execution-log-section.tsx
+  s_aafbf3b32f2694::t_31ae90799ed19f 250,252,254-255
+  s_aafbf3b32f2694::t_039c61da0b2e1f 253
+  s_aafbf3b32f2694::t_758dbc682b743f 47
+packages/core/types/index.ts
+  s_aafbf3b32f2694::t_17f46588732283 29
+packages/core/types/agent.ts
+  s_aafbf3b32f2694::t_17f46588732283 483,486-490,496-498,513,1041,1067,1086-1087,1108,1127
+  s_aafbf3b32f2694::t_1919949d1a6922 484-485,491-495
+packages/views/common/cost-estimate-tooltip.tsx
+  s_aafbf3b32f2694::t_758dbc682b743f 1-25
+server/internal/modelpricing/pricing.go
+  s_aafbf3b32f2694::t_697fab5de791ec 1-30,33-109,111-114,116,118-335
+  s_aafbf3b32f2694::t_6c1a5c5e3242b3 110,115,117
+  s_aafbf3b32f2694::t_730e5acdd6c014 31-32
+packages/views/settings/components/model-pricing-settings-section.tsx
+  s_aafbf3b32f2694::t_0a84f424e022a6 20
+  s_aafbf3b32f2694::t_4d5f4d2fda2850 1-17,19,22-40
+  s_aafbf3b32f2694::t_c8c4ee8a63ce23 18,21
+server/internal/handler/runtime.go
+  s_aafbf3b32f2694::t_ad746750445e61 19,90,147,151,203
+  s_aafbf3b32f2694::t_e55fc142d007ca 206,250,254,278-279,325,329-330
+server/pkg/agent/codex.go
+  s_aafbf3b32f2694::t_b9665837a82161 397-398,400-402,410
+packages/views/runtimes/utils.test.ts
+  s_aafbf3b32f2694::t_c76b3bce0774c9 17,19,40-41,47-48,2068,2082,2088,2097-2098
+  s_aafbf3b32f2694::t_3947f9c7890c28 2091-2093
+  s_aafbf3b32f2694::t_520ae45ad8b7a7 42-46
+  s_aafbf3b32f2694::t_8608a46725b958 49,2063-2067,2069-2081,2083-2087,2089-2090,2094-2096
+packages/views/locales/zh-Hans/autopilots.json
+  s_aafbf3b32f2694::t_56dd8446b931c9 13
+packages/views/dashboard/components/dashboard-page.tsx
+  s_aafbf3b32f2694::t_d9dfb1b5132cf6 29,531-536
+server/internal/handler/agent.go
+  s_aafbf3b32f2694::t_ad746750445e61 28
+  s_aafbf3b32f2694::t_bf791763aaba6c 832
+packages/views/issues/components/issue-runs-dialog.tsx
+  s_aafbf3b32f2694::t_758dbc682b743f 47
+  s_aafbf3b32f2694::t_f9097cdf90073e 189-193
+  s_aafbf3b32f2694::t_31ae90799ed19f 206,210,215-217,243
+  s_aafbf3b32f2694::t_c49803d7183d12 612,782
+packages/views/locales/zh-Hans/runtimes.json
+  s_aafbf3b32f2694::t_4d5f4d2fda2850 557,609
+  s_aafbf3b32f2694::t_56dd8446b931c9 610
+server/internal/handler/dashboard.go
+  s_aafbf3b32f2694::t_ad746750445e61 8
+  s_aafbf3b32f2694::t_cdf3d1123746f7 154,214,218,241,347,351
+packages/views/locales/en/runtimes.json
+  s_aafbf3b32f2694::t_56dd8446b931c9 630
+  s_aafbf3b32f2694::t_4d5f4d2fda2850 574,629
+packages/views/autopilots/components/autopilot-token-usage.tsx
+  s_aafbf3b32f2694::t_17f46588732283 27
+server/internal/metrics/business.go
+  s_aafbf3b32f2694::t_908dcccf4a6fe1 682-687
+packages/core/api/client.ts
+  s_aafbf3b32f2694::t_4d5f4d2fda2850 1,1316-1332
+  s_aafbf3b32f2694::t_2e596b4431ee13 1333
+e2e/codefuse-pricing.spec.ts
+  s_aafbf3b32f2694::t_b404fcd8de9af0 55-57,59-60,62,65-67
+  s_aafbf3b32f2694::t_f2873b655db2af 1-6,9-15,19-50,53-54,63-64,68-84,87-93,97-102,112-113,116-124,126,128-136
+  s_aafbf3b32f2694::t_ed2a1ddb024f22 7-8,16-18,51-52,58,61,96,127
+  s_aafbf3b32f2694::t_520ae45ad8b7a7 85-86,94-95,105,109
+  s_aafbf3b32f2694::t_0f5f3707ccb129 103,106-108,110-111
+  s_aafbf3b32f2694::t_bd2cd4d4416922 104
+  s_aafbf3b32f2694::t_60577e9742121a 114-115,125
+packages/views/locales/en/usage.json
+  s_aafbf3b32f2694::t_eb2cb388afb552 14
+packages/views/issues/components/issue-timeline-view.test.tsx
+  s_aafbf3b32f2694::t_31ae90799ed19f 155
+packages/core/realtime/use-realtime-sync.ts
+  s_aafbf3b32f2694::t_17f46588732283 1075-1078
+server/internal/modelpricing/pricing_test.go
+  s_aafbf3b32f2694::t_eb2cb388afb552 1-7,9-22,64-72,77-85,87-181,191-297
+  s_aafbf3b32f2694::t_b9665837a82161 47-63
+  s_aafbf3b32f2694::t_5c521a6007dcc8 23-46
+  s_aafbf3b32f2694::t_ad746750445e61 182-190
+  s_aafbf3b32f2694::t_49369fd1740d1a 8
+  s_aafbf3b32f2694::t_9ba319845efdde 73-76
+  s_aafbf3b32f2694::t_7c816a09c3510a 86
+docs/ui-design-contract.md
+  s_aafbf3b32f2694::t_9b94ef6ba87e2b 166
+  s_aafbf3b32f2694::t_d9dfb1b5132cf6 167
+packages/core/package.json
+  s_aafbf3b32f2694::t_4d5f4d2fda2850 25
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  s_aafbf3b32f2694::t_56dd8446b931c9 265
+  s_aafbf3b32f2694::t_d9dfb1b5132cf6 271
+  s_aafbf3b32f2694::t_b9665837a82161 263-264
+  s_aafbf3b32f2694::t_6bf5e516454e91 261-262
+  s_aafbf3b32f2694::t_d2ea9a4b8d75a8 266-270
+  s_aafbf3b32f2694::t_bb13886debafd8 272
+server/migrations/ant_20261109_001_model_pricing.up.sql
+  s_aafbf3b32f2694::t_697fab5de791ec 1
+packages/views/issues/components/issue-runs-dialog.test.tsx
+  s_aafbf3b32f2694::t_520ae45ad8b7a7 100
+  s_aafbf3b32f2694::t_b9665837a82161 90-99,101-103
+apps/docs/content/docs/daemon-runtimes.mdx
+  s_aafbf3b32f2694::t_b9665837a82161 262-263
+  s_aafbf3b32f2694::t_56dd8446b931c9 264
+  s_aafbf3b32f2694::t_d9dfb1b5132cf6 270
+  s_aafbf3b32f2694::t_2148a494d30adf 260-261
+  s_aafbf3b32f2694::t_465a08fc060478 265-269
+  s_aafbf3b32f2694::t_743114770d16a5 271-272
+server/migrations/ant_20261109_001_model_pricing.down.sql
+  s_aafbf3b32f2694::t_697fab5de791ec 1
+packages/views/settings/components/model-pricing-settings-section.test.tsx
+  s_aafbf3b32f2694::t_f2873b655db2af 26
+  s_aafbf3b32f2694::t_9c9b47d4aa61bb 23-25
+  s_aafbf3b32f2694::t_e09cb3262d1dbb 27-29
+packages/views/locales/en/issues.json
+  s_aafbf3b32f2694::t_56dd8446b931c9 1294
+  s_aafbf3b32f2694::t_31ae90799ed19f 1293
+packages/views/settings/components/global-admins-tab.tsx
+  s_aafbf3b32f2694::t_4d5f4d2fda2850 40,286
+packages/core/types/events.ts
+  s_aafbf3b32f2694::t_17f46588732283 13,631
+packages/views/runtimes/utils.ts
+  s_aafbf3b32f2694::t_53d32dadac3f62 181,183,185
+  s_aafbf3b32f2694::t_17f46588732283 4,781-790,793-797,799-800,815,843,907,934,1030-1031,1055
+  s_aafbf3b32f2694::t_092ea270d87edf 184
+  s_aafbf3b32f2694::t_9e28adcc53d4ef 660,791-792,798
+packages/core/api/schemas.ts
+  s_aafbf3b32f2694::t_17f46588732283 2410-2414,2417-2422,2429-2438,2440,2458,2472,2541,2562,2567,2576,2629-2630
+  s_aafbf3b32f2694::t_135603611c2cf2 2415-2416,2423-2428,2639,3731,3738
+packages/core/api/model-pricing-schema.ts
+  s_aafbf3b32f2694::t_4d5f4d2fda2850 1-7,11
+  s_aafbf3b32f2694::t_249c876ae398dd 8-10
+packages/core/model-pricing/index.ts
+  s_aafbf3b32f2694::t_4d5f4d2fda2850 1-20
+packages/views/locales/en/settings.json
+  s_aafbf3b32f2694::t_4d5f4d2fda2850 2242-2244,2246-2253
+  s_aafbf3b32f2694::t_56dd8446b931c9 2245
+docs/codefuse-pricing.md
+  s_aafbf3b32f2694::t_fafa4907cefc7e 24-29
+  s_aafbf3b32f2694::t_56dd8446b931c9 5
+  s_aafbf3b32f2694::t_73cd6ed3ee5af0 1-4,6-23
+packages/views/locales/en/autopilots.json
+  s_aafbf3b32f2694::t_56dd8446b931c9 13
+packages/views/locales/zh-Hans/usage.json
+  s_aafbf3b32f2694::t_eb2cb388afb552 14
+server/pkg/agent/codex_antcodex_home_test.go
+  s_aafbf3b32f2694::t_3505a0726a13db 98-153
+packages/views/dashboard/components/dashboard-page.test.tsx
+  s_aafbf3b32f2694::t_d9dfb1b5132cf6 373
+packages/views/runtimes/components/usage-section.tsx
+  s_aafbf3b32f2694::t_eb2cb388afb552 241
+  s_aafbf3b32f2694::t_0f5f3707ccb129 785
+server/internal/handler/model_pricing.go
+  s_aafbf3b32f2694::t_17f46588732283 10-89
+  s_aafbf3b32f2694::t_4d3400da8ce6c9 1-9,90-92
+server/pkg/db/queries/provider_model.sql
+  s_aafbf3b32f2694::t_697fab5de791ec 19-31
+packages/views/locales/zh-Hans/issues.json
+  s_aafbf3b32f2694::t_31ae90799ed19f 1244
+  s_aafbf3b32f2694::t_56dd8446b931c9 1245
+packages/views/locales/zh-Hans/settings.json
+  s_aafbf3b32f2694::t_4d5f4d2fda2850 2227-2229,2231-2238
+  s_aafbf3b32f2694::t_56dd8446b931c9 2230
+packages/views/runtimes/components/runtime-list.tsx
+  s_aafbf3b32f2694::t_092ea270d87edf 458
+packages/views/runtimes/components/shared.tsx
+  s_aafbf3b32f2694::t_a25daa1aabfbe4 180
+server/internal/service/task.go
+  s_aafbf3b32f2694::t_908dcccf4a6fe1 28,42,951-970
+packages/core/api/model-pricing.test.ts
+  s_aafbf3b32f2694::t_2fe261cefc154c 1-41
+server/cmd/server/listeners.go
+  s_aafbf3b32f2694::t_452aed846fb238 280,284
+server/cmd/server/listeners_scope_test.go
+  s_aafbf3b32f2694::t_32bcb65a5046c9 254-263
+server/cmd/server/main.go
+  s_aafbf3b32f2694::t_afae166b83e174 1028-1030
+server/cmd/server/router.go
+  s_aafbf3b32f2694::t_9a41724275d572 572,1945-1946
+server/internal/handler/autopilot_usage.go
+  s_aafbf3b32f2694::t_a7f7f03a85ac19 26,30-31
+server/internal/handler/daemon.go
+  s_aafbf3b32f2694::t_4d98532e4d5d63 6969,6999
+server/internal/handler/handler.go
+  s_aafbf3b32f2694::t_4325778dfe7d8e 47,516,653-654
+server/internal/metrics/business_test.go
+  s_aafbf3b32f2694::t_82d69aaf69b7f1 438-454
+server/internal/scheduler/jobs_model_pricing.go
+  s_aafbf3b32f2694::t_f23870cf92c28c 1-23
+server/pkg/db/generated/models.go
+  s_aafbf3b32f2694::t_8eddc8d2079c2f 144
+server/pkg/db/generated/provider_model.sql.go
+  s_aafbf3b32f2694::t_4f69a2333e245a 10-11,15,37,42-95,97,126,137-150
+server/pkg/db/generated/runtime_usage.sql.go
+  s_aafbf3b32f2694::t_e82c888546c7ea 59,75-76,87,120
+server/pkg/db/queries/runtime_usage.sql
+  s_aafbf3b32f2694::t_644a0cfcd98f58 87,103-104
+server/pkg/protocol/events.go
+  s_aafbf3b32f2694::t_0d2266e9b832fb 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "93e79de5e6797b3de7ee503e4b035ea03b0c7cd4",
+  "prompts": {},
+  "sessions": {
+    "s_aafbf3b32f2694": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be16-19c6-74d3-b5d6-bbabb1103d27",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

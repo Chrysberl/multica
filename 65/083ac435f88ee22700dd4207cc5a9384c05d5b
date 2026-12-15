@@ -1,0 +1,30 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 36-37
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 71-72
+server/cmd/migrate/README.md
+  h_d9dee50117b31f 3-63
+server/cmd/migrate/autopilot_issue_event_safety_test.go
+  h_d9dee50117b31f 1-270
+server/cmd/migrate/main.go
+  h_d9dee50117b31f 175-179,1270,1272,1281,1289-1296,1303,1306,1322-1338
+server/migrations/ant_20261022_002_autopilot_issue_event_identity_repair.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261022_002_autopilot_issue_event_identity_repair.up.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261022_003_autopilot_issue_event_pending_repair.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261022_003_autopilot_issue_event_pending_repair.up.sql
+  h_d9dee50117b31f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "65083ac435f88ee22700dd4207cc5a9384c05d5b",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

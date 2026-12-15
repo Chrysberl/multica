@@ -1,0 +1,29 @@
+server/internal/antdingtalk/history.go
+  s_f13bddb0f657f4::t_130750ed160c9b 37
+server/internal/service/task_dingtalk_history_snapshot_test.go
+  s_f13bddb0f657f4::t_130750ed160c9b 143
+server/pkg/db/queries/channel_context.sql
+  s_f13bddb0f657f4::t_130750ed160c9b 23
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_f13bddb0f657f4::t_21ce083e3322dd 24
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_f13bddb0f657f4::t_f421595fad05f9 121
+server/pkg/db/generated/channel_context.sql.go
+  s_f13bddb0f657f4::t_9b263e33369842 358
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "b0eb979262ec03b9e3c2069789ffc132ce663115",
+  "prompts": {},
+  "sessions": {
+    "s_f13bddb0f657f4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0bdbf-0bed-72e0-a681-3f4179c60da0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

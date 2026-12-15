@@ -1,0 +1,21 @@
+apps/docs/content/docs/developers/architecture.mdx
+  s_2328bb477f0aa2::t_3d4dbcd8465ee4 145-150
+apps/docs/content/docs/developers/architecture.zh.mdx
+  s_2328bb477f0aa2::t_3d4dbcd8465ee4 143-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "43cda2b472cba10c600105c6fe521633aeae9b86",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

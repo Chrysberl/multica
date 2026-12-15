@@ -1,0 +1,24 @@
+e2e/mobile-responsive.tsx
+  s_ccd11cc6fd69cf::t_2a607dd185b3e4 18,59
+  s_ccd11cc6fd69cf::t_e1bde8c6791656 17,32,41-58,60,199-203,264-265,296
+e2e/mobile-responsive.spec.ts
+  s_ccd11cc6fd69cf::t_aaf5ecfc3fdc42 16-28,31-51,53-81,83-105
+  s_ccd11cc6fd69cf::t_2a607dd185b3e4 82
+  s_ccd11cc6fd69cf::t_c90cb608b4dede 29-30,52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7f4424fab704f71dbb7f55d537085d7bac31f2f0",
+  "prompts": {},
+  "sessions": {
+    "s_ccd11cc6fd69cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259ea-7009-7b90-8e58-ee953b5ba068",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

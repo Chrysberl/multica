@@ -1,0 +1,28 @@
+specs/codefuse-one/dev-verification-20261117.md
+  s_3590c57316e0cd::t_37580c3441bc83 67-77
+  s_3590c57316e0cd::t_9d9febfd4f1b94 96-105
+  s_3590c57316e0cd::t_da213e49f998f3 106
+  s_3590c57316e0cd::t_b1ce71f2e084e4 79,83-87
+  s_3590c57316e0cd::t_31d3b3bedec163 48,108-112
+  s_3590c57316e0cd::t_5a0b58b3510985 107
+  s_3590c57316e0cd::t_93765244c44685 49-51,88-95
+  s_3590c57316e0cd::t_5352c5791e9759 78,80-82
+.aci/dev-deploy.yml
+  s_3590c57316e0cd::t_dd02edf1e80794 5,41-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "16b6ecf16837fb45206b95fd9975620b3a76de71",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

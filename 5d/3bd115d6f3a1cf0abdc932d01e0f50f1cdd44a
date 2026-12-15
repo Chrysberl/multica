@@ -1,0 +1,33 @@
+packages/views/runtimes/components/runtime-profiles-dialog.ant.test.tsx
+  s_4c5ba332d4d33f::t_b1ae174ecd3c63 1-27
+packages/views/runtimes/components/runtime-profiles-dialog.test-utils.tsx
+  s_4c5ba332d4d33f::t_de68e8d965027c 1-110
+packages/views/runtimes/components/runtime-profiles-dialog.test.tsx
+  s_4c5ba332d4d33f::t_b0a8f7530580e1 4,7,9
+server/internal/daemon/agents_probe.go
+  s_4c5ba332d4d33f::t_12dfb59dcf5f96 237-238,280
+server/internal/daemon/ant_muse_desktop_probe.go
+  s_4c5ba332d4d33f::t_e0e6e3dadbcad8 31-88,90-96
+server/internal/daemon/daemon.go
+  s_4c5ba332d4d33f::t_db5ad457b62823 1285-1289,1310-1314,2731-2733,2735,3287,3320-3331
+server/internal/daemon/muse_desktop_probe_ant_test.go
+  s_4c5ba332d4d33f::t_18822908a28b95 9,98-200
+server/pkg/agent/muse_desktop_ant_test.go
+  s_4c5ba332d4d33f::t_f4a399f503c0a6 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5d3bd115d6f3a1cf0abdc932d01e0f50f1cdd44a",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+server/internal/service/builtin_skills/multica-platform/references/authentication-source-map.md
+  s_5dddad604a096f::t_09f3d0ab0c0c0c 5
+  s_5dddad604a096f::t_2165da19202127 6-7
+  s_5dddad604a096f::t_d0251614b0ea77 1-4,8-11
+  s_5dddad604a096f::t_14252e26cdc136 12
+apps/docs/content/docs/cli.zh.mdx
+  s_5dddad604a096f::t_e55ddf38bd899f 103
+  s_5dddad604a096f::t_d2c0b1d597bb0f 88-91,93-95,97-100,102,104
+  s_5dddad604a096f::t_09f3d0ab0c0c0c 101
+  s_5dddad604a096f::t_14252e26cdc136 92,96
+  s_5dddad604a096f::t_cfba03dae207af 576
+server/cmd/multica/official_sdk.go
+  s_5dddad604a096f::t_a77908e3da540d 15-17,20-21,34-36,40
+  s_5dddad604a096f::t_a66ab6e64fc6ad 1-6,8-14,18-19,27,30-33,37-39,41-48
+  s_5dddad604a096f::t_48939559c24570 7,28-29
+  s_5dddad604a096f::t_7773b86dab70f6 22-26
+scripts/release-cli-oss.sh
+  s_5dddad604a096f::t_92a6d5b1c4b517 511
+apps/docs/content/docs/cli.mdx
+  s_5dddad604a096f::t_d2c0b1d597bb0f 88-91,93-95,97-100,102,104
+  s_5dddad604a096f::t_14252e26cdc136 92,96
+  s_5dddad604a096f::t_e55ddf38bd899f 103
+  s_5dddad604a096f::t_cfba03dae207af 605
+  s_5dddad604a096f::t_09f3d0ab0c0c0c 101
+server/go.mod
+  s_5dddad604a096f::t_a66ab6e64fc6ad 21
+  s_5dddad604a096f::t_cfba03dae207af 6
+  s_5dddad604a096f::t_33ca85fa67fc4b 46-47,64,71,74,81-84,91-94
+conf/docker/Dockerfile.base-go
+  s_5dddad604a096f::t_95bbd9878afc44 9
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_5dddad604a096f::t_d0251614b0ea77 75-79
+  s_5dddad604a096f::t_cfba03dae207af 80
+server/internal/cli/official_auth_test.go
+  s_5dddad604a096f::t_a77908e3da540d 100-102
+  s_5dddad604a096f::t_d246db503fbba4 14,19,58-66,73
+  s_5dddad604a096f::t_a66ab6e64fc6ad 30
+  s_5dddad604a096f::t_5eca44dd73e3df 1-7,9-13,15-18,20-29,31-57,67-72,74-83,126-127
+  s_5dddad604a096f::t_2165da19202127 8,84-99,103-125
+CLI_RELEASE.md
+  s_5dddad604a096f::t_e4961f42419c5f 431-433
+server/internal/cli/official_auth.go
+  s_5dddad604a096f::t_09f3d0ab0c0c0c 27
+  s_5dddad604a096f::t_a66ab6e64fc6ad 32-33,38-40,42
+  s_5dddad604a096f::t_01f4624e99507e 1-26,28-31,34-37,41,43-45,52-53,60-69,73-76
+  s_5dddad604a096f::t_d246db503fbba4 46-51,54-59,70-72
+specs/cli-unified-auth/TECH.md
+  s_5dddad604a096f::t_981897ab1735c6 2,4,6,10,12,14,23,25,27,29,31,33
+  s_5dddad604a096f::t_e4961f42419c5f 1,3,5,7-9,11,13,15-22,24,26,28,30,32,34
+server/cmd/multica/cmd_official_auth.go
+  s_5dddad604a096f::t_48939559c24570 83
+  s_5dddad604a096f::t_2165da19202127 110
+  s_5dddad604a096f::t_fec18a45fed49f 4
+  s_5dddad604a096f::t_4ebb9cc6edcea5 50
+  s_5dddad604a096f::t_a66ab6e64fc6ad 10,16,49,81,103-109
+  s_5dddad604a096f::t_73a42e7e9c4056 1-3,5-9,11-15,17-22,35-37,41-48,51-58,62-66,70-71,75,79-80,82,84-86,89-93,97,101-102,111
+  s_5dddad604a096f::t_d246db503fbba4 23-34,38-40,59-61,67-69,72-74,76-78,87-88,94-96,98-100
+specs/cli-unified-auth/ONBOARDING.md
+  s_5dddad604a096f::t_d0251614b0ea77 2,4
+  s_5dddad604a096f::t_e4961f42419c5f 1,3,5-10,14,18-24,26,28,37
+  s_5dddad604a096f::t_f45c386cc60bdf 11
+  s_5dddad604a096f::t_14252e26cdc136 12-13,15-17,25,27,29-36
+server/internal/cli/config.go
+  s_5dddad604a096f::t_d246db503fbba4 24-28
+  s_5dddad604a096f::t_01f4624e99507e 29
+Dockerfile
+  s_5dddad604a096f::t_48939559c24570 8-9
+server/cmd/multica/cmd_agent.go
+  s_5dddad604a096f::t_fec18a45fed49f 287-290
+conf/docker/Dockerfile
+  s_5dddad604a096f::t_92a6d5b1c4b517 8
+specs/cli-unified-auth/openapi.yaml
+  s_5dddad604a096f::t_7d2c815d321059 3,7-8,16-18,42-46,49-50
+  s_5dddad604a096f::t_d0251614b0ea77 1-2,4-6,9-15,19-41,47-48,51-58
+server/cmd/multica/cmd_login.go
+  s_5dddad604a096f::t_09f3d0ab0c0c0c 65-66
+  s_5dddad604a096f::t_fec18a45fed49f 64,67,78-79
+  s_5dddad604a096f::t_c050fdac41ed28 80
+server/cmd/multica/cmd_user.go
+  s_5dddad604a096f::t_fec18a45fed49f 72
+  s_5dddad604a096f::t_cfba03dae207af 74
+server/cmd/multica/cmd_config.go
+  s_5dddad604a096f::t_fec18a45fed49f 99-104
+apps/docs/content/docs/auth-tokens.mdx
+  s_5dddad604a096f::t_d2c0b1d597bb0f 47-48
+apps/docs/content/docs/auth-tokens.zh.mdx
+  s_5dddad604a096f::t_d2c0b1d597bb0f 47-49
+server/internal/cli/client.go
+  s_5dddad604a096f::t_a66ab6e64fc6ad 62
+  s_5dddad604a096f::t_01f4624e99507e 270
+server/cmd/multica/cmd_official_auth_test.go
+  s_5dddad604a096f::t_a1d4fd5e951687 192-194,204-206
+  s_5dddad604a096f::t_657459115b98ab 13,44-46,61-63,68-70,72-77,85-87,93-94,97-99,101-103,112-114,116,122-124,130-132,145-147,149-158,160-165,171-173,178-186
+  s_5dddad604a096f::t_4ebb9cc6edcea5 188-191,195-203,207-210
+  s_5dddad604a096f::t_09f3d0ab0c0c0c 30,92,104
+  s_5dddad604a096f::t_45b8427b583ec3 1-12,14-29,31-43,47-60,64-67,71,78-84,88-91,95-96,100,105-111,115,117-121,125-129,133-144,148,159,166-170,174-177,187
+server/cmd/multica/cmd_auth.go
+  s_5dddad604a096f::t_d246db503fbba4 130-132,134-136,139-141,498-500,504-510,598-600
+  s_5dddad604a096f::t_fec18a45fed49f 128-129,133,137-138,142,368,470,497,501-503,511-513,596-597,601-603
+server/go.sum
+  s_5dddad604a096f::t_bfa567c0eef690 1-6,55-56,81-82,111-112,117-118,143-144,199-202,208-211,218,251-274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "611bed182cd1c37f7a3d97d5e928a4175d993e18",
+  "prompts": {},
+  "sessions": {
+    "s_5dddad604a096f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f40-3f31-7981-abda-5cb00b60a8eb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

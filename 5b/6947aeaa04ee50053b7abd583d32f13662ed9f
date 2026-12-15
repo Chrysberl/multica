@@ -1,0 +1,16 @@
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_33a1bf155b9880 162-176
+packages/views/agents/components/agent-detail-inspector.tsx
+  h_33a1bf155b9880 357
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5b6947aeaa04ee50053b7abd583d32f13662ed9f",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

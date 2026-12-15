@@ -1,0 +1,39 @@
+specs/squad-identity-loading/TECH.md
+  s_cac04b8f37c333::t_98f21626df60c9 1-63
+packages/core/api/squad-member-identity.test.ts
+  s_cac04b8f37c333::t_8a3ea60fb311b5 1-41
+server/internal/handler/squad_member_identity_test.go
+  s_cac04b8f37c333::t_eeccd12cc844d0 65,71,74,85,89-113
+  s_cac04b8f37c333::t_6595242add15cd 1-64,66-70,72-73,75-84,86-88,114-144
+packages/core/types/squad.ts
+  s_cac04b8f37c333::t_87b5008253d4ac 36-40,48-49
+packages/views/squads/components/squad-detail-page.loading.test.tsx
+  s_cac04b8f37c333::t_8a3ea60fb311b5 83-132
+packages/views/squads/components/squad-detail-page.tsx
+  s_cac04b8f37c333::t_87b5008253d4ac 277-283,285-286,295
+apps/docs/content/docs/squads.mdx
+  s_cac04b8f37c333::t_9fdb1699bcbce9 43
+packages/core/api/schemas.ts
+  s_cac04b8f37c333::t_87b5008253d4ac 3273-3276
+server/internal/handler/squad.go
+  s_cac04b8f37c333::t_87b5008253d4ac 61-72,898-901,907-911,915-917,922-955
+  s_cac04b8f37c333::t_0ef7a33639de2e 956-957
+apps/docs/content/docs/squads.zh.mdx
+  s_cac04b8f37c333::t_9fdb1699bcbce9 43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5725a88a88412ec5f1eb44a01d7cbe93d78f733b",
+  "prompts": {},
+  "sessions": {
+    "s_cac04b8f37c333": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef06-0122-75f3-ae34-b76eab675d07",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yaoling <yaoling.yao@antgroup.com>"
+    }
+  }
+}

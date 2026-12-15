@@ -1,0 +1,50 @@
+packages/views/issues/components/comment-card.tsx
+  s_f0887fb3b9942c::t_aa985eeb4d4bee 1723,1727
+  s_f0887fb3b9942c::t_b71052c5854608 14,82-94,178-180,190,712-742,825-828,1015,1144-1145,1149,1161-1165,1284-1307,1309-1310,1316-1345,1360-1409,1427-1435,1474-1491,1499-1502,1518,1520-1531,1560-1564,1630,1763,1765
+server/internal/handler/agent.go
+  s_f0887fb3b9942c::t_aa985eeb4d4bee 418-420
+  s_f0887fb3b9942c::t_fc1da736c00ed0 411-416,421,495-496,957-960,979,1660,2271-2274,2313,2343,2346,2869,2968-2972,3019
+server/internal/service/autopilot_antcode_pr.go
+  s_f0887fb3b9942c::t_15cd7352d44d6a 357-358
+packages/core/api/schema.test.ts
+  s_f0887fb3b9942c::t_d26de23bb5cc7a 2067-2073,2078
+  s_f0887fb3b9942c::t_5a55a0970e9988 5,196-200,259-264,2065-2066,2074-2077,2079
+packages/core/api/schemas.ts
+  s_f0887fb3b9942c::t_c665348b552b9a 265,1970,2642-2646,2983-2986,3855,3951,3954
+packages/core/types/agent.ts
+  s_f0887fb3b9942c::t_b9b2c294e410f7 307-311,784
+server/pkg/db/generated/agent.sql.go
+  s_f0887fb3b9942c::t_3c06084e2aaf13 123,166,175,232,249,309,1957,2001,2009,2047,2055,2095,2103,2144,2314,2396,2411,2473,3271,3421,3499,4228,4267,4273,4316,4322,4371,4377,4417,4423,4465,4471,4515,4936-4937,4940-4943,6176,6228,6241,6295,6832,6878,6891,6945,6958,7004,7017,7073,7086,7139,7253,7310,7323,7380,7853,7902,8039,8091,8448,8502,8508,8548,9785,9851,10399,10442,10838,10876,11181-11182,11354-11361,11380-11381,11473-11533,11542,11590,11599,11642,11650,11693
+server/pkg/db/generated/issue.sql.go
+  s_f0887fb3b9942c::t_88c7f52a90be55 489-493
+server/pkg/db/generated/market.sql.go
+  s_f0887fb3b9942c::t_5131051023309e 52-55,58,110,360-431,1508,1583,2471-2472,2474-2475,2486,2490-2491,2493,2496,2499,2502-2505,2514,2519,2567,3330,3373
+server/pkg/db/generated/models.go
+  s_f0887fb3b9942c::t_9a7aa09bfbb2cd 87,2331-2342
+server/pkg/db/generated/runtime.sql.go
+  s_f0887fb3b9942c::t_87c82f8f0351ba 1920,1972,2010,2064
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  s_f0887fb3b9942c::t_84c85ca3fcbb4f 183-184
+server/pkg/db/generated/squad_session.sql.go
+  s_f0887fb3b9942c::t_c3601df4f9411a 1-204
+server/pkg/db/generated/workflow_node_hook.sql.go
+  s_f0887fb3b9942c::t_39aa85b1b12b69 266-283
+server/pkg/db/generated/workflow_run.sql.go
+  s_f0887fb3b9942c::t_dd7ed4908fa6d5 1561-1563,1992-2003
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5b459afca8c97feb64f3c4136490dc3d83c5e842",
+  "prompts": {},
+  "sessions": {
+    "s_f0887fb3b9942c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a17c5e-e47d-74f2-aff5-e936521eb479",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

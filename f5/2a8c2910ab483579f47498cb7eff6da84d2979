@@ -1,0 +1,101 @@
+server/pkg/db/queries/agent.sql
+  s_6fe5931d2b149a::t_cb35d64838098f 374,390-404
+  s_6fe5931d2b149a::t_0be672038512ab 405
+server/internal/service/issue.go
+  s_6fe5931d2b149a::t_1e79f6364887b8 19,25,33-36,343-354,1079-1099
+  s_6fe5931d2b149a::t_27c7c24fc21222 1100-1101
+server/internal/handler/issue_workflow_entry.go
+  s_6fe5931d2b149a::t_1e79f6364887b8 1-394
+server/internal/handler/agent.go
+  s_6fe5931d2b149a::t_19cf7907d9cdd0 372-375
+server/internal/handler/runtime.go
+  s_6fe5931d2b149a::t_19cf7907d9cdd0 16,24,581-603,714-828,1102-1289,1875-1881,1898-1901,1912-1918,1920-1923
+  s_6fe5931d2b149a::t_58d9deafcd9fff 1919
+server/pkg/db/queries/wakeup.sql
+  s_6fe5931d2b149a::t_d14983968d2e2a 73-112
+server/internal/service/issue_wakeup_condition.go
+  s_6fe5931d2b149a::t_4dc78824b97628 422
+  s_6fe5931d2b149a::t_ceb96cd0a8bd3d 26-29,62-71,77,81-105,109-130
+  s_6fe5931d2b149a::t_d14983968d2e2a 72-76,78-80,106-108,131-132
+  s_6fe5931d2b149a::t_64c54a5dcb609d 300-303,349-350,358,393,402,421,423-438
+  s_6fe5931d2b149a::t_4710bd8694abf8 366
+server/internal/antdingtalk/dingtalk/reaction.go
+  s_6fe5931d2b149a::t_c871d91db74361 235
+  s_6fe5931d2b149a::t_b2653053ec0a64 172
+server/internal/service/task.go
+  s_6fe5931d2b149a::t_c8d441e71d027e 48-51
+server/internal/daemon/daemon.go
+  s_6fe5931d2b149a::t_a100212b828296 401,9708-9709
+  s_6fe5931d2b149a::t_114780f5743027 396-400
+server/internal/integrations/channel/engine/router.go
+  s_6fe5931d2b149a::t_a100212b828296 293,616,720,744,749,989,993,1003,1007,1020,1025,1036,1061,1070,1081,1101,1103
+server/internal/daemon/config.go
+  s_6fe5931d2b149a::t_a100212b828296 111
+server/internal/integrations/channel/engine/router_test.go
+  s_6fe5931d2b149a::t_a100212b828296 275
+server/pkg/db/queries/autopilot.sql
+  s_6fe5931d2b149a::t_b2653053ec0a64 688-696
+  s_6fe5931d2b149a::t_15555fc320d03a 687
+server/internal/handler/issue_workflow.go
+  s_6fe5931d2b149a::t_1e79f6364887b8 1-1424
+server/pkg/db/generated/activity.sql.go
+  s_6fe5931d2b149a::t_66bd7661b98112 123-143
+server/pkg/db/generated/agent.sql.go
+  s_6fe5931d2b149a::t_bcfd5099c270a1 35,111,323,391,457,539,559,638,652,729,750,827,848,925,948,1024,1045,1119,1141,1234,1257,1337,1362,1444,1477,1553,1586,1680,1769,1861,1874,1942,2153,2250,2510,2654,2687,2810,2853,2980,3010,3099,3126,3232,3280,3440,3627,3766,3789,3865,3888,3991,4042,4127,4186,4302,4606,4673,4683,4754,4764,4844,4877,5383,5461,5497,5589,6423,6503,6683,6768,6852,7184,7268,7284-7412,7547,7621,7638,7738,7755,7857,7935,8009,8123,8132,8134,8239,8571,8648,8663,8744,8757,8825,8992,9076,9122,9223,9262,9364,9430,9498,9547,9639,9695,9775,9905,9992,10034,10127,10152,10230,10400,10481,10508,10586,10606,10683,10926-10939,11010,11078,11094,11167
+server/pkg/db/generated/autopilot.sql.go
+  s_6fe5931d2b149a::t_065cac50e04f81 319,440,1109,1180,1282-1324
+server/pkg/db/generated/channel.sql.go
+  s_6fe5931d2b149a::t_babbc15ebc588b 1462-1523,2204-2256
+server/pkg/db/generated/channel_typing.sql.go
+  s_6fe5931d2b149a::t_8a7a27a8546fc3 1-338
+server/pkg/db/generated/chat.sql.go
+  s_6fe5931d2b149a::t_24e74b7c6c34d5 265,320,398,509,528,576,594,666,755,790,833,858,864,893,1106,1137,1931,1970,1983,2055,2068,2129,2142,2219,2232,2307,3022,3100,3415,3444,3539,3612
+server/pkg/db/generated/comment.sql.go
+  s_6fe5931d2b149a::t_2bad5199e309a0 1842-1860
+server/pkg/db/generated/conversation_root.sql.go
+  s_6fe5931d2b149a::t_2c1e09405d32c7 16-22,37-38
+server/pkg/db/generated/inbox.sql.go
+  s_6fe5931d2b149a::t_d9ad2cb1b760f2 264-270,289-290
+server/pkg/db/generated/issue_workflow.sql.go
+  s_6fe5931d2b149a::t_f10ea224c3ecab 1-649
+server/pkg/db/generated/models.go
+  s_6fe5931d2b149a::t_428386c845b9c7 244,892-910,949,1632-1643,1996
+server/pkg/db/generated/native_channel.sql.go
+  s_6fe5931d2b149a::t_f53b2eeaea7724 385,465,672,744,761,840,1253,1324
+server/pkg/db/generated/project.sql.go
+  s_6fe5931d2b149a::t_bb07367801cf46 29,31-32,46,61,78,99,125,173,209,264-271,274,278-293,300,302,306,308,310,312,330
+server/pkg/db/generated/quick_action.sql.go
+  s_6fe5931d2b149a::t_ca6addedc490b0 240-241,263-264
+server/pkg/db/generated/runtime.sql.go
+  s_6fe5931d2b149a::t_a94c6ce2b40bed 20,119-231,338,423,901-1107,1257-1329,1737-1804,2017-2019
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  s_6fe5931d2b149a::t_ce38c4dc3e639a 279,359
+server/pkg/db/generated/search_index.sql.go
+  s_6fe5931d2b149a::t_94ab288c243d88 363,391,404,436
+server/pkg/db/generated/supplement.sql.go
+  s_6fe5931d2b149a::t_4c0e138de679eb 781,856
+server/pkg/db/generated/task_context.sql.go
+  s_6fe5931d2b149a::t_0ad05ef3be2740 16,54,142
+server/pkg/db/generated/wakeup.sql.go
+  s_6fe5931d2b149a::t_ae809c2793ee18 40,112,130,202,421,559,633,699,863-1016,1200-1273,1698,1769,1923,1995,2022,2095
+server/pkg/db/generated/workflow_node_hook.sql.go
+  s_6fe5931d2b149a::t_3e3318b7be2e0b 80,152
+server/pkg/db/generated/workflow_run.sql.go
+  s_6fe5931d2b149a::t_1b6425a5b0d564 832,902,951,1055,2002,2075
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f52a8c2910ab483579f47498cb7eff6da84d2979",
+  "prompts": {},
+  "sessions": {
+    "s_6fe5931d2b149a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a187f0-0ff9-74b1-8344-028af3ef1a75",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

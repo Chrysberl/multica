@@ -1,0 +1,28 @@
+apps/docs/content/docs/comments.mdx
+  s_ea7b4062609128::t_08ee3b5e64957f 73
+packages/views/issues/components/issue-detail.test.tsx
+  s_ea7b4062609128::t_b3d5c40b5a9c71 5529,5532-5536
+  s_ea7b4062609128::t_879a979967e76c 5510-5528,5530-5531,5537,5539-5552
+  s_ea7b4062609128::t_72c7de1a5d7331 5538
+packages/views/issues/components/issue-detail.tsx
+  s_ea7b4062609128::t_56091c5d9fbb0d 3220-3223
+  s_ea7b4062609128::t_fd2280de7e36e4 3179-3181,3219,3224-3228,3230-3245
+apps/docs/content/docs/comments.zh.mdx
+  s_ea7b4062609128::t_8b189e6879c920 73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "85c387dd71f1227cc31ffa18a56789b3a71563d2",
+  "prompts": {},
+  "sessions": {
+    "s_ea7b4062609128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c4ca-f83b-70a0-b85e-7bdc9d3bce94",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

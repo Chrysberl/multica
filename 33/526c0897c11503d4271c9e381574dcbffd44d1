@@ -1,0 +1,26 @@
+server/internal/handler/comment.go
+  h_33a1bf155b9880 2140-2148
+server/pkg/db/generated/agent.sql.go
+  h_33a1bf155b9880 7693
+server/pkg/db/generated/autopilot_antcode.sql.go
+  h_33a1bf155b9880 15
+server/pkg/db/generated/comment.sql.go
+  h_33a1bf155b9880 20,93,239-240,242,244,250-261,265-287,364,427,533,568,608,659,710,763,817,881,926,971,1066,1145,1153,1292,1305,1315,1331-1352,1409,1475-1476,1551,1631,1868,2628,2695,2754,2807,2881,2933
+server/pkg/db/generated/models.go
+  h_33a1bf155b9880 1225-1246
+server/pkg/db/generated/supplement.sql.go
+  h_33a1bf155b9880 338,352
+server/pkg/db/queries/comment.sql
+  h_33a1bf155b9880 539-540
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "33526c0897c11503d4271c9e381574dcbffd44d1",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

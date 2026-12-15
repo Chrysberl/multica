@@ -1,0 +1,19 @@
+.aci/metadata/aci-metadata.yml
+  s_d2e125c5fb7a92::t_8e8a3e4a2b16d3 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fb662af7029107230217b8ed0a2c24358f39899c",
+  "prompts": {},
+  "sessions": {
+    "s_d2e125c5fb7a92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a9-7123-7472-a915-918b4a5c04e5",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

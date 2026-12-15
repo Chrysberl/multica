@@ -1,0 +1,40 @@
+server/internal/service/task.go
+  s_0bdbb27d9ddf0b::t_cdd698390e94eb 217,1450,1631,4251,4260,4263
+server/pkg/protocol/claim.go
+  s_0bdbb27d9ddf0b::t_cdd698390e94eb 9-11
+server/internal/daemon/pool_worker_test.go
+  s_0bdbb27d9ddf0b::t_aadb9a241bbfbe 168-169
+  s_0bdbb27d9ddf0b::t_f98661758387db 26,205-288
+server/internal/service/runtime_admission_test.go
+  s_0bdbb27d9ddf0b::t_aadb9a241bbfbe 387-395,401-470
+  s_0bdbb27d9ddf0b::t_36af31281a51d6 4,6,8,13,396-400
+server/internal/daemon/pool_worker.go
+  s_0bdbb27d9ddf0b::t_cdd698390e94eb 22,228-229,244-279
+  s_0bdbb27d9ddf0b::t_145af6f16b7828 280-289
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_f28d32de6ba450 822-825
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_c293c33210872d 686-689
+server/internal/service/issue.go
+  s_0bdbb27d9ddf0b::t_904656c0dfa7c9 1140-1145
+server/internal/service/runtime_admission.go
+  s_0bdbb27d9ddf0b::t_dabd91dbf1f21d 7-8,10,13,56-62,64-65,67-69,82-113
+server/internal/service/runtime_unusable_notice.go
+  s_0bdbb27d9ddf0b::t_692f780346cd53 32-35,44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f9bb31162a03cb86d842de272d7f53a3bf1a41c7",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

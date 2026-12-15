@@ -1,0 +1,62 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 650-654,694-697
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 616,618-622,637
+apps/docs/content/docs/workflow-planning.mdx
+  h_736e25de75185c 15,21,23,25,35,37-48
+apps/docs/content/docs/workflow-planning.zh.mdx
+  h_736e25de75185c 15,21,23,25,35,37-48
+docs/dynamic-workflow-integration-handoff-review.md
+  h_736e25de75185c 1-90
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 95-104
+e2e/workflow-planning.spec.ts
+  h_736e25de75185c 65-66,131-132,137-165,169-173,178-180
+packages/core/workflows/index.ts
+  h_736e25de75185c 56
+packages/core/workflows/planning-handoff.test.ts
+  h_736e25de75185c 1-31
+packages/core/workflows/planning-handoff.ts
+  h_736e25de75185c 1-62
+packages/views/issues/actions/issue-actions-dropdown.tsx
+  h_736e25de75185c 3,25,33,47
+packages/views/issues/components/issue-detail.tsx
+  h_736e25de75185c 2-3,4263-4278
+packages/views/locales/en/issues.json
+  h_736e25de75185c 918-919
+packages/views/locales/en/workflows.json
+  h_736e25de75185c 398,441-447
+packages/views/locales/zh-Hans/issues.json
+  h_736e25de75185c 878-879
+packages/views/locales/zh-Hans/workflows.json
+  h_736e25de75185c 398,441-447
+packages/views/workflows/components/workflow-planning-handoff.test.tsx
+  h_736e25de75185c 1-119
+packages/views/workflows/components/workflow-planning-handoff.tsx
+  h_736e25de75185c 1-75
+packages/views/workflows/components/workflow-planning.test.tsx
+  h_736e25de75185c 6,24
+packages/views/workflows/components/workflow-planning.tsx
+  h_736e25de75185c 2,17,19,25-28,30,34,36,44,46,57,180-181,183,195,213
+server/internal/service/builtin_skills/multica-workflow-planning/SKILL.md
+  h_736e25de75185c 3,13-20
+server/internal/service/builtin_skills/multica-workflow-planning/references/integration.md
+  h_736e25de75185c 1-132
+specs/dynamic-workflow-lightweight/PRODUCT.md
+  h_736e25de75185c 33,42-48
+specs/dynamic-workflow-lightweight/TECH.md
+  h_736e25de75185c 19-53
+specs/dynamic-workflow-lightweight/VALIDATION.md
+  h_736e25de75185c 461-491
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "af602b11f72a2e87a1fa4cba5d8b183d63efeb76",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

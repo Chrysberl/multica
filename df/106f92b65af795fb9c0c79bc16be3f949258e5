@@ -1,0 +1,65 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_11dcc372dccc28 72,120,218,220,241,368,430,937,940
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_0ed8db6375963d 48,112,218,220,241,331,376,778,780
+packages/core/runtime-pools/index.ts
+  s_0bdbb27d9ddf0b::t_7401ddde042e66 169
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_0bdbb27d9ddf0b::t_02e460ef825928 47
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  s_0bdbb27d9ddf0b::t_93a6131ad666f7 92,100
+packages/views/locales/en/runtimes.json
+  s_0bdbb27d9ddf0b::t_935b12de3477aa 885-886,892
+packages/views/locales/en/settings.json
+  s_0bdbb27d9ddf0b::t_276bd9f0642990 2099,2110-2111,2131
+packages/views/locales/zh-Hans/runtimes.json
+  s_0bdbb27d9ddf0b::t_bc69e01415b10d 864-865,871
+packages/views/locales/zh-Hans/settings.json
+  s_0bdbb27d9ddf0b::t_20d1c1e59fadad 2084,2095-2096,2116
+packages/views/runtime-pools/pool-capacity.test.tsx
+  s_0bdbb27d9ddf0b::t_efef83fcf0b32f 66
+packages/views/runtime-pools/pool-settings.test.tsx
+  s_0bdbb27d9ddf0b::t_1e116aac71e3b0 229,235,237,240,253,258,270,294,297,302,305-306,316,348,351,355,381
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  s_0bdbb27d9ddf0b::t_8ad03d0b173afa 44-45,51-52,55,193
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_0bdbb27d9ddf0b::t_538e779892932e 110,116,153-157
+server/internal/handler/runtime_pool_agent.go
+  s_0bdbb27d9ddf0b::t_818bbd5dad1ac9 38
+server/internal/handler/runtime_pool_capacity.go
+  s_0bdbb27d9ddf0b::t_aab837992d3894 44,53-56,60,63-68,71-91
+server/internal/handler/runtime_pool_capacity_test.go
+  s_0bdbb27d9ddf0b::t_7d48f4c27383d5 6,8,45-52,56,68,79,83-84,103-111,116,151-154,156,159-169
+server/internal/handler/runtime_pool_workspace_test.go
+  s_0bdbb27d9ddf0b::t_982d8d154d1dd6 70,72,78-81,87,89-91
+server/internal/poolab/workspace_templates.go
+  s_0bdbb27d9ddf0b::t_09efd6ea3ccdbe 473-475,674-677,679-682,691
+server/internal/poolab/workspace_templates_test.go
+  s_0bdbb27d9ddf0b::t_0eea989b2be2e2 485-510
+server/internal/service/runtime_pool_dispatcher.go
+  s_0bdbb27d9ddf0b::t_ca66f81a7726c2 537,539-542
+server/internal/service/runtime_pool_storage_test.go
+  s_0bdbb27d9ddf0b::t_b176309863eb92 89
+server/internal/service/runtime_pool_workspace.go
+  s_0bdbb27d9ddf0b::t_f545c14f2dcca4 157,188,194
+server/pkg/db/generated/runtime_pool_workspace.sql.go
+  s_0bdbb27d9ddf0b::t_0f029019708a8a 201-248
+server/pkg/db/queries/runtime_pool_workspace.sql
+  s_0bdbb27d9ddf0b::t_3f88f51b7d8907 41-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "df106f92b65af795fb9c0c79bc16be3f949258e5",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

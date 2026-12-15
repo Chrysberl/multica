@@ -1,0 +1,28 @@
+server/internal/migrations/autopilot_reuse_retirement_test.go
+  h_d9dee50117b31f 144-215
+server/migrations/ant_20261021_004_drop_autopilot_reuse_storage.down.sql
+  h_d9dee50117b31f 1-5
+server/migrations/ant_20261021_004_drop_autopilot_reuse_storage.up.sql
+  h_d9dee50117b31f 1-14
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 226,612,645,649-666,743,850,882,917,959,991,1037,1502,2568,2609,2650,2688,2727,2777,2839,2870,2884-2901
+server/pkg/db/generated/autopilot_counted.sql.go
+  h_d9dee50117b31f 208
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  h_d9dee50117b31f 294
+server/pkg/db/generated/models.go
+  h_d9dee50117b31f 658-675
+server/pkg/db/generated/webhook_delivery.sql.go
+  h_d9dee50117b31f 20,73,131,188,256,345,393,434,490,537,700,762,827
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "64b9a74c2a1dee502a54b1836868774852bb13a4",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

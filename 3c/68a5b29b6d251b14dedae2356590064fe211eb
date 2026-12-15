@@ -1,0 +1,23 @@
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_6525e486bab1aa::t_72ac370d70355e 23
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_6525e486bab1aa::t_c629db2750e69b 62-64
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  s_6525e486bab1aa::t_fad9631e66e628 73-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "3c68a5b29b6d251b14dedae2356590064fe211eb",
+  "prompts": {},
+  "sessions": {
+    "s_6525e486bab1aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c865-eefb-7d50-a7be-384e9035f1e6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "沉最 <lishouxian.lsx@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+conf/docker/scripts/admin/bin/mirror-dingtalk-log.sh
+  s_1ad7a1e8d11e84::t_e4196582ee9ae1 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ab516afe794b4472f3e7899e6d5a9fdb5b512726",
+  "prompts": {},
+  "sessions": {
+    "s_1ad7a1e8d11e84": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18052-95d8-74e3-9d66-30090e6a4cfa",
+        "model": "glm-5.3-flash"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

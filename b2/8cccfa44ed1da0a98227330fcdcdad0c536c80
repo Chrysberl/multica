@@ -1,0 +1,19 @@
+packages/views/onboarding/components/setup-screen.css
+  s_467b4d91e70703::t_6438e39f5a29b0 47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b28cccfa44ed1da0a98227330fcdcdad0c536c80",
+  "prompts": {},
+  "sessions": {
+    "s_467b4d91e70703": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f301-ed7d-7ea3-9f6d-f863b6b3c2cf",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+apps/mobile/scripts/partner-tools.sh
+  s_d68b2c97880c2f::t_6c5142e5d284a5 1-40
+apps/mobile/scripts/partner-ipa.sh
+  s_d68b2c97880c2f::t_6c5142e5d284a5 17-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e343fa3270be24c37ab5a61bd2d0096ad968c40b",
+  "prompts": {},
+  "sessions": {
+    "s_d68b2c97880c2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8b7-fcb3-7893-a8cc-8e470f9c0dd6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

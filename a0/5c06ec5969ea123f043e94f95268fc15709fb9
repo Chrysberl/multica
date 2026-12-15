@@ -1,0 +1,44 @@
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_33a1bf155b9880 8
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_33a1bf155b9880 10
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 532
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 516
+packages/views/runtimes/components/default-runtime-settings.test.tsx
+  h_33a1bf155b9880 40,63,255-264
+packages/views/runtimes/components/default-runtime-settings.tsx
+  h_33a1bf155b9880 49
+packages/views/runtimes/components/runtime-detail-visibility.test.tsx
+  h_33a1bf155b9880 249-250
+packages/views/runtimes/components/runtime-detail.tsx
+  h_33a1bf155b9880 129
+packages/views/runtimes/components/runtime-list.tsx
+  h_33a1bf155b9880 780
+server/internal/handler/runtime_default_test.go
+  h_33a1bf155b9880 24
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 87-88
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_33a1bf155b9880 8-14
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_33a1bf155b9880 80-83
+server/internal/service/runtime_selector_test.go
+  h_33a1bf155b9880 29,245-250,253,300-352
+server/pkg/db/generated/default_runtime.sql.go
+  h_33a1bf155b9880 101
+server/pkg/db/queries/default_runtime.sql
+  h_33a1bf155b9880 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "a05c06ec5969ea123f043e94f95268fc15709fb9",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

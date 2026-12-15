@@ -1,0 +1,36 @@
+server/migrations/ant_20261030_005_pool_local_assets_receipt.up.sql
+  s_2328bb477f0aa2::t_fded23318f764b 1-146
+apps/docs/content/docs/runtime-pools.mdx
+  s_2328bb477f0aa2::t_fded23318f764b 619-628
+scripts/pool-worker-bootstrap.sh
+  s_2328bb477f0aa2::t_20578b9a922e22 33,35-36,70,74,82,85,87-89,91-98
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_2328bb477f0aa2::t_fded23318f764b 521-524,526-527
+scripts/pool-worker-bootstrap.test.sh
+  s_2328bb477f0aa2::t_20578b9a922e22 66,102,113,118
+  s_2328bb477f0aa2::t_37d1d67130e4d6 145-151
+  s_2328bb477f0aa2::t_fded23318f764b 154
+  s_2328bb477f0aa2::t_40626f9255732f 46-47,144,152-153,156
+server/migrations/ant_20261030_005_pool_local_assets_receipt.down.sql
+  s_2328bb477f0aa2::t_fded23318f764b 1-2
+apps/docs/content/docs/developers/architecture.mdx
+  s_2328bb477f0aa2::t_8f81d6c388790e 146
+apps/docs/content/docs/developers/architecture.zh.mdx
+  s_2328bb477f0aa2::t_e21a1812d95b5c 144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b13af764a847454ccd96690b00f074bbe5e120bf",
+  "prompts": {},
+  "sessions": {
+    "s_2328bb477f0aa2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0e72f-6b83-7e13-ae90-6932237024af",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

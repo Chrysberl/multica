@@ -1,0 +1,18 @@
+apps/docs/content/docs/auth-tokens.mdx
+  h_33a1bf155b9880 29-31,56
+apps/docs/content/docs/auth-tokens.zh.mdx
+  h_33a1bf155b9880 29-31,56
+server/internal/handler/auth.go
+  h_33a1bf155b9880 512-513
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "dda164ccb22f0a6e6ccc187a6c60fbc657dca5c6",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

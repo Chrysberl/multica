@@ -1,0 +1,33 @@
+server/internal/daemon/runtime_skill_policy_test.go
+  s_d26012e65262b7::t_76225a2370fe94 6
+  s_d26012e65262b7::t_8faf2101db9ff3 138-161
+  s_d26012e65262b7::t_6c07cad56ae4f7 4,7,97-137,162-165,167-185,187
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_d26012e65262b7::t_808e8199fb5238 36
+apps/docs/content/docs/skills.zh.mdx
+  s_d26012e65262b7::t_808e8199fb5238 197
+server/internal/daemon/runtime_skill_policy.go
+  s_d26012e65262b7::t_20f9decb8984a0 6,38-40
+apps/docs/content/docs/skills.mdx
+  s_d26012e65262b7::t_808e8199fb5238 199
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  s_d26012e65262b7::t_20f9decb8984a0 62
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_d26012e65262b7::t_2c9b5ab79a012f 580-581
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e20ee88f1b43380ad705a7c570e3ee4b72495da1",
+  "prompts": {},
+  "sessions": {
+    "s_d26012e65262b7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a19f-3258-7402-8c56-8b4c05815def",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+server/internal/poolab/quota_setup.go
+  h_33a1bf155b9880 23-26,30,39-53,108
+server/internal/poolab/quota_setup_test.go
+  h_33a1bf155b9880 36-37,127-192
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 330
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "9dd51e32272f0f2564ab6bd0392271bdc71fc3e5",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

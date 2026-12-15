@@ -1,0 +1,198 @@
+packages/views/market/personal-market-runtime-capabilities-editor.tsx
+  s_16cbc457c1733f::t_b87b814a970409 237,241,245,249
+  s_983e489ecc46c5::t_4174ca6f292b52 45,55,64-74,268,281
+  s_f8b41fbef8eeba::t_2ff948401e7d29 3,215,223,234,236,238-239,253-255
+  s_16cbc457c1733f::t_c02d021983feea 4-15
+  s_983e489ecc46c5::t_ab77d393ee3fa8 123,127,137-140,145,257-261
+server/internal/handler/market_unit_test.go
+  s_b1daeba5821d9a::t_d6e6d29e7c7c22 20-33
+apps/docs/content/docs/agents.zh.mdx
+  s_1ce67e5de63b4c::t_7e783e97be3188 78
+  s_e7732dda4d9cd8::t_150b5e7ad46953 48
+  s_5af91c04eecf6d::t_a541471990dcd1 84
+  s_e7732dda4d9cd8::t_900eac479ea6ce 80
+packages/views/market/personal-market-agent-version-dialog.test.ts
+  s_1ce67e5de63b4c::t_7e783e97be3188 48-54
+  s_e1ed317cf8609c::t_93bf24004c32aa 12-13,34-38
+  s_5af91c04eecf6d::t_6de21307090c12 58-59
+  s_6127f10c3fe06e::t_81373cd369d3ad 39-45,61-62
+  s_b1daeba5821d9a::t_d6e6d29e7c7c22 9,46-47,55-57,60
+packages/views/agents/components/instructions-editor.tsx
+  s_16cbc457c1733f::t_a21423d42e6f3c 20-21,46,67-71,75-78
+  s_9a1c7305d335d3::t_46ef820a961cab 39-40,101-105
+  s_9a1c7305d335d3::t_c25a85897625ae 22-25,47-48,51,64,99-100,106-117,119,122-123,132-135
+packages/views/market/personal-market-agent-dialog.test.ts
+  s_1ce67e5de63b4c::t_cd193bd3cc90a6 5
+  s_1ce67e5de63b4c::t_033057504b553d 49-50
+packages/views/locales/en/market.json
+  s_1ce67e5de63b4c::t_7e783e97be3188 104
+  s_1ce67e5de63b4c::t_e776334fb8b734 207
+  s_b1daeba5821d9a::t_d6e6d29e7c7c22 124
+  s_f8b41fbef8eeba::t_2ff948401e7d29 103
+  s_e1ed317cf8609c::t_93bf24004c32aa 95
+  s_6127f10c3fe06e::t_81373cd369d3ad 121-122
+packages/views/market/market-detail-page.tsx
+  s_e7732dda4d9cd8::t_6437cdb816a6c7 705-708
+packages/views/market/personal-market-agent-version-dialog.tsx
+  s_d3f5255cae49c7::t_85bb9f54dfcb1a 309-313
+  s_f8b41fbef8eeba::t_2ff948401e7d29 234,245
+  s_b1daeba5821d9a::t_b9f608090832a4 205-206,210
+  s_04ebd272693617::t_ec92c2bfcadc71 202
+  s_b1daeba5821d9a::t_d6e6d29e7c7c22 102-109,156,158,178,208
+  s_9a1c7305d335d3::t_c25a85897625ae 22-26,204,207,209,211-221,223-228,297-299
+  s_16cbc457c1733f::t_3c756aa3db1bb2 198
+  s_6127f10c3fe06e::t_81373cd369d3ad 29,301,314,316,321-331,333-334
+  s_e7732dda4d9cd8::t_29f7282bf40cd6 222
+  s_d3f5255cae49c7::t_bfc2016032a1e1 197
+  s_5af91c04eecf6d::t_5e485e9aea1223 28,302-308,317-320
+  s_9a1c7305d335d3::t_46ef820a961cab 229-233,235-244,246-295
+  s_be541d0ed44850::t_5133d4d5fc0823 346,349-353
+  s_e7732dda4d9cd8::t_58da75b386d09d 27
+packages/views/market/personal-market-runtime-capabilities-editor.test.tsx
+  s_f8b41fbef8eeba::t_dea02c828241fe 56,65
+  s_983e489ecc46c5::t_ab77d393ee3fa8 42-44
+  s_f8b41fbef8eeba::t_2ff948401e7d29 23,40
+  s_e7732dda4d9cd8::t_59c4709f8989ec 41
+  s_983e489ecc46c5::t_4174ca6f292b52 50-53,59-62
+  s_f8b41fbef8eeba::t_fa38b450409817 39
+apps/docs/content/docs/agents.mdx
+  s_e7732dda4d9cd8::t_29f7282bf40cd6 80
+  s_e7732dda4d9cd8::t_150b5e7ad46953 48
+  s_1ce67e5de63b4c::t_7e783e97be3188 78
+packages/views/market/personal-market-agent-dialog.tsx
+  s_f8b41fbef8eeba::t_4c6b8224df00ee 3,309-310,315-316,353-364,447,449-451
+  s_1ce67e5de63b4c::t_3adae67697dcde 366,379,448
+server/internal/handler/market_personal.go
+  s_b1daeba5821d9a::t_ecaddc5982a26d 132-134
+packages/views/market/personal-market-skill-version-field.test.tsx
+  s_f8b41fbef8eeba::t_5af634ccd04866 1-11,13-30,40-41
+  s_f8b41fbef8eeba::t_124a1bc1cc11c9 12
+  s_1ce67e5de63b4c::t_3adae67697dcde 31,33-39
+  s_1ce67e5de63b4c::t_e776334fb8b734 32
+packages/ui/styles/tokens.css
+  s_e7732dda4d9cd8::t_4bb2732a239464 218,291,352,406
+  s_e7732dda4d9cd8::t_6437cdb816a6c7 37,219,292,353,407
+packages/views/market/market-visibility-badge.tsx
+  s_e7732dda4d9cd8::t_6437cdb816a6c7 26
+packages/views/market/market-visibility-badge.test.tsx
+  s_e7732dda4d9cd8::t_6437cdb816a6c7 33-35,45
+packages/views/locales/zh-Hans/market.json
+  s_e1ed317cf8609c::t_93bf24004c32aa 95
+  s_f8b41fbef8eeba::t_2ff948401e7d29 103
+  s_6127f10c3fe06e::t_81373cd369d3ad 121-122
+  s_5af91c04eecf6d::t_6de21307090c12 96,124
+  s_1ce67e5de63b4c::t_e776334fb8b734 206
+  s_1ce67e5de63b4c::t_7e783e97be3188 97,104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f79bdd0249b9ea5910766fa799d7fe8de21414dc",
+  "prompts": {},
+  "sessions": {
+    "s_04ebd272693617": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09ea9-e999-76f1-afed-791b8dace57a",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_16cbc457c1733f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09a36-9eff-7363-8936-018207a3af2a",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_1ce67e5de63b4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09ea0-b5a5-7f12-8200-ad9291915948",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_5af91c04eecf6d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09e9b-f3f9-7901-a1ea-d33984f9b60d",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_6127f10c3fe06e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09dd3-fdae-7591-8c5b-8ccb3a5c3de3",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_983e489ecc46c5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09e99-63b0-7a01-ab56-3dcbd0b10f3b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_9a1c7305d335d3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09dca-05dd-7382-8b59-5d11ffb40599",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_b1daeba5821d9a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09e97-33bb-7740-8db3-99ea47621d0c",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_be541d0ed44850": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09dd0-f472-7b00-a075-82d9b803cad6",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_d3f5255cae49c7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09dd5-6469-7823-a16e-1f46567d35a4",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_e1ed317cf8609c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09a21-5d48-7dd3-98be-c3d9d1206582",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_e7732dda4d9cd8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09fe1-6006-70a3-a9e1-fe26f803f25b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    },
+    "s_f8b41fbef8eeba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09db1-2e77-7a21-a23d-8f939d9f068d",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 225-226
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 238-239
+packages/views/autopilots/components/dima-trigger-activity.test.tsx
+  h_d9dee50117b31f 4,23-28,63-79,82-174
+packages/views/autopilots/components/dima-trigger-section.tsx
+  h_d9dee50117b31f 23-29,46,87,90-105,223-226,228,230-232,235-251,278-280,286,296-299,307,318-323,341,443,478,488,550,567,624,654,665,672-678,731-771,775,784,792,798-802
+packages/views/locales/en/autopilots.json
+  h_d9dee50117b31f 361-362,366,394
+packages/views/locales/zh-Hans/autopilots.json
+  h_d9dee50117b31f 361-362,366,394
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2e2573f045efc9071b6d3472bd0cc05a2fa004ed",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

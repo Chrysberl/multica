@@ -1,0 +1,25 @@
+conf/docker/scripts/admin/bin/start.sh
+  s_a02546b71abb37::t_71751eca9eaaa7 218
+apps/docs/content/docs/environment-variables.mdx
+  s_a02546b71abb37::t_71751eca9eaaa7 70,84
+  s_a02546b71abb37::t_b136bf4aa6c44f 85
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_a02546b71abb37::t_71751eca9eaaa7 70,84
+  s_a02546b71abb37::t_49f410810104ce 85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "636f2e89b709bb01a1886104b1a25ed78cb7cfe4",
+  "prompts": {},
+  "sessions": {
+    "s_a02546b71abb37": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a2a-e3e5-79f1-81dd-5159d12d6570",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

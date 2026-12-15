@@ -1,0 +1,27 @@
+e2e/onboarding-smoke.spec.ts
+  s_467b4d91e70703::t_fe1ec9b5917243 101,111-113,115-116,118-124,126,128-132
+  s_467b4d91e70703::t_3d76dabed85850 114,117,127,133,136
+apps/docs/content/docs/workspaces.zh.mdx
+  s_467b4d91e70703::t_3d08f957675c81 48-49
+apps/web/app/(auth)/workspaces/new/page.tsx
+  s_467b4d91e70703::t_ae0d3afb1bbcca 4,27-31,33-34,41-44,46,68-73
+  s_467b4d91e70703::t_d1c4b24c625d16 32
+apps/docs/content/docs/workspaces.mdx
+  s_467b4d91e70703::t_3d08f957675c81 47-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4bec17e3a7569f15780acea11d98ed1646378abe",
+  "prompts": {},
+  "sessions": {
+    "s_467b4d91e70703": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f301-ed7d-7ea3-9f6d-f863b6b3c2cf",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_33a1bf155b9880 166-171
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_33a1bf155b9880 171-176
+apps/web/app/[workspaceSlug]/(dashboard)/layout.tsx
+  h_33a1bf155b9880 11-12,25
+packages/core/runtimes/index.ts
+  h_33a1bf155b9880 17
+packages/core/runtimes/queue-alert-store.test.ts
+  h_33a1bf155b9880 1-75
+packages/core/runtimes/queue-alert-store.ts
+  h_33a1bf155b9880 1-66
+packages/views/layout/app-sidebar.test.tsx
+  h_33a1bf155b9880 64,126-128,241-245
+packages/views/layout/app-sidebar.tsx
+  h_33a1bf155b9880 93,436-437,440,784,921-930
+packages/views/layout/dashboard-layout.tsx
+  h_33a1bf155b9880 20-21,29,42
+packages/views/locales/en/runtimes.json
+  h_33a1bf155b9880 200-229,526-531
+packages/views/locales/zh-Hans/runtimes.json
+  h_33a1bf155b9880 188-216,509-514
+packages/views/runtimes/components/index.ts
+  h_33a1bf155b9880 4
+packages/views/runtimes/components/runtime-queue-alert.interaction.test.tsx
+  h_33a1bf155b9880 1-471
+packages/views/runtimes/components/runtime-queue-alert.poolab.test.tsx
+  h_33a1bf155b9880 1-100
+packages/views/runtimes/components/runtime-queue-alert.test.ts
+  h_33a1bf155b9880 1-140
+packages/views/runtimes/components/runtime-queue-alert.tsx
+  h_33a1bf155b9880 1-565
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "fa59b194fa812fc5a65bc509d7094e1b3a295c30",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

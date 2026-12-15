@@ -1,0 +1,42 @@
+server/cmd/multica/cmd_notification_group.go
+  s_f13bddb0f657f4::t_46e7e962c5b367 101
+  s_f13bddb0f657f4::t_53411175d89355 1-100,102-185
+server/cmd/multica/cmd_project.go
+  s_f13bddb0f657f4::t_53411175d89355 321-323
+server/cmd/multica/cmd_issue.go
+  s_f13bddb0f657f4::t_53411175d89355 1289-1291
+server/cmd/multica/cmd_notification_group_test.go
+  s_f13bddb0f657f4::t_46e7e962c5b367 1-181
+apps/docs/content/docs/cli.mdx
+  s_f13bddb0f657f4::t_21ce1d3917a857 211-216
+apps/docs/content/docs/cli.zh.mdx
+  s_f13bddb0f657f4::t_fcf8778e7db0fa 208-213
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_f13bddb0f657f4::t_245ca8883422a5 201-233
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_f13bddb0f657f4::t_149f5f8f532e97 224-258
+docs/dingtalk-source-map.md
+  s_f13bddb0f657f4::t_ce25cac61daf28 19-26
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_f13bddb0f657f4::t_358caac45f4c48 22,27
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_f13bddb0f657f4::t_884f87028fa69e 406-411
+server/internal/service/builtin_skills/multica-platform/references/projects.md
+  s_f13bddb0f657f4::t_b440bfaee10bcb 156-161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2e00dcabd3de7680bff09206f79c4f052bb654bd",
+  "prompts": {},
+  "sessions": {
+    "s_f13bddb0f657f4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0bdbf-0bed-72e0-a681-3f4179c60da0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

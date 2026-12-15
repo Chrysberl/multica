@@ -1,0 +1,219 @@
+server/internal/service/workflow_v2_task_failure.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 146-158
+server/internal/daemon/repo_cache_shared_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-38
+server/internal/service/runtime_pool_binding.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 169-173
+server/cmd/multica/cmd_worker.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 29,52
+server/internal/handler/issue_external_link.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 346,348-358,361-362,365-367
+server/internal/daemon/coauthor_enabled_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 148-151
+server/internal/daemon/repocache/legacy.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-95
+server/internal/handler/autopilot_antcode.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 51-53
+server/internal/handler/autopilot_antcode_filters.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 7,60-73,81-83,100-103,108-111,118-120,129,132-147,150
+server/internal/handler/autopilot_antcode_webhook_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 5,7,12,15,56-59,235-318
+apps/docs/content/docs/antcode-integration.mdx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 80
+server/internal/handler/agent.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 2502
+server/internal/handler/issue_dima_parent_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-396
+apps/docs/content/docs/autopilots.mdx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 72,82,88,113-117,121,123
+server/internal/poolab/capacity.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 5,9,57-90
+server/internal/service/workflow_v2_execute_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1100-1112
+server/internal/handler/source_context_integration_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 20,201-204,462-465
+  s_fd07d99b2a3ea0::t_b7d9d8fb69bb4c 466
+server/pkg/db/generated/autopilot_antcode.sql.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 527-529,785-806
+  s_fd07d99b2a3ea0::t_277116d9e7dd91 807
+server/internal/daemon/git_ca_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 24-29
+server/internal/poolab/worker_contract.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-17
+server/pkg/db/queries/workflow_run.sql
+  s_fd07d99b2a3ea0::t_809e94a8450cba 131-134
+packages/core/autopilots/antcode-config.ts
+  s_fd07d99b2a3ea0::t_809e94a8450cba 22-68
+docs/release-sop.md
+  s_fd07d99b2a3ea0::t_809e94a8450cba 5-6
+server/internal/daemon/repo_initialization_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-310
+server/internal/service/issue.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 383,387,390-391
+  s_fd07d99b2a3ea0::t_04a035485f4b9e 392
+scripts/pool-worker-bootstrap.sh
+  s_fd07d99b2a3ea0::t_809e94a8450cba 46-52,65,121,146
+server/internal/service/autopilot_antcode_scope.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 25
+server/internal/handler/issue_dima_parent_concurrency_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-154
+.aci/harness/prod-release.yml
+  s_fd07d99b2a3ea0::t_809e94a8450cba 4,76,80-81,98,100,103-104,111-114,121-127
+server/pkg/db/generated/workflow_run.sql.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1561-1564
+apps/docs/content/docs/issues.zh.mdx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 252-255
+server/cmd/migrate/issue_external_link_migration_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 117-168
+packages/views/autopilots/components/trigger-condition-controls.tsx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 54,65,75,86,95
+AGENTS.md
+  s_fd07d99b2a3ea0::t_809e94a8450cba 54
+server/migrations/ant_20261118_001_pool_worker_contract.down.sql
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-2
+server/migrations/ant_20261118_002_issue_external_link_parent.down.sql
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-6
+server/internal/daemon/daemon.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 439,731,775-783,792,3314,3362-3363,3365-3367,3369-3387,3417-3419,3933,3946,7960
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 59,241,442-448,493,567
+server/internal/daemon/daemon_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 5114,5161,5188,5192,5270-5273
+server/internal/handler/issue.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 3743-3746
+server/pkg/db/generated/issue.sql.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1138-1186
+specs/mcashier-523/TECH.md
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-35
+server/internal/daemon/repo_checkout_history_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 4,56
+server/pkg/db/queries/autopilot_antcode.sql
+  s_fd07d99b2a3ea0::t_809e94a8450cba 15-17,22-28
+  s_fd07d99b2a3ea0::t_0855ec3f3221ce 29
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 4,22-23,66-69
+server/internal/integrations/antcode/automation_facts.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 63-64,73,89,91,108-115
+server/internal/poolab/worker_command_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 47
+packages/views/locales/en/autopilots.json
+  s_fd07d99b2a3ea0::t_809e94a8450cba 892-895,904,912-913,926,932,937-938,940-942
+docs/release-policy.md
+  s_fd07d99b2a3ea0::t_809e94a8450cba 205-212
+server/internal/daemon/health_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 414,451,678,878-881,908-910
+  s_fd07d99b2a3ea0::t_01472540c4c2d8 911
+server/internal/daemon/repocache/ensure_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-87
+server/internal/daemon/gc_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 2156-2159
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 80
+packages/views/autopilots/components/antcode-event-filters.test.tsx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-46
+scripts/harness-release-pipelines.test.py
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-149
+.aci/harness/pre-release.yml
+  s_fd07d99b2a3ea0::t_809e94a8450cba 4,14,21-23,25,27,52-55,57-114,122-123,137,141,143,154-157,199
+server/internal/daemon/config.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 116
+server/internal/daemon/repocache/legacy_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-110
+server/internal/daemon/repocache/process_lock.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-76
+server/internal/migrations/pool_worker_contract_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-66
+server/internal/service/autopilot_antcode_comment_filters_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-149
+server/internal/service/autopilot_antcode_filters.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 6,24,35-37,49-51,65,72,85,97-161,168,171-172,179,199,226-228,252-345
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 195-196,362-371,504-505,509-511,584
+server/internal/handler/autopilot_antcode_webhook.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 102
+server/internal/handler/autopilot_antcode_hooks.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 248-249
+server/migrations/ant_20261118_002_issue_external_link_parent.up.sql
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-5
+server/internal/poolab/worker_contract_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-38
+apps/docs/content/docs/runtime-pools.mdx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 195-196,417-427,596-597,601-604,688
+packages/core/autopilots/antcode-config.test.ts
+  s_fd07d99b2a3ea0::t_809e94a8450cba 4,7-14,44-66
+server/internal/daemon/repocache/cache.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 182,192-212,341-346,398-404,408-411,427-428,432-440,453,530-531,534,549-565,879,887
+server/internal/daemon/repocache/process_lock_windows.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-18
+server/internal/handler/agent_owner_transfer_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 74-137
+server/internal/handler/antcode_summary_replay_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 7,13,17,59-77
+server/internal/poolab/capacity_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 20,46-86
+  s_fd07d99b2a3ea0::t_7f39ab92b71b63 87-88
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_fd07d99b2a3ea0::t_809e94a8450cba 95,97
+apps/docs/content/docs/autopilots.zh.mdx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 111,121,127,151,153-156,160
+server/internal/daemon/pool_worker.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 19,27-29,55-57,74,101-107,157-164,171-174,205,216-217
+server/internal/daemon/repocache/process_lock_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-126
+server/migrations/ant_20261118_001_pool_worker_contract.up.sql
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-160
+packages/core/autopilots/index.ts
+  s_fd07d99b2a3ea0::t_809e94a8450cba 41
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 29,623,659,664,693,695
+apps/docs/content/docs/issues.mdx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 296-299
+server/internal/handler/source_context.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 901-903
+packages/views/autopilots/components/antcode-event-filters.tsx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 3,5-6,10,15-16,18,20-21,23-28,31-36,38-50,52-58,60-62,65,67-71,73-74,76-143
+packages/views/locales/zh-Hans/autopilots.json
+  s_fd07d99b2a3ea0::t_809e94a8450cba 888-891,900,908-909,922,928,933-934,936-938
+scripts/pool-worker-bootstrap.test.sh
+  s_fd07d99b2a3ea0::t_809e94a8450cba 57,181-196
+server/internal/daemon/repocache/process_lock_unix.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-18
+server/pkg/db/queries/issue.sql
+  s_fd07d99b2a3ea0::t_809e94a8450cba 126-130
+server/internal/poolab/worker_command.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 47-48,75
+.aci/harness/pipeline.md
+  s_fd07d99b2a3ea0::t_809e94a8450cba 4-6,17-19,31-32,34,44-50,52,54-65
+.aci/harness/release-build.yml
+  s_fd07d99b2a3ea0::t_809e94a8450cba 1-131
+packages/core/autopilots/antcode-schema.test.ts
+  s_fd07d99b2a3ea0::t_809e94a8450cba 26
+server/internal/handler/autopilot.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 2539,2546-2549
+server/internal/service/workflow_v2_source_rebind_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 6,11,15-126,182,222-234,243-244,262
+packages/views/autopilots/components/antcode-pr-actions.test.tsx
+  s_fd07d99b2a3ea0::t_809e94a8450cba 31-34,39-40
+server/internal/migrations/pool_latest_worker_test.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 39
+server/internal/daemon/gc.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 136-140
+server/internal/service/issue_dima.go
+  s_fd07d99b2a3ea0::t_809e94a8450cba 17-18,20-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4e40ccf9098de6cd9fb7da18f5cb1b7b4bd9ab06",
+  "prompts": {},
+  "sessions": {
+    "s_fd07d99b2a3ea0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e835-9961-71b3-bcd0-e1a0a35adb83",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

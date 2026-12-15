@@ -1,0 +1,23 @@
+apps/docs/content/docs/workspaces.zh.mdx
+  s_d68b2c97880c2f::t_3e7d7bad3e2e7b 138-139
+apps/mobile/app/(app)/[workspace]/switch-workspace.tsx
+  s_d68b2c97880c2f::t_3e7d7bad3e2e7b 67-72,82-90,92
+apps/docs/content/docs/workspaces.mdx
+  s_d68b2c97880c2f::t_fe453cfe1a11dd 137-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2e8ef03889a57a5fbf5eb316504a60a598db8c75",
+  "prompts": {},
+  "sessions": {
+    "s_d68b2c97880c2f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8b7-fcb3-7893-a8cc-8e470f9c0dd6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

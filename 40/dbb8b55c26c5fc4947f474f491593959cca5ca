@@ -1,0 +1,46 @@
+packages/views/market/market-card.tsx
+  s_be806f1519e3cf::t_e98ff09f5efea9 10,51,66
+apps/docs/content/docs/agents.mdx
+  s_be806f1519e3cf::t_e98ff09f5efea9 181
+  s_be806f1519e3cf::t_d421994f836f32 12,152,209
+apps/docs/content/docs/squads.mdx
+  s_be806f1519e3cf::t_d421994f836f32 81,120,179
+packages/views/market/market-squad-card.test.tsx
+  s_be806f1519e3cf::t_e5a8e58406fe43 36,40
+  s_be806f1519e3cf::t_9b07d2315699f6 45
+  s_be806f1519e3cf::t_5e24288cdda7a2 35
+  s_be806f1519e3cf::t_e98ff09f5efea9 27,37
+packages/views/market/market-official-icon.tsx
+  s_be806f1519e3cf::t_49947948406bb7 22-24,37
+  s_be806f1519e3cf::t_e5a8e58406fe43 19
+  s_be806f1519e3cf::t_5e24288cdda7a2 7,18,20
+packages/views/market/market-logo.tsx
+  s_be806f1519e3cf::t_5e24288cdda7a2 41,50,81
+apps/docs/content/docs/agents.zh.mdx
+  s_be806f1519e3cf::t_e98ff09f5efea9 186
+  s_be806f1519e3cf::t_d421994f836f32 12,156,180,212
+packages/views/market/market-squad-card.tsx
+  s_be806f1519e3cf::t_5e24288cdda7a2 18,97,99
+apps/docs/content/docs/squads.zh.mdx
+  s_be806f1519e3cf::t_5e431731c6b752 183
+  s_be806f1519e3cf::t_d421994f836f32 122,181
+packages/ui/styles/tokens.css
+  s_be806f1519e3cf::t_7fb16b3485991e 50
+  s_be806f1519e3cf::t_132320293a660b 264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "40dbb8b55c26c5fc4947f474f491593959cca5ca",
+  "prompts": {},
+  "sessions": {
+    "s_be806f1519e3cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1884c-1916-7d41-a864-13507773cc70",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

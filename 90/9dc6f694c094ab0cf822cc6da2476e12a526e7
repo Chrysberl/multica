@@ -1,0 +1,22 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_6dce600b06b831::t_552ca409bd86d0 49
+  s_6dce600b06b831::t_b33a160777b311 48
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_6dce600b06b831::t_552ca409bd86d0 168-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "909dc6f694c094ab0cf822cc6da2476e12a526e7",
+  "prompts": {},
+  "sessions": {
+    "s_6dce600b06b831": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a072-e652-7e92-ac2e-47961a1bcfec",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

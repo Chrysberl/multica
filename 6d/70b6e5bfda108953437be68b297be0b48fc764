@@ -1,0 +1,23 @@
+server/internal/cli/outcomes.go
+  s_cfeda2873e6d69::t_7d8d8bb2181b02 1-33
+server/internal/cli/outcomes_test.go
+  s_cfeda2873e6d69::t_f05be6d25d14bd 1-43
+server/cmd/multica/cmd_issue.go
+  s_cfeda2873e6d69::t_49bc56868142cd 2949
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6d70b6e5bfda108953437be68b297be0b48fc764",
+  "prompts": {},
+  "sessions": {
+    "s_cfeda2873e6d69": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2169f-fd0c-73d9-8e27-1ba7b81796bb",
+        "model": "deepseek-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

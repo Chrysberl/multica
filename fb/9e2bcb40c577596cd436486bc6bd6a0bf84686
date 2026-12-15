@@ -1,0 +1,32 @@
+apps/desktop/scripts/main-bundle.test.mjs
+  s_34ae052d24a158::t_dca7f2eb0769c3 1-24,31,38,40-46,55-58
+  s_34ae052d24a158::t_88ed711d889519 25-30,32-37,39,52-54
+  s_34ae052d24a158::t_b3219781173ca2 47-51
+apps/desktop/src/main/daemon-http.ts
+  s_34ae052d24a158::t_d62a31e3e07864 19
+apps/desktop/electron.vite.config.ts
+  s_34ae052d24a158::t_d62a31e3e07864 10-17,21,23
+  s_34ae052d24a158::t_88ed711d889519 18-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fb9e2bcb40c577596cd436486bc6bd6a0bf84686",
+  "prompts": {},
+  "sessions": {
+    "s_34ae052d24a158": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ede-0a9c-7300-9c52-366941bafb97",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_88ed711d889519": 48,
+    "t_b3219781173ca2": 48,
+    "t_d62a31e3e07864": 48,
+    "t_dca7f2eb0769c3": 48
+  }
+}

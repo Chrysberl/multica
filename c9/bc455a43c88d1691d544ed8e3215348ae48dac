@@ -1,0 +1,33 @@
+apps/docs/content/docs/agents.mdx
+  s_66c9d815a55e4c::t_4c4343a27b1870 22,229,231
+apps/docs/content/docs/agents.zh.mdx
+  s_66c9d815a55e4c::t_a00fd63d979e26 22,234,236
+packages/views/agents/components/agents-page.test.tsx
+  s_66c9d815a55e4c::t_983c67099ac1e7 22,139,177,289,317-323
+packages/views/agents/components/agents-page.tsx
+  s_66c9d815a55e4c::t_ed4cc44f15032e 1707
+server/internal/handler/market.go
+  s_66c9d815a55e4c::t_55ec9a2e5e9bcb 834-836
+server/internal/handler/market_admin_browse_test.go
+  s_66c9d815a55e4c::t_b9497e834b3ac5 24,35,103-158
+server/internal/handler/market_authorization.go
+  s_66c9d815a55e4c::t_f65ba38d6b6fb7 23
+server/internal/handler/market_personal_squad.go
+  s_66c9d815a55e4c::t_e5299139ab4a09 72,179,376
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "c9bc455a43c88d1691d544ed8e3215348ae48dac",
+  "prompts": {},
+  "sessions": {
+    "s_66c9d815a55e4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a981-2abe-7902-933e-aefdf6d92826",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

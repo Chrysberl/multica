@@ -1,0 +1,38 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 34,189-191
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 131,220-222
+server/internal/antdingtalk/history.go
+  h_dd9f7e963c6b73 253,268-300,359,362-366,370-373,423,438,481-485
+server/internal/antdingtalk/history_test.go
+  h_dd9f7e963c6b73 23-24,76-78,273,431-526
+server/internal/antdingtalk/quoted_message_router_test.go
+  h_dd9f7e963c6b73 16-17,25-28,62,66,91,93
+server/internal/handler/history_attachment_cleanup_test.go
+  h_dd9f7e963c6b73 1-142
+server/internal/handler/issue_dingtalk_conversation_test.go
+  h_dd9f7e963c6b73 18,32,34-36,67-68,72-77,92,126-130
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_dd9f7e963c6b73 22
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  h_dd9f7e963c6b73 420
+server/internal/service/issue.go
+  h_dd9f7e963c6b73 591-598,605,608,611-622
+server/internal/service/issue_notification_fallback_test.go
+  h_dd9f7e963c6b73 1-38
+server/pkg/db/generated/channel_context.sql.go
+  h_dd9f7e963c6b73 219-221,363-399
+server/pkg/db/queries/channel_context.sql
+  h_dd9f7e963c6b73 106-122,124-132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "16d90c920a21a474d5c9bf9b05f0b045d91968b6",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

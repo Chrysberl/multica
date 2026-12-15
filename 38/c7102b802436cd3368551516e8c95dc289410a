@@ -1,0 +1,32 @@
+packages/views/layout/assets/rail/docs-selected.svg
+  s_96c4f904d7c85f::t_3cee1c55191b07 1
+packages/views/layout/assets/rail/docs.svg
+  s_96c4f904d7c85f::t_3cee1c55191b07 1
+packages/views/layout/ant_rail_artwork.tsx
+  s_96c4f904d7c85f::t_20baf39c22de20 8-9,27
+packages/views/layout/app-rail.ant.test.tsx
+  s_96c4f904d7c85f::t_86c25836844219 275
+  s_96c4f904d7c85f::t_7d53a8f2dbb6d2 8,20-21,232-239,258
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "38c7102b802436cd3368551516e8c95dc289410a",
+  "prompts": {},
+  "sessions": {
+    "s_96c4f904d7c85f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25b01-35fe-7d53-94fa-292dea909527",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_20baf39c22de20": 2,
+    "t_3cee1c55191b07": 2,
+    "t_7d53a8f2dbb6d2": 2,
+    "t_86c25836844219": 2
+  }
+}

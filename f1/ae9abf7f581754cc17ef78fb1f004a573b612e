@@ -1,0 +1,373 @@
+server/pkg/db/queries/issue_property.sql
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 22,90-95
+packages/views/editor/styles/prose.css
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 435-450
+server/internal/handler/workspace.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1714
+server/internal/service/builtin_skills/multica-antinternal/references/align.md
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-8
+packages/views/workflows/components/workflow-dag.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 29,59-63,108-109,111-112,117-118,127,130
+packages/views/workflows/components/editor-strip.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1,5,14-22,33,44,52,61,65-74
+apps/mobile/lib/markdown/preprocess.test.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 8-45
+packages/core/issues/attachment-delete.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-51
+packages/core/properties/mutations.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1,5,108-109,123-126,139,170,191,201
+packages/views/squads/components/squad-detail-page.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 18,21-32,72-86
+  s_b6174660a4f4c8::t_47df6017899d84 87
+server/internal/integrations/dima/tenant.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 21-34
+apps/docs/content/docs/squads.zh.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 197,199-210,215
+packages/views/autopilots/components/dima-trigger-section.test.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 45-47
+packages/views/issues/components/pickers/custom-property-picker.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 3-4,31-33,35,91-92,99-100,108-112,120-121,139-160,175,185,243-244,529-530
+packages/core/types/api.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1,40-41
+packages/views/workflows/components/workflow-output-references.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-148
+apps/docs/content/docs/squads.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 184,186-197,202
+packages/views/common/align-query-error.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-12
+packages/views/settings/components/labs-tab.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 71-78
+  s_b6174660a4f4c8::t_696a15edb770cc 70
+server/internal/handler/issue.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 9,97-100,2542-2555,3190-3191,3624
+server/internal/handler/dima_msgbroker.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 158-162,166,171,180,390,531-532,579,593
+server/internal/service/issue.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 19,68-77,91-92,293,754,792-812
+server/pkg/db/generated/align_project.sql.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-73
+packages/core/types/issue.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1,239
+packages/views/issues/surface/types.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 29-30
+server/internal/service/autopilot.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1067-1068,1094,1145
+packages/views/issues/components/issue-attachment-delete-dialog.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-71
+packages/core/issues/queries.test.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 2,21,632-643
+  s_b6174660a4f4c8::t_415d95bd6b2f75 644
+server/internal/integrations/dima/client.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 391,438,445-447
+packages/views/issues/components/pickers/align-property-picker.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-65
+packages/views/workflows/components/use-editor-selection.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 34-39,76,90,93-94
+server/internal/integrations/dima/activity_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 143-173,175-177,179-183
+packages/views/workflows/components/workflow-canvas.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-968
+server/internal/service/builtin_skills/multica-antinternal/references/align-source-map.md
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-7
+packages/views/workflows/components/editor-step-inspector.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-2,8-18,22,24,35,45,53-55,61,66-67,70-76,111-116,118-153,157-179,181-182,192-200,202-203,243-253,255,262-271,329-355,400,405-573,589-592,595-597,607,613-614,644-645
+server/cmd/multica/cmd_autopilot_dima.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 17,25,92-95,118,127,173,180,197,229,241
+packages/core/properties/pending-writes.test.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-34
+apps/docs/content/docs/issues.zh.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 46,50,52,185-187,189
+packages/views/locales/zh-Hans/issues.json
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 355-362,415
+apps/docs/content/docs/autopilots.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 187-188
+packages/views/locales/en/issues.json
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 358-365,421
+server/internal/handler/issue_external_link.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 98-103
+server/migrations/ant_20261019_002_align_project_snapshot_index.down.sql
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1
+packages/views/autopilots/components/dima-scope-picker.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 21,24-27,30-31,33,43,54,56,61,93-96,108,231,287,291,293,295,298,302,305,307,318-320
+server/internal/integrations/dima/types.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 336,376-381,489-491
+apps/docs/content/docs/developers/contributing.zh.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 38-39
+server/internal/integrations/dima/agent_assignment.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 46,49
+apps/mobile/lib/markdown/markdown.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 5-10,28-29,36-39
+packages/views/locales/zh-Hans/workflows.json
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 202-207,214-217,223,243-252,255-256,270,292,307-337
+packages/views/autopilots/components/dima-trigger-activity.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 3,19,21-23,28-29,31,60-61,82-129
+server/migrations/ant_20261019_001_workspace_alignment.down.sql
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-14
+packages/views/issues/components/pickers/align-property-picker.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-37
+packages/core/issues/queries.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1,452-456
+packages/core/api/client.test.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 120,126,131,146,155
+packages/views/common/align-project-select.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-81
+apps/mobile/lib/markdown/markdown-style.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 181
+packages/core/issues/ws-updaters.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 6,682
+packages/views/issues/components/issue-align-projects.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-29
+packages/views/settings/components/responsible-team-row.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-52
+server/internal/integrations/align/align_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-99
+server/pkg/db/generated/workspace.sql.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 640-673,682-683,820-852
+  s_b6174660a4f4c8::t_33d00a1a717a01 853
+packages/core/realtime/use-realtime-sync.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1121,1300-1305
+packages/views/common/use-align-project-label.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-20
+packages/views/locales/en/settings.json
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 949-951,1944-2005
+server/cmd/multica/cmd_property.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 136,532-540,678,691-696
+packages/core/workflows/index.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 14-16
+packages/core/workspace/alignment.test.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-120
+server/internal/daemon/prompt.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 124-128
+docs/design-docs/active/2026-08-11-antcode-repositories-and-pull-requests.md
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 19-28
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 54,56,62
+packages/core/types/workspace.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 160
+packages/views/settings/components/align-projects-row.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-94
+packages/views/issues/components/table-view.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1079
+packages/core/api/schemas.test.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 56,610-619,2265-2272
+  s_b6174660a4f4c8::t_3b0b68f1c30bf9 2273
+packages/core/workspace/align-project-snapshot.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-20
+server/internal/handler/dima_msgbroker_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 809-817,819-845,849-899,901-906,1279-1375
+  s_b6174660a4f4c8::t_bef47a2cf5ef47 1376-1377
+packages/ui/components/ui/popover.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 23-24,29,43-44
+server/pkg/db/queries/align_project.sql
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-17
+apps/docs/content/docs/antcode-integration.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 54,56,62
+server/internal/integrations/dima/agent_assignment_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 55,59-61,81-85,87-89
+server/internal/daemon/daemon_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1044-1046
+packages/views/my-issues/components/my-issues-page.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 6-7,21,26,31-43,60
+packages/views/autopilots/components/dima-multi-select.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 5,41,60,153,196-216
+packages/core/workspace/align-project-selection.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-112
+packages/views/issues/components/dima-work-item-picker.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 48,134,151,173,175,222,227,427,435,506-514
+packages/views/common/align-project-select.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-160
+packages/views/locales/zh-Hans/autopilots.json
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 330-332
+packages/core/permissions/rules.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 3,145-157
+  s_b6174660a4f4c8::t_4b4ff064ddc029 158
+apps/docs/content/docs/developers/contributing.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 38-39
+packages/core/workflows/graph.test.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-138
+apps/docs/content/docs/autopilots.zh.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 200-201
+packages/views/locales/en/workflows.json
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 202-207,214-217,223,243-252,255-256,270,292,307-337
+packages/views/squads/components/squad-detail-page.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1226,1329,1357,1422
+packages/core/api/client.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1,3580,3598,4995,4998
+server/internal/integrations/dima/activity.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 134,137
+server/internal/hrorg/department.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-118
+server/pkg/db/generated/models.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 113,257-261
+  s_b6174660a4f4c8::t_dfb33dcb671f71 262-263
+server/pkg/db/queries/workspace.sql
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 76-77,401-414
+packages/core/workflows/graph.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-112
+server/internal/handler/workspace_align.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-218
+server/internal/hrorg/department_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-47
+server/migrations/ant_20261019_002_align_project_snapshot_index.up.sql
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1
+packages/views/settings/components/align-projects-row.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-92
+packages/views/workflows/components/workflow-editor.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 3,5,10,43-46,51-53,67-89,109,114-117,154,241,244,248,255,278-279,290-434,439,441,455,459,467-470,477,481,484,498,517-519,523,526-527,533,537-544,604-715,759,764,785-786,788,792-898
+  s_b6174660a4f4c8::t_e83c88b24b5db5 568
+  s_b6174660a4f4c8::t_a01b2a33995262 566-567,569-579,581-593
+  s_b6174660a4f4c8::t_e44abf32e6385b 580
+packages/views/locales/zh-Hans/modals.json
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 234
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 4,41-42,44
+packages/views/issues/components/issues-page.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 18,72-81
+packages/core/autopilots/dima-queries.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 113-115,118-119
+packages/core/issues/mutations.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1,178-184,220-226,991-1001,1003
+  s_b6174660a4f4c8::t_fa95677af60283 1002,1004-1005
+packages/views/issues/components/issue-attachment-delete-dialog.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-77
+packages/core/properties/pending-writes.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-32
+server/internal/handler/dima_directory.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 234-238,245,258,285
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 46,49-52,58-59,148,162,164,166-169,171-182,184-191,193-197,200,205-215
+server/internal/handler/property.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 21,98-101,441-451,476-486,608-610,698-699,710,725,744-771,773,801-803,844-845,855-865
+  s_b6174660a4f4c8::t_85b8090c0d2e4c 866
+apps/mobile/lib/markdown/preprocess.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 26-41,140-142,144
+dev.sh
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 19-22,35
+scripts/mist-database-config.test.sh
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 56-66,410-411
+server/internal/handler/issue_dima_inheritance_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 25,52-54,186-197
+server/internal/integrations/align/align.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-145
+packages/core/types/autopilot.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 179,245
+packages/views/issues/components/issue-detail.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 19,21-23,124-127,234,238,411,848,1794-1821,2617-2676,2747
+packages/core/autopilots/dima-queries.test.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-21
+packages/views/settings/components/workspace-tab.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 12,31,52,89-95,117,147-155
+  s_b6174660a4f4c8::t_df8ed7d2f88380 156
+packages/views/locales/zh-Hans/settings.json
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 945-947,1933-1994
+server/cmd/server/router.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1973-1975,2016-2019
+server/internal/service/issue_dima.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 45-46,88
+server/internal/handler/workspace_team.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-171
+tools/mist-db-url/main.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 26
+packages/views/locales/en/autopilots.json
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 330-332
+packages/core/workspace/mutations.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 34-35
+packages/core/workspace/align-project-selection.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-88
+server/internal/handler/issue_external_link_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 128,138,155-164
+apps/docs/content/docs/issues.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 43,49,51,182-184,186
+packages/core/workspace/alignment.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-252
+apps/docs/content/docs/workspaces.zh.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 71-90
+packages/core/permissions/index.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 15
+conf/docker/scripts/admin/bin/resolve-database-url.sh
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 13,17,33
+packages/views/workflows/components/workflow-dag-routing.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 5-6,8-15,39-51,79-81,89,100,102-103
+server/internal/integrations/align/snapshots.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-141
+server/internal/handler/workspace_alignment_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-401
+server/internal/integrations/dima/client_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 447-464,466-490
+server/cmd/multica/cmd_autopilot_dima_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 35,49,85-92,94-157,159-160,162-164,166-182,185-187,189
+server/internal/issueproperty/value.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 18,180-189
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 3,23,75
+packages/views/issues/surface/issue-surface.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 101,191,212,286
+packages/views/settings/components/workspace-tab.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 36,60-61,96,410-411,484
+server/internal/handler/source_context.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 727
+packages/views/issues/components/issue-detail.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 44,51,154,160,1588-1596,1862,3287-3295,3604,3633,3679,3900-3914,4195,4623-4624,5067-5071
+packages/views/settings/components/properties-tab.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 130,263,338-339
+server/internal/integrations/dima/types_test.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 335-353
+server/pkg/db/generated/issue_property.sql.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 16,205-227,297-304
+  s_b6174660a4f4c8::t_d7fec82ed14f43 305
+packages/core/types/property.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 158-160
+packages/views/issues/components/comment-card.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 218-219,225-226,244-245,252-257
+packages/core/properties/mutations.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 13,61-90
+  s_b6174660a4f4c8::t_21b8a6c613f95c 91
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 35,41-42,70-74
+server/migrations/ant_20261019_001_workspace_alignment.up.sql
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-14
+packages/views/workflows/components/workflow-editor.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 14-15,20,108-110,117,119,135,168,196-208,210-221,226,232,241-242,246-248,253-258,272,282,296,298,315,318,321,327-328,331,338,344-351,353,360-361,367-386
+packages/views/autopilots/components/dima-trigger-section.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 52,130-131,177,206,215-216,218-228,230,233,236,268-271,476,486-493,501
+packages/views/issues/components/issue-attachments-view.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 50-51,73,102,540-542
+packages/core/api/schemas.ts
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1,976-978,1795,3210,3657
+packages/views/workflows/components/workflow-canvas.test.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-293
+apps/docs/content/docs/workspaces.mdx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 66-85
+server/internal/hrorg/client.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 53-57,59-70,286-288,290-301
+packages/views/projects/components/project-detail.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 5,18,424-433,502
+server/cmd/migrate/main.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 175
+packages/views/locales/en/modals.json
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 236
+packages/views/settings/components/align-domain-select.tsx
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 1-77
+packages/core/package.json
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 33
+server/internal/handler/workspace_labs.go
+  s_b6174660a4f4c8::t_0a4f4e30a6ea57 9,13-16,61-63,100,106,112-116,122,145
+specs/workflow-step-retry/VALIDATION.md
+  s_b6174660a4f4c8::t_a86818d1ab0e41 84-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f1ae9abf7f581754cc17ef78fb1f004a573b612e",
+  "prompts": {},
+  "sessions": {
+    "s_b6174660a4f4c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a13ec1-7b7f-7323-92b9-de97973484a2",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

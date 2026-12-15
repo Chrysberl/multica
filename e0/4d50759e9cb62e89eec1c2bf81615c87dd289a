@@ -1,0 +1,38 @@
+server/internal/poolab/client.go
+  s_8ebb69de74a6a8::t_b8cf521257be0e 281
+  s_8ebb69de74a6a8::t_0e4073ed17fcdd 28-29,279-280,282-288
+apps/docs/content/docs/runtime-pools.mdx
+  s_8ebb69de74a6a8::t_b8cf521257be0e 461-462
+  s_8ebb69de74a6a8::t_f780ec48589174 456-460,463-464
+server/internal/poolab/client_test.go
+  s_8ebb69de74a6a8::t_b8cf521257be0e 68,149
+  s_8ebb69de74a6a8::t_f780ec48589174 123-126,142-148,156-157,163-168,171-176,188-190,193-195,199-201
+  s_8ebb69de74a6a8::t_0e4073ed17fcdd 69,116
+  s_8ebb69de74a6a8::t_b9124b04ae9f76 121-122,127-141,150-155,158-162,169-170,177-187,191-192,196-198,202-203
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_8ebb69de74a6a8::t_f780ec48589174 375-377
+  s_8ebb69de74a6a8::t_b8cf521257be0e 378-379
+server/internal/service/runtime_pool_dispatcher_test.go
+  s_8ebb69de74a6a8::t_f780ec48589174 6,337-348
+  s_8ebb69de74a6a8::t_bb796237beb0c0 349-350
+server/internal/service/builtin_skills/multica-platform/references/runtimes-source-map.md
+  s_8ebb69de74a6a8::t_f780ec48589174 6-7
+server/internal/service/runtime_pool_dispatcher.go
+  s_8ebb69de74a6a8::t_0e4073ed17fcdd 364-369
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e04d50759e9cb62e89eec1c2bf81615c87dd289a",
+  "prompts": {},
+  "sessions": {
+    "s_8ebb69de74a6a8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a664-a51d-7af1-a4a8-47056466e37f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

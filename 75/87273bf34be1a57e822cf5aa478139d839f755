@@ -1,0 +1,42 @@
+server/internal/handler/squad_briefing.go
+  s_1c41dc065e2e94::t_2f4c22f23a53bb 125-126
+  s_1c41dc065e2e94::t_7dd7cc98e96d51 138-139,216-218,246-247
+docs/workflow-skill-source-map.md
+  s_1c41dc065e2e94::t_20e5e5caf2a2e7 101
+server/cmd/multica/cmd_workflow_test.go
+  s_1c41dc065e2e94::t_29638770b56643 653-702
+apps/docs/content/docs/workflows.mdx
+  s_1c41dc065e2e94::t_4753e3404a27aa 125,131
+apps/docs/content/docs/workflows.zh.mdx
+  s_1c41dc065e2e94::t_6809d372bde635 121,123
+server/cmd/multica/cmd_workflow.go
+  s_1c41dc065e2e94::t_ae419a0965ab06 364-369,387-392
+server/internal/handler/daemon.go
+  s_1c41dc065e2e94::t_568d80546fc1a8 3417-3419
+server/internal/handler/squad_briefing_claim_test.go
+  s_1c41dc065e2e94::t_092ca5a26633b3 274-295
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_1c41dc065e2e94::t_9a1c6c4c18fd6e 173-175,182-189
+server/internal/service/workflow_v2_leader.go
+  s_1c41dc065e2e94::t_4a22dde8334e11 218
+server/internal/service/workflow_v2_leader_retry_test.go
+  s_1c41dc065e2e94::t_f4038fbdfb1d94 17,76,188-209
+server/internal/service/workflow_v2_manual_retry.go
+  s_1c41dc065e2e94::t_72b78ae0b8a2c2 212-214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7587273bf34be1a57e822cf5aa478139d839f755",
+  "prompts": {},
+  "sessions": {
+    "s_1c41dc065e2e94": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f80b-e093-7b42-bb7a-d38949eeea16",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+docs/reviews/ad-906-workflow-squad-editor/report.json
+  s_a3f69dce374f3e::t_1437b589424319 1-3021
+packages/views/squads/components/squad-detail-page.test.tsx
+  s_a3f69dce374f3e::t_aa0ab4bbcdf642 207,232-249,269,272,291
+apps/docs/content/docs/squads.zh.mdx
+  s_a3f69dce374f3e::t_aa0ab4bbcdf642 350
+apps/docs/content/docs/squads.mdx
+  s_a3f69dce374f3e::t_aa0ab4bbcdf642 346
+packages/views/squads/components/ant_workflow_squad_page.tsx
+  s_a3f69dce374f3e::t_d440af3389cb4d 12,17,19-43,51,54
+packages/views/squads/components/squad-detail-page.tsx
+  s_a3f69dce374f3e::t_d440af3389cb4d 109,125-129,184-185,303,401
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e5e6f5912cf5885e4b7d7520201145463c1eecf2",
+  "prompts": {},
+  "sessions": {
+    "s_a3f69dce374f3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fbf-4290-7382-ab9e-ac6fac9bb48d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

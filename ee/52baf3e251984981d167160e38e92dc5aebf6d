@@ -1,0 +1,86 @@
+apps/docs/content/docs/squads.mdx
+  h_9bd5a639df3eb2 364-369
+apps/docs/content/docs/squads.zh.mdx
+  h_9bd5a639df3eb2 329-334
+docs/ui-design-contract.md
+  h_9bd5a639df3eb2 173-174
+docs/workflow-skill-source-map.md
+  h_9bd5a639df3eb2 11
+e2e/issue-activity-routing.spec.ts
+  h_9bd5a639df3eb2 217-220
+e2e/workflow-parked-recovery.spec.ts
+  h_9bd5a639df3eb2 1-111
+e2e/workflow-run-controls.spec.ts
+  h_9bd5a639df3eb2 55,57-66,73
+e2e/workflow-step-outputs.spec.ts
+  h_9bd5a639df3eb2 174
+packages/core/api/schemas.ts
+  h_9bd5a639df3eb2 2450
+packages/core/api/workflow-task-kind.test.ts
+  h_9bd5a639df3eb2 1-14
+packages/core/types/agent.ts
+  h_9bd5a639df3eb2 312,314-315
+packages/views/issues/components/comment-card-copy-link.test.tsx
+  h_9bd5a639df3eb2 63-67,113-125
+packages/views/issues/components/comment-card.tsx
+  h_9bd5a639df3eb2 3-4,326-327,332-333,338-339,710,733,985-987,992-993,1193-1194,1585-1587,1592-1593
+packages/views/issues/components/execution-log-section.tsx
+  h_9bd5a639df3eb2 3-4,724
+packages/views/issues/components/inline-comment-run.test.tsx
+  h_9bd5a639df3eb2 7-8,27,64-86
+packages/views/issues/components/inline-comment-run.tsx
+  h_9bd5a639df3eb2 3-4,220-221
+packages/views/issues/components/issue-runs-dialog.tsx
+  h_9bd5a639df3eb2 3-4,755
+packages/views/issues/components/retry-run-button.tsx
+  h_9bd5a639df3eb2 17-19
+packages/views/locales/en/workflows.json
+  h_9bd5a639df3eb2 101,202-206
+packages/views/locales/zh-Hans/workflows.json
+  h_9bd5a639df3eb2 97,101,202-206
+packages/views/workflows/components/workflow-dag-board.tsx
+  h_9bd5a639df3eb2 791,793-794
+packages/views/workflows/components/workflow-step-display-state.ts
+  h_9bd5a639df3eb2 10,22-23,25
+packages/views/workflows/components/workflow-step-error-tooltip.test.tsx
+  h_9bd5a639df3eb2 1-37
+packages/views/workflows/components/workflow-step-error-tooltip.tsx
+  h_9bd5a639df3eb2 1-27
+packages/views/workflows/components/workflow-step-retry.test.tsx
+  h_9bd5a639df3eb2 1-73
+packages/views/workflows/components/workflow-step-retry.tsx
+  h_9bd5a639df3eb2 1-146
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  h_9bd5a639df3eb2 512
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  h_9bd5a639df3eb2 411,545,566,607,636,638,757,773,800-801,803,832,853-857,1065,1070,1137,1174
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  h_9bd5a639df3eb2 56,59-60,148,192,205,228,230,247,261,267-269,310,350
+server/internal/handler/agent.go
+  h_9bd5a639df3eb2 395,902
+server/internal/handler/workflow_v2.go
+  h_9bd5a639df3eb2 415-424
+server/internal/handler/workflow_v2_handler_test.go
+  h_9bd5a639df3eb2 67-90,540-561
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_9bd5a639df3eb2 45-46
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  h_9bd5a639df3eb2 137-147
+server/internal/service/task.go
+  h_9bd5a639df3eb2 7645-7649
+server/internal/service/task_workflow_v2.go
+  h_9bd5a639df3eb2 85-92
+server/internal/service/task_workflow_v2_discussion_test.go
+  h_9bd5a639df3eb2 98-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ee52baf3e251984981d167160e38e92dc5aebf6d",
+  "prompts": {},
+  "humans": {
+    "h_9bd5a639df3eb2": {
+      "author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

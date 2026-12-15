@@ -1,0 +1,29 @@
+packages/views/autopilots/components/dima-trigger-section.tsx
+  s_2d1ad9e8015d36::t_8452a714e877bb 29,47
+  s_2d1ad9e8015d36::t_48923d73d533a1 8,11,171,363-375,547-550,597,625,627-628,631-639
+packages/views/autopilots/components/dima-filter-condition-row.tsx
+  s_2d1ad9e8015d36::t_678da09bb5d05d 1-9,11-23,26-30,56-60,62-75,77-126,128-139
+  s_2d1ad9e8015d36::t_75678d53c190c7 61,76,127
+  s_2d1ad9e8015d36::t_8452a714e877bb 24-25
+  s_2d1ad9e8015d36::t_91ae9b86d2d455 10,31-55
+packages/views/settings/components/dima-sync-section.test.tsx
+  s_2d1ad9e8015d36::t_ef7488f8edec7a 93,123,125,169,316-321,323,326-329,331-364,411-430
+packages/views/settings/components/dima-sync-section.tsx
+  s_2d1ad9e8015d36::t_2b64705dc3fefe 4,20-21,57-64,157-162,191,282,286-290,292-330
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0ba974bbce89b13319556b7adeb4ad30df8b3ec8",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

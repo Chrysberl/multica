@@ -1,0 +1,34 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 92
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 84
+packages/core/agents/derive-presence.test.ts
+  h_33a1bf155b9880 88-90,95
+packages/core/agents/derive-presence.ts
+  h_33a1bf155b9880 126-127,136
+packages/core/agents/types.ts
+  h_33a1bf155b9880 66-67
+packages/views/agents/components/agent-presence-indicator.test.tsx
+  h_33a1bf155b9880 1-2,7-14,18,21,24
+packages/views/agents/components/agent-presence-indicator.tsx
+  h_33a1bf155b9880 4-6,41,51-52,57-59
+packages/views/agents/components/agent-profile-card.test.tsx
+  h_33a1bf155b9880 48,92,145,158,166
+packages/views/agents/components/agent-profile-card.tsx
+  h_33a1bf155b9880 3,151,156-157,163
+packages/views/common/actor-avatar.tsx
+  h_33a1bf155b9880 4-6,254,259-263
+packages/views/common/agent-status-dot-i18n.test.tsx
+  h_33a1bf155b9880 12-13,20,43,63-64,66-77,80,87,105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "10a58b24c2dbb07926ebbc3f9bffd007c8fb912b",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_0e3fb1dad7cbda::t_cd4c4fdcdf8f46 142-145
+  s_0e3fb1dad7cbda::t_012061afafe32d 182
+apps/docs/content/docs/workflows.mdx
+  s_0e3fb1dad7cbda::t_cd4c4fdcdf8f46 146-148
+  s_0e3fb1dad7cbda::t_012061afafe32d 127
+apps/docs/content/docs/workflows.zh.mdx
+  s_0e3fb1dad7cbda::t_cd4c4fdcdf8f46 139
+  s_0e3fb1dad7cbda::t_012061afafe32d 127
+docs/workflow-design-philosophy.md
+  s_0e3fb1dad7cbda::t_473babf1569ef4 381
+  s_0e3fb1dad7cbda::t_012061afafe32d 389
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "29f94fb40156cb1408c7af1739c168ae3793f55e",
+  "prompts": {},
+  "sessions": {
+    "s_0e3fb1dad7cbda": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a22b8e-5b96-77e4-acc0-814f3acf4e3a",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

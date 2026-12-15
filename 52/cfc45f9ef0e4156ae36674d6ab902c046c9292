@@ -1,0 +1,50 @@
+server/cmd/migrate/main.go
+  h_d9dee50117b31f 175
+server/internal/handler/autopilot.go
+  h_d9dee50117b31f 1504-1517
+server/internal/handler/autopilot_webhook.go
+  h_d9dee50117b31f 502
+server/internal/handler/webhook_delivery.go
+  h_d9dee50117b31f 72,113,412-420
+server/internal/handler/webhook_delivery_ownership_test.go
+  h_d9dee50117b31f 1-101
+server/internal/service/autopilot.go
+  h_d9dee50117b31f 314-317
+server/internal/service/autopilot_delivery_ownership_test.go
+  h_d9dee50117b31f 1-275
+server/migrations/ant_20261014_002_webhook_input_ownership.down.sql
+  h_d9dee50117b31f 1-20
+server/migrations/ant_20261014_002_webhook_input_ownership.up.sql
+  h_d9dee50117b31f 1-92
+server/migrations/ant_20261014_003_webhook_input_queue.down.sql
+  h_d9dee50117b31f 1
+server/migrations/ant_20261014_003_webhook_input_queue.up.sql
+  h_d9dee50117b31f 1
+server/pkg/db/generated/autopilot.sql.go
+  h_d9dee50117b31f 255,324,639,672,676-695,731,774,810,885,912,919,950,956,994,1000,1028,1034,1076,1082,1110,1543,1584,2648,2681,2691,2725,2734,2765,2774,2805,2815,2855,2867,2901,2931,2962,2976-2995,3037
+server/pkg/db/generated/autopilot_continuity.sql.go
+  h_d9dee50117b31f 14-24,406,438
+server/pkg/db/generated/autopilot_counted.sql.go
+  h_d9dee50117b31f 206,238
+server/pkg/db/generated/autopilot_lifecycle.sql.go
+  h_d9dee50117b31f 293,334
+server/pkg/db/generated/models.go
+  h_d9dee50117b31f 682-701
+server/pkg/db/generated/webhook_delivery.sql.go
+  h_d9dee50117b31f 119,127-128,135-136,190,342-343,348,695-696,704
+server/pkg/db/queries/autopilot_continuity.sql
+  h_d9dee50117b31f 63-65
+server/pkg/db/queries/webhook_delivery.sql
+  h_d9dee50117b31f 72-73,82,90-91,101-102,107,115-116,124,139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "52cfc45f9ef0e4156ae36674d6ab902c046c9292",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_c84d2ed15f40db 195-196
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_9679b56d4a875f 195-196
+server/internal/poolab/capacity.go
+  s_0bdbb27d9ddf0b::t_295029df43d5a2 5,9,57-90
+server/internal/poolab/capacity_test.go
+  s_0bdbb27d9ddf0b::t_a8d4571ef886a9 20,46-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "18bd33c290fe0f368b3d1629f37205dec0400acd",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

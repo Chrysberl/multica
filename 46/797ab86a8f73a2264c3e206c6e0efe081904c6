@@ -1,0 +1,23 @@
+server/internal/migrations/stable_history_attachment_test.go
+  s_a309811e803e9c::t_2cd369256274aa 1-72
+server/migrations/ant_20260909_019_stable_history_attachment_state.up.sql
+  s_a309811e803e9c::t_2cd369256274aa 1-37
+server/migrations/ant_20260909_019_stable_history_attachment_state.down.sql
+  s_a309811e803e9c::t_2cd369256274aa 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "46797ab86a8f73a2264c3e206c6e0efe081904c6",
+  "prompts": {},
+  "sessions": {
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

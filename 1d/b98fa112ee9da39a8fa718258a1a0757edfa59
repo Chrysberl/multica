@@ -1,0 +1,21 @@
+server/cmd/migrate/main.go
+  s_f13bddb0f657f4::t_e4da16c5a0c367 446-460
+server/internal/service/task_dingtalk_history_snapshot_test.go
+  s_f13bddb0f657f4::t_40a2a0bc5f3293 140-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "1db98fa112ee9da39a8fa718258a1a0757edfa59",
+  "prompts": {},
+  "sessions": {
+    "s_f13bddb0f657f4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0bdbf-0bed-72e0-a681-3f4179c60da0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+apps/docs/content/docs/environment-variables.mdx
+  h_dd9f7e963c6b73 263-265
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_dd9f7e963c6b73 263-265
+server/internal/antdingtalk/dingtalk/outbound.go
+  h_dd9f7e963c6b73 222-225
+server/internal/antdingtalk/dingtalk/outbound_test.go
+  h_dd9f7e963c6b73 15,21,487-539
+server/internal/antdingtalk/dingtalk/reply_card_template_config.go
+  h_dd9f7e963c6b73 33-35,41,43,46,49,63,65
+server/internal/antdingtalk/dingtalk/reply_card_template_config_test.go
+  h_dd9f7e963c6b73 17,20-27,48-49,51-52,56-57,60,63-71,74-77
+server/internal/antdingtalk/install.go
+  h_dd9f7e963c6b73 378-381
+server/internal/antdingtalk/send.go
+  h_dd9f7e963c6b73 201-206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bbb8554463fa40132ba35d70e984a41c8353f44c",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+packages/core/issues/mutations.ts
+  s_d7e185a2be6a50::t_987d27fcf4a257 906,915
+packages/core/issues/stores/resolved-expand-store.test.ts
+  s_d7e185a2be6a50::t_c1737bd910eecb 6,75-86
+  s_d7e185a2be6a50::t_e7f91f51948dd6 87-88
+packages/core/issues/stores/resolved-expand-store.ts
+  s_d7e185a2be6a50::t_ca5972c8b30c8d 14-15,25-26,35,52-55,59-63
+packages/core/issues/queries.ts
+  s_d7e185a2be6a50::t_987d27fcf4a257 636,638-639
+server/internal/handler/activity.go
+  s_d7e185a2be6a50::t_987d27fcf4a257 38-42,232,268,270,291,295-297,299-301,314
+packages/core/api/client.ts
+  s_d7e185a2be6a50::t_987d27fcf4a257 2133,2135
+packages/views/issues/components/resolved-thread-bar.tsx
+  s_d7e185a2be6a50::t_987d27fcf4a257 57,74,94,107
+packages/views/issues/components/inline-comment-run.tsx
+  s_d7e185a2be6a50::t_987d27fcf4a257 114,118,120
+packages/core/issues/comment-target.ts
+  s_d7e185a2be6a50::t_987d27fcf4a257 31-32
+packages/views/issues/components/issue-detail.tsx
+  s_d7e185a2be6a50::t_987d27fcf4a257 25,56,1886,1907,2129,2148-2150,2503-2511,2826,2833,2872,3060,3067,3121,3136,3139-3150,4185,4198,4573
+  s_d7e185a2be6a50::t_0449ca3ac5fd9c 4245-4246
+packages/views/issues/components/comment-card-deleted.test.tsx
+  s_d7e185a2be6a50::t_d8620cd74c0e36 23,109,152-153,158,173
+  s_d7e185a2be6a50::t_c1737bd910eecb 71,123,204-215
+  s_d7e185a2be6a50::t_656e6c81ceaa50 100,120-122,124
+  s_d7e185a2be6a50::t_db98865649eae7 2-3,59-67,73,98,106,116,125,154,203,216-268
+packages/views/issues/hooks/use-issue-timeline.ts
+  s_d7e185a2be6a50::t_987d27fcf4a257 10,96,120,125,157,164,174,176,192,194,204,206,219,223,235,241,252,277,288,318
+packages/views/issues/components/comment-card-boundaries.test.tsx
+  s_d7e185a2be6a50::t_d397e31cafa407 134
+  s_d7e185a2be6a50::t_2bc5a6de181837 1-133,135-177
+packages/views/issues/components/comment-card.tsx
+  s_d7e185a2be6a50::t_0449ca3ac5fd9c 163-164,719-720,1129,1219,1277-1278,1303,1313,1316,1343,1357,1366,1370,1378,1399,1402,1467,1736
+  s_d7e185a2be6a50::t_ca5972c8b30c8d 14,1145-1146,1267,1269,1271,1273-1276,1279-1280,1468,1503,1514
+  s_d7e185a2be6a50::t_d8620cd74c0e36 1270,1272,1301,1367
+  s_d7e185a2be6a50::t_4d03957a0b6b27 1148
+  s_d7e185a2be6a50::t_a89b8d27829ecc 1158,1291,1302
+packages/views/issues/components/issue-detail.test.tsx
+  s_d7e185a2be6a50::t_c1737bd910eecb 3936-3937
+server/internal/handler/comment.go
+  s_d7e185a2be6a50::t_987d27fcf4a257 206,275,277-278,584
+apps/docs/content/docs/comments.mdx
+  s_d7e185a2be6a50::t_4ad147dfd75b95 21,23,25
+apps/docs/content/docs/comments.zh.mdx
+  s_d7e185a2be6a50::t_805bb724808ff8 23,25,27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d42bde496a5bc1611194f8becf3f4d32304117ce",
+  "prompts": {},
+  "sessions": {
+    "s_d7e185a2be6a50": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c426-b953-7a71-9978-0dfa872a30de",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+server/internal/handler/runtime_pool_agent_test.go
+  s_0bdbb27d9ddf0b::t_e36fca50b50dfd 267-277,285-290,368,375-377
+  s_0bdbb27d9ddf0b::t_c915a567213a6d 278-284
+  s_0bdbb27d9ddf0b::t_41eb13ea992a97 242,245-250,257-265
+  s_0bdbb27d9ddf0b::t_6bdbb1c17ba745 239-241,243-244,251-256,266
+docs/ui-design-contract.md
+  s_0bdbb27d9ddf0b::t_75d7d67d581003 46
+  s_0bdbb27d9ddf0b::t_8d9360b0341800 47
+server/internal/handler/runtime_pool_worker.go
+  s_0bdbb27d9ddf0b::t_6bdbb1c17ba745 39-47
+  s_0bdbb27d9ddf0b::t_1adf59200d8656 4,6,9,12-13,35-37,106-133
+  s_0bdbb27d9ddf0b::t_ae79b1d4e2b10a 134-135
+packages/views/locales/en/settings.json
+  s_0bdbb27d9ddf0b::t_abf467487ec983 2073
+server/internal/handler/runtime_pool_spec.go
+  s_0bdbb27d9ddf0b::t_f23f0778066ac4 97-128
+server/internal/handler/daemon.go
+  s_0bdbb27d9ddf0b::t_9ac27e3e202c16 4997,4999-5000
+server/internal/daemon/daemon_script.go
+  s_0bdbb27d9ddf0b::t_9ac27e3e202c16 16,43,71-85
+  s_0bdbb27d9ddf0b::t_9fbd99fae86753 86
+packages/views/agents/components/agent-storage-details.test.tsx
+  s_0bdbb27d9ddf0b::t_c78a42568ed1f1 8,14,29,143,150,155,457-467
+  s_0bdbb27d9ddf0b::t_6c3ce32aa293ad 468-469
+packages/core/api/pool-spec-schema.test.ts
+  s_0bdbb27d9ddf0b::t_c78a42568ed1f1 36-45
+packages/views/locales/zh-Hans/settings.json
+  s_0bdbb27d9ddf0b::t_abf467487ec983 2058
+packages/views/runtime-pools/pool-execution-config.test.tsx
+  s_0bdbb27d9ddf0b::t_3f20e2e39db547 60,126
+  s_0bdbb27d9ddf0b::t_287ec47064c141 61,146-154
+  s_0bdbb27d9ddf0b::t_7e6df98fe620d1 145
+  s_0bdbb27d9ddf0b::t_c78a42568ed1f1 139-144,155
+packages/views/locales/en/runtimes.json
+  s_0bdbb27d9ddf0b::t_dbc67ba414471b 920
+  s_0bdbb27d9ddf0b::t_287ec47064c141 921,925
+  s_0bdbb27d9ddf0b::t_7e6df98fe620d1 924
+  s_0bdbb27d9ddf0b::t_bfea2313ae8ff2 918
+  s_0bdbb27d9ddf0b::t_abf467487ec983 915-917,919,923
+  s_0bdbb27d9ddf0b::t_f690359b8809d0 922
+packages/views/runtime-pools/pool-execution-config.tsx
+  s_0bdbb27d9ddf0b::t_abf467487ec983 69-70,94,96-97
+  s_0bdbb27d9ddf0b::t_dbc67ba414471b 93
+  s_0bdbb27d9ddf0b::t_7e6df98fe620d1 95
+  s_0bdbb27d9ddf0b::t_cf0453b5017041 87-88
+apps/docs/content/docs/runtime-pools.mdx
+  s_0bdbb27d9ddf0b::t_7e6df98fe620d1 90
+  s_0bdbb27d9ddf0b::t_eea85c1ec36a95 46
+  s_0bdbb27d9ddf0b::t_34aeba7d7a8fe1 160
+  s_0bdbb27d9ddf0b::t_287ec47064c141 199,335
+  s_0bdbb27d9ddf0b::t_8d9360b0341800 88,91-92,161-162
+  s_0bdbb27d9ddf0b::t_e51c11e155f868 47,89,163
+server/internal/service/runtime_pool_storage_test.go
+  s_0bdbb27d9ddf0b::t_14e4c0fb38ca9a 471
+  s_0bdbb27d9ddf0b::t_3f20e2e39db547 12,17,404-409,416,458-470,472-511
+  s_0bdbb27d9ddf0b::t_1abadbccf98438 512
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  s_0bdbb27d9ddf0b::t_e36fca50b50dfd 491-492
+  s_0bdbb27d9ddf0b::t_287ec47064c141 493-495
+  s_0bdbb27d9ddf0b::t_c78a42568ed1f1 480,487-490
+packages/views/locales/zh-Hans/runtimes.json
+  s_0bdbb27d9ddf0b::t_bfea2313ae8ff2 896
+  s_0bdbb27d9ddf0b::t_7e6df98fe620d1 902
+  s_0bdbb27d9ddf0b::t_abf467487ec983 893-895,897,901
+  s_0bdbb27d9ddf0b::t_dbc67ba414471b 898
+  s_0bdbb27d9ddf0b::t_287ec47064c141 899,903
+  s_0bdbb27d9ddf0b::t_00f7d244575512 900
+packages/core/api/pool-storage-details-schema.ts
+  s_0bdbb27d9ddf0b::t_f23f0778066ac4 10-13
+  s_0bdbb27d9ddf0b::t_abf467487ec983 18-21
+packages/views/agents/components/agent-storage-details.tsx
+  s_0bdbb27d9ddf0b::t_75d7d67d581003 136
+  s_0bdbb27d9ddf0b::t_abf467487ec983 9-10,38,160,239-241,254-255
+  s_0bdbb27d9ddf0b::t_bfea2313ae8ff2 22,242-253
+  s_0bdbb27d9ddf0b::t_392bd95e966750 189-206
+packages/core/api/pool-storage-details-schema.test.ts
+  s_0bdbb27d9ddf0b::t_c78a42568ed1f1 53-60
+packages/core/realtime/use-realtime-sync.ts
+  s_0bdbb27d9ddf0b::t_287ec47064c141 1729
+  s_0bdbb27d9ddf0b::t_f23f0778066ac4 1722-1723,1738
+  s_0bdbb27d9ddf0b::t_3e347e4fa8a819 1730-1731
+server/internal/service/runtime_pool_storage.go
+  s_0bdbb27d9ddf0b::t_f23f0778066ac4 43-46,180
+  s_0bdbb27d9ddf0b::t_9ac27e3e202c16 95-103,105,109
+packages/core/api/pool-spec-schema.ts
+  s_0bdbb27d9ddf0b::t_abf467487ec983 22
+  s_0bdbb27d9ddf0b::t_c915a567213a6d 17-21,23-24
+  s_0bdbb27d9ddf0b::t_f23f0778066ac4 13-15
+server/internal/handler/runtime_pool_spec_test.go
+  s_0bdbb27d9ddf0b::t_41eb13ea992a97 363-429
+server/internal/daemon/daemon.go
+  s_0bdbb27d9ddf0b::t_9ac27e3e202c16 7900
+server/internal/daemon/pool_worker_env_test.go
+  s_0bdbb27d9ddf0b::t_9ac27e3e202c16 80
+server/internal/daemon/daemon_script_test.go
+  s_0bdbb27d9ddf0b::t_9ac27e3e202c16 100,148,169,188,214
+  s_0bdbb27d9ddf0b::t_41eb13ea992a97 17-18,227-229,231-259
+  s_0bdbb27d9ddf0b::t_ce0d8ba06a5771 230,260-261
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0bdbb27d9ddf0b::t_eea85c1ec36a95 46
+  s_0bdbb27d9ddf0b::t_3f20e2e39db547 197
+  s_0bdbb27d9ddf0b::t_8d9360b0341800 84,87-88,175-176
+  s_0bdbb27d9ddf0b::t_7e6df98fe620d1 86
+  s_0bdbb27d9ddf0b::t_34aeba7d7a8fe1 174,221,298
+  s_0bdbb27d9ddf0b::t_287ec47064c141 178
+  s_0bdbb27d9ddf0b::t_14e4c0fb38ca9a 47
+  s_0bdbb27d9ddf0b::t_03ebdc6191c60e 85,177
+server/pkg/db/generated/runtime_pool_storage.sql.go
+  s_0bdbb27d9ddf0b::t_8e8ec192849a10 352
+server/pkg/db/queries/runtime_pool_storage.sql
+  s_0bdbb27d9ddf0b::t_4bdba7b4c08bb9 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ae3d18158bb182f3cd09e64388e186f3ab2c9655",
+  "prompts": {},
+  "sessions": {
+    "s_0bdbb27d9ddf0b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1da69-5919-70c0-a72b-ebc0571af739",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

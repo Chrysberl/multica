@@ -1,0 +1,1816 @@
+server/internal/integrations/dingtalk/inbox_notifier_test.go
+  s_0b645f14c27651::t_093869cd68b545 744,876-883,903
+server/migrations/ant_20261130_128_memory_delivery_outbox_id_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+apps/docs/content/docs/comments.mdx
+  s_0b645f14c27651::t_093869cd68b545 17-18,23,29
+packages/views/autopilots/components/autopilot-detail-page.dima-trigger.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 5,7,13-16,33-38,45-109,139,151-152,162,165,175-177
+apps/docs/content/docs/autopilots.mdx
+  s_0b645f14c27651::t_093869cd68b545 72-77,84-85,90,106,143,312-318,392,398,402-412,414
+packages/views/settings/components/labs-tab.tsx
+  s_0b645f14c27651::t_093869cd68b545 5-6,64-75,143-157
+server/migrations/ant_20261130_112_memory_item_active_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/antdingtalk/dingtalk/resolvers.go
+  s_0b645f14c27651::t_093869cd68b545 284-338,340,352-361,586-589,825-827,833-846
+  s_0b645f14c27651::t_921db55ece6d46 847
+server/internal/maintenance/job.go
+  s_0b645f14c27651::t_093869cd68b545 206-211
+apps/mobile/lib/use-agent-presence.test.ts
+  s_0b645f14c27651::t_093869cd68b545 32
+packages/views/agents/components/runtime-routing-execution-fields.tsx
+  s_0b645f14c27651::t_093869cd68b545 21,24,32
+server/migrations/ant_20261130_114_memory_use_feedback_revision_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/views/autopilots/components/dima-trigger-section.tsx
+  s_0b645f14c27651::t_093869cd68b545 19,39,115-118,202-206,246,445,467-476,482,484,486,488,494-500,504,513
+packages/views/agents/components/inspector/model-picker.tsx
+  s_0b645f14c27651::t_093869cd68b545 217
+server/internal/service/testdata/memory_distiller_pipeline_test.py
+  s_0b645f14c27651::t_093869cd68b545 1-665
+packages/core/api/schemas.ts
+  s_0b645f14c27651::t_093869cd68b545 125-126,2647-2650,3008-3011,3043-3056,3084,3139-3144,3425,3435-3450,3508-3509,3511,3540,3990-3991,3999-4003,4010-4191,4809,4831
+packages/views/runtime-pools/pool-template-dialog.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 43,89,97-133,165-205,240,250,257,458,460,464-466,472-480
+packages/views/agents/components/tabs/memory-process.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-285
+server/internal/handler/memory_feedback.go
+  s_0b645f14c27651::t_093869cd68b545 1-175
+server/internal/handler/memory_recall_skill.go
+  s_0b645f14c27651::t_093869cd68b545 1-52
+server/cmd/multica/cmd_autopilot_dima_test.go
+  s_0b645f14c27651::t_093869cd68b545 8,94,110-111,159,208-216,243-244,253,290-299
+server/internal/daemon/memory_kernel_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-324
+server/migrations/ant_20261130_121_memory_usage_task_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/memory/lifecycle_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-77
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/memory-task-result.v3.json
+  s_0b645f14c27651::t_093869cd68b545 1-65
+packages/views/issues/components/issue-attachments-view.tsx
+  s_0b645f14c27651::t_093869cd68b545 36,119,125,179,181-182,227,232-238,361,486,588,598
+server/internal/handler/issue_trigger.go
+  s_0b645f14c27651::t_093869cd68b545 99
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/applicability-review.v1.json
+  s_0b645f14c27651::t_093869cd68b545 1-27
+server/internal/service/testdata/memory_preference_pipeline_test.py
+  s_0b645f14c27651::t_093869cd68b545 1-149
+server/pkg/db/generated/task_token.sql.go
+  s_0b645f14c27651::t_093869cd68b545 73-80,83,93-105,107,117
+docs/antmultica-development.md
+  s_0b645f14c27651::t_093869cd68b545 109-110
+packages/views/settings/components/settings-page.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 309
+buildconfig.json
+  s_0b645f14c27651::t_093869cd68b545 13-23
+apps/mobile/data/api.ts
+  s_0b645f14c27651::t_093869cd68b545 139,159-165,226,236,240,246,311,330,397-414,755-763,1337-1338,1346,1360,1363,1380,1382-1401,1404,1406,1429,1433,1435
+server/internal/antdingtalk/stream_owner_test.go
+  s_0b645f14c27651::t_093869cd68b545 104-120,424-446
+packages/core/api/client.test.ts
+  s_0b645f14c27651::t_093869cd68b545 2183-2195
+apps/mobile/lib/composer-attachment-ids.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-22
+server/internal/antdingtalk/dingtalk/ws_connector.go
+  s_0b645f14c27651::t_093869cd68b545 72,246,288-325
+packages/core/ant-dingtalk/types.ts
+  s_0b645f14c27651::t_093869cd68b545 46-53,130,147
+server/internal/handler/webhook_delivery_test.go
+  s_0b645f14c27651::t_093869cd68b545 1035-1037
+packages/core/api/runtime-pool-schema.ts
+  s_0b645f14c27651::t_093869cd68b545 10-13,20,22,41,49-50,69,101
+server/internal/hrorg/client_test.go
+  s_0b645f14c27651::t_093869cd68b545 30,36,40,44-45,72-198,310,321,339,416,435,443
+server/internal/memory/worker_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-147
+server/migrations/ant_20261130_108_memory_item_id_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/pkg/db/generated/webhook_delivery.sql.go
+  s_0b645f14c27651::t_093869cd68b545 20,64,74,112,133,173,185-186,193,203,214,246,264,341,354,397,403,439,445,496,502,544,550,592,604-615,655,704,727,777,790,842,856,910
+server/pkg/memorykernel/kernel_test.py
+  s_0b645f14c27651::t_093869cd68b545 1-535
+server/internal/service/autopilot_antcode_pr.go
+  s_0b645f14c27651::t_093869cd68b545 471-476
+packages/core/api/hrorg-search.test.ts
+  s_0b645f14c27651::t_093869cd68b545 7-12,18,21,23-28
+packages/views/agents/components/inspector/runtime-picker.tsx
+  s_0b645f14c27651::t_093869cd68b545 53,65,115,180,359
+packages/core/global-admins/queries.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1,21-28
+  s_0b645f14c27651::t_84f172b191486c 29
+packages/views/issues/components/issue-peek.tsx
+  s_0b645f14c27651::t_093869cd68b545 151
+packages/views/workflows/components/workflow-editor.tsx
+  s_0b645f14c27651::t_093869cd68b545 353,357-358
+docs/memory/next-generation/README.md
+  s_0b645f14c27651::t_093869cd68b545 1-56
+server/internal/contextinjection/resolver.go
+  s_0b645f14c27651::t_093869cd68b545 10-15,62-73,92-102
+  s_0b645f14c27651::t_77ddd4936f9591 103
+server/internal/handler/runtime_pool_capacity_test.go
+  s_0b645f14c27651::t_093869cd68b545 6,8,45-52,56,68,79,83-103,122-130,135,170-173,175,178-188
+server/internal/daemon/memory_task_executor_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-80,86-105,107-167
+  s_0b645f14c27651::t_9e4cd3ace055b8 106
+  s_0b645f14c27651::t_7ecec93eb17e53 81-85
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/experience.py
+  s_0b645f14c27651::t_093869cd68b545 1-206
+server/migrations/ant_20261130_124_memory_preference_pending.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/core/issues/config/status.ts
+  s_0b645f14c27651::t_093869cd68b545 1,17-20,26,49-96
+  s_0b645f14c27651::t_220f1c2a6ae648 97
+packages/views/agents/components/agent-detail-inspector.tsx
+  s_0b645f14c27651::t_093869cd68b545 304,532,619,621,655
+server/internal/handler/workspace_join_request_test.go
+  s_0b645f14c27651::t_093869cd68b545 328,332-333
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/compact.py
+  s_0b645f14c27651::t_093869cd68b545 1-162
+server/migrations/ant_20261101_002_next_generation_memory_delivery.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-30
+packages/core/types/autopilot.ts
+  s_0b645f14c27651::t_093869cd68b545 137,147,170,414,495,505-517
+apps/mobile/locales/zh-Hans/auth.json
+  s_0b645f14c27651::t_093869cd68b545 2-9
+packages/views/ant-dingtalk/installation-panel.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 66-70,191
+apps/mobile/package.json
+  s_0b645f14c27651::t_093869cd68b545 23,48
+server/cmd/migrate/main.go
+  s_0b645f14c27651::t_093869cd68b545 58-59,175-224,601-603,922-925,948-951,983-986,1100,1104-1112,1115-1117
+server/internal/memory/reflection.go
+  s_0b645f14c27651::t_093869cd68b545 1-332
+packages/views/common/actor-avatar-profile-link.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 128,136-137
+server/internal/handler/runtime_pool_quota_test.go
+  s_0b645f14c27651::t_093869cd68b545 5,121,131,138-139,164,167-176,280-346
+  s_0b645f14c27651::t_b93e0596cad079 347
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  s_0b645f14c27651::t_093869cd68b545 35,41-43,79,81
+server/migrations/ant_20261125_001_market_owner_acl.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/handler/workspace_memory_category_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-110
+apps/docs/content/docs/issues.mdx
+  s_0b645f14c27651::t_093869cd68b545 220-221,259-264,287-290,317-318,327
+  s_0b645f14c27651::t_701914aaabdcad 328
+packages/core/api/workspace-pool-template-schema.ts
+  s_0b645f14c27651::t_093869cd68b545 9,18
+server/internal/antdingtalk/install.go
+  s_0b645f14c27651::t_093869cd68b545 14,24,34-45,58-59,74-80,118-120,137,165-173,300-304,398-402,408-421
+server/migrations/ant_20261130_005_dingtalk_notification_delivery_stream_owner.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-2
+server/migrations/ant_20261201_001_workspace_quota_setup.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-8
+server/internal/handler/antcode_webhook_diagnostics.go
+  s_0b645f14c27651::t_093869cd68b545 1-188
+server/cmd/server/router_context_injection_test.go
+  s_0b645f14c27651::t_093869cd68b545 30-75
+server/cmd/server/dingtalk_link_preview.go
+  s_0b645f14c27651::t_093869cd68b545 1-70
+apps/mobile/components/composer/message-composer.tsx
+  s_0b645f14c27651::t_093869cd68b545 58,236,241,280,301,320,554,612-613
+server/pkg/agent/agent_test.go
+  s_0b645f14c27651::t_093869cd68b545 26-39
+packages/views/issues/components/pickers/custom-property-picker.tsx
+  s_0b645f14c27651::t_093869cd68b545 372
+server/internal/handler/issue_external_link_test.go
+  s_0b645f14c27651::t_093869cd68b545 613-618,636,675-678,680,684,694,698-712,718-721
+server/pkg/db/generated/models.go
+  s_0b645f14c27651::t_093869cd68b545 268-276,518-531,1890,1937-2103,2110-2147,2375-2387,2869
+server/pkg/db/queries/workspace.sql
+  s_0b645f14c27651::t_093869cd68b545 56-57,88,98-102,111-127,452,460
+packages/views/layout/breadcrumb-header.tsx
+  s_0b645f14c27651::t_093869cd68b545 33-34,48,71
+packages/core/ant-dingtalk/client.ts
+  s_0b645f14c27651::t_093869cd68b545 3-16,76-150,479-480
+packages/views/runtimes/components/runtimes-page.pools.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 69,77-82
+  s_0b645f14c27651::t_5eb5e635950b66 83-84
+server/internal/antdingtalk/stream_owner.go
+  s_0b645f14c27651::t_093869cd68b545 17-27,90-119
+server/pkg/db/queries/agent.sql
+  s_0b645f14c27651::t_093869cd68b545 424,440-448,456,467-480,986,1035,1384-1389,1444-1449,3293-3296,3330-3333,3367-3370,3382-3385,3420-3423
+server/migrations/ant_20261130_127_memory_ingest_event_issue_sweep_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-3
+server/migrations/ant_20261130_117_memory_reflection_job_agent_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/poolab/create_diagnostic.go
+  s_0b645f14c27651::t_093869cd68b545 1-85
+server/internal/poolab/agents_test.go
+  s_0b645f14c27651::t_093869cd68b545 24,84,105
+server/migrations/ant_20261130_101_memory_ingest_event_id_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261130_123_memory_preference_input_identity.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/views/issues/components/issue-agent-header-chip.tsx
+  s_0b645f14c27651::t_093869cd68b545 201
+server/cmd/server/router.go
+  s_0b645f14c27651::t_093869cd68b545 47,583-584,1027,1103-1124,1131-1133,1147-1157,1163,1947,2012-2017,2026,2040-2041,2045-2046,2215,2350-2351,2362-2368,2856,2931,3144-3146,3149
+server/internal/handler/memory_agent_retrieval_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-50
+packages/views/autopilots/components/dima-trigger-activity.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 3,13-15,86-94,129,139,144-153,161,164-166,169-181,184-198,365-366
+server/internal/antdingtalk/dingtalk/dingtalk_channel.go
+  s_0b645f14c27651::t_093869cd68b545 9,153-155,200
+packages/core/api/workspace-pool-templates.test.ts
+  s_0b645f14c27651::t_093869cd68b545 53-61,82,86
+server/cmd/migrate/dev_bootstrap.go
+  s_0b645f14c27651::t_093869cd68b545 1-500
+server/cmd/multica/cmd_issue_dima_tenant_test.go
+  s_0b645f14c27651::t_093869cd68b545 62
+packages/views/workflows/components/workflow-editor.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 143-144,146-148,154-162
+server/internal/caselike/models_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-91
+server/internal/handler/global_admin_memory_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-104
+server/internal/antdingtalk/dingtalk/group_card_test.go
+  s_0b645f14c27651::t_093869cd68b545 135,141,172
+server/internal/handler/memory_process.go
+  s_0b645f14c27651::t_093869cd68b545 1-272
+server/internal/integrations/dima/tenant_test.go
+  s_0b645f14c27651::t_093869cd68b545 61-64,66,71
+server/internal/memoryindex/document_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-25
+server/migrations/ant_20261202_006_dingtalk_link_preview_card_templates.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-3
+server/migrations/ant_20261203_001_dima_tenant_catalog.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-3
+server/migrations/ant_20261130_114_memory_use_feedback_revision_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/handler/market.go
+  s_0b645f14c27651::t_093869cd68b545 555-558,585-587,627,632-634,703,708-710,718,1489-1491
+apps/mobile/app/(app)/[workspace]/switch-workspace.tsx
+  s_0b645f14c27651::t_093869cd68b545 67-72,82-90,92
+server/internal/handler/memory_distillation_runtime_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-233
+server/internal/handler/memory_next_generation_store_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-169
+server/internal/daemon/execenv/execenv.go
+  s_0b645f14c27651::t_093869cd68b545 138,219
+packages/views/settings/components/official-dingtalk-rollout-section.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-74
+server/internal/handler/market_content.go
+  s_0b645f14c27651::t_093869cd68b545 24-53,57,60-61,64,66
+apps/docs/content/docs/squads.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 79,327,496-497,528-530
+  s_0b645f14c27651::t_d52fd95dc8a728 531
+server/migrations/ant_20261130_127_memory_ingest_event_issue_sweep_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/views/locales/en/runtimes.json
+  s_0b645f14c27651::t_093869cd68b545 758-760,771-772,778-780,890-891,897
+server/migrations/ant_20261130_125_memory_preference_subject.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/antdingtalk/user_card.go
+  s_0b645f14c27651::t_093869cd68b545 21-28,32-45,54,58-62,64,91-112,117,128-135,144,148,229,231,236-237,272-289
+apps/docs/content/docs/squads.mdx
+  s_0b645f14c27651::t_093869cd68b545 81,323,498-499,538-540
+  s_0b645f14c27651::t_e5e72c19e5a831 541
+packages/core/memory/mutations.ts
+  s_0b645f14c27651::t_093869cd68b545 1-75
+server/internal/handler/memory_preferences.go
+  s_0b645f14c27651::t_093869cd68b545 1-221
+packages/views/agents/create/agent-configuration-panel.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 21,26-28,209-222
+  s_0b645f14c27651::t_d9170cb3274364 223-224
+scripts/publish-ios-oss.py
+  s_0b645f14c27651::t_093869cd68b545 1-151
+server/internal/memory/issue_sweep_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-163
+server/internal/memory/lifecycle.go
+  s_0b645f14c27651::t_093869cd68b545 1-156
+server/internal/memorysnapshot/snapshot.go
+  s_0b645f14c27651::t_093869cd68b545 1-441
+server/migrations/ant_20261101_001_episodic_memory_core.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-173
+server/internal/memory/reflection_validation.go
+  s_0b645f14c27651::t_093869cd68b545 1-77
+apps/mobile/components/issue/comment-attachment-list.tsx
+  s_0b645f14c27651::t_093869cd68b545 24-25,30,93,97-103,126-130
+apps/mobile/lib/markdown/preprocess.ts
+  s_0b645f14c27651::t_093869cd68b545 76-83
+packages/views/issues/components/comment-runs.ts
+  s_0b645f14c27651::t_093869cd68b545 154-159,165-166,168,170
+server/internal/antdingtalk/dingtalk/replier_test.go
+  s_0b645f14c27651::t_093869cd68b545 275-353
+server/internal/daemon/execenv/codex_user_skills_test.go
+  s_0b645f14c27651::t_093869cd68b545 75-95
+packages/core/api/client.ts
+  s_0b645f14c27651::t_093869cd68b545 290-303,370,532-539,674,1417,1466-1479,2570-2576,3516,3526,4462-4470,4472,6814-6938
+server/internal/handler/workspace_join_request.go
+  s_0b645f14c27651::t_093869cd68b545 11,207,367,378-405,442,474-478,518
+server/internal/service/builtin_skills/multica-memory-kernel/scripts/kernel_retrieval.py
+  s_0b645f14c27651::t_093869cd68b545 1-290
+server/internal/service/issue.go
+  s_0b645f14c27651::t_093869cd68b545 514,1160
+.aci/harness/dev-deploy.yml
+  s_0b645f14c27651::t_093869cd68b545 46
+server/go.mod
+  s_0b645f14c27651::t_093869cd68b545 33
+apps/docs/content/docs/workspaces.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 138-139
+packages/core/api/webhook-reason-schema.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-34
+packages/core/types/memory.ts
+  s_0b645f14c27651::t_093869cd68b545 1-306
+apps/docs/content/docs/chat.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 15-16
+conf/docker/scripts/admin/bin/mirror-dingtalk-log.sh
+  s_0b645f14c27651::t_093869cd68b545 15
+server/internal/antdingtalk/dingtalk/group_notification_card.go
+  s_0b645f14c27651::t_093869cd68b545 1-532
+server/internal/memory/reflection_validation_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-74
+server/migrations/ant_20261130_109_memory_revision_id_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/antdingtalk/dingtalk/inbound.go
+  s_0b645f14c27651::t_093869cd68b545 27-28,87-88,123-139,141-153,158-166,174,186,278-280,390-392
+server/migrations/ant_20261202_002_dingtalk_inbox_notification_card_template.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-19
+apps/mobile/lib/open-file-attachment.ts
+  s_0b645f14c27651::t_093869cd68b545 1-53
+server/cmd/migrate/pending_thread_upgrade.go
+  s_0b645f14c27651::t_093869cd68b545 21,29-32
+docs/memory/next-generation/topic-catalog.md
+  s_0b645f14c27651::t_093869cd68b545 1-63
+packages/views/settings/components/hr-invite-selection.test.ts
+  s_0b645f14c27651::t_093869cd68b545 49-57
+server/internal/handler/hrorg.go
+  s_0b645f14c27651::t_093869cd68b545 103-110,135
+apps/mobile/patches/expo-modules-core@57.0.21.patch
+  s_0b645f14c27651::t_093869cd68b545 39-95
+server/internal/handler/memory_topics_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-88
+server/internal/handler/webhook_ignore_reason_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-101
+server/internal/memory/kernel_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-166
+apps/mobile/data/native-session.ts
+  s_0b645f14c27651::t_093869cd68b545 1-114
+server/internal/poolab/agents.go
+  s_0b645f14c27651::t_093869cd68b545 81-86,108,121
+server/internal/poolab/config.go
+  s_0b645f14c27651::t_093869cd68b545 73-75,123-126
+  s_0b645f14c27651::t_9ad85e412a1837 127
+server/internal/antdingtalk/dingtalk/ws_connector_test.go
+  s_0b645f14c27651::t_093869cd68b545 496-523
+server/internal/memory/category_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-53
+server/internal/migrations/dingtalk_notification_channel_migration_test.go
+  s_0b645f14c27651::t_093869cd68b545 260,376-384,386,397,406,419,448,457,460-533
+packages/views/market/personal-market-agent-dialog.tsx
+  s_0b645f14c27651::t_093869cd68b545 3,73,75,290,301,305-308,315-323,325-353,355-359,361-375,399
+server/internal/integrations/dima/agent_assignment.go
+  s_0b645f14c27651::t_093869cd68b545 46
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/trajectory.v1.json
+  s_0b645f14c27651::t_093869cd68b545 1-14
+server/migrations/ant_20261130_104_memory_job_source_task_job_ordinal_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261130_116_memory_reflection_due_time_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+apps/mobile/app/(app)/[workspace]/project/[id]/add-resource.tsx
+  s_0b645f14c27651::t_093869cd68b545 24
+server/pkg/agent/codex_test.go
+  s_0b645f14c27651::t_093869cd68b545 2290-2292,2304,2401-2403,2423
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_0b645f14c27651::t_093869cd68b545 8-15,48,76,133,296
+server/internal/integrations/dingtalk/inbox_notification_card_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-472
+packages/views/runtime-pools/pool-settings.tsx
+  s_0b645f14c27651::t_093869cd68b545 91,142,236-237,268,285,299,348-349,356
+apps/mobile/lib/auth-error.ts
+  s_0b645f14c27651::t_093869cd68b545 9-16
+server/migrations/ant_20261130_129_memory_delivery_outbox_source_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/views/settings/components/members-tab.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 12,69,123-159
+  s_0b645f14c27651::t_1dbb2e8dd71573 160-161
+server/migrations/ant_20261202_004_official_dingtalk_binding_uidx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-2
+server/pkg/db/generated/agent.sql.go
+  s_0b645f14c27651::t_093869cd68b545 3007,3267,4521-4529,5579-5582,5651-5654,5799,6730,7941-8040,8297-8300,8312-8315,8449-8452,10098-10103,10243-10248
+server/internal/integrations/dingtalk/inbox_notification_card.go
+  s_0b645f14c27651::t_093869cd68b545 1-819
+packages/views/locales/en/memory.json
+  s_0b645f14c27651::t_093869cd68b545 1-341
+server/internal/handler/memory_context_sync.go
+  s_0b645f14c27651::t_093869cd68b545 12-17,26,37-44,46-48,55-57
+packages/core/ant-dingtalk/client.test.ts
+  s_0b645f14c27651::t_093869cd68b545 10-54,76,80
+packages/views/ant-dingtalk/settings-tab.tsx
+  s_0b645f14c27651::t_093869cd68b545 3-5,7-8,10,13,16-23,27-40
+packages/views/autopilots/components/webhook-deliveries-section.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-143
+packages/views/runtime-pools/pool-quota-fields.tsx
+  s_0b645f14c27651::t_093869cd68b545 14,40,89,91-92,106
+server/internal/service/autopilot.go
+  s_0b645f14c27651::t_093869cd68b545 1246,1870-1875,1878
+server/internal/service/builtin_skills/multica-memory-kernel/scripts/workflow.py
+  s_0b645f14c27651::t_093869cd68b545 1-457
+server/internal/antdingtalk/official_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-152
+server/internal/service/builtin_skills/multica-memory-reflector/SKILL.md
+  s_0b645f14c27651::t_093869cd68b545 1-24
+server/internal/handler/ant_dingtalk_official_rollout_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-187
+server/internal/antdingtalk/dingtalk/external_group_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-312
+server/internal/antdingtalk/dingtalk/speaker_test.go
+  s_0b645f14c27651::t_093869cd68b545 141-263
+packages/views/settings/components/antcode-repositories-tab.tsx
+  s_0b645f14c27651::t_093869cd68b545 7,39,58,244-246,288,294,299-307,348,353,358,367,369,371,379,381-388,391-392,394-396,400,404,406-408,410-416,428,433-436,549,562,595-599,894-895,901-908,910-911,915-923,925,964,974,1133-1140,1142,1144
+server/migrations/ant_20261130_101_memory_ingest_event_id_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/handler/workspace_labs.go
+  s_0b645f14c27651::t_093869cd68b545 5,9-10,17,21-22,24-26,35-36,89-97,132,137-147,160-163,191-196,198,206
+server/migrations/ant_20261130_116_memory_reflection_due_time_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+apps/mobile/components/issue/composer-attachment-row.tsx
+  s_0b645f14c27651::t_093869cd68b545 13,29,31,197,237-239
+apps/mobile/README.md
+  s_0b645f14c27651::t_093869cd68b545 39-91
+packages/views/autopilots/components/webhook-deliveries-section.tsx
+  s_0b645f14c27651::t_093869cd68b545 23-24,60,99-134,174,207-209,216,225-237,239,242,245-262,294,302-303,392-399,402-411,438-510
+  s_0b645f14c27651::t_b6956d489edf81 511
+packages/core/global-admins/mutations.ts
+  s_0b645f14c27651::t_093869cd68b545 18-30
+packages/views/common/date-only-picker.tsx
+  s_0b645f14c27651::t_093869cd68b545 182
+server/internal/antdingtalk/dingtalk/outbound.go
+  s_0b645f14c27651::t_093869cd68b545 18,44-52,64-82,156-168,176,236-239,241,243
+server/internal/handler/market_listing_admin_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-233
+packages/core/memory/queries.ts
+  s_0b645f14c27651::t_093869cd68b545 1-72
+packages/core/paths/paths.ts
+  s_0b645f14c27651::t_093869cd68b545 86
+server/pkg/db/queries/runtime_pool_launch.sql
+  s_0b645f14c27651::t_093869cd68b545 5-8,165,167-170,172-174,176,178,181,186
+server/pkg/memorykernel/executable_unix.go
+  s_0b645f14c27651::t_093869cd68b545 1-9
+server/pkg/agent/claude_test.go
+  s_0b645f14c27651::t_093869cd68b545 17-68
+server/internal/hrorg/department.go
+  s_0b645f14c27651::t_093869cd68b545 137
+server/internal/service/workflow_v2_control.go
+  s_0b645f14c27651::t_093869cd68b545 220-228
+packages/views/editor/preview-sequence-context.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 12,179-256,309,320,325,331,445
+server/migrations/ant_20261130_115_memory_reflection_due_agent_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/memory/preferences.go
+  s_0b645f14c27651::t_093869cd68b545 1-233
+server/pkg/db/generated/platform_secret.sql.go
+  s_0b645f14c27651::t_093869cd68b545 43-62
+server/internal/service/runtime_pool_storage_test.go
+  s_0b645f14c27651::t_093869cd68b545 89
+server/pkg/db/queries/ant_dingtalk_runtime.sql
+  s_0b645f14c27651::t_093869cd68b545 1006,1014-1018
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/filter-result.v5.json
+  s_0b645f14c27651::t_093869cd68b545 1-124
+server/pkg/db/queries/task_token.sql
+  s_0b645f14c27651::t_093869cd68b545 7-14,17
+server/pkg/protocol/messages.go
+  s_0b645f14c27651::t_093869cd68b545 6,55-60,114-199
+  s_0b645f14c27651::t_3403f529f6bddc 200
+packages/views/locales/en/agents.json
+  s_0b645f14c27651::t_093869cd68b545 297,334-337,638-644,1060,1078-1130,1237-1239
+packages/views/autopilots/components/dima-scope-picker.tsx
+  s_0b645f14c27651::t_093869cd68b545 21,39,50,52,57,282,285,292,295
+apps/docs/content/docs/members-roles.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 51,53-55,79
+  s_0b645f14c27651::t_e36f0c1e67bfb5 80
+packages/views/issues/hooks/use-dima-issue-import.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 43-50,53
+packages/views/ant-dingtalk/official-groups.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-405
+packages/views/locales/zh-Hans/issues.json
+  s_0b645f14c27651::t_093869cd68b545 608,611,661-672,854
+server/internal/handler/auth_buc.go
+  s_0b645f14c27651::t_093869cd68b545 4,108,291
+server/internal/handler/memory_detail_history_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-75
+server/internal/handler/runtime_pool_workspace_quota_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-276
+server/internal/service/workflow_v2_execute.go
+  s_0b645f14c27651::t_093869cd68b545 378-382,401
+packages/views/ant-dingtalk/group-issue-links.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-254
+server/migrations/ant_20261130_102_memory_job_id_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/views/locales/zh-Hans/memory.json
+  s_0b645f14c27651::t_093869cd68b545 1-338
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/compact-trajectory.v1.json
+  s_0b645f14c27651::t_093869cd68b545 1-14
+server/internal/handler/handler.go
+  s_0b645f14c27651::t_093869cd68b545 26,46,230-232,280,285,396-397,441-445,545-547,649
+server/internal/service/workflow_v2_activation.go
+  s_0b645f14c27651::t_093869cd68b545 534
+server/internal/memorysnapshot/preferences_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-89
+server/migrations/ant_20261130_131_memory_agent_task_task_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/views/agents/components/tabs/memory-detail-body.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-35
+server/internal/handler/workspace_test.go
+  s_0b645f14c27651::t_093869cd68b545 59,64
+server/internal/handler/market_publication_workspace.go
+  s_0b645f14c27651::t_093869cd68b545 7,9-12,15-33
+  s_0b645f14c27651::t_e6b3d8ea5d739c 34
+apps/mobile/lib/oauth-redirect.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-20
+packages/views/autopilots/components/trigger-condition-controls.tsx
+  s_0b645f14c27651::t_093869cd68b545 18,24,38,175,185,200,203
+server/pkg/db/queries/antcc_routing.sql
+  s_0b645f14c27651::t_093869cd68b545 1-25
+server/internal/handler/dingtalk_project_notification_test.go
+  s_0b645f14c27651::t_093869cd68b545 12-13,249-394
+server/internal/service/memory_distiller_pipeline_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-66
+apps/mobile/data/schemas.ts
+  s_0b645f14c27651::t_093869cd68b545 63
+server/internal/daemon/execenv/runtime_config_memory_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-24
+server/internal/service/testdata/memory_kernel_workflow_test.py
+  s_0b645f14c27651::t_093869cd68b545 1-1003
+server/migrations/ant_20261130_113_memory_use_feedback_task_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261203_001_dima_tenant_catalog.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-13
+server/pkg/db/queries/workspace_delete.sql
+  s_0b645f14c27651::t_093869cd68b545 305-310,433-479,702-705,867-869
+server/internal/daemon/pool_worker.go
+  s_0b645f14c27651::t_093869cd68b545 94,116,159
+server/internal/handler/antcode_webhook.go
+  s_0b645f14c27651::t_093869cd68b545 53-54,56-57
+server/internal/antdingtalk/card_template_config_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-131
+server/internal/poolab/template_upload.go
+  s_0b645f14c27651::t_093869cd68b545 19
+server/internal/service/runtime_pool_binding.go
+  s_0b645f14c27651::t_093869cd68b545 24-36,121-124,132
+server/migrations/ant_20261130_113_memory_use_feedback_task_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261130_126_memory_item_listing_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-3
+packages/views/runtime-pools/pool-execution-config.tsx
+  s_0b645f14c27651::t_093869cd68b545 56-57,61,104
+server/internal/memory/preference_input.go
+  s_0b645f14c27651::t_093869cd68b545 1-85
+server/migrations/ant_20261130_128_memory_delivery_outbox_id_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+apps/mobile/lib/agent-schema.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1,4,73-81
+  s_0b645f14c27651::t_b06320df624f3c 82-83
+packages/views/agents/components/dynamic-execution-fields.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 3,11-13,16,20,30-43
+server/internal/antdingtalk/runtime_store.go
+  s_0b645f14c27651::t_093869cd68b545 7,28,40-43,297-303,307-334
+  s_0b645f14c27651::t_9a21920560180b 335
+server/internal/handler/workspace.go
+  s_0b645f14c27651::t_093869cd68b545 547-548,599,604,727-730
+server/migrations/ant_20261130_117_memory_reflection_job_agent_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/antdingtalk/dingtalk/reaction_store.go
+  s_0b645f14c27651::t_093869cd68b545 16,70-72
+server/internal/handler/market_category_admin.go
+  s_0b645f14c27651::t_093869cd68b545 55,158,230
+server/internal/integrations/dima/agent_assignment_test.go
+  s_0b645f14c27651::t_093869cd68b545 82,84,88,92,97
+server/migrations/ant_20261130_120_memory_topic_catalog_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/antdingtalk/dingtalk/inbound_test.go
+  s_0b645f14c27651::t_093869cd68b545 258-323
+server/pkg/db/generated/ant_dingtalk_runtime.sql.go
+  s_0b645f14c27651::t_093869cd68b545 1547,1555-1559
+server/internal/memory/labs.go
+  s_0b645f14c27651::t_093869cd68b545 1-121
+packages/views/agents/components/tabs/memory-tab.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-675
+packages/core/memory/index.ts
+  s_0b645f14c27651::t_093869cd68b545 1-15
+server/internal/antdingtalk/official.go
+  s_0b645f14c27651::t_093869cd68b545 1-321
+packages/views/agents/create/use-create-agent-form.ts
+  s_0b645f14c27651::t_093869cd68b545 23,104-107,194
+server/pkg/db/generated/runtime_pool_launch.sql.go
+  s_0b645f14c27651::t_093869cd68b545 187-190,568-570,573-574
+server/internal/handler/runtime_pool_agent_test.go
+  s_0b645f14c27651::t_093869cd68b545 876-923
+server/internal/service/builtin_skills/multica-memory-distiller/pipeline.json
+  s_0b645f14c27651::t_093869cd68b545 1-61
+server/internal/migrations/migrations_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-39
+server/internal/handler/workspace_repos_antcode_regression_test.go
+  s_0b645f14c27651::t_093869cd68b545 37-44
+packages/core/api/memory-experience.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-52
+packages/views/issues/components/comment-card.tsx
+  s_0b645f14c27651::t_093869cd68b545 184,745-746,1172,1192
+scripts/dev-db-pool-deploy-config.test.sh
+  s_0b645f14c27651::t_093869cd68b545 1-60
+server/internal/antdingtalk/callback.go
+  s_0b645f14c27651::t_093869cd68b545 11-20
+server/internal/integrations/dingtalk/reaction_store.go
+  s_0b645f14c27651::t_093869cd68b545 16,68-70
+server/internal/memory/topic_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-16
+server/internal/memory/worker.go
+  s_0b645f14c27651::t_093869cd68b545 1-1350
+apps/desktop/scripts/anc-build-all.mjs
+  s_0b645f14c27651::t_093869cd68b545 21,247
+server/internal/service/antcode_task_result_test.go
+  s_0b645f14c27651::t_093869cd68b545 166
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/applicability_review.py
+  s_0b645f14c27651::t_093869cd68b545 1-41
+server/internal/memory/reflection_selection_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-34
+packages/views/runtime-pools/pool-workspace-grants.tsx
+  s_0b645f14c27651::t_093869cd68b545 7,22,61,111,115-117,119,125,156-157,159-160,162
+server/internal/antdingtalk/notification.go
+  s_0b645f14c27651::t_093869cd68b545 125-163,185
+server/internal/handler/runtime_pool_dispatch_test.go
+  s_0b645f14c27651::t_093869cd68b545 27-41,51-57,61-62,563-595
+  s_0b645f14c27651::t_803226d2bf78f7 596
+server/internal/handler/ant_dingtalk_group_setup.go
+  s_0b645f14c27651::t_093869cd68b545 1-439
+server/internal/handler/runtime_pool_quota.go
+  s_0b645f14c27651::t_093869cd68b545 9,44-98,108,127-129,132-149,153-179,181-185,188-192,195-206,236,275,279,326-365,367-398,400,418-421,442-444,479-491,494-499,501,505-513,519-527
+server/internal/handler/runtime_pool_shared_binding_test.go
+  s_0b645f14c27651::t_093869cd68b545 7,97-98
+  s_0b645f14c27651::t_b7f8ad19c4170b 99
+server/internal/integrations/dingtalk/notification_client.go
+  s_0b645f14c27651::t_093869cd68b545 53-59,122-124,183-213,218-222,224-228,231-236,251-252,274-275
+server/migrations/ant_20261130_005_dingtalk_notification_delivery_stream_owner.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-2
+packages/views/issues/components/task-run-labels.ts
+  s_0b645f14c27651::t_093869cd68b545 41
+server/migrations/ant_20261130_103_memory_job_dedupe_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/service/task.go
+  s_0b645f14c27651::t_093869cd68b545 73,111-115,942-963,5044-5045,5086-5088,5191-5205,5209-5212,5565-5566,5593-5596,5819-5833,5836-5839,7949-7955,8219-8225
+server/migrations/ant_20261202_008_ant_agent_extension_uidx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/pkg/db/generated/workspace.sql.go
+  s_0b645f14c27651::t_093869cd68b545 17-18,22-24,28,463-464,466,470-474,486,796-797,836,846-850,979-1003,1021
+  s_0b645f14c27651::t_484354490999b7 1004-1020,1022
+apps/docs/content/docs/issues.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 177-178,230-233,256-261,266-267,276
+  s_0b645f14c27651::t_883cefeaf4e7c6 277
+server/internal/poolab/startup_oss.go
+  s_0b645f14c27651::t_093869cd68b545 19-26,34-40
+server/internal/service/runtime_pool_selector.go
+  s_0b645f14c27651::t_093869cd68b545 14,23-26,85-86
+  s_0b645f14c27651::t_a877f9dc921297 87
+server/internal/service/runtime_pool_binding_test.go
+  s_0b645f14c27651::t_093869cd68b545 33
+packages/core/workspace/queries.ts
+  s_0b645f14c27651::t_093869cd68b545 65,73
+packages/views/market/market-detail-page.render.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 688,744
+server/internal/handler/global_admin_memory.go
+  s_0b645f14c27651::t_093869cd68b545 1-47
+apps/mobile/app.config.ts
+  s_0b645f14c27651::t_093869cd68b545 16-44,54,65,96-107,139
+packages/views/settings/components/global-admins-tab.tsx
+  s_0b645f14c27651::t_093869cd68b545 51-52,445,605
+  s_0b645f14c27651::t_55f719104b77e2 606
+server/internal/service/builtin_skills.go
+  s_0b645f14c27651::t_093869cd68b545 20-25,97-102,105-107
+server/migrations/ant_20261125_001_market_owner_acl.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261130_102_memory_job_id_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+apps/docs/content/docs/workspaces.mdx
+  s_0b645f14c27651::t_093869cd68b545 137-138
+server/migrations/ant_20261130_115_memory_reflection_due_agent_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+apps/web/next.config.ts
+  s_0b645f14c27651::t_093869cd68b545 49-63
+server/internal/handler/agent.go
+  s_0b645f14c27651::t_093869cd68b545 253,418-422,427,641-647,879,956-965,1001,1201-1203,2349,2352,2371-2372,3047,3432-3435,3536,3542,3565-3587
+  s_0b645f14c27651::t_4bc28fcc4b7a47 3588
+server/internal/handler/market_listing_admin.go
+  s_0b645f14c27651::t_093869cd68b545 1-246
+server/internal/middleware/auth_test.go
+  s_0b645f14c27651::t_093869cd68b545 833-855
+server/internal/service/autopilot_antcode_filters.go
+  s_0b645f14c27651::t_093869cd68b545 164,166,169,172,176-190,194,198,200,207,230-231,234
+docs/memory/next-generation/migrations.md
+  s_0b645f14c27651::t_093869cd68b545 1-46
+packages/views/market/personal-market-agent-metadata-dialog.tsx
+  s_0b645f14c27651::t_093869cd68b545 216,271
+server/internal/antdingtalk/dingtalk/ws_endpoint.go
+  s_0b645f14c27651::t_093869cd68b545 89-94
+  s_0b645f14c27651::t_65d04efce5d003 95
+server/internal/handler/memory_gates_test.go
+  s_0b645f14c27651::t_093869cd68b545 4,6-8,14-29,136,147-185
+server/migrations/ant_20261201_002_pool_quota_sync_issues.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/pkg/db/queries/market.sql
+  s_0b645f14c27651::t_093869cd68b545 279,286-291,308,691-702
+  s_0b645f14c27651::t_5340e8809b7d69 703
+server/cmd/multica/cmd_autopilot_dima.go
+  s_0b645f14c27651::t_093869cd68b545 25,91-96
+server/internal/contextinjection/memory_provider.go
+  s_0b645f14c27651::t_093869cd68b545 15-18,33-43
+packages/views/issues/components/execution-log-section.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 492,497-502,507,522-546
+  s_0b645f14c27651::t_752a4ae21c79b2 547
+server/internal/handler/market_personal_dependency_scope_test.go
+  s_0b645f14c27651::t_093869cd68b545 271,275-276,285-288,348,363
+apps/mobile/modules/attachment-preview/apple/AntAttachmentPreview.m
+  s_0b645f14c27651::t_093869cd68b545 1-169
+apps/docs/content/docs/providers.mdx
+  s_0b645f14c27651::t_093869cd68b545 71,77
+packages/core/ant-dingtalk/index.ts
+  s_0b645f14c27651::t_093869cd68b545 2
+server/internal/contextinjection/config_test.go
+  s_0b645f14c27651::t_093869cd68b545 4,159-169,308-310
+  s_0b645f14c27651::t_fc0bdba700bf62 311-313
+server/internal/handler/workflow_reassignment_test.go
+  s_0b645f14c27651::t_093869cd68b545 70-99
+server/internal/memory/feedback_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-23
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/retrieval_views.py
+  s_0b645f14c27651::t_093869cd68b545 1-19
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/preflight.py
+  s_0b645f14c27651::t_093869cd68b545 1-16
+server/internal/service/workflow_reassignment_test.go
+  s_0b645f14c27651::t_093869cd68b545 202-205
+packages/views/locales/zh-Hans/runtimes.json
+  s_0b645f14c27651::t_093869cd68b545 738-740,751-752,758-760,869-870,876
+packages/core/types/agent.ts
+  s_0b645f14c27651::t_093869cd68b545 309,417,492-496,577,683-698,760-763,812,866-869,1345,1371
+server/internal/handler/memory_notes_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-153
+apps/docs/content/docs/members-roles.mdx
+  s_0b645f14c27651::t_093869cd68b545 50,52-54,78
+  s_0b645f14c27651::t_4a9d3917eef226 79
+server/internal/handler/market_personal.go
+  s_0b645f14c27651::t_093869cd68b545 4,552-553
+packages/views/settings/components/settings-page.tsx
+  s_0b645f14c27651::t_093869cd68b545 32,309-314,397
+  s_0b645f14c27651::t_4dba11fe918c92 398
+server/internal/secretstore/cache.go
+  s_0b645f14c27651::t_093869cd68b545 56-63,88-89
+docs/memory/1.0.0-agent-context.md
+  s_0b645f14c27651::t_093869cd68b545 11,36,59
+packages/views/locales/zh-Hans/ant-dingtalk.json
+  s_0b645f14c27651::t_093869cd68b545 3-50,52,127-128
+server/internal/service/workflow_v2_activity.go
+  s_0b645f14c27651::t_093869cd68b545 6,9,29-79,157,164
+server/internal/handler/workspace_delete_manifest_test.go
+  s_0b645f14c27651::t_093869cd68b545 34,43,124-138
+packages/views/locales/en/settings.json
+  s_0b645f14c27651::t_093869cd68b545 966-969,1455-1457,1657-1660,1707-1721,2036-2040,2126,2137-2138,2158,2160-2161,2246-2255
+  s_0b645f14c27651::t_4c3147040b3a51 2256
+server/internal/handler/dingtalk_project_notification.go
+  s_0b645f14c27651::t_093869cd68b545 8,13,24,28,35-36,144-145,148-151,172,175-178,191-193,233-235,287-324,329-333,347-352,449,462-466,477-483,491,599-999,1021-1022,1025-1028,1033-1036,1039-1042
+packages/views/settings/components/memory-experience-settings-section.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-105
+server/internal/featureflags/keys_test.go
+  s_0b645f14c27651::t_093869cd68b545 53-62
+server/internal/daemon/execenv/runtime_skill_policy_test.go
+  s_0b645f14c27651::t_093869cd68b545 11-32
+server/internal/memoryindex/document.go
+  s_0b645f14c27651::t_093869cd68b545 1-34
+server/internal/database/redis_prefix.go
+  s_0b645f14c27651::t_093869cd68b545 1-171
+packages/core/global-admins/queries.ts
+  s_0b645f14c27651::t_093869cd68b545 60-61
+server/internal/daemon/runtime_skill_policy_test.go
+  s_0b645f14c27651::t_093869cd68b545 31,50,56,206,227,286,335-337
+  s_0b645f14c27651::t_02626cd4e68629 338-339
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 13-16,19-22,59-65
+  s_0b645f14c27651::t_daff7cf6fc04c7 66
+packages/views/agents/components/agent-overview-pane.tsx
+  s_0b645f14c27651::t_093869cd68b545 26-27,47,63-66,82-85,96-101,115,121,128,141,185,212-213,271,274,316-319,357-361,376-380,503,507,509,602-614
+server/internal/handler/autopilot_antcode_filters.go
+  s_0b645f14c27651::t_093869cd68b545 21,31,36,40,44,47,51,54,58,76,79-87,90-106,109,117,121,151,154,174,181-192,203,207,213,225,229,233,236
+apps/docs/content/docs/runtime-pools.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 22-23,48,71,73,88,98-99,101-102,104,110-112,116,118,174,218-221,226,228,339-341,386-387,421-422,713-715,791,793,820
+  s_0b645f14c27651::t_1693c5c47c82ef 821
+server/internal/handler/runtime_caselike_models_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-214
+packages/views/agents/components/tabs/memory-detail.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-307
+server/internal/handler/dingtalk_link_preview.go
+  s_0b645f14c27651::t_093869cd68b545 1-656
+server/internal/integrations/dingtalk/card_template_config.go
+  s_0b645f14c27651::t_093869cd68b545 18-22,24-27
+server/pkg/db/generated/memory_next_generation.sql.go
+  s_0b645f14c27651::t_093869cd68b545 1-378
+server/migrations/ant_20261130_122_memory_usage_revision_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261130_118_memory_topic_id_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/service/builtin_skills/multica-memory-kernel/scripts/kernel_state.py
+  s_0b645f14c27651::t_093869cd68b545 1-192
+packages/views/autopilots/components/autopilot-detail-page.tsx
+  s_0b645f14c27651::t_093869cd68b545 9,27,621-622,625-628,635,661,664-665,668-669,702,704,712,837,865
+server/internal/daemon/memory_task_executor.go
+  s_0b645f14c27651::t_093869cd68b545 1-70,72-75,77-121
+  s_0b645f14c27651::t_9e4cd3ace055b8 71,76
+server/internal/integrations/dima/activity.go
+  s_0b645f14c27651::t_093869cd68b545 134
+apps/docs/content/docs/cli.mdx
+  s_0b645f14c27651::t_093869cd68b545 141,609
+  s_0b645f14c27651::t_efc8da1c1d1e54 610
+server/internal/handler/dingtalk_notification_channel.go
+  s_0b645f14c27651::t_093869cd68b545 26,43,76,109-120,151-155,158-160,334-336,512-514,542-544,677-680,686-692
+packages/views/agents/components/tabs/memory-process.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-177
+server/internal/handler/market_unit_test.go
+  s_0b645f14c27651::t_093869cd68b545 1183,1186-1187,1189,1217-1224,1312,1324,1335,1808-1809,1825,1848-1850,1852-1853,1855,1863-1864
+  s_0b645f14c27651::t_34bbcd356a6432 1865
+packages/core/agents/queries.ts
+  s_0b645f14c27651::t_093869cd68b545 175-182
+server/internal/handler/memory_feedback_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-168
+server/internal/featureflags/keys.go
+  s_0b645f14c27651::t_093869cd68b545 69-71,142
+server/internal/memory/task_input.go
+  s_0b645f14c27651::t_093869cd68b545 1-86
+packages/views/agents/components/tabs/activity-tab.render.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 4,37,46-49,104,216-234
+server/migrations/ant_20261201_003_pool_quota_pending_grants.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-2
+server/internal/caselike/models.go
+  s_0b645f14c27651::t_093869cd68b545 1-202
+server/migrations/ant_20261202_001_pool_quota_workspace_delete.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-42
+apps/desktop/scripts/anc-build-all.test.mjs
+  s_0b645f14c27651::t_093869cd68b545 68-98
+server/internal/integrations/dingtalk/notification_client_test.go
+  s_0b645f14c27651::t_093869cd68b545 63,123-126,156,341-343
+apps/mobile/scripts/partner-tools.sh
+  s_0b645f14c27651::t_093869cd68b545 1-40
+packages/views/common/task-transcript/agent-transcript-dialog.tsx
+  s_0b645f14c27651::t_093869cd68b545 259-273,1292-1301,1317-1318,1473-1478
+packages/views/autopilots/components/autopilot-dialog.tsx
+  s_0b645f14c27651::t_093869cd68b545 59,241,253-256,269-270,426,447-450,499,573,633,965,1465,1467
+packages/core/package.json
+  s_0b645f14c27651::t_093869cd68b545 34-36,104,113,155
+server/internal/service/builtin_skills/multica-memory-distiller/references/topic-selection.md
+  s_0b645f14c27651::t_093869cd68b545 1-16
+server/internal/daemon/memory_kernel.go
+  s_0b645f14c27651::t_093869cd68b545 1-265
+server/internal/memory/category.go
+  s_0b645f14c27651::t_093869cd68b545 1-40
+server/internal/handler/ant_dingtalk_group_setup_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-228
+apps/docs/content/docs/runtime-pools.mdx
+  s_0b645f14c27651::t_093869cd68b545 31-32,72,78,80,102-103,105-106,108,114-116,120,122,124,126,171,218-221,226,228,249,371-372,378,440-441,475-476,842-845,951,954,984
+  s_0b645f14c27651::t_4b500dd9646509 985
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 37,58-61,80-81,261-262,264-267,318,323
+packages/views/agents/components/model-dropdown.tsx
+  s_0b645f14c27651::t_093869cd68b545 227
+server/internal/antdingtalk/dingtalk/official_notice.go
+  s_0b645f14c27651::t_093869cd68b545 1-17
+server/internal/handler/memory_falsification_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-126
+apps/mobile/lib/parse-response.ts
+  s_0b645f14c27651::t_093869cd68b545 16-17,29-30
+apps/docs/content/docs/antcode-integration.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 20-25,88-90
+  s_0b645f14c27651::t_bad69bef904f31 91
+server/pkg/db/generated/workspace_delete.sql.go
+  s_0b645f14c27651::t_093869cd68b545 118-120,229-232,331-336,450-496
+server/internal/antdingtalk/dingtalk/ant_shared.go
+  s_0b645f14c27651::t_093869cd68b545 45,59
+server/pkg/db/generated/runtime_pool_admin.sql.go
+  s_0b645f14c27651::t_093869cd68b545 15,31-34,40,62-65,307-363
+packages/views/runtime-pools/pool-template-form.tsx
+  s_0b645f14c27651::t_093869cd68b545 3,18,26,28,87,115-117,119-124,127,132,145-147,156-158,192,204,215,220,222,233-236,257,260,353,379
+packages/views/runtime-pools/pool-settings.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 113,229,233-265,268,270,273,283,286,291,303,327,330,335,338-339,344,349,357,381,384,388,414-418
+apps/mobile/lib/file-preview.ts
+  s_0b645f14c27651::t_093869cd68b545 1-29
+server/internal/hrorg/organization.go
+  s_0b645f14c27651::t_093869cd68b545 17
+server/internal/service/builtin_skills/multica-memory-reflector/schemas/reflection-task-result.v1.json
+  s_0b645f14c27651::t_093869cd68b545 1-50
+server/pkg/db/queries/dingtalk_notification_channel.sql
+  s_0b645f14c27651::t_093869cd68b545 5-8,22-32,34-35,40-45,60
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 20,28-29,37-41,253-269
+  s_0b645f14c27651::t_853efbe908892a 270-271
+server/internal/daemon/prompt.go
+  s_0b645f14c27651::t_093869cd68b545 4,10,68,87-102,372-374,430-458
+  s_0b645f14c27651::t_a68e18469a7cf9 459
+server/internal/database/redis_prefix_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-70
+e2e/mobile-responsive.tsx
+  s_0b645f14c27651::t_093869cd68b545 37,51-61
+server/internal/integrations/antcode/automation_event.go
+  s_0b645f14c27651::t_093869cd68b545 25-39,90,94,105,134,143,148,162,164,170,174,177
+server/internal/handler/global_admin.go
+  s_0b645f14c27651::t_093869cd68b545 410-421,441,446
+packages/views/ant-dingtalk/settings-tab.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 4-5,10-34,41-43,55-56,60-71
+  s_0b645f14c27651::t_c0978c73b7ffd5 72
+server/internal/memory/reflection_selection.go
+  s_0b645f14c27651::t_093869cd68b545 1-103
+server/internal/antdingtalk/dingtalk/reply_card_template_config_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-79
+server/internal/contextinjection/resolver_test.go
+  s_0b645f14c27651::t_093869cd68b545 5,7-8,13-47,101
+server/internal/handler/memory_next_generation_store.go
+  s_0b645f14c27651::t_093869cd68b545 1-141
+server/internal/memory/preferences_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-280
+server/internal/handler/daemon.go
+  s_0b645f14c27651::t_093869cd68b545 14,33,2542-2552,2889-2916,2938-2940,2950-3043,3176-3187,3207,3239,3244,3248-3257,3339,3355-3370,3389-3403,4618-4693,5030-5033,5051-5072,6587-6625
+  s_0b645f14c27651::t_c734116521f19f 6626
+packages/views/issues/components/issue-wakeup-header-chip.tsx
+  s_0b645f14c27651::t_093869cd68b545 75
+server/internal/service/builtin_skills/multica-memory-distiller/SKILL.md
+  s_0b645f14c27651::t_093869cd68b545 1-37
+server/internal/service/runtime_pool_identity_test.go
+  s_0b645f14c27651::t_093869cd68b545 95-101,103-107,116-121,157,172-173,200
+server/internal/service/runtime_pool_workspace.go
+  s_0b645f14c27651::t_093869cd68b545 19-34,119-122,130,161,192,198
+server/internal/handler/memory_kernel.go
+  s_0b645f14c27651::t_093869cd68b545 1-74
+server/pkg/db/queries/ant_dingtalk_official.sql
+  s_0b645f14c27651::t_093869cd68b545 1-75
+server/pkg/db/queries/runtime_pool.sql
+  s_0b645f14c27651::t_093869cd68b545 62
+server/migrations/ant_20261130_110_memory_revision_number_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/antdingtalk/dingtalk/replier.go
+  s_0b645f14c27651::t_093869cd68b545 44-49,154,266-269,275-280,289
+packages/views/agents/components/model-dropdown.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 80-87,148-149,160
+packages/views/agents/create/agent-configuration-panel.tsx
+  s_0b645f14c27651::t_093869cd68b545 253
+packages/views/autopilots/components/antcode-event-filters.tsx
+  s_0b645f14c27651::t_093869cd68b545 56,61-65,75,77,84-85,87-88,96-97,106,110,120-121,123,126-129,131,143,151,153
+packages/views/autopilots/components/dima-trigger-section.test.ts
+  s_0b645f14c27651::t_093869cd68b545 81-98
+server/migrations/ant_20261130_111_memory_evidence_id_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/reconcile.py
+  s_0b645f14c27651::t_093869cd68b545 1-423
+server/migrations/ant_20261202_002_dingtalk_inbox_notification_card_template.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-4
+packages/views/locales/en/autopilots.json
+  s_0b645f14c27651::t_093869cd68b545 230-246,276,280-306,392,860,869,873,878,880,890-897
+apps/mobile/app/(app)/[workspace]/(tabs)/chat.tsx
+  s_0b645f14c27651::t_093869cd68b545 52
+server/migrations/ant_20261130_132_memory_agent_task_job_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/handler/webhook_delivery_worker.go
+  s_0b645f14c27651::t_093869cd68b545 204,209-212,344-355,372
+server/internal/handler/workspace_labs_next_memory_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-806
+server/internal/handler/workspace_memory.go
+  s_0b645f14c27651::t_093869cd68b545 10-11,16-18,20,49,52,62-74,84-128,480-556,602-1316,1322-1334,1343-1456
+  s_0b645f14c27651::t_147137739227c4 1457
+packages/views/agents/components/tabs/memory-task-history.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-492
+server/internal/memory/architecture_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-63
+server/migrations/ant_20261130_105_memory_job_pending_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+apps/docs/content/docs/autopilots.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 111-116,123-124,129,145,182,326-332,406,412,416-426,428
+server/internal/daemon/client.go
+  s_0b645f14c27651::t_093869cd68b545 222-226,677-682
+  s_0b645f14c27651::t_52558f82fbad88 683-684
+packages/views/settings/components/official-dingtalk-rollout-section.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-90
+apps/docs/content/docs/cli.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 140,574
+  s_0b645f14c27651::t_c0d0abdd6a635d 575
+server/internal/handler/antcode_webhook_test.go
+  s_0b645f14c27651::t_093869cd68b545 13,21,421,423,425-550,552-581
+apps/mobile/components/chat/chat-message-list.tsx
+  s_0b645f14c27651::t_093869cd68b545 165,204-206
+server/migrations/ant_20261130_130_memory_delivery_outbox_pending_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+apps/mobile/components/chat/chat-empty-state.tsx
+  s_0b645f14c27651::t_093869cd68b545 18,52-57,88
+apps/docs/content/docs/mobile-app.mdx
+  s_0b645f14c27651::t_093869cd68b545 13-16,19-24,61-75
+  s_0b645f14c27651::t_eec90db829ce26 76
+packages/views/locales/en/ant-dingtalk.json
+  s_0b645f14c27651::t_093869cd68b545 3-50,52,127-128
+server/internal/daemon/task_executor.go
+  s_0b645f14c27651::t_093869cd68b545 1-15,17-46,48-53,55-57,60-74
+  s_0b645f14c27651::t_9e4cd3ace055b8 16,47,54,58-59
+server/internal/handler/memory_agent_retrieval.go
+  s_0b645f14c27651::t_093869cd68b545 1-283
+server/migrations/ant_20261203_001_dingtalk_link_preview_resource_card_template.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-2
+server/internal/antdingtalk/dingtalk/link_preview.go
+  s_0b645f14c27651::t_093869cd68b545 1-22
+packages/views/runtime-pools/pool-capacity.tsx
+  s_0b645f14c27651::t_093869cd68b545 6,10,15-16,18,22-28,42,44,51
+apps/docs/content/docs/providers.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 75,81
+scripts/generate-app-icons.mjs
+  s_0b645f14c27651::t_093869cd68b545 2,61,113
+server/internal/service/builtin_skills/multica-memory-kernel/SKILL.md
+  s_0b645f14c27651::t_093869cd68b545 1-27
+server/migrations/ant_20261202_002_runtime_pool_global_quota.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-6
+server/internal/handler/memory_preferences_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-236
+server/migrations/ant_20261202_007_dingtalk_card_and_callback_config.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-3
+server/migrations/ant_20261130_125_memory_preference_subject.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+apps/mobile/lib/markdown/markdown.tsx
+  s_0b645f14c27651::t_093869cd68b545 42,48-49,169-175,183
+packages/views/workflows/components/editor-step-inspector.tsx
+  s_0b645f14c27651::t_093869cd68b545 163,165,173-179
+server/migrations/ant_20261202_009_official_dingtalk_policy_triggers.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-5
+apps/mobile/lib/file-preview.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-36
+server/internal/service/workflow_v2_eject.go
+  s_0b645f14c27651::t_093869cd68b545 365-369
+apps/mobile/locales/zh-Hans/common.json
+  s_0b645f14c27651::t_093869cd68b545 2
+server/migrations/ant_20261202_009_official_dingtalk_policy_triggers.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-127
+server/migrations/ant_20261130_120_memory_topic_catalog_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+apps/mobile/app/+native-intent.ts
+  s_0b645f14c27651::t_093869cd68b545 1-9
+packages/views/ant-dingtalk/agent-tab.tsx
+  s_0b645f14c27651::t_093869cd68b545 94,97-98
+server/internal/integrations/dingtalk/inbox_notifier.go
+  s_0b645f14c27651::t_093869cd68b545 10,34-41,53-56,123-126,153-156,158-161,308-324,326-348,350-356,360-370,372,375-382,393-399,476-483,511-512,514,516,519-520,523-540,543-553,705-706
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/distill.py
+  s_0b645f14c27651::t_093869cd68b545 1-472
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/preferences.py
+  s_0b645f14c27651::t_093869cd68b545 1-142
+server/migrations/ant_20261130_108_memory_item_id_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/memory/labs_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-82
+server/internal/handler/dima_directory.go
+  s_0b645f14c27651::t_093869cd68b545 23-33,45-52,81-90,92,96,98-103,113-117,125,246-252,396-397
+server/internal/poolab/client_test.go
+  s_0b645f14c27651::t_093869cd68b545 246,248-250,258-260,262-265,296,306-308,529-555
+server/internal/service/autopilot_antcode_filters_test.go
+  s_0b645f14c27651::t_093869cd68b545 6-8,12-43,61,65-67,70,82,86,90,94,99-136,154,185,231
+apps/mobile/react-native.config.js
+  s_0b645f14c27651::t_093869cd68b545 1-12
+docs/memory/next-generation/skill-source-map.md
+  s_0b645f14c27651::t_093869cd68b545 1-49
+server/internal/poolab/workspace_templates.go
+  s_0b645f14c27651::t_093869cd68b545 25,45-46,84-86,146-155,157-159,176,204-205,208,213,217,224-231,236,269-271,398-400,434,483-485,496,509,532,554-558,665-678,698-720,784
+server/internal/antdingtalk/send.go
+  s_0b645f14c27651::t_093869cd68b545 201-206
+server/internal/memory/kernel_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-42
+server/pkg/memorykernel/kernel.go
+  s_0b645f14c27651::t_093869cd68b545 1-139
+server/migrations/ant_20261202_005_official_dingtalk_route_uidx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/daemon/health.go
+  s_0b645f14c27651::t_093869cd68b545 129-134,420
+  s_0b645f14c27651::t_9e4cd3ace055b8 135
+apps/mobile/components/issue/mention-suggestion-bar.tsx
+  s_0b645f14c27651::t_093869cd68b545 29
+server/internal/memorysnapshot/preferences.go
+  s_0b645f14c27651::t_093869cd68b545 1-60
+server/internal/integrations/dima/activity_test.go
+  s_0b645f14c27651::t_093869cd68b545 171-172,176,180
+server/internal/service/task_memory_failure_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-136
+server/pkg/memorykernel/testdata/agent-case-v4.json
+  s_0b645f14c27651::t_093869cd68b545 1-18
+server/pkg/db/queries/webhook_delivery.sql
+  s_0b645f14c27651::t_093869cd68b545 129-130,181-192
+packages/core/api/memory-activity-schema.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-26
+server/internal/handler/context_injection_memory.go
+  s_0b645f14c27651::t_093869cd68b545 1-27
+server/internal/service/builtin_skills/multica-memory-recall/references/notes.md
+  s_0b645f14c27651::t_093869cd68b545 1-48
+server/pkg/memorykernel/cfuse_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-335
+server/pkg/db/queries/platform_secret.sql
+  s_0b645f14c27651::t_093869cd68b545 6-13
+server/migrations/ant_20261202_007_dingtalk_card_and_callback_config.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-20
+packages/core/issues/status-category.ts
+  s_0b645f14c27651::t_093869cd68b545 9,11
+apps/mobile/data/realtime/realtime-provider.tsx
+  s_0b645f14c27651::t_093869cd68b545 105
+server/internal/antdingtalk/notification_test.go
+  s_0b645f14c27651::t_093869cd68b545 228-275
+packages/views/runtime-pools/pool-scheduling.tsx
+  s_0b645f14c27651::t_093869cd68b545 41,78-82,93-98,140,153-156
+server/pkg/agent/claude_alignment_test.go
+  s_0b645f14c27651::t_093869cd68b545 121,133-152,165,172-175
+docs/design-docs/active/2026-08-14-codexmuse-provider-model-catalog.md
+  s_0b645f14c27651::t_093869cd68b545 1-3
+server/internal/antdingtalk/user_card_test.go
+  s_0b645f14c27651::t_093869cd68b545 139,146,150-155
+server/internal/handler/context_injection_resolver_test.go
+  s_0b645f14c27651::t_093869cd68b545 19
+server/cmd/migrate/memory_migration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-168
+server/migrations/ant_20261130_111_memory_evidence_id_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/integrations/dima/types_test.go
+  s_0b645f14c27651::t_093869cd68b545 337,342
+packages/views/locales/index.ts
+  s_0b645f14c27651::t_093869cd68b545 9,37,72,103
+packages/core/api/memory-config-schema.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-36
+server/migrations/ant_20261130_106_memory_task_run_job_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/memory/topic.go
+  s_0b645f14c27651::t_093869cd68b545 1-100
+packages/views/runtime-pools/pool-quota-fields.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 38-54
+server/pkg/db/generated/runtime_pool.sql.go
+  s_0b645f14c27651::t_093869cd68b545 17,49-52,122,144-147,177,201-204,291-294,298-304,312,328-331
+server/internal/antdingtalk/dingtalk/outbound_test.go
+  s_0b645f14c27651::t_093869cd68b545 15,21,79,211,360,464-465,481,487-538
+  s_0b645f14c27651::t_88b68491441cc1 539
+packages/views/ant-dingtalk/installation-panel.tsx
+  s_0b645f14c27651::t_093869cd68b545 62,295,458,689-712,894-895,904,921-922,931-958,966,1029-1032,1056
+server/internal/contextinjection/config.go
+  s_0b645f14c27651::t_093869cd68b545 18,20,47-49,314-316
+server/internal/daemon/types.go
+  s_0b645f14c27651::t_093869cd68b545 7,91,100,105,230-243,296
+server/internal/database/redis.go
+  s_0b645f14c27651::t_093869cd68b545 29
+server/internal/memory/applicability_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-52
+server/migrations/ant_20261130_112_memory_item_active_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/pkg/agent/agent.go
+  s_0b645f14c27651::t_9e4cd3ace055b8 37
+  s_0b645f14c27651::t_093869cd68b545 25-29,254
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 34-36,323,325,330
+packages/views/agents/components/tabs/memory-provenance.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-90
+server/internal/daemon/execenv/runtime_config_sections.go
+  s_0b645f14c27651::t_093869cd68b545 4,9,102-148,1033-1039
+server/migrations/ant_20261130_132_memory_agent_task_job_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/core/global-admins/index.ts
+  s_0b645f14c27651::t_093869cd68b545 14
+apps/mobile/app.config.test.ts
+  s_0b645f14c27651::t_093869cd68b545 11-65
+packages/views/autopilots/components/autopilot-dialog.validation.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 20,24-25,150,191,443,452-487,503-504,508
+apps/mobile/modules/attachment-preview/expo-module.config.json
+  s_0b645f14c27651::t_093869cd68b545 1-4
+packages/views/agents/components/dynamic-execution-fields.tsx
+  s_0b645f14c27651::t_093869cd68b545 3-5,20-34,52,55,90-91,110,123-124,190-196
+server/internal/handler/dima_msgbroker_test.go
+  s_0b645f14c27651::t_093869cd68b545 11,15,17,21,825-865,867-868,1256,1270,1307-1356,1392-1393,1490-1510
+server/internal/memory/reflection_task_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-69
+apps/docs/content/docs/agent-memory.mdx
+  s_0b645f14c27651::t_093869cd68b545 3,8,10,19-307
+server/pkg/db/queries/autopilot.sql
+  s_0b645f14c27651::t_093869cd68b545 324-325,592,612
+server/internal/memory/topic_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-164
+server/internal/middleware/auth.go
+  s_0b645f14c27651::t_093869cd68b545 15,179,184-190,213-217,447-449
+  s_0b645f14c27651::t_59ac1f3b23fb65 450-451
+server/internal/handler/runtime_pool_legacy_workspace_delete_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-94
+server/migrations/ant_20261130_124_memory_preference_pending.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/handler/runtime_pool_templates_test.go
+  s_0b645f14c27651::t_093869cd68b545 12,16,19-20,24-125,139-142,222-314,402-411,418-421,506-508,514-515
+server/migrations/ant_20261202_006_dingtalk_link_preview_card_templates.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-15
+server/internal/handler/memory_kernel_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-239
+server/pkg/db/generated/autopilot.sql.go
+  s_0b645f14c27651::t_093869cd68b545 3000-3001,3009,3022-3027,3103,3251-3252,3257-3270,3288
+server/internal/handler/issue_external_link.go
+  s_0b645f14c27651::t_093869cd68b545 236,261-266
+apps/docs/content/docs/antcode-integration.mdx
+  s_0b645f14c27651::t_093869cd68b545 20-25,88-90
+  s_0b645f14c27651::t_89dc99e92b0e1d 91
+packages/views/ant-dingtalk/official-groups.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-111
+server/migrations/ant_20261202_003_official_dingtalk_chat.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-3
+apps/mobile/data/session-renewal.ts
+  s_0b645f14c27651::t_093869cd68b545 93-95
+packages/views/runtime-pools/pool-template-dialog.tsx
+  s_0b645f14c27651::t_093869cd68b545 5,40,47,69,87-90,163,227,231-233,236-248,349,353-355,439,447-452,497,507-526,528,546-550,553,557
+packages/views/settings/components/members-tab.tsx
+  s_0b645f14c27651::t_093869cd68b545 54-58,423-430,520-522,538,953-1000,1004
+  s_0b645f14c27651::t_cdaa20a37f9835 53
+packages/views/runtime-pools/pool-workspace-grants.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 44-46,52-55,58,195-196
+server/internal/antdingtalk/scene_groups.go
+  s_0b645f14c27651::t_093869cd68b545 1-139
+server/migrations/ant_20261201_001_workspace_quota_setup.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-5
+apps/docs/content/docs/developers/contributing.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 119-120,211-225
+  s_0b645f14c27651::t_f98209262e7d9a 226
+packages/views/issues/components/issue-detail.tsx
+  s_0b645f14c27651::t_093869cd68b545 38-39,56,370,390-409,415,417,421-422,454-455,507-517,519-520,525,527-534,589,591,610-670,874,893,1033-1039,1044-1048,1051-1066,1069,1080-1089,1111-1123,1145-1153,2304-2319,2557-2562,4172,4328-4332,4440,4572,4585,4588-4592,4706,5583-5584,5597
+packages/views/editor/attachment-preview-modal.tsx
+  s_0b645f14c27651::t_093869cd68b545 396,474,532-542,546,783,837,840,865-877,880-892,894,1028-1029,1033
+packages/core/memory/activity.ts
+  s_0b645f14c27651::t_093869cd68b545 1-10
+apps/docs/content/docs/environment-variables.mdx
+  s_0b645f14c27651::t_093869cd68b545 37,58-61,80-81,261-262,264-267,318,323
+apps/mobile/app/(auth)/login.tsx
+  s_0b645f14c27651::t_093869cd68b545 12-13,18-19,26,31-37,40-42,61,63,68,80,88,91-93
+packages/views/i18n/resources-types.ts
+  s_0b645f14c27651::t_093869cd68b545 12,57
+packages/views/settings/components/memory-experience-settings-section.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-126
+apps/docs/content/docs/comments.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 17-18,25,31
+server/internal/handler/memory_files_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-168
+server/internal/handler/memory_recall_skill_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-98
+server/internal/antdingtalk/official_stream_guard_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-314
+server/internal/handler/memory_archive_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-119
+server/internal/handler/runtime_pool_workspace_test.go
+  s_0b645f14c27651::t_093869cd68b545 70,72,78-81,87,89-91
+docs/memory/next-generation/trigger-and-preferences.md
+  s_0b645f14c27651::t_093869cd68b545 1-79
+packages/views/ant-dingtalk/public-chat-control.tsx
+  s_0b645f14c27651::t_093869cd68b545 4-5,25,29-30,35-39,56,60-61,88
+server/internal/integrations/antcode/comments_test.go
+  s_0b645f14c27651::t_093869cd68b545 17-18,50-69
+  s_0b645f14c27651::t_cd28924430f849 70-71
+packages/core/api/runtime-pool-schema.test.ts
+  s_0b645f14c27651::t_093869cd68b545 19-24,104-122
+  s_0b645f14c27651::t_7062c93b4959e1 123
+packages/views/locales/zh-Hans/agents.json
+  s_0b645f14c27651::t_093869cd68b545 287,324-327,624-630,1040,1058-1110,1217-1219
+server/internal/service/builtin_skills/multica-memory-distiller/references/episode-pipeline.md
+  s_0b645f14c27651::t_093869cd68b545 1-135
+server/migrations/ant_20261201_003_pool_quota_pending_grants.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-8
+packages/views/agents/components/runtime-routing-settings.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 2,7-8,13-17,19-20,24-27,37-103,115-164
+server/internal/daemon/memory_task_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-86
+apps/mobile/lib/native-auth-error.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-15
+server/migrations/ant_20261202_001_dingtalk_group_notification_card_template.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-4
+packages/views/agents/components/tabs/memory-detail.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-333
+apps/mobile/data/native-session.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-93
+server/cmd/migrate/dev_bootstrap_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-363
+server/internal/memory/preferences_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-96
+server/migrations/ant_20261202_005_official_dingtalk_route_uidx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-2
+server/internal/handler/agent_memory_permission_test.go
+  s_0b645f14c27651::t_093869cd68b545 5,9,11,15,82-224,357-358,544-545,551-552,560,567,665,716
+server/internal/service/autopilot_antcode_actions_test.go
+  s_0b645f14c27651::t_093869cd68b545 45
+server/migrations/ant_20261130_107_memory_task_run_task_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/core/autopilots/index.ts
+  s_0b645f14c27651::t_093869cd68b545 40
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 19,40-46,59-73
+server/internal/middleware/task_token_workspace_test.go
+  s_0b645f14c27651::t_093869cd68b545 43,63,121-153
+  s_0b645f14c27651::t_18c9f36a2d70ad 154-155
+server/pkg/db/generated/antcc_routing.sql.go
+  s_0b645f14c27651::t_093869cd68b545 1-123
+server/internal/memory/cancelled_job_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-58
+server/internal/handler/runtime_pool_workspace_quota.go
+  s_0b645f14c27651::t_093869cd68b545 1-185
+packages/views/settings/components/global-admins-tab.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 24-27,104-108
+  s_0b645f14c27651::t_ab3514366d7fcc 109-110
+server/migrations/ant_20261130_103_memory_job_dedupe_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261130_110_memory_revision_number_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261130_119_memory_topic_name_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261202_002_runtime_pool_global_quota.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-4
+packages/core/types/index.ts
+  s_0b645f14c27651::t_093869cd68b545 488-509
+packages/views/ant-dingtalk/agent-tab.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 23,39,109,190,212-218
+server/internal/antdingtalk/dingtalk/reply_card_template_config.go
+  s_0b645f14c27651::t_093869cd68b545 1-66
+server/internal/handler/dima_msgbroker.go
+  s_0b645f14c27651::t_093869cd68b545 158-162
+server/internal/memory/cells.go
+  s_0b645f14c27651::t_093869cd68b545 1-209
+.aci/dev-deploy.yml
+  s_0b645f14c27651::t_093869cd68b545 42
+packages/views/issues/components/deliverables/use-open-attachment.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-52
+server/internal/handler/agent_memory.go
+  s_0b645f14c27651::t_093869cd68b545 4,8,10,14-16,18,82,85-95,98-106,108,196-197,430,449-455,458-464,469-558,569-622,626,640-671,682-685,696,699-730
+packages/views/common/task-transcript/agent-transcript-dialog.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 485-516
+server/internal/poolab/spec.go
+  s_0b645f14c27651::t_093869cd68b545 108
+server/migrations/ant_20261130_119_memory_topic_name_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261202_008_ant_agent_extension_uidx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-2
+packages/views/market/market-detail-page.tsx
+  s_0b645f14c27651::t_093869cd68b545 645,649,675-678,1692
+apps/mobile/app/_layout.tsx
+  s_0b645f14c27651::t_093869cd68b545 10,16,44-47,60,69-73
+server/pkg/db/generated/dingtalk_notification_channel.sql.go
+  s_0b645f14c27651::t_093869cd68b545 402-403,408-413,428,568-591,736-739,751-752,795-796
+server/pkg/memorykernel/kernel.py
+  s_0b645f14c27651::t_093869cd68b545 1-730
+server/internal/antdingtalk/dingtalk/group_card.go
+  s_0b645f14c27651::t_093869cd68b545 22-27,82,91,146-159,208
+apps/mobile/data/auth-store.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-124
+server/internal/handler/autopilot.go
+  s_0b645f14c27651::t_093869cd68b545 526-528,2541-2547,2640-2644,2704-2707,3143-3145
+packages/views/autopilots/components/antcode-trigger-section.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 9-12,19-40,48
+apps/docs/content/docs/agents.mdx
+  s_0b645f14c27651::t_093869cd68b545 54-55,219-220,261
+  s_0b645f14c27651::t_765e2ce6032350 262
+server/pkg/db/generated/dingtalk_issue_notification.sql.go
+  s_0b645f14c27651::t_093869cd68b545 16-25,37,40-46,68,81,113,199,204-205,209,213-221,234,257,303,309-315,318-324
+server/migrations/ant_20261130_104_memory_job_source_task_job_ordinal_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/core/search/cancelled-rank.ts
+  s_0b645f14c27651::t_093869cd68b545 23
+packages/views/agents/components/runtime-routing-settings.tsx
+  s_0b645f14c27651::t_093869cd68b545 4,8-9,11,19,29,46-62,80,91,104-110,140-152,161,171-182
+apps/mobile/locales/en/common.json
+  s_0b645f14c27651::t_093869cd68b545 2
+server/internal/handler/autopilot_antcode_webhook_test.go
+  s_0b645f14c27651::t_093869cd68b545 191,194,300
+server/migrations/ant_20261130_126_memory_item_listing_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/pkg/db/queries/dingtalk_issue_notification.sql
+  s_0b645f14c27651::t_093869cd68b545 85,90-91,99-108,123,129-135
+apps/docs/content/docs/developers/contributing.mdx
+  s_0b645f14c27651::t_093869cd68b545 133-134,225-239
+  s_0b645f14c27651::t_98331ff01a8604 240
+packages/core/types/workspace.ts
+  s_0b645f14c27651::t_093869cd68b545 153-154,162-164,199
+server/migrations/ant_20261202_001_pool_quota_workspace_delete.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-9
+apps/mobile/data/secure-storage.ts
+  s_0b645f14c27651::t_093869cd68b545 48-56
+apps/mobile/lib/workspace-agent-availability.ts
+  s_0b645f14c27651::t_093869cd68b545 14
+packages/core/agents/queries.test.ts
+  s_0b645f14c27651::t_093869cd68b545 6,32-42
+packages/views/members/work-number.ts
+  s_0b645f14c27651::t_093869cd68b545 2
+server/internal/handler/market_withdraw.go
+  s_0b645f14c27651::t_093869cd68b545 27-32,41-44,74,112-113,126-127
+server/pkg/memorykernel/kernel_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-281
+packages/core/runtime-pools/index.ts
+  s_0b645f14c27651::t_093869cd68b545 165-169
+server/internal/daemon/execenv/runtime_config_kind.go
+  s_0b645f14c27651::t_093869cd68b545 35-37,50-51
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/reconciliation-result.v3.json
+  s_0b645f14c27651::t_093869cd68b545 1-45
+server/migrations/ant_20261130_121_memory_usage_task_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/core/autopilots/antcode-config.test.ts
+  s_0b645f14c27651::t_093869cd68b545 7-21
+packages/views/autopilots/components/antcode-trigger-section.tsx
+  s_0b645f14c27651::t_093869cd68b545 4-5,15-16,22,28,37-48,55-57,63-64,71,89-90,93
+packages/views/autopilots/components/antcode-pr-actions.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 13,21,23,28,41,57
+server/cmd/multica/cmd_issue_dima.go
+  s_0b645f14c27651::t_093869cd68b545 107,115-116
+packages/views/agents/components/tabs/agent-memory-list.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-591
+server/internal/handler/auth_buc_test.go
+  s_0b645f14c27651::t_093869cd68b545 300-320
+server/pkg/memorykernel/cfuse.go
+  s_0b645f14c27651::t_093869cd68b545 1-148
+packages/views/locales/en/issues.json
+  s_0b645f14c27651::t_093869cd68b545 621,624,679-690,887
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/pipeline_common.py
+  s_0b645f14c27651::t_093869cd68b545 1-144
+packages/core/runtimes/models.ts
+  s_0b645f14c27651::t_093869cd68b545 94,117
+server/migrations/ant_20261130_118_memory_topic_id_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/service/memory_recall_skill.go
+  s_0b645f14c27651::t_093869cd68b545 1-46
+server/pkg/db/queries/memory_next_generation.sql
+  s_0b645f14c27651::t_093869cd68b545 1-74
+server/cmd/multica/cmd_agent_memory_kernel.go
+  s_0b645f14c27651::t_093869cd68b545 1-43
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/memory-selection.v1.json
+  s_0b645f14c27651::t_093869cd68b545 1-9
+packages/views/runtime-pools/pool-capacity.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 16-17,20,26-28,31-32,36-37,41-42,46,63-64,67-69
+server/internal/service/webhook_ignore_reason.go
+  s_0b645f14c27651::t_093869cd68b545 1-63
+apps/docs/content/docs/agents.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 62-63,228-229,266
+  s_0b645f14c27651::t_1cf7f1e5be82ce 267
+apps/mobile/lib/composer-attachment-ids.ts
+  s_0b645f14c27651::t_093869cd68b545 1-13
+server/internal/handler/hrorg_test.go
+  s_0b645f14c27651::t_093869cd68b545 11,17,34-37,73-89
+  s_0b645f14c27651::t_d77319a0710ecb 90
+server/internal/handler/memory_gates.go
+  s_0b645f14c27651::t_093869cd68b545 10,12,21-53,60,64-66,76-128,153,288
+docs/dingtalk-source-map.md
+  s_0b645f14c27651::t_093869cd68b545 4-6
+server/internal/handler/autopilot_antcode_pr_test.go
+  s_0b645f14c27651::t_093869cd68b545 59,141,145,149,238-239,244-307,682
+server/internal/handler/memory_task_material_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-95
+packages/views/issues/components/issue-detail.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 13,29,31,35,140,471-472,834-838,841,1197-1199,1203,1261,1265,1322-1323,1327,1346-1347,1361,1367-1392,1410-1454,1790-1792,1811,1814,1832,2817-2877,5441-5485,5618-5708
+  s_0b645f14c27651::t_2cfd22ab4160d6 5709
+server/internal/handler/runtime_pool_agent.go
+  s_0b645f14c27651::t_093869cd68b545 4,6,9-10,12,17-60,63-76,81-84,98-104,115-118,149-164
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/tasks.py
+  s_0b645f14c27651::t_093869cd68b545 1-129
+server/internal/service/testdata/memory_tasks_test.py
+  s_0b645f14c27651::t_093869cd68b545 1-224
+server/pkg/db/generated/ant_dingtalk_official.sql.go
+  s_0b645f14c27651::t_093869cd68b545 1-366
+server/internal/memory/sparse_feedback_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-98
+server/internal/handler/issue_dima_parent_test.go
+  s_0b645f14c27651::t_093869cd68b545 15,71-112
+  s_0b645f14c27651::t_f69ffbd03f6775 113-114
+apps/mobile/data/session-renewal.test.ts
+  s_0b645f14c27651::t_093869cd68b545 58,69,109-113
+  s_0b645f14c27651::t_964d278a48e834 114-115
+server/internal/service/builtin_skills_test.go
+  s_0b645f14c27651::t_093869cd68b545 59,128,1051-1094
+  s_0b645f14c27651::t_f22bdf081ebb4a 1095-1096
+packages/core/ant-dingtalk/schemas.ts
+  s_0b645f14c27651::t_093869cd68b545 2-39,91,152,173,189
+server/internal/handler/memory_resolver.go
+  s_0b645f14c27651::t_093869cd68b545 1-22
+server/internal/service/runtime_pool_dispatcher_test.go
+  s_0b645f14c27651::t_093869cd68b545 9-10,17-21,379-396,401
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 20-29,55,62,98,193
+server/migrations/ant_20261101_002_next_generation_memory_delivery.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-2
+server/migrations/ant_20261201_002_pool_quota_sync_issues.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261130_109_memory_revision_id_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/cmd/migrate/migrate_agent_task_history_index_test.go
+  s_0b645f14c27651::t_093869cd68b545 22,64-66
+server/migrations/ant_20261202_001_dingtalk_group_notification_card_template.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-18
+server/migrations/ant_20261130_105_memory_job_pending_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/daemon/daemon.go
+  s_0b645f14c27651::t_093869cd68b545 5808-5818,7903,7938-7943,8048-8050,8083,8143,8951,9327,9465,9860-9861,9969,10003-10006,10115,10238-10246,10265,10282-10284
+  s_0b645f14c27651::t_9e4cd3ace055b8 9326
+packages/core/agents/draft.ts
+  s_0b645f14c27651::t_093869cd68b545 37,105,289
+apps/mobile/lib/use-agent-presence.ts
+  s_0b645f14c27651::t_093869cd68b545 10-11,28,32
+server/internal/daemon/client_test.go
+  s_0b645f14c27651::t_093869cd68b545 68-72
+server/internal/handler/webhook_delivery.go
+  s_0b645f14c27651::t_093869cd68b545 15,47,56-59,84,145-151,167-177,244-253
+server/internal/service/autopilot_antcode_comment_filters_test.go
+  s_0b645f14c27651::t_093869cd68b545 38,53,57,74,139,143
+server/internal/handler/runtime_pool_test.go
+  s_0b645f14c27651::t_093869cd68b545 200
+server/migrations/ant_20261130_123_memory_preference_input_identity.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/pkg/protocol/memory_route_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-22
+packages/views/issues/components/dima-work-item-picker.tsx
+  s_0b645f14c27651::t_093869cd68b545 10,177-178
+apps/mobile/scripts/partner-ipa.sh
+  s_0b645f14c27651::t_093869cd68b545 1-70
+server/internal/service/builtin_skills/multica-memory-recall/references/memory-management.md
+  s_0b645f14c27651::t_093869cd68b545 1-19
+server/pkg/db/queries/runtime_pool_admin.sql
+  s_0b645f14c27651::t_093869cd68b545 7-23
+server/pkg/agent/claude.go
+  s_0b645f14c27651::t_093869cd68b545 43-45,85-89,523-525,556,560,573,1188-1199,1238,1242,1251-1255,1262-1264
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/agent-case.v4.json
+  s_0b645f14c27651::t_093869cd68b545 1-225
+server/internal/handler/memory_task_material.go
+  s_0b645f14c27651::t_093869cd68b545 1-770
+server/internal/integrations/dingtalk/platform_robot_config.go
+  s_0b645f14c27651::t_093869cd68b545 22-64,75,81-83,85-88,90,93-97,100-103
+apps/mobile/data/api.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1,14-59,88-198
+server/internal/memory/applicability.go
+  s_0b645f14c27651::t_093869cd68b545 1-141
+server/internal/handler/memory_archive.go
+  s_0b645f14c27651::t_093869cd68b545 1-71
+e2e/mobile-responsive.spec.ts
+  s_0b645f14c27651::t_093869cd68b545 16-66
+server/internal/memory/cells_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-69
+server/internal/handler/dingtalk_issue_notification.go
+  s_0b645f14c27651::t_093869cd68b545 43,51-65,74-77,79,88-92,96-99,101-102,115-119,149-153,170,192,194
+  s_0b645f14c27651::t_e5ca008f9e441a 193
+apps/mobile/lib/open-file-attachment.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-58
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/selection.py
+  s_0b645f14c27651::t_093869cd68b545 1-69
+apps/mobile/locales/en/auth.json
+  s_0b645f14c27651::t_093869cd68b545 2-9
+apps/mobile/modules/attachment-preview/apple/AntAttachmentPreview.podspec
+  s_0b645f14c27651::t_093869cd68b545 1-14
+scripts/publish-ios-oss.test.py
+  s_0b645f14c27651::t_093869cd68b545 1-138
+server/cmd/server/market_authorization_routes_test.go
+  s_0b645f14c27651::t_093869cd68b545 20,39-40,48-67
+  s_0b645f14c27651::t_3c04c3fbeb7275 68-71
+packages/core/api/pool-quota-schema.test.ts
+  s_0b645f14c27651::t_093869cd68b545 14,16-18
+packages/views/editor/preview-sequence-context.tsx
+  s_0b645f14c27651::t_093869cd68b545 12-13,44,52,93,105,113,122,160-162,164-179,184-185,191-192,207-208,228-238,242,247,252-253,266,277-278,290,293,300-305,326,353,356,375,377-378,381,383-384
+packages/views/locales/zh-Hans/settings.json
+  s_0b645f14c27651::t_093869cd68b545 961-964,1492-1494,1690-1693,1740-1754,2024-2028,2111,2122-2123,2143,2145-2146,2231-2240
+  s_0b645f14c27651::t_24a914c00d997c 2241
+server/internal/antdingtalk/dingtalk/group_notification_card_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-354
+server/internal/daemon/memory_recall_prompt_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-84
+server/internal/handler/runtime_pool_capacity.go
+  s_0b645f14c27651::t_093869cd68b545 44,53-56,60,63-73
+server/migrations/ant_20261126_001_webhook_reason_detail.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/views/agents/components/tabs/agent-memory-list.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-266
+server/migrations/ant_20261130_122_memory_usage_revision_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/handler/dingtalk.go
+  s_0b645f14c27651::t_093869cd68b545 162-165,230-233
+server/migrations/ant_20261202_003_official_dingtalk_chat.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-46
+server/internal/handler/attribution_response_test.go
+  s_0b645f14c27651::t_093869cd68b545 34-71
+packages/views/autopilots/components/dima-multi-select.test.ts
+  s_0b645f14c27651::t_093869cd68b545 2-6,38-67
+  s_0b645f14c27651::t_bd9215acd0c649 68
+server/cmd/multica/cmd_agent_memory_feedback_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-164
+conf/docker/scripts/admin/bin/start.sh
+  s_0b645f14c27651::t_093869cd68b545 118,122-123,138-139,151-154,165,175,212-219,229-259,315,361-380
+server/internal/handler/autopilot_antcode_replies_test.go
+  s_0b645f14c27651::t_093869cd68b545 16,56,87-92,94,109,112-115,138-139,166,172,180
+server/internal/handler/workflow_v2.go
+  s_0b645f14c27651::t_093869cd68b545 1026-1027
+server/internal/handler/workspace_memory_cleanup_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-117
+packages/views/agents/components/tabs/memory-tab.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-479
+packages/views/settings/components/repositories-tab.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 7,118-119,1126-1281
+  s_0b645f14c27651::t_dd3f049d238cf2 1282
+server/internal/memory/issue.go
+  s_0b645f14c27651::t_093869cd68b545 1-238
+server/internal/poolab/startup_scripts_test.go
+  s_0b645f14c27651::t_093869cd68b545 325-353
+server/internal/handler/memory_topics.go
+  s_0b645f14c27651::t_093869cd68b545 1-37
+server/migrations/ant_20261130_131_memory_agent_task_task_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/cmd/server/main.go
+  s_0b645f14c27651::t_093869cd68b545 60-62,817,840-841,877,950-952,954,1014,1016-1022,1190-1192,1194,1197-1217
+  s_0b645f14c27651::t_c38b63de34d832 1218
+server/internal/memorysnapshot/snapshot_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-283
+.env.example
+  s_0b645f14c27651::t_093869cd68b545 7-8,157-158,667-668,672,676-686
+.aci/ios-oss-publish.yml
+  s_0b645f14c27651::t_093869cd68b545 1-37
+server/internal/daemon/execenv/codex_user_skills.go
+  s_0b645f14c27651::t_093869cd68b545 75-79,93-95
+server/internal/integrations/antcode/automation_event_test.go
+  s_0b645f14c27651::t_093869cd68b545 39-52
+server/internal/handler/memory_detail_history.go
+  s_0b645f14c27651::t_093869cd68b545 1-149
+CLI_RELEASE.md
+  s_0b645f14c27651::t_093869cd68b545 873
+server/cmd/migrate/aci_pipeline_index_repair.go
+  s_0b645f14c27651::t_093869cd68b545 21,44-47
+server/internal/memory/feedback.go
+  s_0b645f14c27651::t_093869cd68b545 1-117
+server/cmd/multica/cmd_autopilot.go
+  s_0b645f14c27651::t_093869cd68b545 18,1000,1162-1167,1171
+server/internal/service/autopilot_quota.go
+  s_0b645f14c27651::t_093869cd68b545 274
+packages/core/memory/activity.test.ts
+  s_0b645f14c27651::t_093869cd68b545 1-32
+packages/views/agents/components/agent-overview-pane.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 4,48-51,155-156,164-165,175-176,219,235-298,305-313,316-324,555,558,575-576,578,582,584-585
+server/internal/handler/provider_model_test.go
+  s_0b645f14c27651::t_093869cd68b545 5-6,9,12-39,44,53,69,72-73,81-82,90,93,96,99
+packages/views/autopilots/components/dima-multi-select.tsx
+  s_0b645f14c27651::t_093869cd68b545 27-52,65,71-72,87,93-94,108,129-149,174-175,181-183,185,202,207-215,217-219,221-243
+server/cmd/multica/cmd_agent_memory_feedback.go
+  s_0b645f14c27651::t_093869cd68b545 1-117
+packages/views/agents/components/tabs/activity-tab.tsx
+  s_0b645f14c27651::t_093869cd68b545 7,29,78-80,97-113,119,513,516,520,545-555,560-566,569-570
+server/internal/handler/runtime_pool.go
+  s_0b645f14c27651::t_093869cd68b545 9,37-49,56-59,63-74,91-93,96-104,150-151,231-232,238-244,249,289-312,325-375,378,402-411
+server/internal/service/issue_dima.go
+  s_0b645f14c27651::t_093869cd68b545 19,40-47
+server/migrations/ant_20261202_004_official_dingtalk_binding_uidx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/internal/integrations/dingtalk/platform_robot_config_test.go
+  s_0b645f14c27651::t_093869cd68b545 28-53
+server/internal/handler/global_admin_test.go
+  s_0b645f14c27651::t_093869cd68b545 431-445
+server/internal/service/builtin_skills/multica-memory-recall/SKILL.md
+  s_0b645f14c27651::t_093869cd68b545 1-67
+server/internal/contextinjection/provider.go
+  s_0b645f14c27651::t_093869cd68b545 18-31,72-93
+packages/views/issues/components/comment-runs.test.ts
+  s_0b645f14c27651::t_093869cd68b545 53-107
+server/internal/daemon/execenv/context_injection_test.go
+  s_0b645f14c27651::t_093869cd68b545 10-12,21-23,52-55,238-335
+  s_0b645f14c27651::t_5612df3af61af9 336
+server/internal/handler/memory_process_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-218
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/retrieval-views.v1.json
+  s_0b645f14c27651::t_093869cd68b545 1-21
+packages/views/agents/create/pool-runtime-fields.tsx
+  s_0b645f14c27651::t_093869cd68b545 10,18,32-45,69,100-125
+server/internal/service/runtime_pool_selector_test.go
+  s_0b645f14c27651::t_093869cd68b545 53-59
+server/pkg/memorykernel/executable_windows.go
+  s_0b645f14c27651::t_093869cd68b545 1-10
+server/pkg/memorykernel/platform_test.py
+  s_0b645f14c27651::t_093869cd68b545 1-317
+server/internal/poolab/client.go
+  s_0b645f14c27651::t_093869cd68b545 72-75,98-102,105,110-113,115,120,123-127,129,142,222-233,238-239,241-248,251-252,423,426,447,450-454,457-460,463,466-469,471-472,474,480-486
+packages/views/agents/create/pool-runtime-fields.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 4,8,14,17,19,92-107
+  s_0b645f14c27651::t_2766a4c7f5199b 108-109
+server/internal/handler/runtime_models.go
+  s_0b645f14c27651::t_093869cd68b545 9-10,17-18,66,155-174,176-183,185-210,213-223,228-250,255-259,495-499,502,504,508-514
+server/internal/handler/dingtalk_link_preview_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-367
+packages/views/locales/zh-Hans/autopilots.json
+  s_0b645f14c27651::t_093869cd68b545 230-246,276,280-306,392,856-858,865,869,873-874,876,886-893
+server/internal/handler/agent_scheduling_admin_test.go
+  s_0b645f14c27651::t_093869cd68b545 35,41-43,48-52,92-95,100
+server/internal/memory/issue_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-278
+server/internal/memory/delivery_recovery_integration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-131
+packages/core/api/schemas.test.ts
+  s_0b645f14c27651::t_093869cd68b545 2446-2449,2529
+packages/views/common/actor-avatar.tsx
+  s_0b645f14c27651::t_093869cd68b545 24-25,126-130
+packages/core/agents/draft.test.ts
+  s_0b645f14c27651::t_093869cd68b545 7,368-392
+server/internal/service/memory_kernel_workflow_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-20
+server/internal/service/memory_recall_skill_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-180
+docs/dingtalk-group-reply-card.md
+  s_0b645f14c27651::t_093869cd68b545 29-30
+packages/views/market/personal-market-agent-metadata-dialog.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 6,98-122,234-265
+  s_0b645f14c27651::t_f4c56d932bbfe1 266
+server/internal/service/runtime_pool_dispatcher.go
+  s_0b645f14c27651::t_093869cd68b545 32,34,406-408,484,507,512-521,532,537,539-542,855
+packages/core/api/pool-quota-schema.ts
+  s_0b645f14c27651::t_093869cd68b545 9,12-13
+server/internal/handler/antcode_summary_replay_test.go
+  s_0b645f14c27651::t_093869cd68b545 115-122
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/boundary-result.v1.json
+  s_0b645f14c27651::t_093869cd68b545 1-42
+server/internal/handler/memory_cells_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-58
+server/internal/service/workflow_v2_execute_test.go
+  s_0b645f14c27651::t_093869cd68b545 8,299-300,303-304,949-950,953-957,1042-1090,1197,1354-1355,1705-1724,1753-1798
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_0b645f14c27651::t_093869cd68b545 3,8,10,19-307
+server/migrations/ant_20261101_001_episodic_memory_core.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1-13
+server/migrations/ant_20261126_001_webhook_reason_detail.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-4
+server/migrations/ant_20261130_107_memory_task_run_task_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+packages/views/settings/components/labs-tab.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 53,144,253-346
+server/internal/hrorg/client.go
+  s_0b645f14c27651::t_093869cd68b545 11,28-36,39-40,82,155,167-175,179-180,182-191,197,201,205,212-213,221-222,224,226-231,235,239,252,269-270,274-283,286-287,289,295,297,340,343,345,352,360-363,458,463-465,477-483,485-503,507
+server/internal/antdingtalk/card_template_config.go
+  s_0b645f14c27651::t_093869cd68b545 1-55
+packages/views/ant-dingtalk/group-issue-links.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 1-157
+server/internal/migrations/official_dingtalk_policy_migration_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-306
+apps/mobile/data/auth-store.ts
+  s_0b645f14c27651::t_093869cd68b545 7,16-17,19-20,28-29,36-38,43,45-69,71,73,80-81,87-140,142,147,165-174
+packages/views/agents/components/inspector/model-picker.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 82-90
+server/internal/antdingtalk/scene_groups_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-163
+server/internal/handler/memory_notes.go
+  s_0b645f14c27651::t_093869cd68b545 1-180
+apps/mobile/lib/is-agent-runtime-bound.ts
+  s_0b645f14c27651::t_093869cd68b545 1-2
+server/cmd/multica/cmd_agent_memory_test.go
+  s_0b645f14c27651::t_093869cd68b545 5,8-9,14-16,19-56,95-457,500-560
+  s_0b645f14c27651::t_e80e871a664bad 561
+packages/core/autopilots/antcode-config.ts
+  s_0b645f14c27651::t_093869cd68b545 4-5,19,48,50-57,62-67,73
+server/internal/integrations/dima/tenant.go
+  s_0b645f14c27651::t_093869cd68b545 3-13,17-59,61,79
+server/migrations/ant_20261130_130_memory_delivery_outbox_pending_idx.down.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/pkg/db/generated/market.sql.go
+  s_0b645f14c27651::t_093869cd68b545 224,558,606,618,666,982-1020,1284,1310,1316,1353,1383,1393,1426,1432,1468,1498,1508,1536,2477,2547,2600,2646,2702,3607,3638,3848,3879,3904,3935,3940-3974,3987,4035,4046,4078,4092,4132
+server/internal/integrations/antcode/comments.go
+  s_0b645f14c27651::t_093869cd68b545 6,19-26,35-42,47,57-77
+server/internal/handler/memory_phase_one_test.go
+  s_0b645f14c27651::t_093869cd68b545 10,19,34,48,61,108-119,136,174-175,178
+apps/web/next.config.test.ts
+  s_0b645f14c27651::t_093869cd68b545 52,73,77
+server/cmd/multica/cmd_agent_memory.go
+  s_0b645f14c27651::t_093869cd68b545 4,9-12,17-18,25,37-44,49,55-69,89-137,141,143-144,147-152,163-174,178-182,184-186,192-498,555-608,635-652,663,681,688-692,698-759
+  s_0b645f14c27651::t_99957ba92f560b 760
+apps/docs/content/docs/chat.mdx
+  s_0b645f14c27651::t_093869cd68b545 15-16
+server/internal/daemon/memory_skill_bundle.go
+  s_0b645f14c27651::t_093869cd68b545 1-39
+server/internal/integrations/dingtalk/card_template_config_test.go
+  s_0b645f14c27651::t_093869cd68b545 46,69-71,152,157,174-176
+server/internal/daemon/memory_skill_bundle_test.go
+  s_0b645f14c27651::t_093869cd68b545 1-53
+packages/views/runtimes/components/runtimes-page.tsx
+  s_0b645f14c27651::t_093869cd68b545 122,321
+server/internal/poolab/workspace_templates_test.go
+  s_0b645f14c27651::t_093869cd68b545 16-60,86,89-94,234-235,279-292,491-515
+  s_0b645f14c27651::t_7ffc84de4549d8 516
+server/migrations/ant_20261130_106_memory_task_run_job_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261130_129_memory_delivery_outbox_source_idx.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1
+server/migrations/ant_20261203_001_dingtalk_link_preview_resource_card_template.up.sql
+  s_0b645f14c27651::t_093869cd68b545 1-17
+packages/core/api/schema.test.ts
+  s_0b645f14c27651::t_093869cd68b545 5,24-135,332-625
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_0b645f14c27651::t_093869cd68b545 55
+server/internal/handler/runtime_pool_templates.go
+  s_0b645f14c27651::t_093869cd68b545 10,17,48-80,209-210,216-239,244,263,294-308,313
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/preflight-result.v1.json
+  s_0b645f14c27651::t_093869cd68b545 1-11
+server/internal/handler/ant_dingtalk_official.go
+  s_0b645f14c27651::t_093869cd68b545 1-292
+packages/views/autopilots/components/antcode-event-filters.test.tsx
+  s_0b645f14c27651::t_093869cd68b545 42-47,56,63-81,108
+pnpm-lock.yaml
+  s_0b645f14c27651::t_ee12abc47d2a81 140,356-358,431-433,1372-1381,7641-7645,12448-12452,19324-19327,19471,19589
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cd2a1bfe9ed1238ccc3b0b30a3aaf94473c29228",
+  "prompts": {},
+  "sessions": {
+    "s_0b645f14c27651": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212a0-46e0-7d40-9fb4-45692f864962",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

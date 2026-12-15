@@ -1,0 +1,41 @@
+server/internal/handler/dima_import.go
+  s_2d1ad9e8015d36::t_e5c3dd0fda107c 51-52
+server/internal/handler/dima_sync_worker.go
+  s_2d1ad9e8015d36::t_3322315dd221b1 10,66-72,74-107,118,251-254,315-323,326
+server/internal/handler/dima_sync.go
+  s_2d1ad9e8015d36::t_e5c3dd0fda107c 180-182
+apps/docs/content/docs/dima-integration.mdx
+  s_2d1ad9e8015d36::t_1c6471e452eb1e 17,61
+apps/docs/content/docs/dima-integration.zh.mdx
+  s_2d1ad9e8015d36::t_1c6471e452eb1e 17,61
+server/internal/handler/issue_external_link.go
+  s_2d1ad9e8015d36::t_e5c3dd0fda107c 178-180,186,197,202,206-222
+server/internal/handler/dima_sync_review_test.go
+  s_2d1ad9e8015d36::t_1c6471e452eb1e 6,54-56,147-267
+  s_2d1ad9e8015d36::t_e5785b516c52c4 1-5,7-12,14-15,17-53,57-146,268-269
+  s_2d1ad9e8015d36::t_c6fb5ac8cfc9d5 13,16
+server/pkg/db/queries/dima_sync.sql
+  s_2d1ad9e8015d36::t_e5c3dd0fda107c 65-68,92-95,97-120
+  s_2d1ad9e8015d36::t_0387f38257b799 96,121-122
+server/internal/handler/dima_sync_test.go
+  s_2d1ad9e8015d36::t_1c6471e452eb1e 30-36,539-545
+  s_2d1ad9e8015d36::t_e5785b516c52c4 79
+server/pkg/db/generated/dima_sync.sql.go
+  s_2d1ad9e8015d36::t_e66f823780a280 74-147,283-285,298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bc94eb5d988e94b79788bdb55278c745d0af3b9a",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

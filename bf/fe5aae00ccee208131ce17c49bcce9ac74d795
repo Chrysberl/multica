@@ -1,0 +1,22 @@
+packages/core/market/install.test.ts
+  s_be806f1519e3cf::t_8572d4ca2868a3 64,67
+  s_be806f1519e3cf::t_41f83cfb017e00 209-217
+packages/core/market/install.ts
+  s_be806f1519e3cf::t_41f83cfb017e00 124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bffe5aae00ccee208131ce17c49bcce9ac74d795",
+  "prompts": {},
+  "sessions": {
+    "s_be806f1519e3cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1884c-1916-7d41-a864-13507773cc70",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "dongbingru.dbr <dongbingru.dbr@antgroup.com>"
+    }
+  }
+}

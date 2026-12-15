@@ -1,0 +1,21 @@
+server/internal/service/workflow_v2_confirmation.go
+  s_bc68375aa0346b::t_477e06e73346c4 36,41
+server/internal/service/workflow_v2_leader.go
+  s_bc68375aa0346b::t_546ffe3b151141 48,53,56,59,63,67,77,88,91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "52624b6de538afd9f4df894443a98526a5c5258b",
+  "prompts": {},
+  "sessions": {
+    "s_bc68375aa0346b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19a1d-3bff-7990-a024-b7e95ccb094b",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

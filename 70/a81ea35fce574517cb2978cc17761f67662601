@@ -1,0 +1,27 @@
+apps/docs/content/docs/personal-assistant.mdx
+  s_1089c966905a24::t_a965e789dce23c 88,90
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_1089c966905a24::t_002b34bb5850b7 88,90
+docs/specs/personal-agent-canonical-session.md
+  s_1089c966905a24::t_30f495160b606a 8
+packages/views/personal/personal-assistant-settings.test.tsx
+  s_1089c966905a24::t_35a127135fed80 36,38-41,43-44
+packages/views/personal/personal-assistant-settings.tsx
+  s_1089c966905a24::t_daa9de880629f7 86,90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "70a81ea35fce574517cb2978cc17761f67662601",
+  "prompts": {},
+  "sessions": {
+    "s_1089c966905a24": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ceee-7689-7ce0-8177-aac194611026",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

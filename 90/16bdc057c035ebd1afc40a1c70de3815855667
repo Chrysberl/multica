@@ -1,0 +1,51 @@
+packages/core/api/schemas.ts
+  s_0b838203a40c52::t_475c634b67fd4c 2813-2819,2835
+server/internal/handler/dingtalk_send.go
+  s_0b838203a40c52::t_1da90cddedb843 53-54
+server/pkg/db/queries/ant_dingtalk_runtime.sql
+  s_0b838203a40c52::t_9c842d75294b7f 418-421
+packages/core/api/schemas.test.ts
+  s_0b838203a40c52::t_e26e1bf5e63333 702,706
+  s_0b838203a40c52::t_475c634b67fd4c 665-691
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_0b838203a40c52::t_e7e8f31c6c17a9 381,384
+server/internal/antdingtalk/send_test.go
+  s_0b838203a40c52::t_43c9a41eba737b 153-156
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_0b838203a40c52::t_e7e8f31c6c17a9 373,376
+server/pkg/db/generated/ant_dingtalk_runtime.sql.go
+  s_0b838203a40c52::t_a8db2ce3a52fe8 1501-1544
+server/internal/handler/chat.go
+  s_0b838203a40c52::t_7cbc8d214d60eb 2031-2032,2034-2035,2096
+  s_0b838203a40c52::t_e26e1bf5e63333 2102-2103
+  s_0b838203a40c52::t_b18b0670fe5b46 2078-2080,2082
+  s_0b838203a40c52::t_7d11cace21390f 2094
+  s_0b838203a40c52::t_9c842d75294b7f 2033,2044-2050,2081,2083-2093,2095,2097-2101,2104-2106
+packages/core/types/chat.ts
+  s_0b838203a40c52::t_475c634b67fd4c 86-87,89-92,121-122
+  s_0b838203a40c52::t_f4a28bb8485923 88
+server/cmd/multica/cmd_dingtalk.go
+  s_0b838203a40c52::t_7cbc8d214d60eb 23-25,30-32,35-36,56,59-67,100
+server/internal/antdingtalk/send.go
+  s_0b838203a40c52::t_1da90cddedb843 23,26,33-40,45,79,87-121,141-145
+server/cmd/multica/cmd_dingtalk_test.go
+  s_0b838203a40c52::t_43c9a41eba737b 27,32
+server/internal/handler/dingtalk_send_test.go
+  s_0b838203a40c52::t_43c9a41eba737b 21,25,28,58,75-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9016bdc057c035ebd1afc40a1c70de3815855667",
+  "prompts": {},
+  "sessions": {
+    "s_0b838203a40c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3b3-b7a2-7f00-b738-bbed87909ece",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

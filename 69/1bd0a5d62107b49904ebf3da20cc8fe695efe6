@@ -1,0 +1,39 @@
+apps/docs/content/docs/personal-assistant.mdx
+  s_e60fac5fe3a650::t_9a10c5191fe29c 104,106,110,116-117
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_e60fac5fe3a650::t_06f3340867612f 104,106
+packages/views/locales/en/personal.json
+  s_e60fac5fe3a650::t_e63b7ba8048c55 270,277
+packages/views/locales/zh-Hans/personal.json
+  s_e60fac5fe3a650::t_f2692a1bd2406d 270,277
+packages/views/personal/public-account-settings.test.tsx
+  s_e60fac5fe3a650::t_b39ef05ed13d02 15,28-30,76-77,85,87-88,92-93,95,104-105
+packages/views/personal/public-account-settings.tsx
+  s_e60fac5fe3a650::t_64e8c34eb7b04d 56
+server/internal/handler/public_account.go
+  s_e60fac5fe3a650::t_9e1c5f28ac2ed0 308,310,312,319-320,345,375-377,379-380,382,387
+server/internal/handler/public_account_integration_test.go
+  s_e60fac5fe3a650::t_6f106bb2208460 51-52,55,72,99-107,109-110,122
+server/internal/handler/public_account_options.go
+  s_e60fac5fe3a650::t_69a1920c5bc097 21
+server/internal/handler/public_account_options_test.go
+  s_e60fac5fe3a650::t_3cdc23dc4c73ff 7-8,63,84-98,136,166,169-174,184-215
+server/pkg/db/queries/personal.sql
+  s_e60fac5fe3a650::t_14258d9b31e44b 134,138-143,147-149,153-176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "691bd0a5d62107b49904ebf3da20cc8fe695efe6",
+  "prompts": {},
+  "sessions": {
+    "s_e60fac5fe3a650": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c59e-6dcd-7723-810b-444c05434c8e",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+server/cmd/migrate/studio_cors_origins_test.go
+  s_bb2902c2be51e2::t_3be42f4aa23965 20
+server/migrations/ant_20261123_009_studio_cors_origin.up.sql
+  s_bb2902c2be51e2::t_3be42f4aa23965 5
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_bb2902c2be51e2::t_3be42f4aa23965 87
+apps/docs/content/docs/environment-variables.mdx
+  s_bb2902c2be51e2::t_3be42f4aa23965 87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5fd33def64d362a8ee0de8da52b16d93c3d130ce",
+  "prompts": {},
+  "sessions": {
+    "s_bb2902c2be51e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207cb-1036-74b0-aed4-faef518bfb6a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

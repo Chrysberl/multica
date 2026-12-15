@@ -1,0 +1,36 @@
+CLI_RELEASE.md
+  s_d2e125c5fb7a92::t_f4d81490aca96c 474-475
+scripts/aci-harness-cli-release.test.py
+  s_d2e125c5fb7a92::t_9d9543fa789274 1-65,67-68,71-73,75-126
+  s_d2e125c5fb7a92::t_b2e9d273ed16fc 66,69-70,74
+AGENTS.md
+  s_d2e125c5fb7a92::t_f4d81490aca96c 54
+.aci/harness/prod-release.yml
+  s_d2e125c5fb7a92::t_40660599b7649f 12,20-21,37-42,170-225
+docs/release-policy.md
+  s_d2e125c5fb7a92::t_f4d81490aca96c 211-212
+.aci/harness/pipeline.md
+  s_d2e125c5fb7a92::t_f4d81490aca96c 6,19,34,51,54-60
+  s_d2e125c5fb7a92::t_d8e68044f42aa9 61,75
+scripts/aci-harness-cli-release.sh
+  s_d2e125c5fb7a92::t_9d9543fa789274 66-69
+  s_d2e125c5fb7a92::t_40660599b7649f 1-65,70-107
+scripts/harness-release-pipelines.test.py
+  s_d2e125c5fb7a92::t_9cc819edb555cb 144-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "90ecf581f3729748d1076e75c7a8fd52c7552789",
+  "prompts": {},
+  "sessions": {
+    "s_d2e125c5fb7a92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a9-7123-7472-a915-918b4a5c04e5",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

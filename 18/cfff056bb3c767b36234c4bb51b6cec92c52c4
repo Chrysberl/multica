@@ -1,0 +1,32 @@
+server/internal/service/workflow_v2_context_test.go
+  s_c0de8421d49164::t_3c2d83f6111023 350-351
+  s_c8c0268d5833d8::t_a67cc353ef78dc 316-320,322-343,349
+  s_c8c0268d5833d8::t_6c8cc2e1e4d443 321,344-348
+server/internal/service/workflow_v2_context.go
+  s_c8c0268d5833d8::t_6c8cc2e1e4d443 327,332-335
+  s_c8c0268d5833d8::t_7d6472943f7a64 298-301,322-325,343,348-351,361-364,540-558
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "18cfff056bb3c767b36234c4bb51b6cec92c52c4",
+  "prompts": {},
+  "sessions": {
+    "s_c0de8421d49164": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ec52-ec74-7702-b7d2-b41ad8eaed84",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    },
+    "s_c8c0268d5833d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20637-a5b1-73d2-ad80-adc46ec9ebac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}

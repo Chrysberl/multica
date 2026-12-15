@@ -1,0 +1,51 @@
+server/internal/service/builtin_skills/multica-antinternal/references/dingtalk.md
+  s_0b838203a40c52::t_de59fe40e90095 9-11
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  s_0b838203a40c52::t_de59fe40e90095 390-397
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  s_0b838203a40c52::t_de59fe40e90095 397-404
+server/cmd/multica/cmd_dingtalk.go
+  s_0b838203a40c52::t_6b7d979713c135 4,8,10,16,40-41,90-111,117-121,124-131
+server/cmd/multica/cmd_dingtalk_test.go
+  s_0b838203a40c52::t_346a54c0d16d98 6-7,157-197
+server/cmd/server/router.go
+  s_0b838203a40c52::t_4dd49b0a83ecac 1108
+server/internal/antdingtalk/dingtalk/ant_shared.go
+  s_0b838203a40c52::t_7323d288247e27 37-62,65,72,79
+server/internal/antdingtalk/dingtalk/outbound_media.go
+  s_0b838203a40c52::t_8f31756b10eafb 26,29,82,86,91-102
+server/internal/antdingtalk/install.go
+  s_0b838203a40c52::t_7ea060f61826c7 23,38-39,55-59
+server/internal/antdingtalk/send.go
+  s_0b838203a40c52::t_f3994abb5e23e3 8,22,28-29,35,48-55,82-93,189-202,224-229,231,241-265,280,286-290,294
+server/internal/antdingtalk/send_test.go
+  s_0b838203a40c52::t_d6b83a638ad57b 4,9,25,73,78-80,93-135,256-301
+server/internal/cli/client.go
+  s_0b838203a40c52::t_351c2b54856c1f 375-380,384-411,414
+server/internal/handler/dingtalk_send.go
+  s_0b838203a40c52::t_0c70bc1a183b13 6-7,9,34-36,56-57,73-111
+server/internal/handler/dingtalk_send_test.go
+  s_0b838203a40c52::t_3f2369089d46e7 4,6,84-125
+server/pkg/db/generated/attachment.sql.go
+  s_0b838203a40c52::t_4344a9e75cef69 261,265,301,342
+server/pkg/db/queries/attachment.sql
+  s_0b838203a40c52::t_fb2d8d8cd6bbee 4,8
+server/pkg/protocol/messages.go
+  s_0b838203a40c52::t_1d535638ebcde7 265-267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0671da0e45ce500a9371b3803c600bdf6acc74cf",
+  "prompts": {},
+  "sessions": {
+    "s_0b838203a40c52": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3b3-b7a2-7f00-b738-bbed87909ece",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

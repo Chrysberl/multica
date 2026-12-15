@@ -1,0 +1,28 @@
+server/internal/daemon/execenv/codex_runtime_env.go
+  s_6bf544f7fd21a2::t_32ba4e51e8b128 1-43
+server/internal/daemon/personal_runtime.go
+  s_6bf544f7fd21a2::t_32ba4e51e8b128 114-117
+server/cmd/multica/cmd_personal_test.go
+  s_6bf544f7fd21a2::t_edc2ef2489a8e1 15,20-21,58-114
+  s_6bf544f7fd21a2::t_e6b4c58b82140b 4-10,12-13,115-124
+server/internal/personal/worker.go
+  s_6bf544f7fd21a2::t_32ba4e51e8b128 13,21-26,87-96,156,168-174
+server/cmd/multica/cmd_personal.go
+  s_6bf544f7fd21a2::t_32ba4e51e8b128 110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "68e8d962d3664d42b7800ba2d3a372d4ca2a0b39",
+  "prompts": {},
+  "sessions": {
+    "s_6bf544f7fd21a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a217-f31f-7021-b4ea-9caf3417bfd1",
+        "model": "auto/gpt-6.1-sol"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 474,481
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 479,486
+packages/views/autopilots/components/add-trigger-dialog-state.test.ts
+  h_d9dee50117b31f 13,16
+packages/views/autopilots/components/add-trigger-dialog-state.ts
+  h_d9dee50117b31f 19
+packages/views/autopilots/components/autopilot-dialog.tsx
+  h_d9dee50117b31f 1411
+packages/views/autopilots/components/issue-event-trigger-section.test.tsx
+  h_d9dee50117b31f 121,181,183,187,189
+packages/views/autopilots/components/issue-event-trigger-section.tsx
+  h_d9dee50117b31f 485-487
+packages/views/locales/en/autopilots.json
+  h_d9dee50117b31f 762,841
+packages/views/locales/zh-Hans/autopilots.json
+  h_d9dee50117b31f 758,837
+server/internal/service/autopilot_issue_event.go
+  h_d9dee50117b31f 46,150-151,197,199,204,211,251-252
+server/internal/service/autopilot_issue_event_test.go
+  h_d9dee50117b31f 240,242,522-523,563,572-573
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "63ab17c2a70395278ca7bad7a289c1b79b70f0b4",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

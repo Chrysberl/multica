@@ -1,0 +1,36 @@
+apps/docs/content/docs/cli.mdx
+  s_f47091e6979940::t_b743527c816cd5 576-577,612-633
+  s_f47091e6979940::t_38bbda672f436b 634
+server/cmd/multica/cmd_autopilot_antcode_test.go
+  s_f47091e6979940::t_8989dd703b4a2d 1-168
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots.md
+  s_f47091e6979940::t_8989dd703b4a2d 46-47
+server/cmd/multica/cmd_autopilot.go
+  s_f47091e6979940::t_b743527c816cd5 81,84-85,147,185-186,213-215,509-515,548-550,949-953,963,974,976,989,1025-1032,1044-1045,1127-1132,1170-1176,1178,1191,1196-1197,1199-1213
+apps/docs/content/docs/cli.zh.mdx
+  s_f47091e6979940::t_b743527c816cd5 541-542,577-598
+  s_f47091e6979940::t_f5a1c5e1154855 599
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  s_f47091e6979940::t_8989dd703b4a2d 12
+server/cmd/multica/cmd_autopilot_antcode.go
+  s_f47091e6979940::t_8989dd703b4a2d 1-145
+server/cmd/multica/cmd_autopilot_test.go
+  s_f47091e6979940::t_8989dd703b4a2d 20,490,512,526,534-535
+  s_f47091e6979940::t_f71b150cccc6f6 536
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4c747b2cdd4395e364b60b78adb4408e80614ecb",
+  "prompts": {},
+  "sessions": {
+    "s_f47091e6979940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e5a-85af-7a00-8b66-9ce33179629d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

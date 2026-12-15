@@ -1,0 +1,448 @@
+apps/docs/content/docs/antcode-integration.mdx
+  h_736e25de75185c 54,56,62
+apps/docs/content/docs/antcode-integration.zh.mdx
+  h_736e25de75185c 54,56,62
+apps/docs/content/docs/autopilots.mdx
+  h_736e25de75185c 187-188
+apps/docs/content/docs/autopilots.zh.mdx
+  h_736e25de75185c 200-201
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_736e25de75185c 172-173
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_736e25de75185c 177-178
+apps/docs/content/docs/developers/contributing.mdx
+  h_736e25de75185c 38-39
+apps/docs/content/docs/developers/contributing.zh.mdx
+  h_736e25de75185c 38-39
+apps/docs/content/docs/environment-variables.mdx
+  h_736e25de75185c 56-61
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_736e25de75185c 56-61
+apps/docs/content/docs/issues.mdx
+  h_736e25de75185c 43,49,51
+apps/docs/content/docs/issues.zh.mdx
+  h_736e25de75185c 46,50,52
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 184,186-197,202,222,225-226,317-318,334-336
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 197,199-210,215,235,238-239,320-321,337-339
+apps/docs/content/docs/workspaces.mdx
+  h_736e25de75185c 66-85
+apps/docs/content/docs/workspaces.zh.mdx
+  h_736e25de75185c 71-90
+apps/web/app/[workspaceSlug]/(dashboard)/layout.test.tsx
+  h_736e25de75185c 1-30
+apps/web/app/[workspaceSlug]/(dashboard)/layout.tsx
+  h_736e25de75185c 23
+dev.sh
+  h_736e25de75185c 19-22,35
+docs/design-docs/active/2026-08-11-antcode-repositories-and-pull-requests.md
+  h_736e25de75185c 19-28
+docs/workflow-design-philosophy.md
+  h_736e25de75185c 107-112,166-173,199,323-326,336-339
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 83-86
+e2e/fixtures.ts
+  h_736e25de75185c 9,118-144
+e2e/workflow-step-retry.spec.ts
+  h_736e25de75185c 1-240
+packages/core/api/client.test.ts
+  h_736e25de75185c 120,126,131,146,155
+packages/core/api/client.ts
+  h_736e25de75185c 1,3585,3603,5000,5003
+packages/core/api/schemas.test.ts
+  h_736e25de75185c 56,610-619,2265-2273
+packages/core/api/schemas.ts
+  h_736e25de75185c 1,976-978,1795,3210,3657
+packages/core/api/workflow-schemas.test.ts
+  h_736e25de75185c 59-67
+packages/core/api/workflow-schemas.ts
+  h_736e25de75185c 73,223,359
+packages/core/autopilots/dima-queries.test.ts
+  h_736e25de75185c 1-21
+packages/core/autopilots/dima-queries.ts
+  h_736e25de75185c 113-115,118-119
+packages/core/issues/mutations.ts
+  h_736e25de75185c 1,178-184,220-226
+packages/core/issues/queries.test.ts
+  h_736e25de75185c 2,21,632-644
+packages/core/issues/queries.ts
+  h_736e25de75185c 1,452-456
+packages/core/issues/ws-updaters.ts
+  h_736e25de75185c 6,682
+packages/core/package.json
+  h_736e25de75185c 33
+packages/core/properties/mutations.test.tsx
+  h_736e25de75185c 13,61-91
+packages/core/properties/mutations.ts
+  h_736e25de75185c 1,5,108-109,123-126,139,170,191,201
+packages/core/properties/pending-writes.test.ts
+  h_736e25de75185c 1-34
+packages/core/properties/pending-writes.ts
+  h_736e25de75185c 1-32
+packages/core/realtime/use-realtime-sync.ts
+  h_736e25de75185c 1121,1300-1305
+packages/core/types/api.ts
+  h_736e25de75185c 1,40-41
+packages/core/types/autopilot.ts
+  h_736e25de75185c 179,245
+packages/core/types/issue.ts
+  h_736e25de75185c 1,239
+packages/core/types/property.ts
+  h_736e25de75185c 158-160
+packages/core/types/workspace.ts
+  h_736e25de75185c 160
+packages/core/workflows/graph.test.ts
+  h_736e25de75185c 1-138
+packages/core/workflows/graph.ts
+  h_736e25de75185c 1-112
+packages/core/workflows/index.ts
+  h_736e25de75185c 18-20
+packages/core/workflows/mutations.ts
+  h_736e25de75185c 19,25,31
+packages/core/workflows/source.test.ts
+  h_736e25de75185c 29,39,47
+packages/core/workflows/source.ts
+  h_736e25de75185c 271-275
+packages/core/workspace/align-project-selection.test.tsx
+  h_736e25de75185c 1-112
+packages/core/workspace/align-project-selection.ts
+  h_736e25de75185c 1-88
+packages/core/workspace/align-project-snapshot.ts
+  h_736e25de75185c 1-20
+packages/core/workspace/alignment.test.ts
+  h_736e25de75185c 1-120
+packages/core/workspace/alignment.ts
+  h_736e25de75185c 1-252
+packages/core/workspace/mutations.ts
+  h_736e25de75185c 34-35
+packages/ui/components/ui/popover.tsx
+  h_736e25de75185c 23-24,29,43-44
+packages/views/autopilots/components/dima-multi-select.tsx
+  h_736e25de75185c 5,41,60,153,196-216
+packages/views/autopilots/components/dima-scope-picker.tsx
+  h_736e25de75185c 21,24-27,30-31,33,43,54,56,61,93-96,108,231,287,291,293,295,298,302,305,307,318-320
+packages/views/autopilots/components/dima-trigger-activity.test.tsx
+  h_736e25de75185c 3,19,21-23,28-29,31,60-61,82-129
+packages/views/autopilots/components/dima-trigger-section.test.ts
+  h_736e25de75185c 45-47
+packages/views/autopilots/components/dima-trigger-section.tsx
+  h_736e25de75185c 52,130-131,177,206,215-216,218-228,230,233,236,268-271,476,486-493,501
+packages/views/common/align-project-select.test.tsx
+  h_736e25de75185c 1-81
+packages/views/common/align-project-select.tsx
+  h_736e25de75185c 1-160
+packages/views/common/align-query-error.tsx
+  h_736e25de75185c 1-12
+packages/views/common/use-align-project-label.ts
+  h_736e25de75185c 1-20
+packages/views/issues/components/dima-work-item-picker.test.tsx
+  h_736e25de75185c 46,49-52,58-59,148,162,164,166-169,171-182,184-191,193-197,200,205-215
+packages/views/issues/components/dima-work-item-picker.tsx
+  h_736e25de75185c 48,134,151,173,175,222,227,427,435,506-514
+packages/views/issues/components/inline-comment-run.test.tsx
+  h_736e25de75185c 430-435
+packages/views/issues/components/inline-comment-run.tsx
+  h_736e25de75185c 218
+packages/views/issues/components/issue-align-projects.tsx
+  h_736e25de75185c 1-29
+packages/views/issues/components/issue-detail.test.tsx
+  h_736e25de75185c 19,21-23,124-127,848,2617-2676
+packages/views/issues/components/issue-detail.tsx
+  h_736e25de75185c 52,161,1864,3290-3298,3607,3636,3682,3903-3917
+packages/views/issues/components/pickers/align-property-picker.test.tsx
+  h_736e25de75185c 1-37
+packages/views/issues/components/pickers/align-property-picker.tsx
+  h_736e25de75185c 1-65
+packages/views/issues/components/pickers/custom-property-picker.tsx
+  h_736e25de75185c 3-4,31-33,35,91-92,99-100,108-112,120-121,139-160,175,185,243-244,529-530
+packages/views/issues/components/retry-run-button.tsx
+  h_736e25de75185c 17-19
+packages/views/issues/components/table-view.tsx
+  h_736e25de75185c 1079
+packages/views/locales/en/autopilots.json
+  h_736e25de75185c 330-332
+packages/views/locales/en/issues.json
+  h_736e25de75185c 421
+packages/views/locales/en/modals.json
+  h_736e25de75185c 236
+packages/views/locales/en/settings.json
+  h_736e25de75185c 949-951,1944-2005
+packages/views/locales/en/workflows.json
+  h_736e25de75185c 101-108,202-207,214-217,223,243-252,255-256,270,292,304-337
+packages/views/locales/zh-Hans/autopilots.json
+  h_736e25de75185c 330-332
+packages/views/locales/zh-Hans/issues.json
+  h_736e25de75185c 415
+packages/views/locales/zh-Hans/modals.json
+  h_736e25de75185c 234
+packages/views/locales/zh-Hans/settings.json
+  h_736e25de75185c 945-947,1933-1994
+packages/views/locales/zh-Hans/workflows.json
+  h_736e25de75185c 101-108,202-207,214-217,223,243-252,255-256,270,292,304-337
+packages/views/settings/components/align-domain-select.tsx
+  h_736e25de75185c 1-77
+packages/views/settings/components/align-projects-row.test.tsx
+  h_736e25de75185c 1-92
+packages/views/settings/components/align-projects-row.tsx
+  h_736e25de75185c 1-94
+packages/views/settings/components/labs-tab.tsx
+  h_736e25de75185c 70-78
+packages/views/settings/components/properties-tab.tsx
+  h_736e25de75185c 130,263,338-339
+packages/views/settings/components/responsible-team-row.tsx
+  h_736e25de75185c 1-52
+packages/views/settings/components/workspace-tab.test.tsx
+  h_736e25de75185c 12,31,52,89-95,117,147-156
+packages/views/settings/components/workspace-tab.tsx
+  h_736e25de75185c 36,60-61,96,410-411,484
+packages/views/squads/components/squad-detail-page.test.tsx
+  h_736e25de75185c 18,21-32,72-87
+packages/views/squads/components/squad-detail-page.tsx
+  h_736e25de75185c 1226,1329,1357,1422
+packages/views/workflows/components/editor-step-inspector.tsx
+  h_736e25de75185c 1-2,8-18,22,24,35,45,53-55,61,66-67,70-76,111-116,118-153,157-179,181-182,192-200,202-203,243-253,255,262-271,329-355,372-383,400,405-573,589-592,595-597,607,613-614,644-645
+packages/views/workflows/components/editor-strip.tsx
+  h_736e25de75185c 1,5,14-22,33,44,52,61,65-74
+packages/views/workflows/components/use-editor-selection.ts
+  h_736e25de75185c 34-39,76,90,93-94
+packages/views/workflows/components/workflow-canvas.test.tsx
+  h_736e25de75185c 1-293
+packages/views/workflows/components/workflow-canvas.tsx
+  h_736e25de75185c 1-968
+packages/views/workflows/components/workflow-dag-board.tsx
+  h_736e25de75185c 158,170,276,370,375,386,400-408
+packages/views/workflows/components/workflow-dag-routing.test.tsx
+  h_736e25de75185c 5-6,8-15,39-51,79-81,89,100,102-103
+packages/views/workflows/components/workflow-dag.tsx
+  h_736e25de75185c 29,59-63,108-109,111-112,117-118,127,130
+packages/views/workflows/components/workflow-editor.test.tsx
+  h_736e25de75185c 3,5,10,43-46,51-53,67-89,109,114-117,154,241,244,248,255,278-279,290-434,439,441,455,459,467-470,477,481,484,498,517-519,523,526-527,533,537-544,566-593,604-715,759,764,785-786,788,792-898
+packages/views/workflows/components/workflow-editor.tsx
+  h_736e25de75185c 14-15,20,108-110,117,119,135,168,196-208,210-221,226,232,241-242,246-248,253-258,272,282,296,298,315,318,321,327-328,331,338,344-351,353,360-361,367-386
+packages/views/workflows/components/workflow-output-references.tsx
+  h_736e25de75185c 1-148
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  h_736e25de75185c 166-167,171-210
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  h_736e25de75185c 10,112-114,162-183,304-325,328-345
+server/cmd/migrate/main.go
+  h_736e25de75185c 175-183
+server/cmd/multica/cmd_autopilot_dima.go
+  h_736e25de75185c 17,25,92-95,118,127,173,180,197,229,241
+server/cmd/multica/cmd_autopilot_dima_test.go
+  h_736e25de75185c 35,49,85-92,94-157,159-160,162-164,166-182,185-187,189
+server/cmd/multica/cmd_property.go
+  h_736e25de75185c 136,532-540,678,691-696
+server/cmd/server/main.go
+  h_736e25de75185c 767-768,778
+server/cmd/server/router.go
+  h_736e25de75185c 286-289,570,1978-1980,2021-2024
+server/cmd/server/router_wakeup_config_test.go
+  h_736e25de75185c 1-152
+server/cmd/server/wakeup_config.go
+  h_736e25de75185c 1-56
+server/internal/daemon/daemon_test.go
+  h_736e25de75185c 1044-1046
+server/internal/daemon/prompt.go
+  h_736e25de75185c 124-128
+server/internal/handler/dima_directory.go
+  h_736e25de75185c 234-238,245,258,285
+server/internal/handler/dima_msgbroker.go
+  h_736e25de75185c 158-162,166,171,180,390,531-532,579,593
+server/internal/handler/dima_msgbroker_test.go
+  h_736e25de75185c 809-817,819-845,849-899,901-906,1279-1377
+server/internal/handler/issue.go
+  h_736e25de75185c 9,97-100,2542-2555,3190-3191,3624
+server/internal/handler/issue_dima_inheritance_test.go
+  h_736e25de75185c 25,52-54,186-197
+server/internal/handler/issue_external_link.go
+  h_736e25de75185c 98-103
+server/internal/handler/issue_external_link_test.go
+  h_736e25de75185c 128,138,155-164
+server/internal/handler/property.go
+  h_736e25de75185c 21,98-101,441-451,476-486,608-610,698-699,710,725,744-771,773,801-803,844-845,855-866
+server/internal/handler/source_context.go
+  h_736e25de75185c 727
+server/internal/handler/workflow_openapi.yaml
+  h_736e25de75185c 514,541,601-602
+server/internal/handler/workflow_v2.go
+  h_736e25de75185c 78,292,298-299,367-368,569-572,601-606
+server/internal/handler/workflow_v2_retry_test.go
+  h_736e25de75185c 21-41,49-136,139-167,170-184
+server/internal/handler/workspace.go
+  h_736e25de75185c 1714
+server/internal/handler/workspace_align.go
+  h_736e25de75185c 1-218
+server/internal/handler/workspace_alignment_test.go
+  h_736e25de75185c 1-401
+server/internal/handler/workspace_labs.go
+  h_736e25de75185c 9,13-16,61-63,100,106,112-116,122,145
+server/internal/handler/workspace_team.go
+  h_736e25de75185c 1-171
+server/internal/hrorg/client.go
+  h_736e25de75185c 53-57,59-70,286-288,290-301
+server/internal/hrorg/department.go
+  h_736e25de75185c 1-118
+server/internal/hrorg/department_test.go
+  h_736e25de75185c 1-47
+server/internal/integrations/align/align.go
+  h_736e25de75185c 1-145
+server/internal/integrations/align/align_test.go
+  h_736e25de75185c 1-99
+server/internal/integrations/align/snapshots.go
+  h_736e25de75185c 1-141
+server/internal/integrations/dima/activity.go
+  h_736e25de75185c 134,137
+server/internal/integrations/dima/activity_test.go
+  h_736e25de75185c 143-173,175-177,179-183
+server/internal/integrations/dima/agent_assignment.go
+  h_736e25de75185c 46,49
+server/internal/integrations/dima/agent_assignment_test.go
+  h_736e25de75185c 55,59-61,81-85,87-89
+server/internal/integrations/dima/client.go
+  h_736e25de75185c 391,438,445-447
+server/internal/integrations/dima/client_test.go
+  h_736e25de75185c 447-464,466-490
+server/internal/integrations/dima/tenant.go
+  h_736e25de75185c 21-34
+server/internal/integrations/dima/types.go
+  h_736e25de75185c 336,376-381,489-491
+server/internal/integrations/dima/types_test.go
+  h_736e25de75185c 335-353
+server/internal/issueproperty/value.go
+  h_736e25de75185c 18,180-189
+server/internal/service/autopilot.go
+  h_736e25de75185c 1067-1068,1094,1145
+server/internal/service/builtin_skills/multica-antinternal/SKILL.md
+  h_736e25de75185c 3,23,75
+server/internal/service/builtin_skills/multica-antinternal/references/align-source-map.md
+  h_736e25de75185c 1-7
+server/internal/service/builtin_skills/multica-antinternal/references/align.md
+  h_736e25de75185c 1-8
+server/internal/service/builtin_skills/multica-antinternal/references/autopilots-source-map.md
+  h_736e25de75185c 4,41-42,44
+server/internal/service/builtin_skills/multica-antinternal/references/dima.md
+  h_736e25de75185c 35,41-42,70-74
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_736e25de75185c 16
+server/internal/service/builtin_skills/multica-workflows/references/authoring.md
+  h_736e25de75185c 223-226
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  h_736e25de75185c 113-122
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_736e25de75185c 132-138,152-156,158
+server/internal/service/issue.go
+  h_736e25de75185c 19,68-77,91-92,293,754,792-812
+server/internal/service/issue_dima.go
+  h_736e25de75185c 45-46,88
+server/internal/service/issue_wakeup.go
+  h_736e25de75185c 706-707,1048,1059
+server/internal/service/issue_wakeup_activity.go
+  h_736e25de75185c 16-18,227-235
+server/internal/service/issue_wakeup_hourly_config_test.go
+  h_736e25de75185c 1-111
+server/internal/service/issue_wakeup_safety_test.go
+  h_736e25de75185c 55
+server/internal/service/issue_wakeup_system.go
+  h_736e25de75185c 408-409,669,673,680,797,804
+server/internal/service/issue_wakeup_workflow_test.go
+  h_736e25de75185c 6,17,70-83,122,141-150
+server/internal/service/task.go
+  h_736e25de75185c 48-51
+server/internal/service/workflow_def.go
+  h_736e25de75185c 184-188
+server/internal/service/workflow_execution_source.go
+  h_736e25de75185c 66-70
+server/internal/service/workflow_node_integration_test.go
+  h_736e25de75185c 795,798-807
+server/internal/service/workflow_source_convert.go
+  h_736e25de75185c 51
+server/internal/service/workflow_v2_activation.go
+  h_736e25de75185c 331-343,385,407-412
+server/internal/service/workflow_v2_api.go
+  h_736e25de75185c 43-52,254,258-262,269
+server/internal/service/workflow_v2_completed_retry.go
+  h_736e25de75185c 1-76
+server/internal/service/workflow_v2_completed_retry_integration_test.go
+  h_736e25de75185c 1-289
+server/internal/service/workflow_v2_completed_retry_test.go
+  h_736e25de75185c 1-91
+server/internal/service/workflow_v2_confirmation.go
+  h_736e25de75185c 145,273-277
+server/internal/service/workflow_v2_context.go
+  h_736e25de75185c 30,135,217-245,348,358,371
+server/internal/service/workflow_v2_context_test.go
+  h_736e25de75185c 260,305
+server/internal/service/workflow_v2_control.go
+  h_736e25de75185c 23-33,231-234,237-247,279-281,358-361,364
+server/internal/service/workflow_v2_execute.go
+  h_736e25de75185c 40
+server/internal/service/workflow_v2_execute_test.go
+  h_736e25de75185c 922,966-967,969-970,974-975,977-979,984,993-994,1042-1043,1051-1052,1066,1104-1105,1544-1547,1869-1872
+server/internal/service/workflow_v2_interrupted_test.go
+  h_736e25de75185c 1-113
+server/internal/service/workflow_v2_legacy_failure_test.go
+  h_736e25de75185c 1-44
+server/internal/service/workflow_v2_reconcile.go
+  h_736e25de75185c 133-152,154-164,166-172,174-175,178
+server/internal/service/workflow_v2_reconcile_test.go
+  h_736e25de75185c 93,99
+server/internal/service/workflow_v2_recovery_test.go
+  h_736e25de75185c 61,100
+server/internal/service/workflow_v2_retry_context.go
+  h_736e25de75185c 1-71
+server/internal/service/workflow_v2_source_test.go
+  h_736e25de75185c 93,115,118,149
+server/internal/service/workflow_v2_task_failure.go
+  h_736e25de75185c 35-38,43-44,147-155,191,221-224,226-239,245
+server/migrations/ant_20261019_001_workspace_alignment.down.sql
+  h_736e25de75185c 1-14
+server/migrations/ant_20261019_001_workspace_alignment.up.sql
+  h_736e25de75185c 1-14
+server/migrations/ant_20261019_002_align_project_snapshot_index.down.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261019_002_align_project_snapshot_index.up.sql
+  h_736e25de75185c 1
+server/migrations/ant_20261020_001_issue_wakeup_hourly_limit.down.sql
+  h_736e25de75185c 1-6
+server/migrations/ant_20261020_001_issue_wakeup_hourly_limit.up.sql
+  h_736e25de75185c 1-5
+server/pkg/db/generated/align_project.sql.go
+  h_736e25de75185c 1-73
+server/pkg/db/generated/issue_property.sql.go
+  h_736e25de75185c 16,205-227,297-305
+server/pkg/db/generated/models.go
+  h_736e25de75185c 257-263
+server/pkg/db/generated/workflow_run.sql.go
+  h_736e25de75185c 1341-1365
+server/pkg/db/generated/workspace.sql.go
+  h_736e25de75185c 653-686,695-696,833-866
+server/pkg/db/queries/align_project.sql
+  h_736e25de75185c 1-17
+server/pkg/db/queries/issue_property.sql
+  h_736e25de75185c 22,90-95
+server/pkg/db/queries/workflow_run.sql
+  h_736e25de75185c 390-400
+server/pkg/db/queries/workspace.sql
+  h_736e25de75185c 76-77,406-419
+specs/workflow-node-hooks/VALIDATION.md
+  h_736e25de75185c 140-150
+specs/workflow-step-retry/PRODUCT.md
+  h_736e25de75185c 1-14
+specs/workflow-step-retry/TECH.md
+  h_736e25de75185c 1-31
+specs/workflow-step-retry/VALIDATION.md
+  h_736e25de75185c 1-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "1bfcc8fb44dd44e8a434536f92e7e3b7445b4655",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

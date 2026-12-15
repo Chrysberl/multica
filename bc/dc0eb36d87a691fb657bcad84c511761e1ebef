@@ -1,0 +1,28 @@
+apps/desktop/src/renderer/src/components/tab-bar.tsx
+  s_81be8933754fdb::t_a17f333f6211f2 745-748
+  s_127b9de8f0d92d::t_989f09564c14c4 582-590,592,595-599,606-609,614-615,617-623,625-633,647-654,658,661
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bcdc0eb36d87a691fb657bcad84c511761e1ebef",
+  "prompts": {},
+  "sessions": {
+    "s_127b9de8f0d92d": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-6f23afcd-acfb-42d4-8ffa-d0dc5935b059",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_81be8933754fdb": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-2ba2f6e8-b495-45f4-8085-030dcceb593c",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

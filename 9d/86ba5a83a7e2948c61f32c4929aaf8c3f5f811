@@ -1,0 +1,29 @@
+e2e/legacy-overlay-positioning.spec.ts
+  s_ccd11cc6fd69cf::t_e5a6fb392203b1 9-10,28,34,36-38,41,101-120
+  s_ccd11cc6fd69cf::t_4f56dd80efc053 121-122
+packages/ui/styles/base.css
+  s_ccd11cc6fd69cf::t_a48670a757d9fd 322-331
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9d86ba5a83a7e2948c61f32c4929aaf8c3f5f811",
+  "prompts": {},
+  "sessions": {
+    "s_ccd11cc6fd69cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259ea-7009-7b90-8e58-ee953b5ba068",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_463ecc612cbd50": 7,
+    "t_a48670a757d9fd": 7,
+    "t_e5a6fb392203b1": 7,
+    "t_e6385bce0785a3": 7,
+    "t_ff1a8c39996336": 7
+  }
+}

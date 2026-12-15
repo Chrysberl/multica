@@ -1,0 +1,495 @@
+packages/views/settings/components/labs-tab.tsx
+  s_9e59b10816bebf::t_acbf212637bbc0 5-6,64-75,128-193
+  s_9e59b10816bebf::t_980b31d5e4d766 194
+server/internal/daemon/types.go
+  s_9e59b10816bebf::t_3d61bf7e2c4681 7,101
+server/cmd/server/router.go
+  s_9e59b10816bebf::t_4c7389804ca4a0 47-48,576-582,1953-1957,3057
+  s_9e59b10816bebf::t_cb23799312dfce 296
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/reconciliation-result.v2.json
+  s_9e59b10816bebf::t_6c1f5bf9653282 1-33
+server/internal/handler/memory_next_generation_store.go
+  s_9e59b10816bebf::t_3d61bf7e2c4681 1-19,21-24,27-28,30-145
+  s_9e59b10816bebf::t_78b2635e222acc 20,25-26,29
+server/pkg/db/queries/agent.sql
+  s_9e59b10816bebf::t_4c7389804ca4a0 412-425,3221-3224,3258-3261,3295-3298,3311-3314,3349-3352
+  s_9e59b10816bebf::t_b707131a9e7b6d 403
+docs/memory/next-generation/topic-catalog.md
+  s_9e59b10816bebf::t_9a0fe64cd3b766 1-58
+docs/ui-design-contract.md
+  s_9482d162ed5bb2::t_be629d8fc681a1 16-17
+packages/views/agents/components/tabs/memory-detail.tsx
+  s_c517d456558da8::t_ee7899f3b5ebb2 65-73,174,176-179,181,183-184,186-196,198-199,201-212,214-216,218-223,225,230-235,239-260
+  s_9e59b10816bebf::t_79825f8655e077 1-2,5-30,33-37,41-64,74-94,102,109,128,139,148-151,153-168,170,175,180,224,226,261,264-268
+  s_9e59b10816bebf::t_6eea76e591249c 3-4,31-32,38-40,95-101,103-108,110-127,129-138,140-147,152,169,171-173,182,185,197,200,213,217,227-229,236-238,262-263
+packages/views/locales/en/settings.json
+  s_9e59b10816bebf::t_4c7389804ca4a0 963-973
+  s_9e59b10816bebf::t_9e92fdd1477a30 962
+server/cmd/migrate/main.go
+  s_9e59b10816bebf::t_4c7389804ca4a0 21,1009-1039,1080-1082,1086-1094,1097-1098,1202-1247,1344-1345,1347-1348,1351-1356,1359,1364
+  s_9e59b10816bebf::t_3d61bf7e2c4681 1399-1404,1413-1426
+apps/docs/content/docs/agent-memory.zh.mdx
+  s_9e59b10816bebf::t_09e65a726f431e 3,8,19-21,24-29,38
+  s_9e59b10816bebf::t_79825f8655e077 45,47
+  s_9e59b10816bebf::t_2a1e39b16c67cc 10
+  s_9e59b10816bebf::t_b2b9f18e1b73d7 34-35
+  s_9e59b10816bebf::t_38eb74c338cbf9 36-37
+  s_9482d162ed5bb2::t_be629d8fc681a1 22-23
+  s_9e59b10816bebf::t_8a7d7c2a7b92be 30-33,39-44,46,48
+packages/core/api/client.ts
+  s_9e59b10816bebf::t_4c7389804ca4a0 290-300,367,529-533,6665-6749
+server/internal/handler/memory_task_material.go
+  s_9e59b10816bebf::t_018624c0e25329 130,134,139,143,148,158,162,167,172,179,193,197,202,206,212,216,220,225,230,235,240,246,252,260-261,267,273-275,279,285,295,300,303-304,308,311,325,335,340-341,348,354-355,374,380-381,383,386,391,393-396,400,402-404,408,413-415,422,426,429-431,433-436,439-440,443,445,451-473,479,481-484,487,490-491,501,505,508,511,523,530,540,551,558,562,570,576,580-581,592-594,603,605,608,612,617-619,623,627,631-632,640,645
+  s_9e59b10816bebf::t_c9d26ac9419c82 237
+  s_9e59b10816bebf::t_23b3ac1a9cfbc5 638
+  s_9e59b10816bebf::t_378c4fba9773a7 1-129,131-133,135-138,140-142,144-147,149-157,159-161,163-166,168-171,173-178,180-192,194-196,198-201,203-205,207-211,213-215,217-219,221-224,226-229,231-234,236,238-239,241-245,247-251,253-259,262-266,268-272,276-278,280-284,286-294,296-299,301-302,305-307,309-310,312-324,326-334,336-339,342-347,349-353,356-373,375-379,382,384-385,387-390,392,397-399,401,405-407,409-412,416-421,423-425,427-428,432,437-438,441-442,444,446-450,474-478,480,485-486,488-489,492-500,502-504,506-507,509-510,512-522,524-529,531-539,541-550,552-557,559-561,563-569,571-575,577-579,582-591,595-602,604,606-607,609-611,613-616,620-622,624-626,628-630,633-637,639,641-644,646-651
+docs/memory/next-generation/memory-journey.html
+  s_9e59b10816bebf::t_9a0fe64cd3b766 1-97,100-122,124-368,373-407,424-447,449-579,581-583,585-589,591-636,638-647,649-653,655-865,867-1109,1111,1119-1120,1122,1124,1128-1130,1132,1136-1137,1140-1141,1143-1161,1163-1223,1225-1294,1305-1309,1312-1324,1327-1332,1335,1339-1352,1414-1416,1419,1421,1423-1501
+  s_9e59b10816bebf::t_914e8ceacd149b 1361-1408
+  s_9e59b10816bebf::t_84c98c62e1e8bb 866
+  s_9e59b10816bebf::t_a9d51041a298da 98-99,123,369-372,408-423,448,580,584,590,637,648,654,1110,1112-1118,1121,1123,1125-1127,1131,1133-1135,1138-1139,1142,1162,1224,1295-1304,1310-1311,1325-1326,1333-1334,1336-1338,1353-1360,1409-1413,1417-1418,1420,1422
+server/internal/memory/worker.go
+  s_9e59b10816bebf::t_b51eecd63cda30 124,128,135,141,152,161,177,192,219,244,251,255,260,269,280,284,311,314,318,327,331,337,342,357,367,371,386,389,399,402,405,413,416,419,428,431,436,439,450,464,473,476,479,484,488,495,503,506,511,517,520,525,531,540,548,555,558,562,565,568,576,592,597,605,608,612,617,620,623,629,632,635,639,642,649,663,686,689,696,699,702,707,713,716,719,728,731,758,761,764,767,771,774,778,787,791,795,798,806,854,860,863,867,870,876,891,898,906,912,915,918,923,932,936,940,945,961,974,994,1092,1111,1114,1117,1127,1130,1161,1168,1174,1183,1190,1194-1197,1201,1208,1218,1225,1260,1271,1276
+  s_9e59b10816bebf::t_54efe483748b2d 1-123,125-127,129-134,136-140,142-151,153-160,162-176,178-191,193-218,220-243,245-250,252-254,256-259,261-268,270-279,281-283,285-310,312-313,315-317,319-326,328-330,332-336,338-341,343-356,358-366,368-370,372-385,387-388,390-398,400-401,403-404,406-412,414-415,417-418,420-427,429-430,432-435,437-438,440-449,451-463,465-472,474-475,477-478,480-483,485-487,489-494,496-502,504-505,507-510,512-516,518-519,521-524,526-530,532-539,541-547,549-554,556-557,559-561,563-564,566-567,569-575,577-591,593-596,598-604,606-607,609-611,613-616,618-619,621-622,624-628,630-631,633-634,636-638,640-641,643-648,650-662,664-685,687-688,690-695,697-698,700-701,703-706,708-712,714-715,717-718,720-727,729-730,732-757,759-760,762-763,765-766,768-770,772-773,775-777,779-786,788-790,792-794,796-797,799-805,807-853,855-859,861-862,864-866,868-869,871-875,877-890,892-897,899-905,907-911,913-914,916-917,919-922,924-931,933-935,937-939,941-944,946-960,962-973,975-993,995-1091,1093-1110,1112-1113,1115-1116,1118-1126,1128-1129,1131-1160,1162-1167,1169-1173,1175-1182,1184-1189,1191-1193,1198-1200,1202-1207,1209-1217,1219-1224,1226-1259,1261-1270,1272-1275,1277-1278
+server/internal/middleware/auth.go
+  s_9e59b10816bebf::t_4c7389804ca4a0 171,177,182-188,211-215,445-447
+  s_9e59b10816bebf::t_699c1e345f516c 15,448-449
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/memory-task-result.v3.json
+  s_9e59b10816bebf::t_6c1f5bf9653282 1-64
+docs/memory/next-generation/README.md
+  s_9e59b10816bebf::t_2dc60a25c500ba 113
+  s_9e59b10816bebf::t_9a0fe64cd3b766 1-43,45-102,105,107,109-112,114-132
+  s_9e59b10816bebf::t_57b627191a7f45 44,103-104,106,108
+server/internal/daemon/client.go
+  s_9e59b10816bebf::t_4c7389804ca4a0 220-221
+packages/core/types/index.ts
+  s_9e59b10816bebf::t_4c7389804ca4a0 493-510
+docs/memory/next-generation/agent-memory-task.md
+  s_9e59b10816bebf::t_9a0fe64cd3b766 1-129,134-345
+  s_9e59b10816bebf::t_b2b9f18e1b73d7 130-133
+server/internal/service/builtin_skills/multica-memory-distiller/pipeline.json
+  s_9e59b10816bebf::t_6c1f5bf9653282 1-2,4-33,35-41,44-47
+  s_9e59b10816bebf::t_b51eecd63cda30 34
+  s_9e59b10816bebf::t_33594eca91b848 3,42-43
+server/internal/service/task.go
+  s_9e59b10816bebf::t_4c7389804ca4a0 110-114,4975,5011-5016,5122-5123,5125,5478,5505-5513,5738-5739,5741,7874-7880,8144-8145,8149-8150
+  s_9e59b10816bebf::t_cb23799312dfce 72
+  s_9e59b10816bebf::t_d22ed398cb4b6a 5124,5740,8146-8148
+server/internal/handler/memory_similarity_search_integration_test.go
+  s_9e59b10816bebf::t_0f9cb35c90c0f8 1-245
+server/internal/daemon/client_test.go
+  s_9e59b10816bebf::t_4c7389804ca4a0 68-69
+server/internal/daemon/execenv/runtime_config_sections.go
+  s_9e59b10816bebf::t_3d61bf7e2c4681 983-989
+packages/views/locales/zh-Hans/agents.json
+  s_9e59b10816bebf::t_4c7389804ca4a0 1027,1045-1088
+  s_9e59b10816bebf::t_b77d6bf9cfe1e9 323
+packages/views/settings/components/labs-tab.test.tsx
+  s_9e59b10816bebf::t_acbf212637bbc0 53,241-329
+server/internal/handler/memory_task_material_test.go
+  s_9e59b10816bebf::t_23b3ac1a9cfbc5 46
+  s_9e59b10816bebf::t_d4c8175e72f3f2 1-30,36,41,48,56-58,60-160
+  s_9e59b10816bebf::t_e413f88206c788 31-35,37-40,42-45,47,49-55,59
+packages/core/types/agent.ts
+  s_9e59b10816bebf::t_4c7389804ca4a0 668-683
+  s_9e59b10816bebf::t_3d61bf7e2c4681 408
+packages/views/locales/en/agents.json
+  s_9e59b10816bebf::t_4c7389804ca4a0 1047,1065-1108
+  s_9e59b10816bebf::t_78098cfd2a9efa 333
+server/internal/handler/workspace_labs.go
+  s_9e59b10816bebf::t_4c7389804ca4a0 8,29-43,92-117,152-166,194-212,231
+  s_9e59b10816bebf::t_cb23799312dfce 18-20,238
+server/internal/middleware/task_token_workspace_test.go
+  s_9e59b10816bebf::t_09e65a726f431e 121-150
+  s_9e59b10816bebf::t_09a3b46eb43d2a 43,58,63
+server/internal/service/builtin_skills/multica-memory-distiller/SKILL.md
+  s_9e59b10816bebf::t_b51eecd63cda30 26-40
+  s_9e59b10816bebf::t_b2b9f18e1b73d7 12-13
+  s_9e59b10816bebf::t_a757cd63ec89f4 1-11,14-25,41-127
+server/internal/memoryindex/store_integration_test.go
+  s_9e59b10816bebf::t_1608321cfb395e 18,23,27-29,40-41,45-47,61,70,79,82-95,110,112-113,118,121,124-125,128,131-132,134-135,138
+  s_9e59b10816bebf::t_a0fd0f24890b0b 1-17,19-22,24-26,30-39,42-44,48-60,62-69,71-78,80-81,96-109,111,114-117,119-120,122-123,126-127,129-130,133,136-137,139
+apps/docs/content/docs/agent-memory.mdx
+  s_9e59b10816bebf::t_09e65a726f431e 3,8,19-21,24-29,38
+  s_9e59b10816bebf::t_2a1e39b16c67cc 10
+  s_9e59b10816bebf::t_79825f8655e077 45,47
+  s_9482d162ed5bb2::t_be629d8fc681a1 22-23
+  s_9e59b10816bebf::t_b2b9f18e1b73d7 34-35
+  s_9e59b10816bebf::t_38eb74c338cbf9 36-37
+  s_9e59b10816bebf::t_663e6dbdfab94e 30-33,39-44,46,48
+packages/core/types/workspace.ts
+  s_9e59b10816bebf::t_4c7389804ca4a0 157-165
+packages/views/agents/components/tabs/memory-task-history.tsx
+  s_9e59b10816bebf::t_c4be0bb47a5c0a 1-47,50-66,69-71,73-75,78,80-81,98-115,119-284,287-289,291-295,301-362,375,380,387-388,394,396-481
+  s_9e59b10816bebf::t_180c99ee020ac6 48-49,67-68,72,76-77,79,82-97,116-118,285-286,290,296-300,363-374,376-379,381-386,389-393,395
+server/internal/handler/daemon.go
+  s_9e59b10816bebf::t_4c7389804ca4a0 14,33,2876-2903,3295-3304
+  s_9e59b10816bebf::t_3d61bf7e2c4681 2934-3022,4519-4581
+docs/memory/next-generation/architecture.md
+  s_9e59b10816bebf::t_9a0fe64cd3b766 1-238,240-312
+  s_9e59b10816bebf::t_49e8357ae2ef3f 239,313
+server/internal/handler/memory_similarity_search.go
+  s_9e59b10816bebf::t_26f8ee43489d63 74-80,93-97,103-104
+  s_9e59b10816bebf::t_b682f598ae97d2 1-73,81-92,98-102,105-246
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_9e59b10816bebf::t_4c7389804ca4a0 37-39,60-63,82
+  s_9e59b10816bebf::t_728f88b9456a10 83
+server/cmd/migrate/migrate_mul5999_index_retry_test.go
+  s_9e59b10816bebf::t_3d61bf7e2c4681 197-199
+packages/core/api/schema.test.ts
+  s_9e59b10816bebf::t_a8b19489f1a411 5,24-73,265-426
+server/internal/service/builtin_skills_test.go
+  s_9e59b10816bebf::t_d238d9e40a234b 59,128
+  s_9e59b10816bebf::t_b51eecd63cda30 1039
+  s_9e59b10816bebf::t_8d970d845e4e2e 1018-1038,1040-1055
+server/internal/daemon/prompt.go
+  s_9e59b10816bebf::t_4c7389804ca4a0 4,10,345-347,403-425
+  s_9e59b10816bebf::t_10a2bce17b417c 426
+packages/views/locales/zh-Hans/memory.json
+  s_9e59b10816bebf::t_79825f8655e077 1-56,59-61,69,72-117,126-145,147-148,150-154,158-161,165-206,214-260
+  s_9e59b10816bebf::t_c4be0bb47a5c0a 57-58,118-125,211-213
+  s_9e59b10816bebf::t_34ea4fdeb22c51 64,68,70-71
+  s_9e59b10816bebf::t_ccda9b7b3ec0d4 62-63,65-67,146,149,155-157,162-164,207-210
+server/internal/middleware/auth_test.go
+  s_9e59b10816bebf::t_4c7389804ca4a0 833-849
+  s_9e59b10816bebf::t_1b1f760be0f9dc 850-851
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/retrieval_views.py
+  s_9e59b10816bebf::t_6c1f5bf9653282 1-19
+docs/memory/next-generation/delivery-plan.md
+  s_9e59b10816bebf::t_9a0fe64cd3b766 1-183,185-213
+  s_9e59b10816bebf::t_f4d473e20e2844 184,214
+apps/docs/content/docs/environment-variables.mdx
+  s_9e59b10816bebf::t_09e65a726f431e 60-63
+  s_9e59b10816bebf::t_4c7389804ca4a0 37-39,82
+  s_9e59b10816bebf::t_62b59802d11b76 83
+server/internal/memory/worker_test.go
+  s_9e59b10816bebf::t_1608321cfb395e 1-4,6-56,67-147
+  s_9e59b10816bebf::t_38eb74c338cbf9 5
+  s_9e59b10816bebf::t_9380ec4d162505 57-66
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/retrieval-views.v1.json
+  s_9e59b10816bebf::t_6c1f5bf9653282 1-21
+server/internal/handler/memory_resolver.go
+  s_9e59b10816bebf::t_3d61bf7e2c4681 1-15,17-23
+  s_9e59b10816bebf::t_c2fb680fc74b89 16
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/filter-result.v4.json
+  s_9e59b10816bebf::t_b51eecd63cda30 1-37
+server/internal/memory/architecture_integration_test.go
+  s_9e59b10816bebf::t_0f9cb35c90c0f8 1-73,76-77,81-105,118-133
+  s_9e59b10816bebf::t_3639cea4e1d0f7 74-75,78-80,106-117
+server/cmd/server/main.go
+  s_9e59b10816bebf::t_cb23799312dfce 827
+  s_9e59b10816bebf::t_4c7389804ca4a0 33-34,504-512,514,826,954-975
+packages/views/agents/components/tabs/agent-memory-list.tsx
+  s_9e59b10816bebf::t_79825f8655e077 13-19,121
+  s_9e59b10816bebf::t_c4be0bb47a5c0a 119
+  s_9e59b10816bebf::t_658274b6cc8d8f 1-12,20-118,120,122-125
+server/pkg/db/generated/agent.sql.go
+  s_9e59b10816bebf::t_4c7389804ca4a0 5526-5529,5598-5601,6639,7831-7930,8185-8188,8201-8204,8338-8341
+server/internal/service/testdata/memory_distiller_pipeline_test.py
+  s_9e59b10816bebf::t_38eb74c338cbf9 96-98,143,239-251
+  s_9e59b10816bebf::t_9380ec4d162505 141-142,144-155,364-421,440
+  s_9e59b10816bebf::t_c604959df14ce3 1-95,99-140,156-238,252-363,422-439,441-450
+docs/memory/next-generation/data-model.md
+  s_9e59b10816bebf::t_9a0fe64cd3b766 1-14,17-226,328,349-428
+  s_9e59b10816bebf::t_914e8ceacd149b 239,241-264,322-325
+  s_9e59b10816bebf::t_995a29f3d9700d 15-16,227-238,240,265-321,326-327,329-348
+docs/memory/next-generation/recall-selection.html
+  s_9e59b10816bebf::t_234ba36dd60073 451-453,462,466-470,474-478,483-484,486-489,495-548,550-558,573-589,594,597-598,601-602,604-605,607-612,615-624,626-627,632-634,645,649-660,663,665
+  s_9e59b10816bebf::t_9a0fe64cd3b766 1-191,193-226,228-246,248-290,292-295,299-303,305-307,310,312-327,329-334,336-347,349-367,369-395,397-406,408-418,420-425,427-434,436-450,454-461,463-465,471-473,479-480,482,485,490-494,559-572,590-593,595-596,599-600,603,606,613-614,625,628,635-644,646-648,661-662,664,666-668
+  s_9e59b10816bebf::t_f98869d780cb8a 227,247,396,407,426,435
+  s_9e59b10816bebf::t_2dc60a25c500ba 296-298,304,308-309,311,328,335,348,368,481,549,629-631
+  s_9e59b10816bebf::t_ed45cfbfcbfdbc 192,291
+  s_9e59b10816bebf::t_210b1c44d23f13 419
+server/internal/handler/workspace_memory.go
+  s_9e59b10816bebf::t_79825f8655e077 57-64
+  s_9e59b10816bebf::t_77d1026856c49f 14-16,65-67,77-119,471-494,540-1144,1150-1162,1171-1249
+packages/views/agents/components/tabs/memory-detail.test.tsx
+  s_9e59b10816bebf::t_06330be892cdce 2,35,60-67,72,74-75
+  s_9e59b10816bebf::t_9ad3d3714cb96f 3-26,40,42-47,52-59,68-71,76-78,80-97,104-111,118-122
+  s_9e59b10816bebf::t_34ea4fdeb22c51 73
+  s_9e59b10816bebf::t_bb90ef9ef668c6 1,27-34,36-39,41,48-51,79,98-103,112-117,123-144
+conf/docker/scripts/admin/bin/start.sh
+  s_9e59b10816bebf::t_3d61bf7e2c4681 298-302
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/distill.py
+  s_9e59b10816bebf::t_6c1f5bf9653282 1-19,22-41,43,45-52,58-298,303-332,334,336-398,400-474
+  s_9e59b10816bebf::t_b51eecd63cda30 20-21,42,44,53-57,299-302,333,399
+  s_9e59b10816bebf::t_9c4db5eeec905a 335
+server/internal/handler/memory_next_generation_store_test.go
+  s_9e59b10816bebf::t_d22a5f2aadb5f3 1-182
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/reconcile.py
+  s_9e59b10816bebf::t_6c1f5bf9653282 1-163,168-278
+  s_9e59b10816bebf::t_b51eecd63cda30 164-167
+server/pkg/db/queries/task_token.sql
+  s_9e59b10816bebf::t_3d61bf7e2c4681 20-39
+server/internal/handler/agent.go
+  s_9e59b10816bebf::t_cb23799312dfce 621-626
+  s_9e59b10816bebf::t_4c7389804ca4a0 252,1163,3414-3418,3430,3436-3444
+  s_9e59b10816bebf::t_b500384a7a8007 1161-1162
+packages/views/agents/components/agent-overview-pane.tsx
+  s_9e59b10816bebf::t_acbf212637bbc0 26,62-63,79-80,171,230,246,576-578
+  s_9482d162ed5bb2::t_be629d8fc681a1 96
+packages/views/locales/en/memory.json
+  s_9e59b10816bebf::t_34ea4fdeb22c51 64,68,70-71
+  s_9e59b10816bebf::t_c4be0bb47a5c0a 57-58,118-125,212-214
+  s_9e59b10816bebf::t_79825f8655e077 1-56,59-61,69,72-117,126-145,147-148,150-154,158-161,165-207,215-261
+  s_9e59b10816bebf::t_1af5132e737fd3 62-63,65-67,146,149,155-157,162-164,208-211
+packages/views/locales/zh-Hans/settings.json
+  s_9e59b10816bebf::t_4c7389804ca4a0 958-968
+  s_9e59b10816bebf::t_1f6ea528fa28cc 957
+packages/core/api/schemas.ts
+  s_9e59b10816bebf::t_4c7389804ca4a0 124-125,3009-3022,3050,3949-3961,3968-4083
+  s_9e59b10816bebf::t_65979730bc40cb 4084
+packages/views/agents/components/tabs/memory-tab.tsx
+  s_9e59b10816bebf::t_acbf212637bbc0 1-140,142-215,217-227,229-738
+  s_9e59b10816bebf::t_885a8dd7b1fa0e 141,216,228
+docs/memory/next-generation/skill-source-map.md
+  s_9e59b10816bebf::t_9a0fe64cd3b766 1-6,11-24
+  s_9e59b10816bebf::t_b2b9f18e1b73d7 8
+  s_9e59b10816bebf::t_38eb74c338cbf9 7
+  s_9e59b10816bebf::t_a53466696a56a3 9-10
+server/internal/handler/workspace_labs_next_memory_test.go
+  s_9e59b10816bebf::t_d3b17bced595f6 30,34,40,47,50,56,62,70,73,76,90,96,104,107-120,157-309,323,328,332,338,343,347,352,358,365,368,371,374-376,381,385,389,393,397,405,413,416-418,425,429,433,437,440,443,446,449,452,457,460,463,469,475,479,482,485,499,507,511,514,522,528,532-533,547,554,567,572,575,578,581,593,597,603,613,619,625,631,639,643,648-650,652,662,666,674-675,678,684,694,700,707-708,711,720,725,728
+  s_9e59b10816bebf::t_b5b68628a62f15 28,41,51,54-55,58-60,71,78-79,91,94-95,97,105,121-156,310,333,345-346,354-357,366-367,369-370,384,388,392,396,419,432,455-456,458-459,464,467-468,471-473,480,488-489,500,515,534,582,598,601-602,679,682-683,729
+  s_9e59b10816bebf::t_1e252066eacd1d 1-27,29,31-33,35-39,42-46,48-49,52-53,57,61,63-69,72,74-75,77,80-89,92-93,98-103,106,311-322,324-327,329-331,334-337,339-342,344,348-351,353,359-364,372-373,377-380,382-383,386-387,390-391,394-395,398-404,406-412,414-415,420-424,426-428,430-431,434-436,438-439,441-442,444-445,447-448,450-451,453-454,461-462,465-466,470,474,476-478,481,483-484,486-487,490-498,501-506,508-510,512-513,516-521,523-527,529-531,535-546,548-553,555-566,568-571,573-574,576-577,579-580,583-592,594-596,599-600,604-612,614-618,620-624,626-630,632-638,640-642,644-647,651,653-661,663-665,667-673,676-677,680-681,685-693,695-699,701-706,709-710,712-719,721-724,726-727
+server/migrations/memory/README.md
+  s_9e59b10816bebf::t_c9d26ac9419c82 73-76
+  s_9e59b10816bebf::t_dbc0b276444fdb 1-72,77-87
+.env.example
+  s_9e59b10816bebf::t_7a21375e2c089e 7-12,55-57
+Makefile
+  s_9e59b10816bebf::t_4bda28e3e55ef5 1,204,216,356,372-377
+apps/docs/content/docs/developers/contributing.mdx
+  s_9e59b10816bebf::t_272fcc93751312 75,130-131,135-136
+apps/docs/content/docs/developers/contributing.zh.mdx
+  s_9e59b10816bebf::t_c9d05296a4c6e5 75,116-117,121-122
+apps/web/config/runtime-urls.test.ts
+  s_9e59b10816bebf::t_89087a5dc4ec9e 335-343,348-353
+apps/web/config/runtime-urls.ts
+  s_9e59b10816bebf::t_69e0b9cbef608d 72-80,82-83,88-91
+apps/web/next.config.ts
+  s_9e59b10816bebf::t_97e7b6e27b928f 16,22
+dev.sh
+  s_9e59b10816bebf::t_c9dd6c2827adfc 460,555
+packages/core/memory/index.ts
+  s_9e59b10816bebf::t_ffa22741afcc02 1-12
+packages/core/memory/mutations.ts
+  s_9e59b10816bebf::t_d3aa8b49b5bde0 1-48
+packages/core/memory/queries.ts
+  s_9e59b10816bebf::t_e7a98c1ef88c3b 1-57
+packages/core/package.json
+  s_9e59b10816bebf::t_724f0294230d04 33-35
+packages/core/types/memory.ts
+  s_9e59b10816bebf::t_b26c264d2362e4 1-213
+packages/views/agents/components/agent-overview-pane.test.tsx
+  s_9e59b10816bebf::t_c941148b3c13d8 48,152,160,170,230-238
+packages/views/agents/components/tabs/activity-tab.tsx
+  s_9e59b10816bebf::t_869c237d0b0577 7,109-125,131,141,586,589,593,618-628,633-639,642-643
+packages/views/agents/components/tabs/agent-memory-list.test.tsx
+  s_9e59b10816bebf::t_8b4d75799276e3 1-326
+packages/views/agents/components/tabs/memory-detail-body.tsx
+  s_9e59b10816bebf::t_d38f5007cbcd26 1-33
+packages/views/agents/components/tabs/memory-tab.test.tsx
+  s_9e59b10816bebf::t_3ff70dac4da2f5 1-520
+packages/views/i18n/resources-types.ts
+  s_9e59b10816bebf::t_701381aa71a584 12,57
+packages/views/locales/index.ts
+  s_9e59b10816bebf::t_9009e6dd63aeb8 9,37,72,103
+scripts/check.sh
+  s_9e59b10816bebf::t_1af335c461b816 113
+scripts/dev-env.sh
+  s_9e59b10816bebf::t_fc71ab38fe26da 414
+scripts/dev.sh
+  s_9e59b10816bebf::t_74c5963085d5fa 57
+server/cmd/migrate/consolidated_memory.go
+  s_9e59b10816bebf::t_ce0b8101f1412d 1-57
+server/cmd/migrate/memory_migration_test.go
+  s_9e59b10816bebf::t_6acb174ca87b2e 1-160
+server/cmd/multica/cmd_agent_memory.go
+  s_9e59b10816bebf::t_cb48658d951534 4,6,10-11,16-17,46-52,72-101,106,109-112,127-129,135-293,416-451
+server/cmd/multica/cmd_agent_memory_test.go
+  s_9e59b10816bebf::t_0f5025259aa044 7,52-399
+server/internal/contextinjection/resolver.go
+  s_9e59b10816bebf::t_fe86f91dca8f73 10-14
+server/internal/daemon/daemon.go
+  s_9e59b10816bebf::t_8b36a8bea345ee 8041
+server/internal/daemon/execenv/execenv.go
+  s_9e59b10816bebf::t_c8753885d6342c 135
+server/internal/daemon/execenv/runtime_config_kind.go
+  s_9e59b10816bebf::t_6a01649aec1225 35-37,50-51
+server/internal/daemon/execenv/runtime_config_memory_test.go
+  s_9e59b10816bebf::t_001d1ae236eb39 1-24
+server/internal/daemon/memory_task_test.go
+  s_9e59b10816bebf::t_cad88d5b16d404 1-48
+server/internal/handler/agent_memory.go
+  s_9e59b10816bebf::t_63c1e65f8b6f0c 7,9,13,78,81-91,94,96,184-185,437-438,441-451,466-529,536,573,576-590
+server/internal/handler/agent_memory_permission_test.go
+  s_9e59b10816bebf::t_ef77cfc4900b06 8,79-124,149-163
+server/internal/handler/handler.go
+  s_9e59b10816bebf::t_12c21c4af5fac0 46-47,285-286,658
+server/internal/handler/memory_agent_retrieval.go
+  s_9e59b10816bebf::t_63193f605e5762 1-249
+server/internal/handler/memory_agent_retrieval_test.go
+  s_9e59b10816bebf::t_dbc725de564022 1-54
+server/internal/handler/memory_context_sync.go
+  s_9e59b10816bebf::t_4bc6ff594b14c4 13-14,38
+server/internal/handler/memory_gates.go
+  s_9e59b10816bebf::t_1d78d486b683ab 11-12,17-22,27-51,58,71-109,268
+server/internal/handler/memory_gates_test.go
+  s_9e59b10816bebf::t_ddc902f3ea6cb7 4,6,129-185
+server/internal/handler/memory_phase_one_test.go
+  s_9e59b10816bebf::t_83ba0d0184c2c4 47,60
+server/internal/handler/memory_similarity_rank.go
+  s_9e59b10816bebf::t_a30351382c2643 1-188
+server/internal/handler/memory_similarity_rank_test.go
+  s_9e59b10816bebf::t_e2243aba4c73f0 1-66
+server/internal/handler/memory_similarity_search_test.go
+  s_9e59b10816bebf::t_4ff1e587341ac4 1-21
+server/internal/handler/memory_topics.go
+  s_9e59b10816bebf::t_835f582b2d3a20 1-37
+server/internal/handler/memory_topics_integration_test.go
+  s_9e59b10816bebf::t_4dc052df871bf2 1-88
+server/internal/memory/applicability.go
+  s_9e59b10816bebf::t_2e3459d4a92d01 1-123
+server/internal/memory/applicability_test.go
+  s_9e59b10816bebf::t_8534c50479b9f0 1-38
+server/internal/memory/cancelled_job_integration_test.go
+  s_9e59b10816bebf::t_3a63aef307c2b3 1-58
+server/internal/memory/feedback.go
+  s_9e59b10816bebf::t_bf00a1c264b379 1-90
+server/internal/memory/feedback_test.go
+  s_9e59b10816bebf::t_c025e98d86efd1 1-23
+server/internal/memory/labs.go
+  s_9e59b10816bebf::t_0be852a74cea96 1-65
+server/internal/memory/labs_test.go
+  s_9e59b10816bebf::t_df3b6bf1494c53 1-46
+server/internal/memory/lifecycle.go
+  s_9e59b10816bebf::t_fc7c048e4a87ae 1-165
+server/internal/memory/projection.go
+  s_9e59b10816bebf::t_05bcc5424d53e5 1-242
+server/internal/memory/reflection.go
+  s_9e59b10816bebf::t_f618707759d84f 1-353
+server/internal/memory/reflection_selection.go
+  s_9e59b10816bebf::t_6e3fa396d4363a 1-112
+server/internal/memory/reflection_selection_test.go
+  s_9e59b10816bebf::t_c2b6b66a02d33b 1-29
+server/internal/memory/reflection_task_integration_test.go
+  s_9e59b10816bebf::t_009bcf810c731a 1-69
+server/internal/memory/reflection_validation.go
+  s_9e59b10816bebf::t_7abd5de7d818dd 1-73
+server/internal/memory/reflection_validation_test.go
+  s_9e59b10816bebf::t_d48448310ab98a 1-70
+server/internal/memory/topic.go
+  s_9e59b10816bebf::t_cf62b13938d6e8 1-100
+server/internal/memory/topic_integration_test.go
+  s_9e59b10816bebf::t_c613357a1afd40 1-164
+server/internal/memory/topic_test.go
+  s_9e59b10816bebf::t_7b8a5c72acdcc4 1-16
+server/internal/memorydb/database.go
+  s_9e59b10816bebf::t_acffafab2d0011 1-143
+server/internal/memorydb/database_test.go
+  s_9e59b10816bebf::t_a921dca051bbcb 1-129
+server/internal/memorydb/task_input.go
+  s_9e59b10816bebf::t_d6bb8a83ef19aa 1-85
+server/internal/memoryembed/client.go
+  s_9e59b10816bebf::t_1ad3ce9d81221d 1-204
+server/internal/memoryembed/client_test.go
+  s_9e59b10816bebf::t_a4c5fede6e23ac 1-67
+server/internal/memoryindex/document.go
+  s_9e59b10816bebf::t_07431fae1878b8 1-67
+server/internal/memoryindex/document_test.go
+  s_9e59b10816bebf::t_dcb0a7095d9639 1-47
+server/internal/memoryindex/store.go
+  s_9e59b10816bebf::t_26c96926fe3146 1-71
+server/internal/migrations/migrations.go
+  s_9e59b10816bebf::t_45cf486a131109 34,44-48,64-73,75-82
+server/internal/migrations/migrations_lint_test.go
+  s_9e59b10816bebf::t_ab3000554f8fe5 5,90,98-104,106,178-194
+server/internal/migrations/migrations_test.go
+  s_9e59b10816bebf::t_1aed2206d34198 1-53
+server/internal/service/builtin_skills.go
+  s_9e59b10816bebf::t_9fd44dd77abb79 20-23,94-97,100-102
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/agent-case.v4.json
+  s_9e59b10816bebf::t_ce5ebb9c54973a 1-59
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/applicability-review.v1.json
+  s_9e59b10816bebf::t_dee83654dc2742 1-27
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/boundary-result.v1.json
+  s_9e59b10816bebf::t_47159fd5f66944 1-42
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/compact-trajectory.v1.json
+  s_9e59b10816bebf::t_317b45314074e1 1-14
+server/internal/service/builtin_skills/multica-memory-distiller/schemas/trajectory.v1.json
+  s_9e59b10816bebf::t_07069f225769bd 1-14
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/compact.py
+  s_9e59b10816bebf::t_3b48665423f1cd 1-162
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/experience.py
+  s_9e59b10816bebf::t_a1b06e1fe299f0 1-205
+server/internal/service/builtin_skills/multica-memory-distiller/scripts/pipeline_common.py
+  s_9e59b10816bebf::t_e214f23747e269 1-144
+server/internal/service/builtin_skills/multica-memory-reflector/SKILL.md
+  s_9e59b10816bebf::t_f1a9a9afc273b9 1-22
+server/internal/service/builtin_skills/multica-memory-reflector/schemas/reflection-task-result.v1.json
+  s_9e59b10816bebf::t_b156b2141f0a68 1-50
+server/internal/service/memory_distiller_pipeline_test.go
+  s_9e59b10816bebf::t_476320e81d3499 1-40
+server/internal/service/task_memory_failure_test.go
+  s_9e59b10816bebf::t_5daededcba2072 1-47
+server/migrations/ant_20260909_001_next_generation_memory_delivery.down.sql
+  s_9e59b10816bebf::t_c4cfaaa7c076fd 1-15
+server/migrations/ant_20260909_001_next_generation_memory_delivery.up.sql
+  s_9e59b10816bebf::t_01e98eee2dd3e1 1-48
+server/migrations/memory/ant_20260909_001_episodic_memory_core.down.sql
+  s_9e59b10816bebf::t_bb0963866d6578 1-64
+server/migrations/memory/ant_20260909_001_episodic_memory_core.up.sql
+  s_9e59b10816bebf::t_149d9dee50ddb3 1-262
+server/migrations/memory/ant_20261112_001_memory_retrieval_documents.down.sql
+  s_9e59b10816bebf::t_643eaab643dde1 1
+server/migrations/memory/ant_20261112_001_memory_retrieval_documents.up.sql
+  s_9e59b10816bebf::t_450016e2ee1935 1-15
+server/migrations/memory/ant_20261112_002_memory_retrieval_document_id.down.sql
+  s_9e59b10816bebf::t_280927b687654b 1
+server/migrations/memory/ant_20261112_002_memory_retrieval_document_id.up.sql
+  s_9e59b10816bebf::t_7a9c36520f82b2 1
+server/migrations/memory/ant_20261112_003_memory_retrieval_document_kind.down.sql
+  s_9e59b10816bebf::t_1037214a5fd2fe 1
+server/migrations/memory/ant_20261112_003_memory_retrieval_document_kind.up.sql
+  s_9e59b10816bebf::t_885e28e58e305e 1-3
+server/migrations/memory/ant_20261112_004_memory_retrieval_document_bm25.down.sql
+  s_9e59b10816bebf::t_2771978ceb9fbd 1
+server/migrations/memory/ant_20261112_004_memory_retrieval_document_bm25.up.sql
+  s_9e59b10816bebf::t_074e62bde036a4 1-3
+server/pkg/db/queries/memory_next_generation.sql
+  s_9e59b10816bebf::t_94b2a465b7c1f6 1-75
+server/pkg/protocol/messages.go
+  s_9e59b10816bebf::t_8035cc8bdca423 51-53,103-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "04c188b679bc5ece2a259e2133953769348f1987",
+  "prompts": {},
+  "sessions": {
+    "s_9482d162ed5bb2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce74-596d-75d3-888f-ff8b4c53d316",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_9e59b10816bebf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11f34-c5ba-7981-a118-9120b34aa2dd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    },
+    "s_c517d456558da8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce8c-b3ae-7e90-977f-0288b5277b12",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

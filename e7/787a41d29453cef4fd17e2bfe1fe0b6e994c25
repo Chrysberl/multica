@@ -1,0 +1,36 @@
+apps/docs/content/docs/agents.mdx
+  h_33a1bf155b9880 37
+apps/docs/content/docs/agents.zh.mdx
+  h_33a1bf155b9880 43
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 25
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 16
+packages/views/agents/components/agent-detail-inspector.runtime-access.test.tsx
+  h_33a1bf155b9880 57,132-135,148,152,160-163,168,172-212
+packages/views/agents/components/agent-detail-inspector.tsx
+  h_33a1bf155b9880 196-197,199,244,246-249,358
+packages/views/agents/components/runtime-routing-settings.tsx
+  h_33a1bf155b9880 3,16,19-20,47,51,73,84,106,126
+packages/views/locales/en/agents.json
+  h_33a1bf155b9880 458
+packages/views/locales/zh-Hans/agents.json
+  h_33a1bf155b9880 448
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  h_33a1bf155b9880 21-22
+server/internal/service/builtin_skills/multica-platform/references/agents-source-map.md
+  h_33a1bf155b9880 28
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  h_33a1bf155b9880 157-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e7787a41d29453cef4fd17e2bfe1fe0b6e994c25",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

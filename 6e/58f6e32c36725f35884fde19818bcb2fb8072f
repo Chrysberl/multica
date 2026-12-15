@@ -1,0 +1,28 @@
+apps/docs/content/docs/personal-assistant.mdx
+  s_a309811e803e9c::t_3bb1b8cbd2213e 94-95
+server/internal/personal/service.go
+  s_a309811e803e9c::t_38360c8a8298e3 14,29-56,281-282,289,400-403,454-457,460-464,468-479,486-504
+packages/views/personal/personal-memory-settings.tsx
+  s_a309811e803e9c::t_38360c8a8298e3 57
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_a309811e803e9c::t_3bb1b8cbd2213e 94-95
+server/internal/personal/service_test.go
+  s_a309811e803e9c::t_3bb1b8cbd2213e 382-414
+  s_a309811e803e9c::t_38360c8a8298e3 216,222
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6e58f6e32c36725f35884fde19818bcb2fb8072f",
+  "prompts": {},
+  "sessions": {
+    "s_a309811e803e9c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a533-b2e2-72f1-a536-6f374d4189a9",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

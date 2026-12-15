@@ -1,0 +1,68 @@
+server/internal/personal/service.go
+  s_1089c966905a24::t_1fc3eef43870ff 305,445-453
+  s_e60fac5fe3a650::t_d53149252887dc 454,459,469,475
+apps/docs/content/docs/personal-assistant.zh.mdx
+  s_e60fac5fe3a650::t_da1a35d83513bd 52-73
+server/internal/personal/recycle.go
+  s_1089c966905a24::t_1fc3eef43870ff 5,10,14,16,21-22,215-219,221-226,229-230,232-233,236-245,247-254,256-259
+server/internal/handler/personal_history.go
+  s_1089c966905a24::t_1fc3eef43870ff 4-78
+  s_1089c966905a24::t_19a371ac1ccb1f 1-3,79
+server/internal/personal/history.go
+  s_1089c966905a24::t_1fc3eef43870ff 4-50,53-234
+  s_e60fac5fe3a650::t_c929e9b7d44eea 1-3,51-52,235
+server/pkg/db/generated/personal.sql.go
+  s_1089c966905a24::t_1fc3eef43870ff 728
+server/cmd/multica/cmd_personal_history.go
+  s_1089c966905a24::t_1fc3eef43870ff 1-51,53-65
+  s_e60fac5fe3a650::t_52c52fb8a4620f 52
+server/internal/personal/recycle_history_test.go
+  s_1089c966905a24::t_1fc3eef43870ff 67
+server/cmd/multica/cmd_personal.go
+  s_e60fac5fe3a650::t_52c52fb8a4620f 53-58
+  s_1089c966905a24::t_1fc3eef43870ff 26
+server/pkg/db/queries/personal.sql
+  s_1089c966905a24::t_1fc3eef43870ff 83
+apps/docs/content/docs/personal-assistant.mdx
+  s_e60fac5fe3a650::t_ba14dd33b13157 52-73
+server/cmd/multica/cmd_personal_history_test.go
+  s_58ec3e02b7245b::t_ffa84af96ad9fa 1-70
+server/internal/handler/personal.go
+  s_1089c966905a24::t_eac4ebb39d2ee8 39,385-386
+server/internal/handler/personal_history_test.go
+  s_e60fac5fe3a650::t_80754e26b60914 1-40
+server/internal/personal/history_test.go
+  s_58ec3e02b7245b::t_d160336c78c7c9 1-179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "143701143bcce2e8b44347dd3646c1339aae4ca8",
+  "prompts": {},
+  "sessions": {
+    "s_1089c966905a24": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ceee-7689-7ce0-8177-aac194611026",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_58ec3e02b7245b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce9a-f49a-7fd3-9eb0-b0f489c536a0",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    },
+    "s_e60fac5fe3a650": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c59e-6dcd-7723-810b-444c05434c8e",
+        "model": "auto/gpt-6-astra"
+      },
+      "human_author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

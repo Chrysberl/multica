@@ -1,0 +1,20 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 100
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 80
+packages/views/runtime-pools/pool-scheduling.test.tsx
+  h_33a1bf155b9880 189,191,200-201
+packages/views/runtime-pools/pool-scheduling.tsx
+  h_33a1bf155b9880 195-196,224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a947444e986cc0a90c185837dcb55498f377c232",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+apps/docs/content/docs/troubleshooting.mdx
+  h_1c1b5bd8cd69f3 35-40
+apps/docs/content/docs/troubleshooting.zh.mdx
+  h_1c1b5bd8cd69f3 33-38
+apps/web/app/custom.css
+  h_1c1b5bd8cd69f3 115
+apps/web/app/legacy-color-fallback.test.ts
+  h_1c1b5bd8cd69f3 22,33,49,56-58,60,62-63,87-88,168
+docs/ui-design-contract.md
+  h_1c1b5bd8cd69f3 82,292-300
+e2e/mobile-responsive.html
+  h_1c1b5bd8cd69f3 1-5
+e2e/mobile-responsive.spec.ts
+  h_1c1b5bd8cd69f3 1-88
+e2e/mobile-responsive.tsconfig.json
+  h_1c1b5bd8cd69f3 1-4
+e2e/mobile-responsive.tsx
+  h_1c1b5bd8cd69f3 1-95
+packages/core/projects/config.ts
+  h_1c1b5bd8cd69f3 15,17
+packages/ui/styles/base.css
+  h_1c1b5bd8cd69f3 69-76,96-103,122-163,201-202,206-207
+packages/ui/styles/tokens.css
+  h_1c1b5bd8cd69f3 447,503-504
+packages/views/issues/components/issues-header.tsx
+  h_1c1b5bd8cd69f3 1306
+packages/views/market/market-official-icon.tsx
+  h_1c1b5bd8cd69f3 21
+packages/views/my-issues/components/my-issues-header.tsx
+  h_1c1b5bd8cd69f3 89
+packages/views/runtimes/components/runtimes-page.tsx
+  h_1c1b5bd8cd69f3 30,999-1022,1025,1027
+packages/views/settings/components/members-tab.tsx
+  h_1c1b5bd8cd69f3 196,199,214,218
+packages/views/squads/components/squad-detail-page.tsx
+  h_1c1b5bd8cd69f3 1514,1522,1574,1584-1586,1596,1639
+packages/views/squads/components/squads-page.tsx
+  h_1c1b5bd8cd69f3 95-96,178-179,205,554
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7243f68a907440a4d74a54f9571a652c0fabafb0",
+  "prompts": {},
+  "humans": {
+    "h_1c1b5bd8cd69f3": {
+      "author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

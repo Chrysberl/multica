@@ -1,0 +1,16 @@
+packages/views/autopilots/components/dima-multi-select.tsx
+  h_47ba07107010da 172-175,179
+packages/views/issues/components/dima-work-item-picker.tsx
+  h_47ba07107010da 303-306
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "15a0895d7f3f1ab6ccc138f259559ae249c1f172",
+  "prompts": {},
+  "humans": {
+    "h_47ba07107010da": {
+      "author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+server/migrations/ant_20261111_001_workflow_attempt_snapshot_size.up.sql
+  s_cbcef95d33e635::t_ccbd46fde020ca 1-10
+server/migrations/ant_20261111_001_workflow_attempt_snapshot_size.down.sql
+  s_cbcef95d33e635::t_ccbd46fde020ca 1-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a8111f3ca9e444eb6fd185ed7341596709146771",
+  "prompts": {},
+  "sessions": {
+    "s_cbcef95d33e635": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a045-5331-7a61-b069-38947aa0daab",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

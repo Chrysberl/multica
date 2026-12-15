@@ -1,0 +1,41 @@
+README.md
+  s_4c5ba332d4d33f::t_44f2ed808f796d 86,153,200,203,223,287
+README.zh.md
+  s_4c5ba332d4d33f::t_433c60df401f09 199,219
+apps/docs/content/docs/compare/linear-jira.mdx
+  s_4c5ba332d4d33f::t_d80ab89a3a6bc9 21
+apps/docs/content/docs/compare/linear-jira.zh.mdx
+  s_4c5ba332d4d33f::t_5fcd4ef9456ff0 21
+apps/docs/content/docs/compare/openhands-devin-factory.mdx
+  s_4c5ba332d4d33f::t_493cc2341f1bd4 6,22
+apps/docs/content/docs/compare/openhands-devin-factory.zh.mdx
+  s_4c5ba332d4d33f::t_7f139f10087f5b 6,22
+apps/docs/content/docs/compare/worktree-managers.mdx
+  s_4c5ba332d4d33f::t_97cf7ac072294c 27
+apps/docs/content/docs/compare/worktree-managers.zh.mdx
+  s_4c5ba332d4d33f::t_63da68d317211a 27
+apps/docs/content/docs/environment-variables.mdx
+  s_4c5ba332d4d33f::t_854103743709d4 461,476-477
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_4c5ba332d4d33f::t_6e1bc54a41a36f 455,470-471
+apps/docs/lib/env-var-coverage.test.ts
+  s_4c5ba332d4d33f::t_b613f68f1bd343 27,45-48,52,56,117-118,174,206-211
+apps/docs/lib/runtime-facts-coverage.test.ts
+  s_4c5ba332d4d33f::t_3eb880a0d01c31 98,105,115,268-272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3332ea177c18f6d709e20d70fda5cb42cdd90277",
+  "prompts": {},
+  "sessions": {
+    "s_4c5ba332d4d33f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c44f-1f9c-7112-90b5-f2055008ee6e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qianyi.shw <qianyi.shw@antgroup.com>"
+    }
+  }
+}

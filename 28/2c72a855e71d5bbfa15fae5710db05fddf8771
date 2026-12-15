@@ -1,0 +1,23 @@
+scripts/aci-cli-release.test.py
+  s_c30315521d5bb7::t_fe637aa2e2bb05 9,14-29,139
+.aci/harness/prod-release.yml
+  s_c30315521d5bb7::t_67a819fdd02db7 230-233
+.aci/cli-release-formal.yml
+  s_c30315521d5bb7::t_bde82383a847a8 67-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "282c72a855e71d5bbfa15fae5710db05fddf8771",
+  "prompts": {},
+  "sessions": {
+    "s_c30315521d5bb7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21219-a0f4-7e32-9c1e-c435a108c941",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+server/internal/integrations/dima/sync_client.go
+  s_2d1ad9e8015d36::t_68e00b0c2f64e7 176
+server/internal/integrations/dima/sync_test.go
+  s_2d1ad9e8015d36::t_78e1cc3db6e7a5 97-110
+server/internal/handler/dima_sync.go
+  s_2d1ad9e8015d36::t_68e00b0c2f64e7 222-224
+apps/docs/content/docs/dima-integration.mdx
+  s_2d1ad9e8015d36::t_78e1cc3db6e7a5 63
+  s_2d1ad9e8015d36::t_68e00b0c2f64e7 27
+server/pkg/db/queries/dima_sync.sql
+  s_2d1ad9e8015d36::t_98ab5527993404 54
+server/internal/handler/dima_sync_member.go
+  s_2d1ad9e8015d36::t_68e00b0c2f64e7 89
+server/internal/integrations/dima/sync.go
+  s_2d1ad9e8015d36::t_68e00b0c2f64e7 113-116
+server/internal/handler/dima_sync_concurrency_test.go
+  s_2d1ad9e8015d36::t_77861658d6917d 77-80,82
+server/internal/handler/dima_sync_member_test.go
+  s_2d1ad9e8015d36::t_d9d1648ae5e4ff 45,66-68,83-84,138-139
+server/internal/handler/dima_import.go
+  s_2d1ad9e8015d36::t_68e00b0c2f64e7 81,103,156-161
+server/internal/handler/dima_sync_review_test.go
+  s_2d1ad9e8015d36::t_78e1cc3db6e7a5 317-334
+  s_2d1ad9e8015d36::t_d9d1648ae5e4ff 270-295,301-316
+  s_2d1ad9e8015d36::t_77861658d6917d 296-300
+apps/docs/content/docs/dima-integration.zh.mdx
+  s_2d1ad9e8015d36::t_68e00b0c2f64e7 27,63
+server/internal/handler/dima_sync_worker.go
+  s_2d1ad9e8015d36::t_68e00b0c2f64e7 557,649-651,715,719-722,725
+  s_2d1ad9e8015d36::t_78e1cc3db6e7a5 149,213-221,224,228,241,270-273
+server/pkg/db/generated/dima_sync.sql.go
+  s_2d1ad9e8015d36::t_5c23a1b21ed65c 277
+server/internal/integrations/dima/sync_client_test.go
+  s_2d1ad9e8015d36::t_d9d1648ae5e4ff 85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "32aed3bce0fd84a81bfebb473bca108f009c6b68",
+  "prompts": {},
+  "sessions": {
+    "s_2d1ad9e8015d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edff-1310-7440-8ae7-558f34f2e5c4",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

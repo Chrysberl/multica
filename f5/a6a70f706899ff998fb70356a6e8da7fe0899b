@@ -1,0 +1,48 @@
+apps/docs/content/docs/runtime-pools.mdx
+  h_33a1bf155b9880 169,461-463
+apps/docs/content/docs/runtime-pools.zh.mdx
+  h_33a1bf155b9880 159,377-379
+server/internal/daemon/config.go
+  h_33a1bf155b9880 118
+server/internal/daemon/daemon.go
+  h_33a1bf155b9880 8810-8811
+server/internal/daemon/daemon_script.go
+  h_33a1bf155b9880 116,118-120,186
+server/internal/daemon/daemon_script_test.go
+  h_33a1bf155b9880 39,61
+server/internal/daemon/execenv/pool_task_home.go
+  h_33a1bf155b9880 1-91
+server/internal/daemon/execenv/pool_task_home_test.go
+  h_33a1bf155b9880 1-144
+server/internal/daemon/execenv/task_home.go
+  h_33a1bf155b9880 45-47,68-70,230
+server/internal/daemon/execenv/task_home_test.go
+  h_33a1bf155b9880 11,30,35,37,79,124-129,131-139,141-143
+server/internal/daemon/pool_workdir_resume_test.go
+  h_33a1bf155b9880 22
+server/internal/daemon/pool_worker.go
+  h_33a1bf155b9880 140-144,206-210,213-239
+server/internal/daemon/pool_worker_env.go
+  h_33a1bf155b9880 1-45
+server/internal/daemon/pool_worker_env_test.go
+  h_33a1bf155b9880 1-123
+server/internal/daemon/pool_worker_terminal_test.go
+  h_33a1bf155b9880 1-103
+server/internal/daemon/pool_worker_test.go
+  h_33a1bf155b9880 30-31
+server/internal/service/builtin_skills/multica-platform/references/runtime-pools-source-map.md
+  h_33a1bf155b9880 21-22
+server/internal/service/builtin_skills/multica-platform/references/runtimes.md
+  h_33a1bf155b9880 429-431
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "f5a6a70f706899ff998fb70356a6e8da7fe0899b",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

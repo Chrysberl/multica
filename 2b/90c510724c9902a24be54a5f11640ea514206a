@@ -1,0 +1,24 @@
+apps/docs/content/docs/providers.mdx
+  h_33a1bf155b9880 67-68
+apps/docs/content/docs/providers.zh.mdx
+  h_33a1bf155b9880 67-68
+server/internal/daemon/daemon.go
+  h_33a1bf155b9880 7765-7768
+server/internal/daemon/model_qualify_test.go
+  h_33a1bf155b9880 168-216
+server/pkg/agent/thinking.go
+  h_33a1bf155b9880 335-339
+server/pkg/agent/thinking_test.go
+  h_33a1bf155b9880 12,486-514
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "2b90c510724c9902a24be54a5f11640ea514206a",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

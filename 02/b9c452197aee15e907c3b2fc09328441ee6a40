@@ -1,0 +1,53 @@
+packages/views/issues/components/issue-detail.tsx
+  s_d68d7b3654d5dc::t_c7db2bf8396f86 5495,5509,5512,5515
+packages/views/workflows/components/workflow-dag-board.test.tsx
+  s_d68d7b3654d5dc::t_4816eadaba27a9 93,111,185-210
+  s_d68d7b3654d5dc::t_d98ad58855c0cd 211,213-220
+  s_d68d7b3654d5dc::t_88d05f9da64804 3,88,124-184
+  s_d68d7b3654d5dc::t_71211f67e552d1 212
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_d68d7b3654d5dc::t_88d05f9da64804 4,711-744
+  s_d68d7b3654d5dc::t_106bb720498dad 745
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_d68d7b3654d5dc::t_f2fba7389e76eb 25,453,459-461
+  s_d68d7b3654d5dc::t_264cea3d746a65 3,155,189,226,228-229,247-248,452,454-456
+packages/views/workflows/components/workflow-dag-board.tsx
+  s_d68d7b3654d5dc::t_264cea3d746a65 4-5,233-234,280-281,284-344,346-347,370,381-382,454-458,463-476
+  s_d68d7b3654d5dc::t_9ce8a33e5cdf3d 268-279
+  s_d68d7b3654d5dc::t_f2fba7389e76eb 351-352,362,376
+packages/views/locales/zh-Hans/workflows.json
+  s_d68d7b3654d5dc::t_f2fba7389e76eb 112
+docs/ui-design-contract.md
+  s_d68d7b3654d5dc::t_c432fa325c340d 156-157
+apps/docs/content/docs/squads.mdx
+  s_d68d7b3654d5dc::t_8fc02196b530e5 306
+  s_d68d7b3654d5dc::t_ce18dc83e42981 308
+e2e/workflow-board-interactions.spec.ts
+  s_d68d7b3654d5dc::t_d090e3de626933 1-49,51-58,60-72,74,78-130,132-169
+  s_d68d7b3654d5dc::t_d98ad58855c0cd 131
+  s_d68d7b3654d5dc::t_4bb0ef10c277d6 50
+  s_d68d7b3654d5dc::t_0c98b691870028 59
+  s_d68d7b3654d5dc::t_5b99478e1f1cdd 73
+  s_d68d7b3654d5dc::t_87b7520de0754b 75-77
+apps/docs/content/docs/squads.zh.mdx
+  s_d68d7b3654d5dc::t_a6765f941c9daf 309
+  s_d68d7b3654d5dc::t_ce18dc83e42981 311
+packages/views/locales/en/workflows.json
+  s_d68d7b3654d5dc::t_f2fba7389e76eb 112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "02b9c452197aee15e907c3b2fc09328441ee6a40",
+  "prompts": {},
+  "sessions": {
+    "s_d68d7b3654d5dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18109-bec2-7b22-9326-2e79c3075da3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

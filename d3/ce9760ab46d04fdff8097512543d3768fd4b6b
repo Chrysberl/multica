@@ -1,0 +1,19 @@
+server/internal/service/builtin_skills/multica-platform/references/agents.md
+  s_e8b604320f726b::t_1aaaf4eacb44e0 130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d3ce9760ab46d04fdff8097512543d3768fd4b6b",
+  "prompts": {},
+  "sessions": {
+    "s_e8b604320f726b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19fd1-89c2-7933-b436-fac8719a3d68",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 125
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 89
+server/internal/antdingtalk/dingtalk/dingtalk_channel.go
+  h_dd9f7e963c6b73 9,153-155,200
+server/internal/antdingtalk/dingtalk/external_group_test.go
+  h_dd9f7e963c6b73 1-312
+server/internal/antdingtalk/dingtalk/inbound.go
+  h_dd9f7e963c6b73 27-28,87-88,123-139,141-153,158-166,174,186,278-280,390-392
+server/internal/antdingtalk/dingtalk/inbound_test.go
+  h_dd9f7e963c6b73 258-323
+server/internal/antdingtalk/dingtalk/replier.go
+  h_dd9f7e963c6b73 44-49,154,266-269,275-280,289
+server/internal/antdingtalk/dingtalk/replier_test.go
+  h_dd9f7e963c6b73 275-353
+server/internal/antdingtalk/dingtalk/resolvers.go
+  h_dd9f7e963c6b73 284-338,340,352-361,586-589,825-827,833-847
+server/internal/antdingtalk/dingtalk/speaker_test.go
+  h_dd9f7e963c6b73 141-263
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "23825462c9cf75ef7cb3babc912dd001745b44aa",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

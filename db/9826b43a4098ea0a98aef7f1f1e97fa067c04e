@@ -1,0 +1,29 @@
+apps/docs/content/docs/cli.mdx
+  s_c109efec28b27f::t_aedd868e9026bf 747
+apps/docs/content/docs/cli.zh.mdx
+  s_c109efec28b27f::t_8ebe5c62e3f54a 718
+apps/docs/content/docs/squads.mdx
+  s_c109efec28b27f::t_f77acc00e41c3a 653
+docs/workflow-ops-runbook.md
+  s_c109efec28b27f::t_0fa33b51d36f11 37
+server/cmd/multica/cmd_workflow_runs.go
+  s_c109efec28b27f::t_d08deb2e8daa07 258-260
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  s_c109efec28b27f::t_f282220348c070 157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "db9826b43a4098ea0a98aef7f1f1e97fa067c04e",
+  "prompts": {},
+  "sessions": {
+    "s_c109efec28b27f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a25960-e898-73d6-8891-5da17e8897ee",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@antgroup.com>"
+    }
+  }
+}

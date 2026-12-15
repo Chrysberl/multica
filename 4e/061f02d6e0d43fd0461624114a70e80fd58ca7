@@ -1,0 +1,36 @@
+apps/docs/content/docs/squads.mdx
+  h_736e25de75185c 254
+apps/docs/content/docs/squads.zh.mdx
+  h_736e25de75185c 398
+docs/workflow-skill-source-map.md
+  h_736e25de75185c 11
+server/internal/service/builtin_skills/multica-workflows/SKILL.md
+  h_736e25de75185c 198-202
+server/internal/service/builtin_skills/multica-workflows/references/operations.md
+  h_736e25de75185c 153-163
+server/internal/service/workflow_v2_source.go
+  h_736e25de75185c 185-206,280-281,307,443,568-570,574-591,594-595
+server/internal/service/workflow_v2_source_evidence_test.go
+  h_736e25de75185c 57
+server/internal/service/workflow_v2_source_limits_test.go
+  h_736e25de75185c 17
+server/internal/service/workflow_v2_source_rebind_test.go
+  h_736e25de75185c 1-155
+server/pkg/db/generated/workflow_run.sql.go
+  h_736e25de75185c 1514-1579
+server/pkg/db/queries/workflow_run.sql
+  h_736e25de75185c 121-133
+specs/multica-ad-245/TECH.md
+  h_736e25de75185c 147-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "4e061f02d6e0d43fd0461624114a70e80fd58ca7",
+  "prompts": {},
+  "humans": {
+    "h_736e25de75185c": {
+      "author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

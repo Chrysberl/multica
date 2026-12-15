@@ -1,0 +1,25 @@
+server/internal/service/builtin_skills/multica-troubleshooting/references/evidence.md
+  s_bb9514a503f79d::t_0df2c9c316a6c3 5-10,48-49,110-111
+server/internal/service/builtin_skills/multica-troubleshooting/references/failure-paths.md
+  s_bb9514a503f79d::t_c1665da23e39ed 32-34,57-58,110-111,131,142-145,168-170
+  s_bb9514a503f79d::t_acb48eade958ca 76,86-87,123-125
+  s_bb9514a503f79d::t_0df2c9c316a6c3 1-31,35-56,59-75,77-85,88-109,112-122,126-130,132-141,146-167,171-192,195-244
+server/internal/service/builtin_skills/multica-troubleshooting/SKILL.md
+  s_bb9514a503f79d::t_0df2c9c316a6c3 22-23,28-33,82-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e3326643493b1d55c99af957499bbf8e2ae1f36a",
+  "prompts": {},
+  "sessions": {
+    "s_bb9514a503f79d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ac-ca3d-7a33-8f5a-03bc8cb967ed",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "严昌龙 <yanchanglong@U-VH40QHKK-0300.local>"
+    }
+  }
+}

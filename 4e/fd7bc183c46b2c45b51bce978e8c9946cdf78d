@@ -1,0 +1,14 @@
+.antcode-comment-probe.txt
+  h_d9dee50117b31f 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4efd7bc183c46b2c45b51bce978e8c9946cdf78d",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

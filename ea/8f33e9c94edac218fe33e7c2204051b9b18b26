@@ -1,0 +1,33 @@
+apps/docs/content/docs/agents.zh.mdx
+  s_f5990153f650b8::t_3589cf5468b069 154-155
+packages/views/agents/components/runtime-picker.tsx
+  s_f5990153f650b8::t_3589cf5468b069 36,49,135,201
+packages/views/agents/components/clone-agent-dialog.test.tsx
+  s_f5990153f650b8::t_cfc5598943584b 367-368
+  s_f5990153f650b8::t_3589cf5468b069 409
+  s_f5990153f650b8::t_90f435cbadaf0a 73,352-366,369-372
+  s_f5990153f650b8::t_5ebf5597e8f478 27-28,98,125-136,139-140,207-208,321,331,336-337,339-342,373-408,410-424
+  s_f5990153f650b8::t_3ad0314f5fbc4f 425
+apps/docs/content/docs/agents.mdx
+  s_f5990153f650b8::t_3589cf5468b069 150-151
+packages/views/agents/components/clone-agent-dialog.tsx
+  s_f5990153f650b8::t_3589cf5468b069 48,230,280,282,285,288-290
+packages/views/agents/components/runtime-picker.test.tsx
+  s_f5990153f650b8::t_5ebf5597e8f478 117-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "ea8f33e9c94edac218fe33e7c2204051b9b18b26",
+  "prompts": {},
+  "sessions": {
+    "s_f5990153f650b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18031-e10c-7d11-9736-279be6718c42",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

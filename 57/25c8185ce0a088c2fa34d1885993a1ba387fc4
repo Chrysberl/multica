@@ -1,0 +1,57 @@
+apps/docs/content/docs/squads.mdx
+  s_d860ac0b32959b::t_409bd1d02bdef1 305
+  s_d860ac0b32959b::t_5f34f85b132bda 303
+  s_d860ac0b32959b::t_9e214a3ad98526 317
+packages/core/workflows/board-store.ts
+  s_d860ac0b32959b::t_2b4cc66f9e48ac 13-41,45-55,59,61
+packages/views/locales/zh-Hans/workflows.json
+  s_d860ac0b32959b::t_9d5c76e6b4bd51 111,170
+packages/views/workflows/components/workflow-v2-step-panel.test.tsx
+  s_d860ac0b32959b::t_bcffc25bb7a47e 514-517
+  s_d860ac0b32959b::t_e44c5bacfd9718 33,87-89,112-114
+  s_d860ac0b32959b::t_20474c2e335f57 277-284,287,293-297
+  s_d860ac0b32959b::t_049fe35634a69c 698-707,713-714
+  s_d860ac0b32959b::t_9e214a3ad98526 275,285-286,290
+  s_d860ac0b32959b::t_62b90b4443ce6c 298
+packages/views/workflows/components/workflow-v2-run-banner.test.tsx
+  s_d860ac0b32959b::t_dd2588ed1aeae5 786-788
+  s_d860ac0b32959b::t_e44c5bacfd9718 18-23,157-166
+  s_d860ac0b32959b::t_049fe35634a69c 252-256,525,529
+  s_d860ac0b32959b::t_4533c879862c38 298-301,784-785
+packages/views/workflows/components/workflow-v2-step-panel.tsx
+  s_d860ac0b32959b::t_27305e231ee85a 199
+  s_d860ac0b32959b::t_9e214a3ad98526 23,69,226-228,240
+  s_d860ac0b32959b::t_107654e9d5711b 21,61,150,153-154,216-217,283,298,396-415,424-425
+  s_d860ac0b32959b::t_20474c2e335f57 70-72,74-94,202,229-233,439,441
+  s_d860ac0b32959b::t_89b7b9cbd1a57d 73
+  s_d860ac0b32959b::t_f7ddc9d34b9b94 359-381,383-387
+packages/core/workflows/board-store.test.ts
+  s_d860ac0b32959b::t_f07086c382c0a2 1-37
+packages/views/workflows/components/workflow-v2-run-banner.tsx
+  s_d860ac0b32959b::t_362fcd13e086e6 31,58,124-129,131,507-509,511,513-515,531-532,537
+  s_d860ac0b32959b::t_ad808db85bbee5 113
+  s_d860ac0b32959b::t_c8598260422871 350
+  s_d860ac0b32959b::t_dd2588ed1aeae5 346-348
+packages/views/locales/en/workflows.json
+  s_d860ac0b32959b::t_9d5c76e6b4bd51 111,170
+apps/docs/content/docs/squads.zh.mdx
+  s_d860ac0b32959b::t_5f34f85b132bda 306
+  s_d860ac0b32959b::t_9e214a3ad98526 320
+  s_d860ac0b32959b::t_409bd1d02bdef1 308,324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "5725c8185ce0a088c2fa34d1885993a1ba387fc4",
+  "prompts": {},
+  "sessions": {
+    "s_d860ac0b32959b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a162c3-7aee-7721-b1d5-b6143921ec16",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "云弋 <rubi.wr@antgroup.com>"
+    }
+  }
+}

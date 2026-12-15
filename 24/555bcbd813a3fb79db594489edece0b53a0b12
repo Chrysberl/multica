@@ -1,0 +1,14 @@
+.aci/dev-deploy.yml
+  h_dd9f7e963c6b73 39-42,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "24555bcbd813a3fb79db594489edece0b53a0b12",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

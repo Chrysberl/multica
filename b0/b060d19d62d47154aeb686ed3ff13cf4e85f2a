@@ -1,0 +1,153 @@
+server/cmd/server/official_cli_auth_integration_test.go
+  s_5dddad604a096f::t_e35a0c4869c25d 1-85,87-119,121-160
+  s_5dddad604a096f::t_49d6c4111221da 120
+  s_5dddad604a096f::t_9d7ae42b8ca6c9 86
+specs/cli-unified-auth/API-INVENTORY.md
+  s_5dddad604a096f::t_6a4bb4dee4235f 18
+  s_5dddad604a096f::t_3c3a9479214d31 143-144
+  s_5dddad604a096f::t_e00d868eb467d5 196,200-202,204,211-213,220,251
+  s_5dddad604a096f::t_c53f89a5059d32 3-4,6,8,10-15,17,19,21,23-78,80-92,94-111,113-128,130-134,136-142,145-158,160-164,166-195,197-199,203,205-210,214-219,221-232,234-239,241-250,252-456
+  s_5dddad604a096f::t_4140770f642c98 9,16,79,93,112,129,135,159,165,233,240
+  s_5dddad604a096f::t_aa6302a5b5da56 1-2,5,7,20,22
+specs/cli-unified-auth/api-callsite-audit.json
+  s_5dddad604a096f::t_4140770f642c98 14,23
+  s_5dddad604a096f::t_5b52bb6195b1f0 1-13,15-22,24-3771
+specs/cli-unified-auth/api-route-catalog.csv
+  s_5dddad604a096f::t_5b52bb6195b1f0 1-395,397-739
+  s_5dddad604a096f::t_4140770f642c98 396
+apps/docs/content/docs/auth-tokens.zh.mdx
+  s_5dddad604a096f::t_92d257619b5939 78,87
+server/cmd/multica/cmd_property.go
+  s_5dddad604a096f::t_7c0cf384d71542 292,320,362,384,437,940,981,1031
+server/internal/cli/official_auth_test.go
+  s_5dddad604a096f::t_60d7cbde1febde 128-129,252
+  s_5dddad604a096f::t_7771eb260f35c9 76,82,130-251
+server/internal/service/builtin_skills/multica-platform/references/authentication-source-map.md
+  s_5dddad604a096f::t_92d257619b5939 4,8-10,13,15
+specs/cli-unified-auth/openapi.yaml
+  s_5dddad604a096f::t_4acdde49b8d2c6 4-5,7,11-2656,2659-4068,4074-4089,4091-4933,4943,4945,4947,4949-4950
+apps/docs/content/docs/auth-tokens.mdx
+  s_5dddad604a096f::t_92d257619b5939 78,87
+apps/docs/content/docs/cli.mdx
+  s_5dddad604a096f::t_92d257619b5939 88,90,92,97-99,102,104-106
+  s_5dddad604a096f::t_1e89e0f5ca5035 608
+server/cmd/multica/official_daemon_auth_test.go
+  s_5dddad604a096f::t_49d6c4111221da 69,73-75
+  s_5dddad604a096f::t_95f87f092b874b 1-68,70-72,76-154
+apps/docs/content/docs/cli.zh.mdx
+  s_5dddad604a096f::t_92d257619b5939 88,90,92,97-99,102,104-106
+  s_5dddad604a096f::t_0c968d737e2cb5 579
+server/internal/service/builtin_skills/multica-platform/SKILL.md
+  s_5dddad604a096f::t_92d257619b5939 75-77
+specs/cli-unified-auth/TECH.md
+  s_5dddad604a096f::t_aa6302a5b5da56 3,5,8-10,13,15,17-25,27,29,31,33,35,37-41
+server/internal/daemon/official_auth_test.go
+  s_5dddad604a096f::t_f27484c2c89f21 1-46
+specs/cli-unified-auth/ONBOARDING.md
+  s_5dddad604a096f::t_35f7546263bf34 8,75-96,98-103
+  s_5dddad604a096f::t_b7ead4efba41e2 97
+server/cmd/multica/cmd_agent.go
+  s_5dddad604a096f::t_1e2b261c4f8956 548,604,670,803,934,958,982,1036,1119,1152,1178,1254,1290
+server/cmd/multica/cmd_agent_copy.go
+  s_5dddad604a096f::t_4d4b955e423487 103
+server/cmd/multica/cmd_agent_mcp.go
+  s_5dddad604a096f::t_26593b0c065705 98,115,141,159
+server/cmd/multica/cmd_agent_memory.go
+  s_5dddad604a096f::t_1e483e2060339c 91,146,213,259
+server/cmd/multica/cmd_agent_workflow_import.go
+  s_5dddad604a096f::t_94eb5fb32df0e6 140
+server/cmd/multica/cmd_attachment.go
+  s_5dddad604a096f::t_f9f8c04bf3f27e 68,141
+server/cmd/multica/cmd_auth.go
+  s_5dddad604a096f::t_9568394f188234 368,470,597
+server/cmd/multica/cmd_autopilot.go
+  s_5dddad604a096f::t_8f727ec7df0f28 212,280,413,523,668,690,787,843,907,1026,1076,1165
+server/cmd/multica/cmd_autopilot_counted.go
+  s_5dddad604a096f::t_468837deb3fa8e 38
+server/cmd/multica/cmd_autopilot_once.go
+  s_5dddad604a096f::t_9b51f0d00999eb 70
+server/cmd/multica/cmd_chat.go
+  s_5dddad604a096f::t_cb604382638ea9 110,208
+server/cmd/multica/cmd_daemon.go
+  s_5dddad604a096f::t_cb2c01a5ed34cc 538,548-563,601,955-957,1265,1289,2015,2028
+server/cmd/multica/cmd_issue.go
+  s_5dddad604a096f::t_939bf784d836d6 777,1071,1134,1233,1524,1887,2077,2142,2281,2541,2729,2944,2971,3006,3039,3150,3222,3288,3322,3363,3424,3477
+server/cmd/multica/cmd_issue_checkout_records.go
+  s_5dddad604a096f::t_ebc9290feee6e1 50
+server/cmd/multica/cmd_issue_dima.go
+  s_5dddad604a096f::t_b587b5a14bfed5 138
+server/cmd/multica/cmd_issue_label.go
+  s_5dddad604a096f::t_b889ecfb052552 63,92,126
+server/cmd/multica/cmd_issue_metadata.go
+  s_5dddad604a096f::t_a25be55184653e 172,224,272,307
+server/cmd/multica/cmd_issue_timeline.go
+  s_5dddad604a096f::t_ca7e567399b615 87
+server/cmd/multica/cmd_issue_wakeup.go
+  s_5dddad604a096f::t_faa8b90e9086b1 101
+server/cmd/multica/cmd_label.go
+  s_5dddad604a096f::t_26386c80473eb4 94,153,206,236,285
+server/cmd/multica/cmd_login.go
+  s_5dddad604a096f::t_cfc953a4848a60 101,104,109-118
+server/cmd/multica/cmd_notification_group.go
+  s_5dddad604a096f::t_8413774c86ae04 108,129,180
+server/cmd/multica/cmd_notification_group_rules.go
+  s_5dddad604a096f::t_79352994a7cad0 71
+server/cmd/multica/cmd_official_auth.go
+  s_5dddad604a096f::t_fcfdca255ebd08 39-41,100
+server/cmd/multica/cmd_official_auth_test.go
+  s_5dddad604a096f::t_44553b10c15b63 131-133,137-147,149-150,172,178-182,192,211
+server/cmd/multica/cmd_project.go
+  s_5dddad604a096f::t_b21a5c6123b369 203,264,316,398,477,507,539,635,669,940
+server/cmd/multica/cmd_repo.go
+  s_5dddad604a096f::t_4c03c0ff0d494e 375
+server/cmd/multica/cmd_resource_label.go
+  s_5dddad604a096f::t_7cbc7065c3178d 69,89,116
+server/cmd/multica/cmd_resource_owner.go
+  s_5dddad604a096f::t_e3861c590cb901 41
+server/cmd/multica/cmd_runtime.go
+  s_5dddad604a096f::t_c5f5d24e7c84d0 110,146,189,221,272,306
+server/cmd/multica/cmd_runtime_profile.go
+  s_5dddad604a096f::t_a824318e4d720b 139,198,256,280
+server/cmd/multica/cmd_skill.go
+  s_5dddad604a096f::t_77f3bee91f5dd8 282,316,347,410,475,493,519,665,708,750,791
+server/cmd/multica/cmd_skill_label.go
+  s_5dddad604a096f::t_b9611cdae737d1 64,88,118
+server/cmd/multica/cmd_squad.go
+  s_5dddad604a096f::t_01708879f1c930 35,94,148,200,281,316,369,420,467,507,556,616
+server/cmd/multica/cmd_user.go
+  s_5dddad604a096f::t_d93de1191682c2 119
+server/cmd/multica/cmd_workflow.go
+  s_5dddad604a096f::t_49f62e1a40b854 51,97,195,276,380
+server/cmd/multica/cmd_workflow_hook.go
+  s_5dddad604a096f::t_4760c856b68071 64,100,132
+server/cmd/multica/cmd_workspace.go
+  s_5dddad604a096f::t_74b7a6ec2f80ef 232-241,356,512,611,637,675,722,753,822,901
+server/cmd/multica/official_daemon_auth.go
+  s_5dddad604a096f::t_6cbdc98c6beea4 1-125
+server/cmd/multica/official_sdk.go
+  s_5dddad604a096f::t_2d03de572ffde8 17-19,29
+server/internal/cli/client.go
+  s_5dddad604a096f::t_a1ff7f2aca3e99 270,296,327,356,383,413,443,530,608,668,738,777,811,828-833
+server/internal/cli/config.go
+  s_5dddad604a096f::t_e058ca6003efcb 30,400-407
+server/internal/cli/official_auth.go
+  s_5dddad604a096f::t_6e0b9b59525e62 6-7,47-51,53,55-60,63-65
+server/internal/daemon/daemon.go
+  s_5dddad604a096f::t_60369b33bf1cfc 2231,2239,2241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b0b060d19d62d47154aeb686ed3ff13cf4e85f2a",
+  "prompts": {},
+  "sessions": {
+    "s_5dddad604a096f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19f40-3f31-7981-abda-5cb00b60a8eb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+specs/multica-ad-408/TECH.md
+  s_6015fac8dee924::t_5c323e21b362ce 1-23
+server/internal/handler/issue_duplicate_maintenance_test.go
+  s_6015fac8dee924::t_1f1b06d38ed3b0 204-205
+server/internal/handler/issue.go
+  s_6015fac8dee924::t_94fd9a2eaff4c3 317-328,330-331,333-336,346,350,4007
+  s_6015fac8dee924::t_301f716451b129 347-349,351-363,4371-4375,4411-4414,4477,5273-5277,5334
+server/internal/handler/workflow_reassignment_test.go
+  s_6015fac8dee924::t_1f1b06d38ed3b0 5,18-33
+  s_6015fac8dee924::t_5ee4150c4bdae3 1-4,6-17,34-80,82-129,131-158,160-185,187-243,245-259,261,263,265,275-312
+  s_6015fac8dee924::t_8658909b8b289d 81,130,159,186,244
+  s_6015fac8dee924::t_5c323e21b362ce 260,262,264,266-274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cd3752b2eb0af4a403a3a26d803be657003896d3",
+  "prompts": {},
+  "sessions": {
+    "s_6015fac8dee924": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e22a-b574-7151-be0f-7e67d8388752",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "空弦 <chao.yc@antgroup.com>"
+    }
+  }
+}

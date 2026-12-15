@@ -1,0 +1,52 @@
+server/internal/handler/comment_submission_test.go
+  s_3590c57316e0cd::t_5181249842a786 164-165,167-173,175-177,179-187,190,193-194,196-197,200-201,204-209,211,214
+packages/core/types/index.ts
+  s_3590c57316e0cd::t_9c755ed0f0c530 170
+apps/docs/content/docs/cli.zh.mdx
+  s_3590c57316e0cd::t_9c755ed0f0c530 191,512
+server/cmd/multica/cmd_issue_comment_submission_test.go
+  s_3590c57316e0cd::t_9c755ed0f0c530 42,49,118,129
+server/internal/handler/comment_submission.go
+  s_3590c57316e0cd::t_9c755ed0f0c530 151
+packages/core/types/activity.ts
+  s_3590c57316e0cd::t_9c755ed0f0c530 1
+server/pkg/db/generated/comment.sql.go
+  s_3590c57316e0cd::t_c3fd766f6ed441 241-242,1184,1727,2023,2143,2251,2258,2267,2280,2285,2292,2843,2861
+server/internal/service/builtin_skills/multica-platform/references/issues.md
+  s_3590c57316e0cd::t_9c755ed0f0c530 394,406
+server/pkg/db/queries/comment.sql
+  s_3590c57316e0cd::t_9c755ed0f0c530 111,157,198,205,214,227,232,239,304,491-492,712,730,977
+packages/views/issues/components/comment-card-copy-link.test.tsx
+  s_3590c57316e0cd::t_32e6904a2c376f 179-183
+server/internal/handler/comment.go
+  s_3590c57316e0cd::t_69065fe96fa29c 1012,1044
+apps/docs/content/docs/cli.mdx
+  s_3590c57316e0cd::t_5181249842a786 195
+  s_3590c57316e0cd::t_9c755ed0f0c530 547
+server/internal/service/builtin_skills/multica-platform/references/issues-source-map.md
+  s_3590c57316e0cd::t_9c755ed0f0c530 33
+server/internal/handler/activity.go
+  s_3590c57316e0cd::t_69065fe96fa29c 38-42
+packages/core/api/schemas.test.ts
+  s_3590c57316e0cd::t_f6e0f74c464850 1177
+  s_3590c57316e0cd::t_32e6904a2c376f 1,5-6,1176,1178-1181
+  s_3590c57316e0cd::t_e1d47658251054 1182-1184
+apps/mobile/data/realtime/issue-ws-updaters.test.ts
+  s_3590c57316e0cd::t_303d00a1e67cae 1,7,347-359
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b159a61672537c00162423ab9663d051b4a92382",
+  "prompts": {},
+  "sessions": {
+    "s_3590c57316e0cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf01-0634-7602-9a50-39bd5bfd67a0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}
