@@ -6,6 +6,10 @@ server/cmd/server/router.go
   s_b7a1649c69ed4f::t_9196a0b4ddef1f 3301
 server/pkg/db/queries/webhook_delivery.sql
   s_b7a1649c69ed4f::t_03170c778b1e1b 186
+server/internal/handler/ant_webhook_delivery_receipts.go
+  s_b7a1649c69ed4f::t_be7270e5c74a9a 1-48
+server/pkg/db/queries/ant_webhook_delivery_receipts.sql
+  s_b7a1649c69ed4f::t_be7270e5c74a9a 1-11
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -24,6 +28,7 @@ server/pkg/db/queries/webhook_delivery.sql
   },
   "trace_turns": {
     "t_03d9d7ddc30a52": 104,
-    "t_200c299e81a57c": 104
+    "t_200c299e81a57c": 104,
+    "t_be7270e5c74a9a": 104
   }
 }
