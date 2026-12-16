@@ -1,0 +1,44 @@
+apps/docs/content/docs/mentioning-agents.mdx
+  h_302ffad9615063 71
+apps/docs/content/docs/mentioning-agents.zh.mdx
+  h_302ffad9615063 71
+apps/docs/content/docs/squads.mdx
+  h_302ffad9615063 543
+apps/docs/content/docs/squads.zh.mdx
+  h_302ffad9615063 541
+packages/views/editor/extensions/slash-command-suggestion.ant.test.tsx
+  h_302ffad9615063 1-55
+packages/views/locales/en/editor.json
+  h_302ffad9615063 148
+packages/views/locales/zh-Hans/editor.json
+  h_302ffad9615063 144
+server/internal/handler/comment.go
+  h_302ffad9615063 1655,2525-2526
+server/internal/handler/comment_new_session_antigravity_ant_test.go
+  h_302ffad9615063 1-243
+server/internal/service/ant_new_session_policy.go
+  h_302ffad9615063 1-20
+server/internal/service/ant_new_session_policy_ant_test.go
+  h_302ffad9615063 1-53
+server/internal/service/builtin_skills/multica-workflows/references/execution.md
+  h_302ffad9615063 165
+server/internal/service/squad_new_session.go
+  h_302ffad9615063 127
+server/internal/service/workflow_v2_new_session.go
+  h_302ffad9615063 155-156,177-178,316
+server/pkg/agent/antigravity.go
+  h_302ffad9615063 1086-1087
+server/pkg/agent/antigravity_new_session_ant_test.go
+  h_302ffad9615063 1-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bb79b39b470edc748e10391886991bb139d3dd4c",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}
