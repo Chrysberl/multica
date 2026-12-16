@@ -1,0 +1,157 @@
+packages/views/issues/components/ant-code-change-anchor.ts
+  s_681c8b51551d76::t_de75b21ecff0f0 1-3
+server/pkg/db/generated/ant_code_changes.sql.go
+  s_681c8b51551d76::t_65b3a00157264d 219,222,228,231-232,237,239-240,243,291-294
+  s_681c8b51551d76::t_534a6d5276f81f 1-218,220-221,223-227,229-230,233-236,238,241-242,244-290,295-470
+server/internal/daemon/ant_code_changes.go
+  s_681c8b51551d76::t_de75b21ecff0f0 132,305,325,507,517,635-642,712,846,850
+  s_681c8b51551d76::t_22b1f3198b276c 1-131,133-304,306-324,326-506,508-516,518-634,643-711,713-845,847-849,851-1205
+packages/views/issues/components/ant-code-changes-pierre-view.tsx
+  s_681c8b51551d76::t_de75b21ecff0f0 1-83
+server/pkg/db/queries/ant_code_changes.sql
+  s_681c8b51551d76::t_de75b21ecff0f0 68-69
+  s_681c8b51551d76::t_4a84f34cbedac3 72,75
+  s_681c8b51551d76::t_6cc5668158a8d5 1-67,70-71,73-74,76-100
+packages/views/issues/components/ant-code-changes-drawer.tsx
+  s_681c8b51551d76::t_de75b21ecff0f0 35
+  s_681c8b51551d76::t_259f6e4b1913ad 1-34,36-447
+server/internal/handler/ant_code_changes.go
+  s_681c8b51551d76::t_4a84f34cbedac3 541,548,551
+  s_681c8b51551d76::t_de75b21ecff0f0 19-538,542-547,549-550,552-556,575,676,679,682,685,691-692,695,698,716,719,727,730,733,741
+  s_681c8b51551d76::t_b802ae6bebfede 1-18,539-540,557-574,576-675,677-678,680-681,683-684,686-690,693-694,696-697,699-715,717-718,720-726,728-729,731-732,734-740,742-749
+server/pkg/db/generated/models.go
+  s_681c8b51551d76::t_534a6d5276f81f 674-698
+  s_681c8b51551d76::t_37631650fc0392 672-673
+apps/docs/content/docs/tasks.mdx
+  s_681c8b51551d76::t_42e16b3877bba3 116-125
+apps/docs/content/docs/tasks.zh.mdx
+  s_681c8b51551d76::t_c9932917e85674 124-133
+docs/antmultica-internal-features.md
+  s_681c8b51551d76::t_2ee71b452edbe4 44
+packages/core/api/ant-code-changes-schema.test.ts
+  s_681c8b51551d76::t_4b175b1e34d9e6 1-91
+packages/core/api/ant-code-changes-schema.ts
+  s_681c8b51551d76::t_8793d194041a05 1-64
+packages/core/api/client.ts
+  s_681c8b51551d76::t_5d177112dcfc45 880-882,9281-9316
+packages/core/api/index.ts
+  s_681c8b51551d76::t_d0ae3653308c54 3
+packages/core/api/schemas.ts
+  s_681c8b51551d76::t_0e62b242f913c2 4630,7302-7316
+packages/core/issues/queries.ts
+  s_681c8b51551d76::t_d5967a0bc74d5f 224-229,811-839
+packages/core/realtime/use-realtime-sync.ts
+  s_681c8b51551d76::t_215073b2481375 1427
+packages/core/types/index.ts
+  s_681c8b51551d76::t_901c84a9eec8b0 664-670
+packages/core/types/workspace.ts
+  s_681c8b51551d76::t_9c7b1b2bd3d9ca 194
+packages/views/issues/components/ant-code-changes-chip.tsx
+  s_681c8b51551d76::t_d773fb202bc104 1-191
+packages/views/issues/components/ant-code-changes.ant.test.tsx
+  s_681c8b51551d76::t_4d264801d50e3c 1-273
+packages/views/issues/components/comment-card.tsx
+  s_681c8b51551d76::t_a25a5956b1376b 56,1217-1223,2163-2169
+packages/views/issues/components/inline-comment-run.tsx
+  s_681c8b51551d76::t_22bc17e00d8f96 8,369-377,458-466
+packages/views/issues/components/issue-detail.tsx
+  s_681c8b51551d76::t_fbe22ea13ab81e 130,4977
+packages/views/locales/ant_code_changes_types.ts
+  s_681c8b51551d76::t_302a47c0356896 1-7
+packages/views/locales/en.ts
+  s_681c8b51551d76::t_b0c5120372fb78 3,39
+packages/views/locales/en/ant-code-changes.json
+  s_681c8b51551d76::t_1fd4e8d2a67a4a 1-32
+packages/views/locales/en/settings.json
+  s_681c8b51551d76::t_f4b0f31b4b0bd5 1401-1403
+packages/views/locales/zh-Hans.ts
+  s_681c8b51551d76::t_d1977e4a0823e0 3,39
+packages/views/locales/zh-Hans/ant-code-changes.json
+  s_681c8b51551d76::t_9bb698ab5480fb 1-30
+packages/views/locales/zh-Hans/settings.json
+  s_681c8b51551d76::t_3d47aab064082f 1391-1393
+packages/views/package.json
+  s_681c8b51551d76::t_ef726237dca161 117
+packages/views/settings/components/ant-settings-search.ts
+  s_681c8b51551d76::t_c02ce2ce676b33 9
+packages/views/settings/components/labs-tab.test.tsx
+  s_681c8b51551d76::t_812df69bf4b88a 247-265
+packages/views/settings/components/labs-tab.tsx
+  s_681c8b51551d76::t_6ec66d3f709eab 75-84,161-177
+pnpm-lock.yaml
+  s_681c8b51551d76::t_68d3a8bf57ac6b 33-35,1329-1331,3891-3931,7942-7945,10091-10093,15727-15756,16627,16629,19922-19923,22596-22597
+pnpm-workspace.yaml
+  s_681c8b51551d76::t_9d5089c6ac698d 14
+server/cmd/migrate/main.go
+  s_681c8b51551d76::t_25de91f7496d6f 176-177
+server/cmd/server/router.go
+  s_681c8b51551d76::t_7be78a22132cfb 55,2261-2262,3124-3125
+server/internal/daemon/ant_code_changes_test.go
+  s_681c8b51551d76::t_47573ed1269af4 1-302
+server/internal/daemon/client.go
+  s_681c8b51551d76::t_639badd8c1ee09 846-862
+server/internal/daemon/daemon.go
+  s_681c8b51551d76::t_b0744232f5e05d 854-856,9880-9885,10085-10086
+server/internal/daemon/execenv/runtime_config.go
+  s_681c8b51551d76::t_b72854928e0e47 516,520-543,559,561,563
+server/internal/daemon/execenv/sidecar_manifest.go
+  s_681c8b51551d76::t_8383caa3d0df09 83-99
+server/internal/daemon/gc.go
+  s_681c8b51551d76::t_4deb653f502536 411-415
+server/internal/daemon/health.go
+  s_681c8b51551d76::t_09f3d66e81dda0 986
+server/internal/daemon/types.go
+  s_681c8b51551d76::t_2f9179046e5ebd 101
+server/internal/handler/agent.go
+  s_681c8b51551d76::t_fb2583a35ecb55 446
+server/internal/handler/ant_code_changes_test.go
+  s_681c8b51551d76::t_4fc6db0f4919fc 1-370
+server/internal/handler/daemon.go
+  s_681c8b51551d76::t_0440a7cbf2869c 5028
+server/internal/handler/issue.go
+  s_681c8b51551d76::t_aa42e3eafafb8a 135,2832,5534-5545
+server/internal/handler/workspace.go
+  s_681c8b51551d76::t_33d64b44462aa1 2534-2550
+server/internal/handler/workspace_delete_manifest_test.go
+  s_681c8b51551d76::t_fb37e92c280889 29
+server/internal/handler/workspace_labs.go
+  s_681c8b51551d76::t_887e4cbb7423eb 27-31,48-51,98-100,218
+server/migrations/ant_20261216_001_ant_issue_code_change.down.sql
+  s_681c8b51551d76::t_40f6555248f4df 1
+server/migrations/ant_20261216_001_ant_issue_code_change.up.sql
+  s_681c8b51551d76::t_8f5180fb782f30 1-29
+server/migrations/ant_20261216_002_ant_issue_code_change_id_uidx.down.sql
+  s_681c8b51551d76::t_bafef6fa241f83 1
+server/migrations/ant_20261216_002_ant_issue_code_change_id_uidx.up.sql
+  s_681c8b51551d76::t_117be403193165 1-2
+server/migrations/ant_20261216_003_ant_issue_code_change_scope_uidx.down.sql
+  s_681c8b51551d76::t_36649b0e231866 1
+server/migrations/ant_20261216_003_ant_issue_code_change_scope_uidx.up.sql
+  s_681c8b51551d76::t_c356be107a566e 1-2
+server/pkg/protocol/ant_code_changes.go
+  s_681c8b51551d76::t_2508bb057f77cc 1-197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3707053fdcbf47620a6003423262c2f286a27270",
+  "prompts": {},
+  "sessions": {
+    "s_681c8b51551d76": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d7f-143e-7701-86e8-5adcd3faf5aa",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4a84f34cbedac3": 2,
+    "t_534a6d5276f81f": 2,
+    "t_62393eba197512": 1,
+    "t_65b3a00157264d": 2,
+    "t_6cc5668158a8d5": 1,
+    "t_de75b21ecff0f0": 2
+  }
+}

@@ -1,0 +1,28 @@
+server/pkg/db/generated/ant_webhook_delivery_receipts.sql.go
+  s_b7a1649c69ed4f::t_0a473243d12223 22,44-45
+server/internal/handler/ant_webhook_delivery_receipts.go
+  s_b7a1649c69ed4f::t_0a473243d12223 14-15,37-41,53
+server/pkg/db/queries/ant_webhook_delivery_receipts.sql
+  s_b7a1649c69ed4f::t_0a473243d12223 2-3,11
+server/internal/handler/webhook_delivery_receipts_ant_test.go
+  s_b7a1649c69ed4f::t_0a473243d12223 45,59,64-66,71,79,84,87,90-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "893f9e00a82b2d2f06400489ffaa95357dac03db",
+  "prompts": {},
+  "sessions": {
+    "s_b7a1649c69ed4f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a87-70ac-7850-bba3-f87163b9d1e5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "仙希 <yating.pyt@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a473243d12223": 113
+  }
+}
