@@ -1,0 +1,24 @@
+apps/docs/content/docs/environment-variables.mdx
+  h_33a1bf155b9880 41
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_33a1bf155b9880 41
+conf/docker/scripts/admin/bin/start.sh
+  h_33a1bf155b9880 403
+scripts/dev-db-pool-deploy-config.test.sh
+  h_33a1bf155b9880 99-100,106-107
+server/cmd/server/ant_db_pool.go
+  h_33a1bf155b9880 19,21
+server/cmd/server/ant_db_pool_test.go
+  h_33a1bf155b9880 95,107-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "840222bb01bfe607676448a467a9846cff02fce7",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
