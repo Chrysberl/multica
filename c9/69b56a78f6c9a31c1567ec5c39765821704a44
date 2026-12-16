@@ -1,0 +1,62 @@
+packages/views/agents/create/choose-runtime-page.test.tsx
+  s_ad12405c1301d6::t_50b823071caaa0 24-26,56,64-76
+  s_ad12405c1301d6::t_7d9f25ec3eda2f 77-78
+packages/views/agents/create/manual-create-agent-page.tsx
+  s_ad12405c1301d6::t_e605edd49816ed 25,52,64,66,130
+packages/views/runtimes/components/qoder-detail-page.test.tsx
+  s_ad12405c1301d6::t_e605edd49816ed 176
+packages/views/agents/create/agent-created-page.ant.test.tsx
+  s_ad12405c1301d6::t_50b823071caaa0 54-56
+apps/docs/content/docs/agents-create.zh.mdx
+  s_ad12405c1301d6::t_50b823071caaa0 14-15
+packages/views/agents/create/use-create-agent-submit.test.tsx
+  s_ad12405c1301d6::t_90b505057c6e85 103,138,148
+packages/views/layout/panels/team-panel.tsx
+  s_ad12405c1301d6::t_e605edd49816ed 449
+packages/views/agents/create/squad-param.ts
+  s_ad12405c1301d6::t_e605edd49816ed 1-2,6-9,25-28,30,36
+  s_ad12405c1301d6::t_b7149a4f019ebf 3-5,29
+packages/views/agents/create/create-flow-chrome.test.tsx
+  s_ad12405c1301d6::t_50b823071caaa0 7,25-27,45-49
+packages/views/agents/create/use-create-agent-submit.ts
+  s_ad12405c1301d6::t_e605edd49816ed 54,160
+  s_ad12405c1301d6::t_b7149a4f019ebf 19,55
+packages/views/runtimes/components/qoder-detail-page.tsx
+  s_ad12405c1301d6::t_e605edd49816ed 182
+packages/views/agents/create/manual-create-agent-page.test.tsx
+  s_ad12405c1301d6::t_50b823071caaa0 98-103
+apps/docs/content/docs/agents-create.mdx
+  s_ad12405c1301d6::t_50b823071caaa0 14-15
+packages/views/chat/chat-page.tsx
+  s_ad12405c1301d6::t_e605edd49816ed 422
+packages/views/agents/create/create-shell.tsx
+  s_ad12405c1301d6::t_7db27b024efcac 7,15-16,18,25-26,62-82,85-91,105-124,126-133,157,172
+  s_ad12405c1301d6::t_90b505057c6e85 125
+docs/ui-design-contract.md
+  s_ad12405c1301d6::t_50b823071caaa0 88
+packages/views/agents/create/choose-runtime-page.tsx
+  s_ad12405c1301d6::t_e605edd49816ed 31,208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c969b56a78f6c9a31c1567ec5c39765821704a44",
+  "prompts": {},
+  "sessions": {
+    "s_ad12405c1301d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dce-38c3-7792-bbc9-c6cc54005200",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_50b823071caaa0": 6,
+    "t_7db27b024efcac": 6,
+    "t_90b505057c6e85": 6,
+    "t_b7149a4f019ebf": 6,
+    "t_e605edd49816ed": 6
+  }
+}
