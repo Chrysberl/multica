@@ -1,0 +1,38 @@
+packages/views/layout/app-rail.tsx
+  s_ad12405c1301d6::t_11ac5b2a0725e1 421-422,543,549
+packages/views/layout/app-rail.ant.test.tsx
+  s_ad12405c1301d6::t_53d486afa420e0 265,267,273,279-283
+  s_ad12405c1301d6::t_5f43738621c141 275,278
+  s_ad12405c1301d6::t_11ac5b2a0725e1 23-24,263-264,266,268-272,274,276-277,284-297,342
+apps/docs/content/docs/workspaces.mdx
+  s_ad12405c1301d6::t_11ac5b2a0725e1 75-76
+packages/views/layout/ant_rail_artwork.tsx
+  s_ad12405c1301d6::t_11ac5b2a0725e1 23-24,27,30,38,85,103,126
+apps/docs/content/docs/workspaces.zh.mdx
+  s_ad12405c1301d6::t_11ac5b2a0725e1 86-87
+docs/ui-design-contract.md
+  s_ad12405c1301d6::t_11ac5b2a0725e1 89
+packages/views/layout/assets/rail/settings-selected.svg
+  s_ad12405c1301d6::t_c39e4c22e25cd5 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "517f285ad43c1820c0652cc00e3c4f52065d5dbe",
+  "prompts": {},
+  "sessions": {
+    "s_ad12405c1301d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dce-38c3-7792-bbc9-c6cc54005200",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11ac5b2a0725e1": 8,
+    "t_53d486afa420e0": 8,
+    "t_5f43738621c141": 8
+  }
+}
