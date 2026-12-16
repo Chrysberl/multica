@@ -1,0 +1,16 @@
+apps/docs/content/docs/dingtalk-bot-integration.mdx
+  h_dd9f7e963c6b73 430
+apps/docs/content/docs/dingtalk-bot-integration.zh.mdx
+  h_dd9f7e963c6b73 424
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "117bb2a4aeabeb1eca66360bdc9543361d9c6464",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

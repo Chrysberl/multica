@@ -1,0 +1,100 @@
+.aci/base-images.yml
+  h_33a1bf155b9880 35
+apps/docs/content/docs/environment-variables.mdx
+  h_33a1bf155b9880 36-37,39-45,198
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_33a1bf155b9880 36-37,39-45,198
+conf/docker/Dockerfile
+  h_33a1bf155b9880 3
+conf/docker/Dockerfile.base-runtime
+  h_33a1bf155b9880 32
+conf/docker/scripts/admin/bin/resolve-database-url.sh
+  h_33a1bf155b9880 5-29,32-45,53-57,60-64
+conf/docker/scripts/admin/bin/start.sh
+  h_33a1bf155b9880 126-137,363-371,384-392,435,443-462,469-474
+conf/docker/tests/ant_build_optimization.test.mjs
+  h_33a1bf155b9880 85,163
+scripts/dev-db-pool-deploy-config.test.sh
+  h_33a1bf155b9880 10-13,17-19,30-32,34,37-38,45,54-81,93,98-125
+scripts/mist-database-config.test.sh
+  h_33a1bf155b9880 63-72,74,77-88,91-102,448-449
+server/cmd/backfill_ant_issue_originator/main.go
+  h_33a1bf155b9880 23,70
+server/cmd/backfill_codex_usage_cache/main.go
+  h_33a1bf155b9880 23,82
+server/cmd/backfill_delegated_failure_settled/main.go
+  h_33a1bf155b9880 47,154
+server/cmd/backfill_issue_last_activity/main.go
+  h_33a1bf155b9880 26,86
+server/cmd/backfill_task_usage_hourly/main.go
+  h_33a1bf155b9880 54,75
+server/cmd/migrate/dev_bootstrap.go
+  h_33a1bf155b9880 159,201,243
+server/cmd/migrate/main.go
+  h_33a1bf155b9880 1280,1288
+server/cmd/rekey_secrets/main.go
+  h_33a1bf155b9880 50,52-55
+server/cmd/server/ant_db_pool.go
+  h_33a1bf155b9880 1-112
+server/cmd/server/ant_db_pool_test.go
+  h_33a1bf155b9880 1-138
+server/cmd/server/dbstats.go
+  h_33a1bf155b9880 112,228,322
+server/cmd/server/main.go
+  h_33a1bf155b9880 498-505,748-751,754,855,900,939,975,981,1004-1006
+server/cmd/server/router.go
+  h_33a1bf155b9880 327-329,647-651,730,1263
+server/cmd/server/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 20,34
+server/internal/antdingtalk/ant_official_lock_pool_test.go
+  h_33a1bf155b9880 1-22
+server/internal/antdingtalk/official.go
+  h_33a1bf155b9880 29,60-73,245
+server/internal/dbstartup/ant_direct_url.go
+  h_33a1bf155b9880 1-157
+server/internal/dbstartup/ant_direct_url_test.go
+  h_33a1bf155b9880 1-173
+server/internal/handler/ant_session_lock_pool.go
+  h_33a1bf155b9880 1-43
+server/internal/handler/ant_session_lock_pool_test.go
+  h_33a1bf155b9880 1-60
+server/internal/handler/autopilot_antcode_hooks.go
+  h_33a1bf155b9880 101
+server/internal/handler/handler.go
+  h_33a1bf155b9880 22,307
+server/internal/handler/market_skill_refresh_worker.go
+  h_33a1bf155b9880 45,56-63
+server/internal/handler/runtime_pool_quota.go
+  h_33a1bf155b9880 239
+server/internal/handler/runtime_pool_spec.go
+  h_33a1bf155b9880 145
+server/internal/metrics/ant_db_direct_pool_test.go
+  h_33a1bf155b9880 1-27
+server/internal/metrics/db.go
+  h_33a1bf155b9880 58-64
+server/internal/metrics/registry.go
+  h_33a1bf155b9880 16,77-81
+server/internal/service/ant_runtime_pool_lock_pool_test.go
+  h_33a1bf155b9880 1-30
+server/internal/service/runtime_pool_dispatcher.go
+  h_33a1bf155b9880 48,88-104,108,159,260,291
+server/internal/service/runtime_pool_storage.go
+  h_33a1bf155b9880 29,42-48
+server/internal/service/runtime_pool_storage_cleanup.go
+  h_33a1bf155b9880 233
+tools/mist-db-url/main.go
+  h_33a1bf155b9880 23-31
+tools/mist-db-url/main_test.go
+  h_33a1bf155b9880 15-16,51-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "841ca9235d9557f20bd936324fcdf977be987658",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
