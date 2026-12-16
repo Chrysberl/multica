@@ -1,0 +1,19 @@
+conf/docker/Dockerfile
+  s_ca7c1514c4bf55::t_e75eaf27d2aa2d 118-119,132-133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0ccbe53c3b2268f43971d675a474ac3354e78547",
+  "prompts": {},
+  "sessions": {
+    "s_ca7c1514c4bf55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e32-fd93-7a32-bae3-d5b60224f0d4",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  }
+}
