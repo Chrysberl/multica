@@ -1,0 +1,14 @@
+packages/views/issues/components/issue-detail.test.tsx
+  h_33a1bf155b9880 674
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "19d773e877cad6e33eed599412783da613f7ec2b",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

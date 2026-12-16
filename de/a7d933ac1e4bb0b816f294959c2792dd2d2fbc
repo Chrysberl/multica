@@ -1,0 +1,19 @@
+e2e/ant-collection-navigation.spec.ts
+  s_7624b8ffd375c9::t_8ad953bf971a5e 20-22,27-29,62,66,68,87-99,106,110,115-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dea7d933ac1e4bb0b816f294959c2792dd2d2fbc",
+  "prompts": {},
+  "sessions": {
+    "s_7624b8ffd375c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26e80-134c-79a3-b1c6-e518c14498dd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
