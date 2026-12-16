@@ -1,0 +1,18 @@
+server/internal/handler/issue.go
+  h_33a1bf155b9880 2799-2801,2832-2834,2897-2899,2930-2932
+server/internal/handler/request_cancellation_test.go
+  h_33a1bf155b9880 114-116
+server/internal/handler/workspace.go
+  h_33a1bf155b9880 290-292,296-298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5aa1627621df854e0d5679be61e6e2e821d9bc78",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

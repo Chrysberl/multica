@@ -1,0 +1,39 @@
+apps/mobile/data/queries/chat.ts
+  s_da5d997df06bfe::t_7b4fe4d62e287c 15-16,19,65-70,76-91,93-97
+apps/docs/content/docs/mobile-app.mdx
+  s_da5d997df06bfe::t_f38bf4d6943048 47-48
+buildconfig.json
+  s_da5d997df06bfe::t_f38bf4d6943048 31
+apps/mobile/data/queries/chat.test.ts
+  s_da5d997df06bfe::t_761715db9e22cd 1-95
+apps/mobile/lib/markdown/preprocess.test.ts
+  s_da5d997df06bfe::t_761715db9e22cd 9-36
+apps/mobile/lib/markdown/split-markdown.ts
+  s_da5d997df06bfe::t_0ed1dedc24ffe7 9,49-81,83,88,92-96
+apps/mobile/lib/markdown/markdown.tsx
+  s_da5d997df06bfe::t_0ed1dedc24ffe7 42,136-137,205-221
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_da5d997df06bfe::t_f38bf4d6943048 47-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7993076487b3cbcfbf1cec32e2d187aead9db8da",
+  "prompts": {},
+  "sessions": {
+    "s_da5d997df06bfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27347-3579-79e3-9ba6-5db566032353",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ed1dedc24ffe7": 4,
+    "t_761715db9e22cd": 4,
+    "t_7b4fe4d62e287c": 4,
+    "t_f38bf4d6943048": 4
+  }
+}
