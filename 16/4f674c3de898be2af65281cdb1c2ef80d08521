@@ -1,0 +1,34 @@
+docs/ui-design-contract.md
+  s_ad12405c1301d6::t_4546778d8cc054 100
+apps/docs/content/docs/agents.mdx
+  s_ad12405c1301d6::t_4546778d8cc054 160-161
+packages/views/agents/components/agent-detail-page.tsx
+  s_ad12405c1301d6::t_76627202ad439e 552-554,561,567-569,572,580-582,584,647-653
+packages/views/agents/components/agent-detail-page.internal.test.tsx
+  s_ad12405c1301d6::t_4546778d8cc054 10,12,20,26,507-539
+  s_ad12405c1301d6::t_a5b080efa5cb29 540-541
+packages/views/layout/object-page.tsx
+  s_ad12405c1301d6::t_76627202ad439e 54,125,130-131,142-147,150
+apps/docs/content/docs/agents.zh.mdx
+  s_ad12405c1301d6::t_4546778d8cc054 168-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "164f674c3de898be2af65281cdb1c2ef80d08521",
+  "prompts": {},
+  "sessions": {
+    "s_ad12405c1301d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dce-38c3-7792-bbc9-c6cc54005200",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4546778d8cc054": 9,
+    "t_76627202ad439e": 9
+  }
+}
