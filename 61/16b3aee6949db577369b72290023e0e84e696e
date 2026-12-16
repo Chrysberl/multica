@@ -1,0 +1,31 @@
+apps/docs/content/docs/workspaces.mdx
+  s_ad12405c1301d6::t_9dd540d038f7fd 73-74
+docs/ui-design-contract.md
+  s_ad12405c1301d6::t_6f8e994686aa4b 88
+packages/views/layout/account-menu.ant.test.tsx
+  s_ad12405c1301d6::t_9dd540d038f7fd 40-47,51
+apps/docs/content/docs/workspaces.zh.mdx
+  s_ad12405c1301d6::t_9dd540d038f7fd 84-85
+packages/views/layout/account-menu.tsx
+  s_ad12405c1301d6::t_9dd540d038f7fd 93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6116b3aee6949db577369b72290023e0e84e696e",
+  "prompts": {},
+  "sessions": {
+    "s_ad12405c1301d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dce-38c3-7792-bbc9-c6cc54005200",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6f8e994686aa4b": 7,
+    "t_9dd540d038f7fd": 7
+  }
+}
