@@ -1,0 +1,22 @@
+packages/views/issue-views/all-views-page.tsx
+  s_7624b8ffd375c9::t_491031c753c8d0 237-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f29bec35123f992444e4a10e6b74912cc0eb7d14",
+  "prompts": {},
+  "sessions": {
+    "s_7624b8ffd375c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26e80-134c-79a3-b1c6-e518c14498dd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_491031c753c8d0": 5
+  }
+}

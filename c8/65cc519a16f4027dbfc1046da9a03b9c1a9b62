@@ -1,0 +1,23 @@
+apps/docs/content/docs/tutorial.mdx
+  s_7624b8ffd375c9::t_a6af40b90a9ad4 52-53
+apps/docs/content/docs/tutorial.zh.mdx
+  s_7624b8ffd375c9::t_dc748471952d4d 53-54
+docs/ui-design-contract.md
+  s_7624b8ffd375c9::t_24c32852736eb4 333-334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c865cc519a16f4027dbfc1046da9a03b9c1a9b62",
+  "prompts": {},
+  "sessions": {
+    "s_7624b8ffd375c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26e80-134c-79a3-b1c6-e518c14498dd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

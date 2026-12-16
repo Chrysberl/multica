@@ -1,0 +1,32 @@
+CLI_AND_DAEMON.md
+  h_302ffad9615063 419,443
+apps/docs/content/docs/daemon-runtimes.mdx
+  h_302ffad9615063 383
+apps/docs/content/docs/daemon-runtimes.zh.mdx
+  h_302ffad9615063 383
+apps/docs/content/docs/environment-variables.mdx
+  h_302ffad9615063 480
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_302ffad9615063 474
+docs/antmultica-internal-features.md
+  h_302ffad9615063 42
+server/internal/daemon/ant_gc_retain.go
+  h_302ffad9615063 86-98
+server/internal/daemon/ant_gc_retain_test.go
+  h_302ffad9615063 9,14,176-357
+server/internal/daemon/config.go
+  h_302ffad9615063 74-86,167
+server/internal/daemon/gc_quota.go
+  h_302ffad9615063 274-276,420-422
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e4abbd54b78d27d0c997ea78f600461e80a5d26f",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

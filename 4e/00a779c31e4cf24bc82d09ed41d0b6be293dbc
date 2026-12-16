@@ -1,0 +1,41 @@
+apps/mobile/patches/react-native-enriched-markdown@0.6.0.patch
+  s_da5d997df06bfe::t_115b254646e874 1-109
+apps/docs/content/docs/mobile-app.mdx
+  s_da5d997df06bfe::t_6570752f44a7cc 49-50
+buildconfig.json
+  s_da5d997df06bfe::t_6570752f44a7cc 31
+package.json
+  s_da5d997df06bfe::t_115b254646e874 77
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_da5d997df06bfe::t_6570752f44a7cc 49-50
+pnpm-lock.yaml
+  s_bd16cebd85f7de::t_ea49f768169655 251-253,714,24710
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4e00a779c31e4cf24bc82d09ed41d0b6be293dbc",
+  "prompts": {},
+  "sessions": {
+    "s_bd16cebd85f7de": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "session-f671d9dd-66fe-42f7-903e-4e69729c95f9",
+        "model": "codefuse_official_channel/GLM-5.3"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    },
+    "s_da5d997df06bfe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27347-3579-79e3-9ba6-5db566032353",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_115b254646e874": 8,
+    "t_6570752f44a7cc": 8
+  }
+}

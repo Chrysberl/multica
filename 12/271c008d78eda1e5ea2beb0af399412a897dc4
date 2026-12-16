@@ -1,0 +1,22 @@
+.aci/harness/pipeline.md
+  h_e75ef2383ef522 3-6,18-21,75,77
+.aci/harness/prod-release.yml
+  h_e75ef2383ef522 6-8,10,20,22-24,35-37,41,43-46,48-53,63-69,102-119,194-299
+.aci/harness/release-build.yml
+  h_e75ef2383ef522 4-6,8,19-21,34-42,52-58,155-256
+.aci/harness/stable-deploy.yml
+  h_e75ef2383ef522 5,10-25,34-41,55-95,97-98
+scripts/harness-release-pipelines.test.py
+  h_e75ef2383ef522 14,16,78-79,125-137,167-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "12271c008d78eda1e5ea2beb0af399412a897dc4",
+  "prompts": {},
+  "humans": {
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

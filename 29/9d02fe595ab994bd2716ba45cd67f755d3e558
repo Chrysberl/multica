@@ -8,6 +8,11 @@ apps/mobile/scripts/partner-tools.sh
   "git_ai_version": "1.7.4",
   "base_commit_sha": "299d02fe595ab994bd2716ba45cd67f755d3e558",
   "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_83cd4bbb7bb394": {
       "agent_id": {

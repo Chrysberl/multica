@@ -1,0 +1,14 @@
+packages/views/docs/components/doc-page.tsx
+  h_e75ef2383ef522 748,755,760,771
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0b0feb59ce4c55a7685d449d217b3c26abd98049",
+  "prompts": {},
+  "humans": {
+    "h_e75ef2383ef522": {
+      "author": "yuanchenhui <yuanchenhui.ych@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+apps/docs/content/docs/mobile-app.mdx
+  s_f1422e18cf7b8a::t_6c18fe1f694eb7 21
+apps/docs/content/docs/mobile-app.zh.mdx
+  s_f1422e18cf7b8a::t_67a0105daa0ac5 21
+buildconfig.json
+  s_f1422e18cf7b8a::t_6cbbbba7ff0679 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84981299cf9baddcdaa3dec6e5629d04dd6c03f9",
+  "prompts": {},
+  "sessions": {
+    "s_f1422e18cf7b8a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27296-49bf-7a10-993a-3ffa1c6f065e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
