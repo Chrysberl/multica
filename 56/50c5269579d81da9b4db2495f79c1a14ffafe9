@@ -1,0 +1,110 @@
+apps/docs/content/docs/environment-variables.mdx
+  s_7f4a49f8e6a181::t_ffb718d1618321 37,39-41,44
+conf/docker/scripts/admin/bin/start.sh
+  s_7f4a49f8e6a181::t_ca26cd4ee32e8d 619-625,627-629,631-633
+  s_7f4a49f8e6a181::t_ae35bf8959ff9d 395-407
+apps/docs/content/docs/environment-variables.zh.mdx
+  s_7f4a49f8e6a181::t_cdc514efc65fba 37
+  s_7f4a49f8e6a181::t_ffb718d1618321 41,44
+server/cmd/server/ant_db_pool.go
+  s_7f4a49f8e6a181::t_ca26cd4ee32e8d 102,104
+  s_7f4a49f8e6a181::t_10caaf9ee33893 5,19-20,41-45,49-51,56,58,61-62,71,80-84,94,103
+scripts/dev-db-pool-deploy-config.test.sh
+  s_7f4a49f8e6a181::t_ca26cd4ee32e8d 131-149
+  s_7f4a49f8e6a181::t_90682d21992f9e 19,112-117
+docs/antmultica-development.md
+  s_7f4a49f8e6a181::t_ffb718d1618321 129-140
+  s_7f4a49f8e6a181::t_79e725eb670396 120-128,141-142
+server/cmd/server/ant_db_pool_test.go
+  s_7f4a49f8e6a181::t_ca26cd4ee32e8d 134-136,138-139,142,155-156,178,182-183,185-187,198,201,203-205,209,212-213,216,225,241,252,272,277,282,286-287,289-292,294-300,302,304
+  s_7f4a49f8e6a181::t_0a7cb93b5ad19b 4,8,11-12,14-16,33-35,52-54,79-81,103-105,119-121,129-133,137,140-141,143-144,154,163-164,166-177,179,181,184,188-197,199-200,202,206-208,210-211,214-215,217-224,226-240,242-251,253-271,273-276,278-281,283-285,288,293,303
+server/cmd/agent_secrets/main.go
+  s_7f4a49f8e6a181::t_59bafaf935b178 33,82
+server/cmd/backfill_ant_issue_originator/main.go
+  s_7f4a49f8e6a181::t_b98bd1ca7a8ff8 23,71-74,80-81,92,94
+server/cmd/backfill_codex_usage_cache/main.go
+  s_7f4a49f8e6a181::t_329a32ae9f8641 23,26,84-87,98-99,124,126,131,140,146,179,261,312
+server/cmd/backfill_delegated_failure_settled/main.go
+  s_7f4a49f8e6a181::t_9701dcbf8009a9 47,155-158,164-165,176,178,197,230
+server/cmd/backfill_departed_members/main.go
+  s_7f4a49f8e6a181::t_fd40956df30a4a 25,50
+server/cmd/backfill_issue_last_activity/main.go
+  s_7f4a49f8e6a181::t_52903374041599 26,87-90,96-97,108,110,122,143,168
+server/cmd/backfill_task_usage_hourly/main.go
+  s_7f4a49f8e6a181::t_9acdc5a842fea8 54,76-79,94-95,112,115,123,159,186,197
+server/cmd/hrorg-smoke/main.go
+  s_7f4a49f8e6a181::t_c40bc7920e8a7a 11,34
+server/cmd/migrate/dev_bootstrap.go
+  s_7f4a49f8e6a181::t_373688dcac4d9b 159-163,215-216
+server/cmd/migrate/main.go
+  s_7f4a49f8e6a181::t_0ef3a410a0bc25 1280-1284,1327-1328,1346
+server/cmd/rekey_secrets/main.go
+  s_7f4a49f8e6a181::t_6a94356976aff9 7,25,51-53,74-76
+server/cmd/server/dbstats.go
+  s_7f4a49f8e6a181::t_4c523aa0e7a6bc 112-114,324-326
+server/cmd/server/main.go
+  s_7f4a49f8e6a181::t_308a0ea61128b1 23,507,902,941,977,983
+server/cmd/server/router.go
+  s_7f4a49f8e6a181::t_1dca622f76dad4 36,56,647-648,727-729,731,1257
+server/cmd/server/runtime_pool_dispatcher.go
+  s_7f4a49f8e6a181::t_fdcebb09ae4eb6 13,20,34
+server/internal/antdingtalk/official.go
+  s_7f4a49f8e6a181::t_39fb38df3bd837 18,28,47,230
+server/internal/dbpool/ant_pool.go
+  s_7f4a49f8e6a181::t_f2c2a0cbfece0f 1-2,6,8,12-13,17-33,35-44,46-54,56,59-64,66-76
+server/internal/dbpool/ant_pool_test.go
+  s_7f4a49f8e6a181::t_5ec8c50da89d4d 1,4-6,8,10,14-28,30-34,36-37,39-59,63-129,131-168,172-175,177-203
+server/internal/dbstartup/ant_direct_url.go
+  s_7f4a49f8e6a181::t_9a9a5a0db24bec 4,12,35-40,42-72,74,133-138,142-145,148-170,172-173,175,204-247
+server/internal/dbstartup/ant_direct_url_test.go
+  s_7f4a49f8e6a181::t_f5403ddb3a6802 11-31,36-39,50-53,64-67,112-142
+server/internal/delegatedrecoverybackfill/backfill.go
+  s_7f4a49f8e6a181::t_70ffcbd59531d6 23,90,152
+server/internal/handler/autopilot_antcode_hooks.go
+  s_7f4a49f8e6a181::t_9fedca3ea810f3 12,102,108
+server/internal/handler/market_skill_refresh_worker.go
+  s_7f4a49f8e6a181::t_2e8b780ec0c30c 15,35,45,155,169
+server/internal/handler/qoder_connection.go
+  s_7f4a49f8e6a181::t_6ecdd535aadaab 21,372,377,396
+server/internal/handler/runtime_pool_quota.go
+  s_7f4a49f8e6a181::t_9c89d1003d9728 15,240,247
+server/internal/handler/runtime_pool_spec.go
+  s_7f4a49f8e6a181::t_efa11c66e6255b 14,146,153
+server/internal/issueactivitybackfill/backfill.go
+  s_7f4a49f8e6a181::t_884dd68b6e8d8e 9,35,73
+server/internal/seatcapacity/workspace_locker.go
+  s_7f4a49f8e6a181::t_9e3d41e6fd03fb 13,32,37-39,48,52-56,84-89,91,96-97,104-105
+server/internal/selfhosttelemetry/store.go
+  s_7f4a49f8e6a181::t_6694837515de72 14,46,49,54
+server/internal/selfhosttelemetry/worker.go
+  s_7f4a49f8e6a181::t_b35e4c27d2b9e7 13,45
+server/internal/service/ant_runtime_pool_lock_pool_test.go
+  s_7f4a49f8e6a181::t_7248a9bbfccf2e 7,10-22,24-29
+server/internal/service/runtime_pool_dispatcher.go
+  s_7f4a49f8e6a181::t_0b243234721fdb 19,47,88,246,277
+server/internal/service/runtime_pool_storage.go
+  s_7f4a49f8e6a181::t_ae0d52dc6253bd 15,28
+server/internal/service/runtime_pool_storage_cleanup.go
+  s_7f4a49f8e6a181::t_e591cdcd4a04cb 13,234
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5650c5269579d81da9b4db2495f79c1a14ffafe9",
+  "prompts": {},
+  "sessions": {
+    "s_7f4a49f8e6a181": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d67-684f-7372-a8f2-38982a2ed713",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "游一 <youyi.cby@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_ca26cd4ee32e8d": 12,
+    "t_cdc514efc65fba": 14,
+    "t_ffb718d1618321": 14
+  }
+}
