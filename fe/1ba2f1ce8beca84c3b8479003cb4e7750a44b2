@@ -1,0 +1,29 @@
+apps/web/next.config.ts
+  s_ca7c1514c4bf55::t_e75eaf27d2aa2d 218-220
+  s_ca7c1514c4bf55::t_5832df641a18ff 206,221
+apps/web/next.config.test.ts
+  s_ca7c1514c4bf55::t_5fcd990df8c023 7-11,13-19,24-27
+  s_ca7c1514c4bf55::t_10c1db79b9e800 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fe1ba2f1ce8beca84c3b8479003cb4e7750a44b2",
+  "prompts": {},
+  "sessions": {
+    "s_ca7c1514c4bf55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e32-fd93-7a32-bae3-d5b60224f0d4",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "严昌龙 <yanchanglong.ycl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5bfdc8e220b831": 7,
+    "t_5fcd990df8c023": 7,
+    "t_aa03a7c4d10a8b": 7,
+    "t_e75eaf27d2aa2d": 7
+  }
+}
