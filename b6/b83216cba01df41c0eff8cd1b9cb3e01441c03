@@ -1,0 +1,19 @@
+.env.example
+  s_8ad6fe5de7b502::t_103625e70dd5f8 38-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b6b83216cba01df41c0eff8cd1b9cb3e01441c03",
+  "prompts": {},
+  "sessions": {
+    "s_8ad6fe5de7b502": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2406b-9fe2-70c4-82dd-602662d0db79",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

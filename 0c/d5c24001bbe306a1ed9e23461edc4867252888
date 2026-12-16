@@ -1,0 +1,22 @@
+.aci/android-oss-publish.yml
+  s_83cd4bbb7bb394::t_6e7a2ff530b183 62-63,65-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0cd5c24001bbe306a1ed9e23461edc4867252888",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6e7a2ff530b183": 205
+  }
+}

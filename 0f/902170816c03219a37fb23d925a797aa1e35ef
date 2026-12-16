@@ -1,0 +1,40 @@
+scripts/aci-cli-release.sh
+  h_302ffad9615063 105
+scripts/ant_sync_antcli_market.sh
+  h_302ffad9615063 1-177,179-301
+  h_302ffad9615063 178
+scripts/aci-cli-release.test.py
+  h_302ffad9615063 68,164
+docs/antcli-market-README.md
+  h_302ffad9615063 1-285
+server/internal/releasearchive/archive_ant_test.go
+  h_302ffad9615063 1-99
+server/.acli.toml
+  h_302ffad9615063 1-839
+server/cmd/multica/ant_root_commands_test.go
+  h_302ffad9615063 1-22
+scripts/release-cli-oss.test.sh
+  h_302ffad9615063 443-458
+scripts/package-cli-archive.test.sh
+  h_302ffad9615063 22-23,27,29,32,35
+server/internal/releasearchive/archive.go
+  h_302ffad9615063 354-365,372-381,384
+.aci/cli-release-test.yml
+  h_302ffad9615063 108
+scripts/release-cli-oss.sh
+  h_302ffad9615063 49-52,295-298,515-522,611-615,657-666
+scripts/ant_sync_antcli_market.test.sh
+  h_302ffad9615063 1-106,109,115-117,119-121,124-132,162-181
+  h_302ffad9615063 107-108,110-114,118,122-123,133-161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0f902170816c03219a37fb23d925a797aa1e35ef",
+  "prompts": {},
+  "humans": {
+    "h_302ffad9615063": {
+      "author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+packages/views/layout/app-rail.ant.test.tsx
+  s_7624b8ffd375c9::t_247a4cd93169d0 195-197
+packages/views/layout/app-rail.tsx
+  s_7624b8ffd375c9::t_28ce5b20edd8a7 477-521
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a74966c5ddae57fe07f0f9ba242fdc52a3ab19e0",
+  "prompts": {},
+  "sessions": {
+    "s_7624b8ffd375c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26e80-134c-79a3-b1c6-e518c14498dd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

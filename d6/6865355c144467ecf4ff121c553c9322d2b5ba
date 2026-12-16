@@ -1,0 +1,16 @@
+scripts/check-docs-contract.mjs
+  h_cd64ed651130b8 11
+scripts/check-docs-contract.test.mjs
+  h_cd64ed651130b8 14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d66865355c144467ecf4ff121c553c9322d2b5ba",
+  "prompts": {},
+  "humans": {
+    "h_cd64ed651130b8": {
+      "author": "lss396312 <lss396312@digital-engine.com>"
+    }
+  }
+}

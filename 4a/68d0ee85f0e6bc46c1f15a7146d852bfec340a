@@ -1,0 +1,19 @@
+server/cmd/multica/cmd_autopilot_ant_test.go
+  s_f47091e6979940::t_2b479e62d5511e 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4a68d0ee85f0e6bc46c1f15a7146d852bfec340a",
+  "prompts": {},
+  "sessions": {
+    "s_f47091e6979940": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e5a-85af-7a00-8b66-9ce33179629d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

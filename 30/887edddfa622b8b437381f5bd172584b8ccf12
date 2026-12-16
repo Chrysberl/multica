@@ -1,0 +1,24 @@
+packages/core/api/ws-client.test.ts
+  h_33a1bf155b9880 3-7,757-862
+packages/core/api/ws-client.ts
+  h_33a1bf155b9880 4-7,87-92,101-102,110-111,126,240-261,274-288,298-304,331-334,341-374,480-481
+packages/core/api/ws-reconnect-policy.test.ts
+  h_33a1bf155b9880 1-52
+packages/core/api/ws-reconnect-policy.ts
+  h_33a1bf155b9880 1-56
+packages/core/realtime/provider-reconnect.test.tsx
+  h_33a1bf155b9880 1-204
+packages/core/realtime/provider.tsx
+  h_33a1bf155b9880 15-18,140-141,155-158,160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "30887edddfa622b8b437381f5bd172584b8ccf12",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

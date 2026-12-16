@@ -1,0 +1,16 @@
+apps/docs/content/docs/autopilots.mdx
+  h_d9dee50117b31f 110,112
+apps/docs/content/docs/autopilots.zh.mdx
+  h_d9dee50117b31f 149,151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7111658f1bdd86d1f6279a956a1e11faa481e118",
+  "prompts": {},
+  "humans": {
+    "h_d9dee50117b31f": {
+      "author": "songhuili.shl <songhuili.shl@antgroup.com>"
+    }
+  }
+}

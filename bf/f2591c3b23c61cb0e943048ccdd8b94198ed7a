@@ -1,0 +1,16 @@
+.aci/docs-contract.yml
+  h_33a1bf155b9880 24
+scripts/ant_docker_docs_include.test.mjs
+  h_33a1bf155b9880 10-11,15,42-113,164-176,193-194
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bff2591c3b23c61cb0e943048ccdd8b94198ed7a",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

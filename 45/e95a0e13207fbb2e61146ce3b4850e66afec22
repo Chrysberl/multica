@@ -1,0 +1,24 @@
+apps/mobile/components/issue/comment-attachment-list.test.ts
+  s_83cd4bbb7bb394::t_93b8320123790b 1-48,50
+  s_83cd4bbb7bb394::t_b4d3603d81e73b 49
+apps/mobile/vitest.config.ts
+  s_83cd4bbb7bb394::t_93b8320123790b 36
+apps/mobile/components/issue/comment-attachment-list.tsx
+  s_83cd4bbb7bb394::t_b4d3603d81e73b 27,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "45e95a0e13207fbb2e61146ce3b4850e66afec22",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

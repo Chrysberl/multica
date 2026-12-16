@@ -1,0 +1,24 @@
+buildconfig.json
+  s_18dddfebcc8b1d::t_1376e28d52c158 31-32
+scripts/android-oss-access-check.py
+  s_18dddfebcc8b1d::t_1376e28d52c158 1-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a876b87045fafb24063579ce3671f35ba6ab658c",
+  "prompts": {},
+  "sessions": {
+    "s_18dddfebcc8b1d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273fe-ec16-7653-815d-63de4c2b7c1e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1376e28d52c158": 44
+  }
+}

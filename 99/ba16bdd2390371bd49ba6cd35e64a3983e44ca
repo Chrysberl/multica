@@ -1,0 +1,27 @@
+apps/mobile/patches/@alipay__ztna-rn-sdk@0.2.6.patch
+  s_83cd4bbb7bb394::t_2ceead1e182b18 5-39
+  s_83cd4bbb7bb394::t_2655d233bca139 1-4,40-56
+package.json
+  s_83cd4bbb7bb394::t_a6c42b178dccb4 81-82
+pnpm-lock.yaml
+  s_83cd4bbb7bb394::t_ca233049c3373b 235-237,548,13366
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "99ba16bdd2390371bd49ba6cd35e64a3983e44ca",
+  "prompts": {},
+  "sessions": {
+    "s_83cd4bbb7bb394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a231a1-466d-7673-97d3-ee3079f662a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2ceead1e182b18": 165
+  }
+}

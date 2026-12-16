@@ -1,0 +1,20 @@
+server/internal/antcardmedia/resolver.go
+  h_dd9f7e963c6b73 151-153,184-186,220-223,358-360
+server/internal/antcardmedia/resolver_test.go
+  h_dd9f7e963c6b73 388-513
+server/internal/antdingtalk/dingtalk/group_card_media_ant_test.go
+  h_dd9f7e963c6b73 105-108
+server/internal/integrations/dingtalk/inbox_card_media_ant_test.go
+  h_dd9f7e963c6b73 118-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "332e0fe296b73707f1ac4b6ba1e05afe3dfd46a1",
+  "prompts": {},
+  "humans": {
+    "h_dd9f7e963c6b73": {
+      "author": "wangjince <wangjince.wjc@antgroup.com>"
+    }
+  }
+}

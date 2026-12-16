@@ -1,0 +1,55 @@
+docs/antmultica-internal-features.md
+  s_70cd40762190af::t_92eed9fb08b354 79
+  s_70cd40762190af::t_98606b2ce5ddc6 3,27,77-78,80-113
+  s_70cd40762190af::t_f429290a339755 114
+server/internal/daemon/pool_worker_ant_test.go
+  s_70cd40762190af::t_05cbe3140ebc66 1-52
+server/internal/daemon/pool_worker_test.go
+  s_70cd40762190af::t_05cbe3140ebc66 206-207,210,221
+server/internal/daemon/pool_worker.go
+  s_70cd40762190af::t_bcda8f33021b5d 237
+server/internal/daemon/daemon.go
+  s_70cd40762190af::t_05cbe3140ebc66 9186-9188,9687
+server/internal/handler/daemon.go
+  s_70cd40762190af::t_98606b2ce5ddc6 7326-7330
+server/internal/daemon/memory_task_executor_test.go
+  s_70cd40762190af::t_05cbe3140ebc66 103
+server/internal/daemon/workflow_resources.go
+  s_70cd40762190af::t_05cbe3140ebc66 625-677
+  s_70cd40762190af::t_8a3481984492f5 73-74,77-78
+server/internal/daemon/memory_task_executor_ant_test.go
+  s_70cd40762190af::t_05cbe3140ebc66 1-11,13-14,17-19,25-35
+  s_70cd40762190af::t_bcda8f33021b5d 12,15-16,20-24
+server/internal/daemon/workflow_resources_test.go
+  s_70cd40762190af::t_972bf1548f947c 406
+server/cmd/multica/cmd_repo_test.go
+  s_70cd40762190af::t_05b47c440513de 793
+server/internal/daemon/config_test.go
+  s_70cd40762190af::t_ba09aa28dce102 26-27,30,34-35,44-45
+server/internal/daemon/gc.go
+  s_70cd40762190af::t_aeaa294652ebef 232,368,495
+server/internal/daemon/repocache/cache.go
+  s_70cd40762190af::t_64473f58ed2cbf 1210-1211,1247-1249
+server/internal/daemon/repocache/workflow_resources.go
+  s_70cd40762190af::t_60a754458d3e41 7,104-139
+server/internal/daemon/wakeup_test.go
+  s_70cd40762190af::t_c658d0ddbecd77 107-108
+server/internal/handler/daemon_batch_claim_deadline_test.go
+  s_70cd40762190af::t_e5b042b715feeb 34-35,193-194,196,206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3a5b634c035a5656d53e8ab3edd4b4075452354a",
+  "prompts": {},
+  "sessions": {
+    "s_70cd40762190af": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25a3d-b566-72b2-a9db-4fc7fadcc721",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "leran.xm <leran.xm@antgroup.com>"
+    }
+  }
+}

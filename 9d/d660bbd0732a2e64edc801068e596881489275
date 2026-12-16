@@ -1,0 +1,19 @@
+server/cmd/multica/cmd_issue.go
+  s_8ad6fe5de7b502::t_f8dd6d30673635 2978-3027,3032-3056,3058,3067,3069,3071,3074
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9dd660bbd0732a2e64edc801068e596881489275",
+  "prompts": {},
+  "sessions": {
+    "s_8ad6fe5de7b502": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2406b-9fe2-70c4-82dd-602662d0db79",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "之瑛 <lijunying.ljy@digital-engine.com>"
+    }
+  }
+}

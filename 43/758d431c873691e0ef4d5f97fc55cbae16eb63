@@ -1,0 +1,72 @@
+docs/antmultica-internal-features.md
+  s_546ae3daa94f25::t_9323424a532ce8 49
+apps/desktop/src/renderer/src/routes.tsx
+  s_546ae3daa94f25::t_51a238c5f2dc50 187-188,190-196
+  s_546ae3daa94f25::t_a7e1b7102e8d0b 4,189
+apps/desktop/src/renderer/src/pages/doc-pages.ant.test.ts
+  s_546ae3daa94f25::t_2e86075c2fec64 1-19
+packages/views/layout/ant-classic-navigation/docs-layout.ant.test.tsx
+  s_546ae3daa94f25::t_885a987c61b935 1,38,83-99
+  s_546ae3daa94f25::t_d65dcaf0fa73c2 2-5,7-37,47-81,100-107,109-114,116-121
+  s_546ae3daa94f25::t_74fa83cf67c88e 82,108,115
+  s_546ae3daa94f25::t_d48abc4d7302f9 6,39-46
+apps/desktop/src/renderer/src/pages/doc-pages.tsx
+  s_546ae3daa94f25::t_a7e1b7102e8d0b 1-8
+packages/views/layout/panel-nav.tsx
+  s_546ae3daa94f25::t_764916d7e8ea5f 11,45,51
+apps/docs/content/docs/themes.mdx
+  s_546ae3daa94f25::t_9323424a532ce8 33-35
+packages/views/locales/zh-Hans/settings.json
+  s_546ae3daa94f25::t_d6a9ac97a57efd 3227-3228
+packages/views/layout/ant-classic-navigation/docs-layout.tsx
+  s_546ae3daa94f25::t_d48abc4d7302f9 3,13,18,21-38,69-84,91-96
+  s_546ae3daa94f25::t_197cf0181dea60 1-2,4-8,12,14-17,19-20,46,48-49,51-57,60-65,85-90,97-111
+  s_546ae3daa94f25::t_74fa83cf67c88e 58,66
+  s_546ae3daa94f25::t_a7e1b7102e8d0b 39-45,47,50,59
+  s_546ae3daa94f25::t_c85497f7052d8c 9-11,67-68
+packages/views/locales/en/settings.json
+  s_546ae3daa94f25::t_d6a9ac97a57efd 3253-3254
+apps/web/app/[workspaceSlug]/(dashboard)/docs/layout.tsx
+  s_546ae3daa94f25::t_51a238c5f2dc50 1-3
+packages/views/docs/index.ts
+  s_546ae3daa94f25::t_51a238c5f2dc50 4
+packages/views/layout/header-slots.ts
+  s_546ae3daa94f25::t_764916d7e8ea5f 1-6
+apps/docs/content/docs/themes.zh.mdx
+  s_546ae3daa94f25::t_9323424a532ce8 33-35
+packages/views/layout/page-header.tsx
+  s_546ae3daa94f25::t_764916d7e8ea5f 3,13,130,142,144
+packages/views/layout/ant-classic-navigation/navigation.ant.test.tsx
+  s_546ae3daa94f25::t_0fe7af2587e0ae 147,155-156,158-160,183,189-191
+packages/views/layout/ant-classic-navigation/sidebar.tsx
+  s_546ae3daa94f25::t_4d43ece2e27796 3,14,39,41-42,46,53-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "43758d431c873691e0ef4d5f97fc55cbae16eb63",
+  "prompts": {},
+  "sessions": {
+    "s_546ae3daa94f25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e46-7543-79e3-9aaf-59308faee9fe",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  },
+  "trace_turns": {
+    "t_197cf0181dea60": 19,
+    "t_2e86075c2fec64": 19,
+    "t_51a238c5f2dc50": 19,
+    "t_74fa83cf67c88e": 19,
+    "t_764916d7e8ea5f": 19,
+    "t_885a987c61b935": 19,
+    "t_9323424a532ce8": 19,
+    "t_a7e1b7102e8d0b": 19,
+    "t_d48abc4d7302f9": 19,
+    "t_d65dcaf0fa73c2": 19,
+    "t_d6a9ac97a57efd": 19
+  }
+}

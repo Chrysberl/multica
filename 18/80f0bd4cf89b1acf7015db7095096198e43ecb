@@ -1,0 +1,33 @@
+scripts/publish-desktop-revision-oss.sh
+  s_8e3fcfeb5b55a5::t_aeadff878784c5 1-18,28-103,110-120,130-217,219-221
+  s_8e3fcfeb5b55a5::t_9d56788dd72d05 19,218
+  s_8e3fcfeb5b55a5::t_577ee9cd7ebf82 24-27,121-129
+  s_8e3fcfeb5b55a5::t_62edaf6300a0ae 104-109
+  s_8e3fcfeb5b55a5::t_9750ebb5fc0e19 20-23
+scripts/publish-desktop-revision-oss.test.py
+  s_8e3fcfeb5b55a5::t_f545e8d760b786 1-45,51-59,64-74,81-106,109-141,143-147,153-155,157-171,173-180,182-190,197,218-223
+  s_8e3fcfeb5b55a5::t_6139adf056ed53 60-61,156,198-204,206-210,212-216
+  s_8e3fcfeb5b55a5::t_e8756a24c00c36 142,172,181,191-196,205,211,217
+  s_8e3fcfeb5b55a5::t_c07b362006d532 148-152
+  s_8e3fcfeb5b55a5::t_020f2b4348a9e7 62-63
+  s_8e3fcfeb5b55a5::t_a680abb4e82061 46-50,107-108
+  s_8e3fcfeb5b55a5::t_379488bd23cdad 75-80
+.aci/desktop-revision-oss.yml
+  s_8e3fcfeb5b55a5::t_417159a95617e8 1-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1880f0bd4cf89b1acf7015db7095096198e43ecb",
+  "prompts": {},
+  "sessions": {
+    "s_8e3fcfeb5b55a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24017-17d4-7872-bc1a-674f15ac7a98",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}

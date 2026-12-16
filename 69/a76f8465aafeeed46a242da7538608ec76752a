@@ -1,0 +1,98 @@
+.env.example
+  h_33a1bf155b9880 552-561,576-579
+apps/docs/content/docs/environment-variables.fr.mdx
+  h_33a1bf155b9880 185-189
+apps/docs/content/docs/environment-variables.ja.mdx
+  h_33a1bf155b9880 185-189
+apps/docs/content/docs/environment-variables.ko.mdx
+  h_33a1bf155b9880 185-189
+apps/docs/content/docs/environment-variables.mdx
+  h_33a1bf155b9880 185-189
+apps/docs/content/docs/environment-variables.pt-BR.mdx
+  h_33a1bf155b9880 185-189
+apps/docs/content/docs/environment-variables.zh-Hant.mdx
+  h_33a1bf155b9880 181-185
+apps/docs/content/docs/environment-variables.zh.mdx
+  h_33a1bf155b9880 185-189
+scripts/selfhost-config.test.sh
+  h_33a1bf155b9880 180,187-188
+server/cmd/server/listeners.go
+  h_33a1bf155b9880 56-58
+server/cmd/server/main.go
+  h_33a1bf155b9880 101,464-465,504,522,535,592,600,715,724,781-782
+server/cmd/server/main_test.go
+  h_33a1bf155b9880 65-66
+server/cmd/server/realtime_frame_guard.go
+  h_33a1bf155b9880 1-355
+server/cmd/server/realtime_frame_guard_test.go
+  h_33a1bf155b9880 1-249
+server/cmd/server/redis_resilience.go
+  h_33a1bf155b9880 1-59
+server/cmd/server/redis_resilience_test.go
+  h_33a1bf155b9880 1-259
+server/cmd/server/router.go
+  h_33a1bf155b9880 52,274-276,606-612,1620-1621,1624,1630,1634,1648
+server/cmd/server/tool_details_realtime.go
+  h_33a1bf155b9880 112
+server/internal/auth/account_state.go
+  h_33a1bf155b9880 11,61-64,74,93,99-117,128-133,140-149,166-170,173-177
+server/internal/auth/cache_resilience_test.go
+  h_33a1bf155b9880 1-210
+server/internal/auth/daemon_token_cache.go
+  h_33a1bf155b9880 10,39-40,50,62-69,72,94-97,100-102,106-111,122-127
+server/internal/auth/membership_cache.go
+  h_33a1bf155b9880 8,43-44,59,76-83,86,99-108,120-125,130-135
+server/internal/auth/pat_cache.go
+  h_33a1bf155b9880 10,57-58,70,95-102,105,136-139,142-144,148-153,190-195,201-206
+server/internal/handler/daemon_rpc.go
+  h_33a1bf155b9880 12,47
+server/internal/handler/liveness_resilience_test.go
+  h_33a1bf155b9880 1-213
+server/internal/handler/runtime_liveness_store.go
+  h_33a1bf155b9880 9,80-81,85,97-107,117-120,125-128,132,134,136-137,144-145,151,159-164
+server/internal/metrics/realtime.go
+  h_33a1bf155b9880 19,37,51,69,86,104,122,143-145
+server/internal/metrics/realtime_guard_test.go
+  h_33a1bf155b9880 1-61
+server/internal/realtime/frame_guard.go
+  h_33a1bf155b9880 1-96
+server/internal/realtime/frame_guard_test.go
+  h_33a1bf155b9880 1-308
+server/internal/realtime/metrics.go
+  h_33a1bf155b9880 31-34,39-42,115-129,237,263,279,281
+server/internal/realtime/redis_relay.go
+  h_33a1bf155b9880 13,156,196,304-306,308-312,320,323,326
+server/internal/realtime/sharded_stream_relay.go
+  h_33a1bf155b9880 13,23-24,36-40,61,78,95-97,181,199,280-282,285-289,298,301,304,472
+server/internal/realtime/sharded_stream_relay_test.go
+  h_33a1bf155b9880 21-22
+server/internal/realtime/stream_retention.go
+  h_33a1bf155b9880 27,39,53-55
+server/internal/redisresilience/breaker.go
+  h_33a1bf155b9880 1-181
+server/internal/redisresilience/client.go
+  h_33a1bf155b9880 1-172
+server/internal/redisresilience/log_limiter.go
+  h_33a1bf155b9880 1-99
+server/internal/redisresilience/redisresilience_test.go
+  h_33a1bf155b9880 1-272
+server/internal/redisresilience/request_state.go
+  h_33a1bf155b9880 1-57
+server/internal/service/cache_resilience_test.go
+  h_33a1bf155b9880 1-109
+server/internal/service/empty_claim_cache.go
+  h_33a1bf155b9880 9,73-74,84,130-133,160-162,169-170,207,209,241-244,259-261,264-267,288-291
+server/internal/service/reclaim_check_cache.go
+  h_33a1bf155b9880 9,68-69,76,116-119,134-135,146-147,191-192,198-199,207,238-241,246,253-256,264-267,278-281,284-287,302-305,328-337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "69a76f8465aafeeed46a242da7538608ec76752a",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}

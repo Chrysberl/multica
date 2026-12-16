@@ -1,0 +1,19 @@
+apps/web/app/[workspaceSlug]/(dashboard)/docs/layout.tsx
+  s_546ae3daa94f25::t_44dfa5899f5e32 3-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0215783f09184e94b0e8d874bda6e987f51229da",
+  "prompts": {},
+  "sessions": {
+    "s_546ae3daa94f25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e46-7543-79e3-9aaf-59308faee9fe",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "木琛 <wangwangyanwu.wyw@digital-engine.com>"
+    }
+  }
+}
