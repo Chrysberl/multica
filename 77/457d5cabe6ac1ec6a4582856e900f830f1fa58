@@ -1,0 +1,34 @@
+apps/mobile/data/queries/agents.test.ts
+  h_33a1bf155b9880 50,58
+apps/mobile/data/queries/agents.ts
+  h_33a1bf155b9880 11-13,16
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  h_33a1bf155b9880 797-800,886-1009
+packages/core/realtime/use-realtime-sync.ts
+  h_33a1bf155b9880 99,1482-1484,1493-1508
+packages/core/types/events.ts
+  h_33a1bf155b9880 225-230
+packages/core/workspace/queries.test.ts
+  h_33a1bf155b9880 50,64
+packages/core/workspace/queries.ts
+  h_33a1bf155b9880 56-59,62
+packages/core/workspace/ws-updaters.test.ts
+  h_33a1bf155b9880 1-204
+packages/core/workspace/ws-updaters.ts
+  h_33a1bf155b9880 1-117
+server/internal/service/task.go
+  h_33a1bf155b9880 7946-7953
+server/internal/service/task_agent_status_event_test.go
+  h_33a1bf155b9880 1-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "77457d5cabe6ac1ec6a4582856e900f830f1fa58",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
