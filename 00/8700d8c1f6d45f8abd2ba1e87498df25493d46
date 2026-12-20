@@ -1,0 +1,16 @@
+packages/core/realtime/use-realtime-sync-ws-instance.test.tsx
+  h_33a1bf155b9880 1779-1868
+packages/core/realtime/use-realtime-sync.ts
+  h_33a1bf155b9880 1181-1182,1396-1408
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "008700d8c1f6d45f8abd2ba1e87498df25493d46",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
