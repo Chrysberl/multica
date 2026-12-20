@@ -1,0 +1,20 @@
+packages/core/issues/ws-updaters.test.ts
+  h_33a1bf155b9880 637-640,646-700,702-741
+packages/core/issues/ws-updaters.ts
+  h_33a1bf155b9880 6,492-500,507,569-570,594-597,601-602,630-648,670,673-703,731
+packages/core/realtime/use-realtime-sync-project-activity.test.tsx
+  h_33a1bf155b9880 252-282
+packages/core/realtime/use-realtime-sync.ts
+  h_33a1bf155b9880 1601-1602
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "53c3bb78e8e5c2273f8e48a3334da938e322d701",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
