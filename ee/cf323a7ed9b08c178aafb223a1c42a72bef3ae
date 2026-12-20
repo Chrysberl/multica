@@ -1,0 +1,26 @@
+server/cmd/server/issue_ref_realtime.go
+  h_33a1bf155b9880 154-224,231-237,239-249
+server/cmd/server/issue_ref_realtime_test.go
+  h_33a1bf155b9880 4,10,320-358
+server/cmd/server/private_project_realtime.go
+  h_33a1bf155b9880 17,212-217,350-369,371
+server/cmd/server/private_project_realtime_test.go
+  h_33a1bf155b9880 15,457-489
+server/internal/realtime/hub.go
+  h_33a1bf155b9880 504-510,546-549,559-560
+server/internal/realtime/redis_relay.go
+  h_33a1bf155b9880 4,109-114,121-122,124-125,127-128,130-131,133-136,139-145,148-151,658-683,727-730,744-747,753-756
+server/internal/realtime/redis_relay_test.go
+  h_33a1bf155b9880 285-409
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "eecf323a7ed9b08c178aafb223a1c42a72bef3ae",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
