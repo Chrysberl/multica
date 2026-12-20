@@ -1,0 +1,18 @@
+server/cmd/server/listeners.go
+  h_33a1bf155b9880 89-96,315-317
+server/cmd/server/listeners_scope_test.go
+  h_33a1bf155b9880 166-190
+server/cmd/server/private_project_realtime_test.go
+  h_33a1bf155b9880 281-282,286-294,297-298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "73d97fe1107434bf6a6be47b19c7928b2c88e8ec",
+  "prompts": {},
+  "humans": {
+    "h_33a1bf155b9880": {
+      "author": "游一 <youyi.cby@antgroup.com>"
+    }
+  }
+}
